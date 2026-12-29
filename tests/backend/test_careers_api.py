@@ -8,6 +8,7 @@ from fastapi.testclient import TestClient
 from backend import career_actions, career_routes, career_views, main
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career import RATING_KEYS, Career
+from basketball_sim.simulation.league import names as league_names
 from tests.conftest import MINI_SEASON, _build_data_dir
 
 ME = "duke"
@@ -253,6 +254,25 @@ def test_hidden_ratings_never_leave_the_server(fresh):
     assert api.get("/roster")["players"][0]["ovr"] > 0 and api.get("/live")["teams"]["home"]["players"][0]["ovr"] > 0
 
 
+def test_no_page_shows_a_real_name(fresh):
+    api, real = new(fresh, options={"nil": "auto"}), league_names.base()
+    words = {t["name"] for t in real["teams"].values()} | {x["short_name"] for x in real["conferences"].values()}
+    default = league_names.load()
+    words -= {t["name"] for t in default["teams"].values()} | {x["short_name"] for x in default["conferences"].values()}
+
+    def check():
+        found = [(page, k, v) for page, data in everything(api).items() for k, v in keys_in(data)
+                 if isinstance(v, str) and ("NCAA" in v or k not in ("hometown", "city", "state") and v in words)]
+        assert not found, found[:20]
+
+    api.job("/play", {"what": "next_game"})
+    check()
+    api.job("/play", {"what": "regular_season"})
+    api.job("/play", {"what": "postseason"})
+    check()
+    assert fresh.get("/api/new-career").json()["names"] == {"default": default["title"]}  # the real ones aren't offered
+
+
 def test_settings(fresh):
     api = new(fresh)
     api("PATCH", "/settings/options", {"nil": "off", "engine": "simple"})
@@ -281,11 +301,11 @@ def test_settings(fresh):
     assert r.status_code == 403  # another website
 
 
-def test_the_dashboard_and_the_api_share_a_career(fresh):
+def test_a_career_saved_by_something_else_is_read_again(fresh):
     api = new(fresh, options={"nil": "off"})
     assert api.get("/roster")["pace"] == api.get("/roster")["pace"]
     path = dict(career_routes.list_careers())[api.slug]
-    other = Career.load(path)  # the dashboard
+    other = Career.load(path)
     other.set_strategy(pace=.95)
     assert api.get("/roster")["pace"] == .95
     api("PUT", "/strategy", {"pace": .1, "threes": .5})

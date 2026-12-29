@@ -5,8 +5,8 @@
 Set FRONTEND_ORIGINS when the app is hosted somewhere else (Vercel): the addresses of the sites that may use this API, separated by
 commas, such as https://my-app.vercel.app. Nobody has to log in, so whoever knows the address of a public backend can use it.
 
-It also serves the built app (frontend/dist) when there is one. Careers (career_routes.py) are the
-same files the Streamlit dashboard plays. Run one worker: single live games, open careers and jobs
+It also serves the built app (frontend/dist) when there is one. Careers are in
+career_routes.py. Run one worker: single live games, open careers and jobs
 are kept in its memory.
 """
 import os

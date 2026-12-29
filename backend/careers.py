@@ -1,6 +1,6 @@
 """Careers that are open in the API, and the long things they do in the background.
 
-A career lives in its file (data/cbb/careers/<slug>/career.pkl), shared with the Streamlit dashboard.
+A career lives in its file (data/cbb/careers/<slug>/career.pkl).
 It is read again whenever that file changed since the last time, so the API never plays on from an
 older state than the one on disk. Each career does one thing at a time.
 """

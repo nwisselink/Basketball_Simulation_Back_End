@@ -141,16 +141,3 @@ def test_lineup_verdicts():
                 for seed in range(40) for r in lab.lineups(fake_dynasty(0.0, 4, seed), size=5)[:1])
     assert clear <= 7
     assert lab.lineups(fake_dynasty(0.3), min_possessions=10**6) == []
-
-
-def test_analytics_lab_runs_on_its_own(career):
-    pytest.importorskip("streamlit")
-    from pathlib import Path
-
-    from streamlit.testing.v1 import AppTest
-
-    at = AppTest.from_file(str(Path(__file__).resolve().parents[2] / "app" / "analytics_lab.py"), default_timeout=60)
-    at.run()
-    assert not at.exception and any(m.label == "Net" for m in at.metric)
-    at.text_input[0].input("C:/no/such/folder").run()
-    assert not at.exception and any("No saved careers" in i.value for i in at.info)

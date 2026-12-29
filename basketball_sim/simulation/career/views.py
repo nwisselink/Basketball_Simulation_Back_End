@@ -1,4 +1,4 @@
-"""Read-only tables about the season for the dashboard."""
+"""Read-only tables about the season for the app."""
 from basketball_sim.simulation.helpers import mean_rating
 from basketball_sim.simulation.league import stats_export
 from basketball_sim.simulation.media import awards, ratings
@@ -38,7 +38,7 @@ class ViewsMixin:
         return [r for r in self.stats_table("awards") if r["team"] == self.team_id]
 
     # -----------------------
-    # Views for the dashboard
+    # Views for the app
     # -----------------------
     def roster_rows(self, team=None):
         """team: any Division I team (default: the user's)."""

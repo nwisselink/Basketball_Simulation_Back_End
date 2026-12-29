@@ -1,6 +1,6 @@
 # API
 
-FastAPI over the simulation in `basketball_sim`, for the React app in [Basketball_Simulation_Front_End](https://github.com/nwisselink/Basketball_Simulation_Front_End). It runs without the Streamlit dashboard.
+FastAPI over the simulation in `basketball_sim`, for the React app in [Basketball_Simulation_Front_End](https://github.com/nwisselink/Basketball_Simulation_Front_End).
 
 ```
 pip install -r backend/requirements.txt

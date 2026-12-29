@@ -23,7 +23,6 @@ services:
         value: "1"
     buildFilter: # a deploy restarts the server, so not for changes it doesn't use
       ignoredPaths:
-        - app/**
         - tests/**
         - scripts/**
         - reports/**

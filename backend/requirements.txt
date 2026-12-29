@@ -1,4 +1,4 @@
-# What the API needs, and nothing of the dashboard. The versions it was tested with, on Python 3.12.
+# What the API needs. The versions it was tested with, on Python 3.12.
 fastapi==0.169.1
 uvicorn==0.58.0
 numpy==2.4.1
