@@ -93,7 +93,7 @@ def test_switching_in_a_career(isolated_data):
     c = start()
     c.set_names(league_names.load("real"))
     assert c.league_name == "NCAA" and c.team_name(c.team_id) == league_names.base()["teams"][c.team_id]["name"]
-    again = Career.load(c.save_path)
+    again = Career.load(c.store)
     assert again.names["title"] == "Real teams" and again.team_name("duke") == "Duke"
 
 
@@ -103,7 +103,7 @@ def test_older_saves_keep_the_real_names(isolated_data):
     for meta in c.season.teams_meta.values():
         del meta["colors"]
     c.save()
-    c = Career.load(c.save_path)
+    c = Career.load(c.store)
     assert c.league_name == "NCAA" and c.names["title"] == "Real teams"
     c.sim_rest_of_season()
     c.begin_offseason()

@@ -228,17 +228,22 @@ def drop_seasons_from(folder, first_season):
     rebuild_summaries(folder)
 
 
-def record_season(season, folder, prestige=None):
+def season_tables(season, prestige=None):
+    """{table: rows} of a finished season."""
+    return {"player_seasons": player_season_rows(season), "team_seasons": team_season_rows(season, prestige),
+            "games": game_rows(season), "awards": award_rows(season)}
+
+
+def record(folder, season_id, tables):
     folder = Path(folder)
-    _replace_season(folder / "player_seasons.csv", season.season, player_season_rows(season),
+    _replace_season(folder / "player_seasons.csv", season_id, tables["player_seasons"],
                     PLAYER_SEASON_COLS, lambda r: (r["season"], r["team"], r["player_id"]))
-    _replace_season(folder / "team_seasons.csv", season.season, team_season_rows(season, prestige),
+    _replace_season(folder / "team_seasons.csv", season_id, tables["team_seasons"],
                     TEAM_SEASON_COLS, lambda r: (r["season"], int(r["SRS_RANK"])))
-    _replace_season(folder / "games.csv", season.season, game_rows(season),
+    _replace_season(folder / "games.csv", season_id, tables["games"],
                     GAME_COLS, lambda r: (r["season"], r["date"] or "9999", r["game_id"]))
-    _replace_season(folder / "awards.csv", season.season, award_rows(season), AWARD_COLS, lambda r: r["season"])
+    _replace_season(folder / "awards.csv", season_id, tables["awards"], AWARD_COLS, lambda r: r["season"])
     rebuild_summaries(folder)
-    return folder
 
 
 # ---------------------------

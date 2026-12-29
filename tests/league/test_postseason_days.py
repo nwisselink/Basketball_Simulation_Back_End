@@ -19,7 +19,7 @@ def test_day_by_day(career):
     while career.phase == "postseason":
         day = season.next_postseason_date
         if len(dates) == 2:  # save and resume mid-tournament
-            career = Career.load(career.save_path)
+            career = Career.load(career.store)
             season = career.season
         games = career.play_next_postseason_day()
         assert games and {g["date"] for g in games} == {day}

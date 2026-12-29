@@ -1,7 +1,7 @@
 """Floor maps, and studying other teams."""
 import pytest
 
-from basketball_sim.analytics import dynasty, lab, league_log
+from basketball_sim.analytics import dynasty, lab
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career import Career
 from tests.conftest import MINI_SEASON, _build_data_dir
@@ -59,7 +59,7 @@ def test_passing_network(played):
 
 
 def test_any_team_can_be_studied(played):
-    c = Career.load(played.save_path)
+    c = Career.load(played.store)
     source = dynasty.open_career(c)
     assert source.own == c.team_id and set(source.teams) == set(c.season.teams)
     for team in list(c.season.teams)[5:8]:
@@ -74,26 +74,15 @@ def test_any_team_can_be_studied(played):
 
 
 def test_a_locked_league_file_loses_nothing(played, monkeypatch):
-    c = Career.load(played.save_path)
-    monkeypatch.setattr(league_log, "write", lambda *a, **k: False)
+    c = Career.load(played.store)
+    monkeypatch.setattr(type(c.store), "add_games", lambda *a, **k: False)
     c.play_next_round()
     waiting = len(c.season.day_logs)
     assert waiting > 0
-    c = Career.load(c.save_path)
+    c = Career.load(c.store)
     team = c.season.games[-1]["home"]
     assert len(lab.tracked(dynasty.from_career(c, team=team)["seasons"])) == len(c.season.records[team].games)
     monkeypatch.undo()
     c.save()
     assert not c.season.day_logs
-    assert len(league_log.team_games(c.root, c.season.season, team)) == len(c.season.records[team].games)
-
-
-def test_the_league_file_keeps_three_seasons(tmp_path):
-    result = {"box_score": {}, "team_stats": {}, "possession_log": []}
-    for year in range(2030, 2035):
-        season = f"{year}-{year - 1999}"
-        assert league_log.write(tmp_path, season, [league_log.row(0, "a", "b", result), league_log.row(0, "a", "b", result)])
-        assert league_log.write(tmp_path, season, summary={"players": {}})
-    assert sorted(league_log.summaries(tmp_path)) == ["2032-33", "2033-34", "2034-35"]
-    assert league_log.team_games(tmp_path, "2030-31", "a") == {} and league_log.team_games(tmp_path, "2034-35", "b") == {0: result}
-    assert league_log.team_games(tmp_path / "nowhere", "2034-35", "a") == {}
+    assert len(c.store.team_games(c.season.season, team)) == len(c.season.records[team].games)

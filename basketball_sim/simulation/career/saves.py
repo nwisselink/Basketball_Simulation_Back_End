@@ -1,14 +1,7 @@
-"""Career folders on disk: finding, clearing and reading them."""
+"""Names of careers, and reading their pickles."""
+import io
 import pickle
 import re
-import time
-from pathlib import Path
-
-from basketball_sim.entities import data_loader as dl
-
-
-def careers_dir():
-    return dl.saves_dir() / "careers"
 
 
 def slugify(name):
@@ -16,51 +9,6 @@ def slugify(name):
     if not slug:
         raise ValueError("Career name needs at least one letter or digit.")
     return slug
-
-
-def list_careers():
-    """[(slug, path to career.pkl)] newest first."""
-    folder = careers_dir()
-    if not folder.exists():
-        return []
-    saves = [(p.parent.name, p) for p in folder.glob("*/career.pkl")]
-    return sorted(saves, key=lambda x: -x[1].stat().st_mtime)
-
-
-def _retry(fn, *args, attempts=20):
-    """Run fn, retrying on PermissionError (OneDrive / antivirus / indexer locks on Windows)."""
-    for attempt in range(attempts):
-        try:
-            return fn(*args)
-        except PermissionError:
-            if attempt == attempts - 1:
-                raise
-            time.sleep(0.05 * (attempt + 1))
-
-
-def clear_folder(path):
-    """Delete everything under path. Files are removed (with retries); folders that
-    OneDrive is holding open are left in place empty instead of failing, since an empty
-    folder is harmless and gets reused."""
-    path = Path(path)
-    if not path.exists():
-        return
-    for f in sorted(path.rglob("*"), key=lambda x: -len(x.parts)):
-        if f.is_dir():
-            try:
-                f.rmdir()
-            except OSError:
-                pass
-        else:
-            try:
-                f.chmod(0o666)
-            except OSError:
-                pass
-            _retry(f.unlink)
-    try:
-        path.rmdir()
-    except OSError:
-        pass
 
 
 def _add_missing(old, new):
@@ -93,7 +41,6 @@ class _Unpickler(pickle.Unpickler):
         return super().find_class(MOVED_NAMES.get((module, name), MOVED.get(module, module)), name)
 
 
-def read_pickle(path):
-    """A career.pkl, also from before the code was split into folders."""
-    with open(path, "rb") as f:
-        return _Unpickler(f).load()
+def read_pickle(data):
+    """A saved career, also from before the code was split into folders."""
+    return _Unpickler(io.BytesIO(data)).load()

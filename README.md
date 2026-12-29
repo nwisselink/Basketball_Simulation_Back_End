@@ -35,7 +35,8 @@ basketball_sim/
 │   ├── media/           polls, ratings, awards, daily column
 │   ├── coaching/        live games, scouting, CPU difficulty
 │   └── career/          coach mode, one file per topic
-└── analytics/           Analytics Lab math; uploads/ reads real or simulated data from files
+├── analytics/           Analytics Lab math; uploads/ reads real or simulated data from files
+└── storage/             where careers and leagues are kept: the only code that reads or writes them
 backend/                 FastAPI endpoints over the game engines and careers, for the React app
 scripts/                 batch sims, building the data files
 tests/                   one folder per part

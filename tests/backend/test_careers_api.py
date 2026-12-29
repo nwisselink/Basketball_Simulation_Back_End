@@ -6,6 +6,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from backend import career_actions, career_routes, career_views, main
+from basketball_sim import storage
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career import RATING_KEYS, Career
 from basketball_sim.simulation.league import names as league_names
@@ -304,12 +305,12 @@ def test_settings(fresh):
 def test_a_career_saved_by_something_else_is_read_again(fresh):
     api = new(fresh, options={"nil": "off"})
     assert api.get("/roster")["pace"] == api.get("/roster")["pace"]
-    path = dict(career_routes.list_careers())[api.slug]
-    other = Career.load(path)
+    store = storage.career(api.slug)
+    other = Career.load(store)
     other.set_strategy(pace=.95)
     assert api.get("/roster")["pace"] == .95
     api("PUT", "/strategy", {"pace": .1, "threes": .5})
-    assert Career.load(path).team.coach["pace"] == .1
+    assert Career.load(store).team.coach["pace"] == .1
 
 
 def test_a_crash_goes_back_to_the_save(fresh, monkeypatch):

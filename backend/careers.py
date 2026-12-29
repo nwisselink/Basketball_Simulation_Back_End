@@ -1,15 +1,15 @@
 """Careers that are open in the API, and the long things they do in the background.
 
-A career lives in its file (data/cbb/careers/<slug>/career.pkl).
-It is read again whenever that file changed since the last time, so the API never plays on from an
-older state than the one on disk. Each career does one thing at a time.
+A career is kept in its store (basketball_sim/storage). It is read again whenever it was saved by something
+else since the last time, so the API never plays on from an older state than the one there. Each career does one thing at a time.
 """
 import uuid
 from collections import OrderedDict
 from threading import Event, Lock, RLock, Thread
 
 from backend.common import NotFound
-from basketball_sim.simulation.career import Career, list_careers
+from basketball_sim import storage
+from basketball_sim.simulation.career import Career
 
 MOST_OPEN, MOST_JOBS = 2, 50
 
@@ -56,18 +56,14 @@ class Job:
 
 
 class _Open:
-    def __init__(self, path):
-        self.path, self.lock, self.lab = path, RLock(), None
-        self.career = self.stamp = None
-
-    def disk(self):
-        s = self.path.stat()
-        return s.st_mtime_ns, s.st_size
+    def __init__(self, store):
+        self.store, self.lock, self.lab = store, RLock(), None
+        self.career = self.version = None
 
     def fresh(self):
-        stamp = self.disk()
-        if self.career is None or stamp != self.stamp:
-            self.career, self.stamp, self.lab = Career.load(self.path), stamp, None
+        version = self.store.version()
+        if self.career is None or version != self.version:
+            self.career, self.version, self.lab = Career.load(self.store), version, None
         return self.career
 
 
@@ -76,13 +72,13 @@ class Careers:
         self._open, self._jobs, self._lock = OrderedDict(), OrderedDict(), Lock()
 
     def _entry(self, slug):
-        path = dict(list_careers()).get(slug)  # only careers that exist, never a path from the address
-        if not path:
+        if slug not in dict(storage.list_careers()):  # so the address can't lead anywhere else
             raise UnknownCareer(f"There is no career called {slug!r}.")
+        store = storage.career(slug)
         with self._lock:
             entry = self._open.get(slug)
-            if entry is None or entry.path != path:
-                entry = self._open[slug] = _Open(path)
+            if entry is None or entry.store != store:
+                entry = self._open[slug] = _Open(store)
             self._open.move_to_end(slug)
             for old in list(self._open)[:-MOST_OPEN]:
                 if old not in self._working():
@@ -135,7 +131,7 @@ class Careers:
                 self.forget(slug)  # back to what is on disk
                 raise
             finally:
-                entry.stamp = entry.disk()
+                entry.version = entry.store.version()
         return self.entry(slug, act)
 
     # -----------------------
@@ -162,7 +158,7 @@ class Careers:
                 except BaseException:
                     self.forget(slug)  # it may have stopped halfway
                     raise
-                entry.stamp = entry.disk()
+                entry.version = entry.store.version()
                 return out
         return self._start(label, slug, work)
 

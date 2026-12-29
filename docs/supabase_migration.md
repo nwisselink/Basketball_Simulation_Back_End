@@ -1,6 +1,6 @@
 # Moving saved data to Supabase Postgres
 
-Status: plan, 2026-12-29. No code has changed yet.
+Status: 2026-12-29. Phases 1 and 2 are done. "Today" and "now" below mean before them.
 
 Settled: reference data stays in git, the old dashboard is gone, a login is coming, no existing careers have to be kept,
 other teams' ball paths are dropped when a season ends, and each user gets one career to start with.
@@ -67,13 +67,13 @@ Two things waste space today. `league.db` takes 28 MB on disk for 16 MB of data,
 each game is JSON that repeats all ten player ids for every possession.
 
 The compact format stores columns of small numbers: players as positions in the lineup, a lineup only when it changes, and nothing
-that can be calculated (rebounds, points). Then it is compressed with `lzma`, which comes with Python. A prototype was tried on
-753 simple and 176 advanced games, and every one decoded back to exactly the same data.
+that can be calculated (rebounds, points). Then it is compressed with `lzma`, which comes with Python. It is in
+`basketball_sim/analytics/game_format.py`. 753 simple and 176 advanced games all decoded back to the same data.
 
 | KB per game | Now | Compact, nothing lost | Compact, without ball paths |
 |---|---|---|---|
-| Simple engine | 2.66 | **0.71** | the same, it has none |
-| Advanced engine, every game | 9.59 | **4.14** | about 2.1 |
+| Simple engine | 2.66 | **0.68** | the same, it has none |
+| Advanced engine, every game | 9.59 | **4.21** | 2.34 |
 
 The advanced games were from the first dates of one season. Player names aren't in these figures: they are stored once a season
 (under 0.1 MB). Packing 50 games together would save another 25 to 30%, but then reading one team means unpacking far more games,
@@ -95,10 +95,15 @@ A career's save adds 3 MB, and up to about 9 MB while old versions wait to be cl
 As now, only the last 3 seasons of a career keep the whole league's game logs. An older season shrinks to about 4 MB: stats,
 scores, awards, rosters and the program's own games. A career of ten seasons is then about 60 MB (simple) or 85 to 95 MB (advanced).
 
-The writer decodes each game again before it stores it. If the result differs, it stores that game the old way, so a new
+The writer checks every value as it goes. A game with anything it can't store exactly is kept as JSON instead, so a new
 field in an engine can never lose data silently. Every blob starts with a format number.
 
+Measured with files after phase 2: a full simple season takes 24.5 MB instead of 53. The save (11.9 MB) and the rosters (4 MB) aren't
+compressed there; in Postgres they will be. The league's game log went from 28.4 to 5.3 MB.
+
 ## What has to change in the code
+
+The rows about paths, `Career.root` and `version` are done (phase 2). The others need the database.
 
 | Now | Problem | Then |
 |---|---|---|
@@ -131,8 +136,9 @@ the Render service. Set up the CLI for a local database (needs Docker).
 
 **1. Remove the old dashboard.** Done. Code that only opens saves from older versions can still go, since none have to be kept.
 
-**2. The storage interface and the compact game format, files only.** Move every file access listed above behind the interface.
-*Done when:* all tests pass, nothing outside the store touches a career's folder, and every engine's games decode exactly.
+**2. The storage interface and the compact game format, files only.** Done. The interface is described in `basketball_sim/storage/__init__.py`,
+and `tests/storage/test_store.py` has what every store must do. One rule matters for phase 3: a career writes its save last, so a
+database store can put everything since the previous save into one transaction.
 
 **3. Schema and the Postgres store.** Migrations, a connection pool, and one set of store tests that runs against both backends.
 *Done when:* both pass, including a refused stale save and a rollback halfway through a season's end, and a full season's real

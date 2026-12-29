@@ -194,7 +194,7 @@ def test_career_engine_option_and_playbook(isolated_data):
     assert live.game.model == "advanced" and live.tactics["play"] == "Horns"
     live.advance("end")
     c.finish_live_game()
-    c = Career.load(c.save_path)
+    c = Career.load(c.store)
     c.sim_regular_season()
 
     d = dynasty.parse(dynasty.export(dynasty.from_career(c)))  # simple and advanced games side by side
@@ -328,9 +328,9 @@ def test_gameplans_in_a_career(isolated_data):
     with pytest.raises(ValueError):
         c.set_gameplan(c.team_id, plan)
     c.set_gameplan(opp, plan)
-    c = Career.load(c.save_path)
+    c = Career.load(c.store)
     assert c.gameplan(opp) == plan
-    copy = Career.load(c.save_path)
+    copy = Career.load(c.store)
 
     c.play_until_next_game()  # simmed with the plan
     entry = dynasty.from_career(c)["seasons"]

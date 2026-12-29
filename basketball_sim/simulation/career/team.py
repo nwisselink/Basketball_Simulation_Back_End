@@ -7,7 +7,6 @@ from basketball_sim.engine.advanced import AdvancedGame
 from basketball_sim.engine.boxscore import display_name
 from basketball_sim.engine.schemes import check_scheme, team_scheme
 from basketball_sim.simulation.coaching import playcalling, scouting
-from basketball_sim.simulation.league import cbb_rosters
 
 CALLING = ("simple", "advanced")
 KINDS = {"plays": ("calls", "play"), "defenses": ("looks", "defense")}   # where each is called, and what it is
@@ -19,10 +18,6 @@ class TeamMixin:
     # -----------------------
     # Team control
     # -----------------------
-    def _save_roster(self):
-        roster = self.season.rosters[self.team_id]
-        cbb_rosters.save_rosters({self.team_id: roster}, self.season.season_dir / "rosters", self.season.membership)
-
     def set_rotation(self, minutes=None, starters=None):
         """minutes: {player id: minutes} (scaled to 200); starters: up to 5 player ids.
         None/empty resets to the automatic rotation."""
@@ -42,7 +37,6 @@ class TeamMixin:
         else:
             roster.pop("rotation", None)
         self.team.set_rotation(minutes, starters)
-        self._save_roster()
         self.save()
 
     def set_strategy(self, pace=None, three_point_emphasis=None):
@@ -53,7 +47,6 @@ class TeamMixin:
                     raise ValueError(f"{key} must be between 0 and 1")
                 tendencies[key] = round(float(value), 2)
         self.team.coach = tendencies
-        self._save_roster()
         self.save()
 
     def scheme(self, team=None):
@@ -77,7 +70,6 @@ class TeamMixin:
         else:
             tendencies.pop("scheme", None)
         self.team.coach = tendencies
-        self._save_roster()
         self.save()
 
     # -----------------------
@@ -88,7 +80,6 @@ class TeamMixin:
 
     def _coach_changed(self, tendencies):
         self.team.coach = tendencies
-        self._save_roster()
         self.save()
 
     def plays(self):

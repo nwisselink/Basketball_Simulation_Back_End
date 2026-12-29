@@ -11,7 +11,7 @@ def start(isolated_data, **kw):
 
 def test_scouting_transfers(isolated_data):
     c = start(isolated_data, nil="auto", hide_ratings=True)
-    assert Career.load(c.save_path).hide_ratings
+    assert Career.load(c.store).hide_ratings
     c.sim_rest_of_season()
     c.begin_offseason()
     transfer = next(r for r in c.offseason_state["board"] if r.get("portal"))
@@ -72,4 +72,4 @@ def test_old_saves_show_ratings(isolated_data):
     c = start(isolated_data)
     del c.hide_ratings, c.scouts.fog
     c.save()
-    assert Career.load(c.save_path).hide_ratings is False
+    assert Career.load(c.store).hide_ratings is False

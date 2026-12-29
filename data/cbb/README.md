@@ -193,7 +193,7 @@ A walkthrough (`src/career/tour.js` in the app's repository) shows new users aro
 - **Analytics Lab** studies your possessions, lineups and matchups (next section).
 - **History** shows every finished season plus your program's all-time and year-by-year record.
 
-A career lives in `careers/<name>/`, with its own `seasons/`, `stats/` and `history.json`, so it never touches the batch-sim data above. The whole career is saved to `career.pkl` after every action, and **Load career** picks it back up. AI programs play as in `run_season.py`, but they also recruit during the season (`season_recruiting.py`); batch sims still do all recruiting in the offseason. The code is `basketball_sim/simulation/career/`.
+A career lives in `careers/<name>/`, with its own `seasons/` and `stats/`, so it never touches the batch-sim data above. The whole career is saved to `career.pkl` after every action, and **Load career** picks it back up. AI programs play as in `run_season.py`, but they also recruit during the season (`season_recruiting.py`); batch sims still do all recruiting in the offseason. The code is `basketball_sim/simulation/career/`.
 
 ### Player development
 
@@ -275,7 +275,7 @@ It studies the career you have open, or a dynasty file exported from one (see *Y
 - **Lineups**: five-man groups, trios, pairs and single players, compared with the team without them, adjusted for opponents and home court, with a margin of error.
 - **Matchups**: results against styles of team compared with expectations, and win chances against any opponent.
 
-**Team** at the top switches the whole lab to any other program. Its games are in `careers/<name>/analytics/league.db`, for the season in progress and the last three finished ones, starting when this was added. Other teams only have a Playbook if the intermediate or advanced engine runs every game, and Floor maps only with the advanced one; a season of that takes about 70 MB. Exported files hold one team.
+**Team** at the top switches the whole lab to any other program. Its games are in `careers/<name>/analytics/league.db`, for the season in progress and the last three finished ones, starting when this was added. Other teams only have a Playbook if the intermediate or advanced engine runs every game, and Floor maps only with the advanced one; a season of that takes about 25 MB, and 15 MB once it is finished, because then only your own games keep the ball's paths. So Floor maps of other teams only cover the season in progress. Exported files hold one team.
 
 The engine logs every possession of a career's games (`Game.track`), which changes nothing about the results. The log has the ball's path; `engine/floor.py` works out where the other nine stand from the play's formation and the defense's rules. Your finished seasons are kept in `careers/<name>/analytics/`. Games played before this existed have no possessions and only count under Matchups. The math is in `basketball_sim/analytics/lab/`, the import in `analytics/dynasty.py`. In the simple engine, matchups barely matter beyond how good the teams are (about a third of a point per game), so expect most styles to read "too close to call".
 

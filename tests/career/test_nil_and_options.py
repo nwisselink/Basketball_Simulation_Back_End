@@ -38,7 +38,7 @@ def test_presets_and_switching(isolated_data):
     for bad in ({"nil": "lots"}, {"future_classes": 3}, {"engine": "turbo"}, {"development": "magic"}):
         with pytest.raises(ValueError):
             c.set_options(**bad)
-    loaded = Career.load(c.save_path)
+    loaded = Career.load(c.store)
     assert loaded.options == c.options
 
 
@@ -67,7 +67,7 @@ def test_saves_from_before_these_features(isolated_data):
         del c.recruits.__dict__[k]
     del c.settings["nil"], c.settings["recruiting"]["in_season"]["future"]
     c.save()
-    old = Career.load(c.save_path)
+    old = Career.load(c.store)
     assert old.options == {"auto_recruiting": False, "nil": "off", "future_classes": 0, "engine": "simple",
                            "development": "simple", "play_calling": "simple"}
     old.play_until_next_game()
@@ -239,7 +239,7 @@ def test_saves_without_position_counts(isolated_data):
     for k in ("position_minimums", "position_mix", "assistant_need"):
         del c.settings["recruiting"][k]
     c.save()
-    old = Career.load(c.save_path)
+    old = Career.load(c.store)
     assert {t: s["needs"]["positions"] for t, s in old.recruits.schools.items()} == want
     next_season(old)
 
@@ -299,7 +299,7 @@ def test_saves_from_before_lists_and_scouts(isolated_data):
         del s["id"]
     del c.settings["recruiting"]["interest"], rec.ic["scouting"], rec.ic["user_reach"]
     c.save()
-    old = Career.load(c.save_path)
+    old = Career.load(c.store)
     assert old.recruits.considers_user(pid) and old.scouts.points > 0 and old.recruits.scouts is old.scouts
     old.ask_scouts()
     next_season(old)

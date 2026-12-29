@@ -2,7 +2,6 @@
 from datetime import date
 
 from basketball_sim.analytics import dynasty
-from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.coaching.difficulty import swing
 from basketball_sim.simulation.coaching.live_game import LiveGame
 from basketball_sim.simulation.league import stats_export
@@ -221,14 +220,13 @@ class PlayMixin:
             self._advance_recruiting(self.recruits.total_weeks, {t: r.win_pct for t, r in season.records.items()})
             self._staff_nil()
         self.media.update(season, self.prestige, season.season_cfg["championship_game"], label="Final")
-        season.save()
-        stats_export.record_season(season, self.root / "stats", self.prestige)
-        dynasty.write_season(season, self.team_id, self.root, self.prestige)
+        self.store.record_stats(season.season, stats_export.season_tables(season, self.prestige))
+        self.keep_games()
+        dynasty.write_season(season, self.team_id, self.store, self.prestige)
         entry = history_entry(season, self.prestige)
         entry["user_team"] = self.team_id
         entry["user_record"] = self.summary()["record"]
         entry["user_ncaa"] = offseason.ncaa_furthest_round(season.ncaa).get(self.team_id)
         self.history = [e for e in self.history if e["season"] != season.season] + [entry]
-        dl.write_json(self.root / "history.json", {"schema": "cbb.history/v1", "seasons": self.history})
         self.phase = "season_complete"
         self.save()

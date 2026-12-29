@@ -3,6 +3,7 @@ import pickle
 
 import pytest
 
+from basketball_sim import storage
 from basketball_sim.simulation.career import Career, list_careers, slugify
 from tests.conftest import MINI_SEASON
 
@@ -22,10 +23,8 @@ def test_slugify():
 
 def test_new_career_is_isolated_and_saved(career, isolated_data):
     root, _ = isolated_data
-    assert career.root == root / "careers" / "test_career"
-    assert career.save_path.exists()
-    assert (career.root / "seasons" / MINI_SEASON / "season.json").exists()
-    assert not (root / "seasons" / MINI_SEASON / "schedule.json").exists()
+    assert career.store == storage.career("test_career") and career.store.root == root / "careers" / "test_career"
+    assert career.store.exists() and career.store.has(MINI_SEASON, "season")
     assert [s for s, _ in list_careers()] == ["test_career"]
     assert career.phase == "regular_season"
     s = career.summary()
@@ -97,7 +96,7 @@ def test_phase_guards(career):
 
 def test_save_load_round_trip(career):
     career.play_until_next_game()
-    loaded = Career.load(career.save_path)
+    loaded = Career.load(career.store)
     assert loaded.summary() == career.summary()
     assert loaded.season.next_round == career.season.next_round
     loaded.play_until_next_game()  # still playable after unpickling
@@ -111,7 +110,7 @@ def test_full_cycle_with_recruiting(career):
     assert career.phase == "season_complete"
     assert career.history[-1]["user_team"] == career.team_id
     assert career.stats_table("team_seasons")
-    assert (career.root / "history.json").exists()
+    assert not career.store.has(MINI_SEASON, "results/games")  # only batch sims write those
 
     career.begin_offseason()
     assert career.phase == "recruiting"
@@ -139,7 +138,7 @@ def test_full_cycle_with_recruiting(career):
     assert set(report["missed"]) == set(want) - {s["id"] for s in report["signed"]}
     assert len(roster_ids) <= career.season.settings["roster_generation"].get("roster_size", 13) + 2
     # base data folder untouched by the career
-    assert not (career.root.parent.parent / "seasons" / report["season"]).exists()
+    assert not storage.base().has(report["season"], "season")
 
 
 def test_controlled_team_only_signs_offered(career):
@@ -182,25 +181,26 @@ def test_save_retries_when_file_locked(career, monkeypatch):
         return real(self, target)
 
     monkeypatch.setattr(Path, "replace", flaky)
-    monkeypatch.setattr("basketball_sim.simulation.career.saves.time.sleep", lambda s: None)
-    assert career.save() == career.save_path
-    assert calls["n"] == 3
+    monkeypatch.setattr("basketball_sim.storage.files.time.sleep", lambda s: None)
+    before = career.store.version()
+    career.save()
+    assert calls["n"] == 3 and career.store.version() != before
 
 
 def test_overwrite_survives_locked_folders(career, isolated_data, monkeypatch):
     """OneDrive can refuse to remove folders; overwriting a career must still work."""
     from pathlib import Path
-    from basketball_sim.simulation import career as career_mod
+    from basketball_sim.storage import files
 
     career.sim_regular_season()
-    stale = career.root / "seasons" / MINI_SEASON / "results"
+    stale = career.store.root / "seasons" / MINI_SEASON / "results"
     stale.mkdir(parents=True, exist_ok=True)
     (stale / "old.json").write_text("{}")
 
     real_rmdir = Path.rmdir
 
     def locked_rmdir(self):
-        if self.name in ("results", "rosters") or self == career.root:
+        if self.name in ("results", "rosters") or self == career.store.root:
             raise PermissionError("[WinError 5] Access is denied")
         return real_rmdir(self)
 
@@ -209,19 +209,17 @@ def test_overwrite_survives_locked_folders(career, isolated_data, monkeypatch):
     again = Career("Test Career", membership["acc"][2], start_season=MINI_SEASON, overwrite=True)
     assert not (stale / "old.json").exists()
     assert again.phase == "regular_season" and again.summary()["record"] == "0-0"
-    assert again.save_path.exists()
-    career_mod.clear_folder(again.root / "does_not_exist")  # no error
+    assert again.store.exists()
+    files.clear_folder(again.store.root / "does_not_exist")  # no error
 
 
-def test_saves_from_before_the_code_was_split_into_folders(tmp_path):
+def test_saves_from_before_the_code_was_split_into_folders():
     """Pickles name the module of every class, and old careers name the old ones."""
     from basketball_sim.simulation.career.saves import MOVED, MOVED_NAMES, read_pickle
 
     old = {"basketball_sim.simulation.season": "CBBSeason", "basketball_sim.simulation.career": "Career",
            "basketball_sim.simulation.live_game": "LiveGame", "basketball_sim.engine.game_engine": "DataManager"}
     for module, name in old.items():
-        path = tmp_path / "career.pkl"
-        path.write_bytes(f"c{module}\n{name}\n.".encode())  # a pickle holding just that class
-        found = read_pickle(path)
+        found = read_pickle(f"c{module}\n{name}\n.".encode())  # a pickle holding just that class
         assert found.__name__ == name
         assert found.__module__ == MOVED_NAMES.get((module, name), MOVED.get(module))

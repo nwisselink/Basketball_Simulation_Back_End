@@ -55,7 +55,7 @@ def download(data, name, kind):
 
 @router.get("/careers")
 def saved_careers():
-    return reply([{"slug": slug, "saved": path.stat().st_mtime} for slug, path in list_careers()])
+    return reply([{"slug": slug, "saved": saved} for slug, saved in list_careers()])
 
 
 @router.get("/new-career")

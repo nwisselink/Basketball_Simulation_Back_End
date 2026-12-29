@@ -186,7 +186,7 @@ def test_coached_game_counts_once(career):
     with pytest.raises(RuntimeError):
         career.finish_live_game()
     career.save()
-    career = Career.load(career.save_path)  # quit and come back mid-game
+    career = Career.load(career.store)  # quit and come back mid-game
     assert career.live.team is career.team
     career.live.advance("end")
     final = career.live.result()["final"]

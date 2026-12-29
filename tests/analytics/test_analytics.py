@@ -45,7 +45,7 @@ def career(isolated_data):
     return c
 
 
-def test_import_a_dynasty(career):
+def test_import_a_dynasty(career, monkeypatch):
     live = career.start_live_game()
     live.advance("end")
     career.finish_live_game()
@@ -56,9 +56,9 @@ def test_import_a_dynasty(career):
     career.finish_offseason()
     career.play_until_next_game()
 
-    before = career.save_path.read_bytes()
-    d = dynasty.load_folder(career.root)
-    assert career.save_path.read_bytes() == before
+    before = career.store.read_save()
+    d = dynasty.from_career(Career.load(career.store))
+    assert career.store.read_save() == before
     assert [s["season"] for s in d["seasons"]] == [MINI_SEASON, career.season.season]
     games = d["seasons"][0]["games"]
     assert len(lab.tracked(d["seasons"])) == len(games) + 1
@@ -67,12 +67,10 @@ def test_import_a_dynasty(career):
             assert sum(p[2] for p in g["possessions"] if p[0] == off) == points
         assert {i for ids in g["lineups"] for i in ids} <= set(d["seasons"][0]["players"])
     assert dynasty.parse(dynasty.export(d)) == json.loads(json.dumps(d))
-    assert dynasty.find_careers(career.root.parent) == [career.root] == dynasty.find_careers(career.root)
 
     # Without the lab's own files, finished seasons still come back from the stats
-    for f in (career.root / "analytics").glob("*.json"):
-        f.unlink()
-    old = dynasty.load_folder(career.root)["seasons"][0]
+    monkeypatch.setattr(type(career.store), "own_seasons", lambda self: {})
+    old = dynasty.from_career(career)["seasons"][0]
     assert [(g["opponent"], g["us"], g["them"]) for g in old["games"]] == \
         [(g["opponent"], g["us"], g["them"]) for g in sorted(games, key=lambda g: 0)] or \
         sorted((g["opponent"], g["us"]) for g in old["games"]) == sorted((g["opponent"], g["us"]) for g in games)
@@ -91,16 +89,13 @@ def test_import_a_dynasty(career):
     assert len(rows) == len(career.season.teams) - 1 and rows[0]["win"] >= rows[-1]["win"]
 
 
-def test_bad_files_are_refused(career, tmp_path):
+def test_bad_files_are_refused(career):
     good = dynasty.from_career(career)
     broken = copy.deepcopy(good)
     broken["seasons"][0]["games"][0]["possessions"][0] = [1, 2]
     for raw in (b"hello", b"[]", b'{"schema": "other"}', dynasty.export(broken)):
         with pytest.raises(ValueError):
             dynasty.parse(raw)
-    with pytest.raises(ValueError):
-        dynasty.load_folder(tmp_path)
-    assert dynasty.find_careers(tmp_path / "nope") == []
 
 
 def test_a_rebounded_miss_still_counts_as_a_miss():

@@ -32,6 +32,6 @@ What to know:
   address. `FRONTEND_ORIGINS` only stops other websites. Add a login before you share it widely.
 - **Deploys restart it.** It is away for a moment. Careers go on from their last save, but a season being simulated has to be started again and single
   live games are gone.
-- **Size.** Two open careers take about 250 MB of memory early in a season. A career takes about 20 MB of disk to start with, and up to 70 MB more a
-  season with the advanced engine for every game. Make the disk bigger in Render when it fills up.
+- **Size.** Two open careers take about 250 MB of memory early in a season. A career takes about 15 MB of disk to start with, and about 10 MB (simple engine) to 30 MB (advanced engine
+  for every game) more a season. Make the disk bigger in Render when it fills up.
 - **Careers on your own computer** stay there. The server starts with none.

@@ -100,7 +100,7 @@ def test_saves_without_planning_prepare_as_their_level(isolated_data):
     c = start(level="Hard")
     del c.opponents.base["planning"]
     c.save()
-    old = Career.load(c.save_path)
+    old = Career.load(c.store)
     assert old.opponents.base == {"power": 2.0, "recruiting": 25, "planning": 3}
 
 
@@ -180,7 +180,7 @@ def test_career_uses_the_level_everywhere(isolated_data):
     power = c.season.computer_ratings()["power"][c.team_id]
     c.set_opponents(power=-10)
     assert c.season.computer_ratings()["power"][c.team_id] > power
-    loaded = Career.load(c.save_path)
+    loaded = Career.load(c.store)
     assert loaded.opponents.level == "Extremely hard" and loaded.season.opponents is loaded.opponents
 
 
@@ -205,7 +205,7 @@ def test_other_teams_run_named_plays(isolated_data):
 
 def test_volatility_lets_underdogs_win(isolated_data):
     c = start(engine="simple", level="Easy", volatility=50)
-    assert c.season.volatility == 50 and Career.load(c.save_path).volatility == 50
+    assert c.season.volatility == 50 and Career.load(c.store).volatility == 50
     drawn = [c.season.swing() for _ in range(4000)]
     assert abs(sum(drawn) / 4000) < .6 and 9 < (sum(x * x for x in drawn) / 4000) ** .5 < 11  # nobody gets better on average
     live = c.start_live_game()
@@ -228,7 +228,7 @@ def test_old_saves_start_on_easy(isolated_data):
     c = start(level="Hard")
     c.opponents = c.season.opponents = None
     c.save()
-    old = Career.load(c.save_path)
+    old = Career.load(c.store)
     assert old.opponents.level == "Easy" and not any(old.opponents.base.values())
     old.play_until_next_game()
     assert old.media.columns

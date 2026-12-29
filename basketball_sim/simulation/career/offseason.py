@@ -1,10 +1,8 @@
 """The offseason: departures, the board, offers and signing day."""
 import math
 
-from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career.views import RATING_KEYS
 from basketball_sim.simulation.helpers import mean_rating
-from basketball_sim.simulation.league import cbb_rosters
 from basketball_sim.simulation.league.league import ensure_season_config, next_season_id
 from basketball_sim.simulation.recruiting import development, draft, offseason, recruiting
 from basketball_sim.simulation.recruiting.interest import cares_about
@@ -20,10 +18,10 @@ class OffseasonMixin:
     def begin_offseason(self):
         self._require("season_complete")
         nxt = next_season_id(self.season.season)
-        ensure_season_config(nxt, self.season.season, root=self.root)
-        membership = dl.load_cbb_season_conferences(nxt, self.root)
+        ensure_season_config(nxt, self.season.season, self.store)
+        membership = self.store.membership(nxt)
         if self.team_id not in {t for m in membership.values() for t in m}:
-            raise ValueError(f"{self.team_id} is not in {nxt}/conferences.json")
+            raise ValueError(f"{self.team_id} isn't in any conference in {nxt}")
         prospects = draft.board(self.season, self.settings)
         self.offseason_state = offseason.begin_offseason(
             self.season, nxt, membership, self.prestige, self.settings, self.rng,
@@ -231,16 +229,16 @@ class OffseasonMixin:
             bonuses=self._effort, extra_points=self._extra_points,
             flexible=() if self.auto_recruiting else {self.team_id})
         nxt = st["next_season"]
-        folder = dl.cbb_season_dir(nxt, self.root)
-        cbb_rosters.save_rosters(rosters, folder / "rosters", dl.load_cbb_season_conferences(nxt, self.root))
-        dl.write_json(folder / "offseason.json", reports["offseason"])
-        dl.write_json(folder / "recruiting.json", reports["recruiting"])
-        dl.write_json(folder / "transfer_portal.json", reports["transfer_portal"])
+        store = self.store
+        store.write_rosters(nxt, rosters)
+        store.write(nxt, "offseason", reports["offseason"])
+        store.write(nxt, "recruiting", reports["recruiting"])
+        store.write(nxt, "transfer_portal", reports["transfer_portal"])
         if st.get("draft"):  # not for an offseason that began before there was one
-            dl.write_json(folder / "draft.json", st["draft"])
+            store.write(nxt, "draft", st["draft"])
             self._program_dev = development.drift(self.program_development, st["draft"]["picks"],
                                                   self.settings["development"], self.rng)
-        dl.write_json(folder / "programs.json", {"schema": "cbb.programs/v1", "season": nxt, "prestige": prestige})
+        store.write(nxt, "programs", {"schema": "cbb.programs/v1", "season": nxt, "prestige": prestige})
 
         early = {pid for pid, t in st.get("early_commits", {}).items() if t == self.team_id}
         signed = [p for p in rosters[self.team_id]["players"] if p["id"] in self.offers | early]
