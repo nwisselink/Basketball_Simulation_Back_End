@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "wagner",
+  "season": "2025-26",
+  "program_talent": 56.1,
+  "coach": {
+    "id": "coach_wagner",
+    "name": "Wagner Head Coach",
+    "tendencies": {
+      "pace": 0.37,
+      "three_point_emphasis": 0.29
+    }
+  },
+  "players": [
+    {
+      "id": "wagner_2025_01",
+      "first_name": "Nate",
+      "last_name": "Bailey",
+      "jersey": 5,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.5,
+        "finishing": 61.7,
+        "ball_handling": 62.8,
+        "passing": 67.5,
+        "perimeter_defense": 64.0,
+        "interior_defense": 54.9,
+        "rebounding": 58.2,
+        "speed": 62.0,
+        "strength": 58.0,
+        "stamina": 63.8
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_02",
+      "first_name": "Marcus",
+      "last_name": "Torres",
+      "jersey": 23,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 191
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 45.6,
+        "finishing": 48.2,
+        "ball_handling": 58.8,
+        "passing": 65.9,
+        "perimeter_defense": 45.2,
+        "interior_defense": 45.9,
+        "rebounding": 46.4,
+        "speed": 33.8,
+        "strength": 44.9,
+        "stamina": 38.6
+      },
+      "potential": 53.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_03",
+      "first_name": "Tyrese",
+      "last_name": "Gardner",
+      "jersey": 4,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.6,
+        "finishing": 56.6,
+        "ball_handling": 56.9,
+        "passing": 78.5,
+        "perimeter_defense": 60.4,
+        "interior_defense": 51.3,
+        "rebounding": 50.6,
+        "speed": 60.8,
+        "strength": 64.6,
+        "stamina": 66.6
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_04",
+      "first_name": "Zach",
+      "last_name": "Vasquez",
+      "jersey": 22,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 84.0,
+        "finishing": 59.8,
+        "ball_handling": 64.0,
+        "passing": 57.6,
+        "perimeter_defense": 65.6,
+        "interior_defense": 65.8,
+        "rebounding": 69.9,
+        "speed": 64.1,
+        "strength": 65.6,
+        "stamina": 69.0
+      },
+      "potential": 74.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_05",
+      "first_name": "Lucas",
+      "last_name": "Lewis",
+      "jersey": 13,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 43.2,
+        "finishing": 63.8,
+        "ball_handling": 49.6,
+        "passing": 52.3,
+        "perimeter_defense": 49.3,
+        "interior_defense": 51.6,
+        "rebounding": 61.5,
+        "speed": 67.9,
+        "strength": 57.5,
+        "stamina": 58.5
+      },
+      "potential": 61.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_06",
+      "first_name": "Cedric",
+      "last_name": "Hughes",
+      "jersey": 3,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 195
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 67.0,
+        "finishing": 55.0,
+        "ball_handling": 52.6,
+        "passing": 50.5,
+        "perimeter_defense": 71.0,
+        "interior_defense": 54.0,
+        "rebounding": 52.2,
+        "speed": 52.8,
+        "strength": 56.3,
+        "stamina": 56.4
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_07",
+      "first_name": "Collin",
+      "last_name": "Harrison",
+      "jersey": 28,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.7,
+        "finishing": 55.5,
+        "ball_handling": 46.9,
+        "passing": 70.4,
+        "perimeter_defense": 63.0,
+        "interior_defense": 58.8,
+        "rebounding": 54.0,
+        "speed": 51.9,
+        "strength": 51.9,
+        "stamina": 56.4
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_08",
+      "first_name": "Chase",
+      "last_name": "Mitchell",
+      "jersey": 20,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 55.6,
+        "finishing": 53.5,
+        "ball_handling": 53.6,
+        "passing": 55.0,
+        "perimeter_defense": 70.4,
+        "interior_defense": 51.1,
+        "rebounding": 49.5,
+        "speed": 60.1,
+        "strength": 52.0,
+        "stamina": 58.3
+      },
+      "potential": 72.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_09",
+      "first_name": "Jordan",
+      "last_name": "Turner",
+      "jersey": 16,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 71.2,
+        "finishing": 54.1,
+        "ball_handling": 54.4,
+        "passing": 57.2,
+        "perimeter_defense": 67.4,
+        "interior_defense": 59.8,
+        "rebounding": 61.2,
+        "speed": 69.0,
+        "strength": 53.9,
+        "stamina": 55.6
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_10",
+      "first_name": "Lamar",
+      "last_name": "King",
+      "jersey": 27,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 74.3,
+        "ball_handling": 64.1,
+        "passing": 53.3,
+        "perimeter_defense": 59.1,
+        "interior_defense": 61.5,
+        "rebounding": 51.3,
+        "speed": 55.6,
+        "strength": 63.0,
+        "stamina": 64.8
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_11",
+      "first_name": "Brady",
+      "last_name": "Spencer",
+      "jersey": 0,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.7,
+        "finishing": 53.2,
+        "ball_handling": 65.7,
+        "passing": 50.1,
+        "perimeter_defense": 58.2,
+        "interior_defense": 48.7,
+        "rebounding": 54.9,
+        "speed": 51.7,
+        "strength": 50.6,
+        "stamina": 46.2
+      },
+      "potential": 61.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_12",
+      "first_name": "Felix",
+      "last_name": "Roberts",
+      "jersey": 26,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 58.0,
+        "ball_handling": 53.5,
+        "passing": 62.0,
+        "perimeter_defense": 74.0,
+        "interior_defense": 56.8,
+        "rebounding": 58.3,
+        "speed": 56.2,
+        "strength": 56.3,
+        "stamina": 47.8
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "wagner_2025_13",
+      "first_name": "Zaire",
+      "last_name": "Gonzales",
+      "jersey": 19,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 62.6,
+        "ball_handling": 55.2,
+        "passing": 61.3,
+        "perimeter_defense": 46.0,
+        "interior_defense": 55.4,
+        "rebounding": 54.8,
+        "speed": 56.7,
+        "strength": 68.7,
+        "stamina": 55.2
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

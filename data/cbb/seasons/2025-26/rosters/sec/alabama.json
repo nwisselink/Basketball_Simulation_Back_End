@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "alabama",
+  "season": "2025-26",
+  "program_talent": 65.4,
+  "coach": {
+    "id": "coach_alabama",
+    "name": "Alabama Head Coach",
+    "tendencies": {
+      "pace": 0.64,
+      "three_point_emphasis": 0.64
+    }
+  },
+  "players": [
+    {
+      "id": "alabama_2025_01",
+      "first_name": "Oscar",
+      "last_name": "Pierce",
+      "jersey": 18,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 182
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 51.4,
+        "ball_handling": 59.6,
+        "passing": 78.0,
+        "perimeter_defense": 71.5,
+        "interior_defense": 59.9,
+        "rebounding": 60.3,
+        "speed": 62.6,
+        "strength": 68.4,
+        "stamina": 77.1
+      },
+      "potential": 70.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_02",
+      "first_name": "Amari",
+      "last_name": "Henderson",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 186
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 65.5,
+        "ball_handling": 68.7,
+        "passing": 65.8,
+        "perimeter_defense": 67.7,
+        "interior_defense": 74.8,
+        "rebounding": 71.9,
+        "speed": 62.0,
+        "strength": 66.7,
+        "stamina": 60.9
+      },
+      "potential": 79.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_03",
+      "first_name": "Oscar",
+      "last_name": "Hawkins",
+      "jersey": 4,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 63.4,
+        "ball_handling": 65.4,
+        "passing": 61.4,
+        "perimeter_defense": 57.1,
+        "interior_defense": 53.6,
+        "rebounding": 55.9,
+        "speed": 61.5,
+        "strength": 50.6,
+        "stamina": 61.0
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_04",
+      "first_name": "Elijah",
+      "last_name": "Griffin",
+      "jersey": 33,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 91.5,
+        "finishing": 64.4,
+        "ball_handling": 71.5,
+        "passing": 72.3,
+        "perimeter_defense": 70.2,
+        "interior_defense": 71.6,
+        "rebounding": 66.0,
+        "speed": 75.9,
+        "strength": 72.1,
+        "stamina": 68.4
+      },
+      "potential": 84.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_05",
+      "first_name": "Jaylen",
+      "last_name": "Wagner",
+      "jersey": 10,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 178
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 62.3,
+        "ball_handling": 71.3,
+        "passing": 62.8,
+        "perimeter_defense": 60.1,
+        "interior_defense": 71.1,
+        "rebounding": 75.1,
+        "speed": 61.3,
+        "strength": 55.7,
+        "stamina": 52.1
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_06",
+      "first_name": "Xavier",
+      "last_name": "Cook",
+      "jersey": 31,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 74.2,
+        "finishing": 77.0,
+        "ball_handling": 62.3,
+        "passing": 59.9,
+        "perimeter_defense": 68.1,
+        "interior_defense": 63.8,
+        "rebounding": 63.2,
+        "speed": 64.8,
+        "strength": 59.6,
+        "stamina": 59.1
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_07",
+      "first_name": "Hakeem",
+      "last_name": "Collins",
+      "jersey": 13,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 179
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 90.0,
+        "finishing": 73.5,
+        "ball_handling": 71.8,
+        "passing": 70.1,
+        "perimeter_defense": 77.3,
+        "interior_defense": 74.1,
+        "rebounding": 77.9,
+        "speed": 71.6,
+        "strength": 68.7,
+        "stamina": 74.7
+      },
+      "potential": 79.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_08",
+      "first_name": "Tobias",
+      "last_name": "Taylor",
+      "jersey": 25,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 179
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 74.9,
+        "ball_handling": 67.9,
+        "passing": 85.6,
+        "perimeter_defense": 62.3,
+        "interior_defense": 63.5,
+        "rebounding": 71.2,
+        "speed": 66.0,
+        "strength": 72.0,
+        "stamina": 76.7
+      },
+      "potential": 77.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_09",
+      "first_name": "Bennett",
+      "last_name": "Morgan",
+      "jersey": 24,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 189
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.2,
+        "finishing": 67.5,
+        "ball_handling": 76.7,
+        "passing": 87.4,
+        "perimeter_defense": 68.6,
+        "interior_defense": 73.9,
+        "rebounding": 66.6,
+        "speed": 71.0,
+        "strength": 68.4,
+        "stamina": 61.8
+      },
+      "potential": 81.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_10",
+      "first_name": "Jaden",
+      "last_name": "Powell",
+      "jersey": 32,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 190
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 88.1,
+        "finishing": 67.6,
+        "ball_handling": 75.3,
+        "passing": 62.5,
+        "perimeter_defense": 72.0,
+        "interior_defense": 60.9,
+        "rebounding": 68.0,
+        "speed": 68.3,
+        "strength": 64.5,
+        "stamina": 72.8
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_11",
+      "first_name": "Liam",
+      "last_name": "Boyd",
+      "jersey": 22,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 61.0,
+        "finishing": 65.8,
+        "ball_handling": 57.5,
+        "passing": 63.4,
+        "perimeter_defense": 87.3,
+        "interior_defense": 60.9,
+        "rebounding": 64.1,
+        "speed": 64.7,
+        "strength": 61.5,
+        "stamina": 61.0
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_12",
+      "first_name": "Tobias",
+      "last_name": "Henderson",
+      "jersey": 19,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 192
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 76.1,
+        "finishing": 93.4,
+        "ball_handling": 71.6,
+        "passing": 75.1,
+        "perimeter_defense": 77.8,
+        "interior_defense": 82.9,
+        "rebounding": 82.2,
+        "speed": 81.0,
+        "strength": 80.1,
+        "stamina": 64.4
+      },
+      "potential": 85.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "alabama_2025_13",
+      "first_name": "Omari",
+      "last_name": "Miller",
+      "jersey": 34,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.5,
+        "finishing": 68.1,
+        "ball_handling": 72.2,
+        "passing": 66.0,
+        "perimeter_defense": 76.0,
+        "interior_defense": 70.3,
+        "rebounding": 69.4,
+        "speed": 71.6,
+        "strength": 69.4,
+        "stamina": 60.8
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

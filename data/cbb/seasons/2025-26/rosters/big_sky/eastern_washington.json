@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "eastern_washington",
+  "season": "2025-26",
+  "program_talent": 61.1,
+  "coach": {
+    "id": "coach_eastern_washington",
+    "name": "Eastern Washington Head Coach",
+    "tendencies": {
+      "pace": 0.54,
+      "three_point_emphasis": 0.25
+    }
+  },
+  "players": [
+    {
+      "id": "eastern_washington_2025_01",
+      "first_name": "Mekhi",
+      "last_name": "Martin",
+      "jersey": 33,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 194
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 52.0,
+        "finishing": 69.2,
+        "ball_handling": 54.3,
+        "passing": 47.4,
+        "perimeter_defense": 51.0,
+        "interior_defense": 55.0,
+        "rebounding": 62.2,
+        "speed": 52.8,
+        "strength": 61.1,
+        "stamina": 50.9
+      },
+      "potential": 57.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_02",
+      "first_name": "Paolo",
+      "last_name": "Allen",
+      "jersey": 32,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 51.1,
+        "ball_handling": 58.4,
+        "passing": 84.4,
+        "perimeter_defense": 52.3,
+        "interior_defense": 55.3,
+        "rebounding": 55.7,
+        "speed": 56.8,
+        "strength": 51.2,
+        "stamina": 63.2
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_03",
+      "first_name": "Aiden",
+      "last_name": "Wells",
+      "jersey": 19,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 51.1,
+        "ball_handling": 59.7,
+        "passing": 54.1,
+        "perimeter_defense": 69.1,
+        "interior_defense": 54.7,
+        "rebounding": 56.0,
+        "speed": 57.7,
+        "strength": 53.1,
+        "stamina": 58.4
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_04",
+      "first_name": "Andre",
+      "last_name": "Murphy",
+      "jersey": 24,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.6,
+        "finishing": 54.2,
+        "ball_handling": 71.2,
+        "passing": 76.6,
+        "perimeter_defense": 52.5,
+        "interior_defense": 59.7,
+        "rebounding": 52.0,
+        "speed": 55.6,
+        "strength": 54.1,
+        "stamina": 56.4
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_05",
+      "first_name": "Josiah",
+      "last_name": "Fox",
+      "jersey": 28,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 56.5,
+        "ball_handling": 63.7,
+        "passing": 65.7,
+        "perimeter_defense": 56.5,
+        "interior_defense": 69.2,
+        "rebounding": 55.4,
+        "speed": 67.9,
+        "strength": 60.4,
+        "stamina": 63.4
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_06",
+      "first_name": "Cedric",
+      "last_name": "Morgan",
+      "jersey": 12,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 189
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 69.3,
+        "finishing": 69.6,
+        "ball_handling": 68.1,
+        "passing": 81.3,
+        "perimeter_defense": 69.8,
+        "interior_defense": 77.1,
+        "rebounding": 67.6,
+        "speed": 69.3,
+        "strength": 67.7,
+        "stamina": 86.2
+      },
+      "potential": 84.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_07",
+      "first_name": "Gavin",
+      "last_name": "Ward",
+      "jersey": 26,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 194
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 67.6,
+        "finishing": 73.6,
+        "ball_handling": 63.1,
+        "passing": 64.1,
+        "perimeter_defense": 63.4,
+        "interior_defense": 60.1,
+        "rebounding": 56.6,
+        "speed": 58.5,
+        "strength": 76.0,
+        "stamina": 64.8
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_08",
+      "first_name": "Terrence",
+      "last_name": "Ford",
+      "jersey": 27,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.9,
+        "finishing": 64.9,
+        "ball_handling": 63.6,
+        "passing": 64.3,
+        "perimeter_defense": 52.6,
+        "interior_defense": 65.5,
+        "rebounding": 61.5,
+        "speed": 54.8,
+        "strength": 60.2,
+        "stamina": 66.0
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_09",
+      "first_name": "Wyatt",
+      "last_name": "Ferguson",
+      "jersey": 21,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 185
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 65.3,
+        "finishing": 62.5,
+        "ball_handling": 59.7,
+        "passing": 49.6,
+        "perimeter_defense": 77.4,
+        "interior_defense": 59.4,
+        "rebounding": 61.9,
+        "speed": 59.2,
+        "strength": 56.2,
+        "stamina": 62.7
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_10",
+      "first_name": "Carter",
+      "last_name": "Webb",
+      "jersey": 0,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.9,
+        "finishing": 63.6,
+        "ball_handling": 70.1,
+        "passing": 67.6,
+        "perimeter_defense": 74.5,
+        "interior_defense": 59.3,
+        "rebounding": 61.1,
+        "speed": 68.5,
+        "strength": 71.9,
+        "stamina": 74.6
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_11",
+      "first_name": "Tobias",
+      "last_name": "Mbaye",
+      "jersey": 11,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 87.6,
+        "finishing": 72.2,
+        "ball_handling": 65.8,
+        "passing": 73.8,
+        "perimeter_defense": 72.1,
+        "interior_defense": 67.5,
+        "rebounding": 62.6,
+        "speed": 77.7,
+        "strength": 70.2,
+        "stamina": 58.7
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_12",
+      "first_name": "Darius",
+      "last_name": "Woods",
+      "jersey": 4,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 82.5,
+        "finishing": 64.1,
+        "ball_handling": 71.7,
+        "passing": 72.3,
+        "perimeter_defense": 73.3,
+        "interior_defense": 78.2,
+        "rebounding": 63.8,
+        "speed": 63.4,
+        "strength": 74.3,
+        "stamina": 62.7
+      },
+      "potential": 81.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_washington_2025_13",
+      "first_name": "Pierre",
+      "last_name": "Taylor",
+      "jersey": 14,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 200
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 66.2,
+        "finishing": 78.8,
+        "ball_handling": 74.6,
+        "passing": 73.1,
+        "perimeter_defense": 79.0,
+        "interior_defense": 64.9,
+        "rebounding": 61.5,
+        "speed": 68.2,
+        "strength": 71.3,
+        "stamina": 64.6
+      },
+      "potential": 80.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

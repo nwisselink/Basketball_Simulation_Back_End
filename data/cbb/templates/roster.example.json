@@ -1,0 +1,45 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "duke",
+  "season": "2025-26",
+  "coach": {
+    "id": "coach_duke_001",
+    "name": "Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.6,
+      "press_frequency": 0.1,
+      "zone_frequency": 0.05,
+      "bench_depth": 8
+    }
+  },
+  "players": [
+    {
+      "id": "duke_2025_01",
+      "first_name": "First",
+      "last_name": "Last",
+      "jersey": 1,
+      "position": "G",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": { "height_in": 77, "weight_lb": 200, "wingspan_in": 81 },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70,
+        "finishing": 65,
+        "ball_handling": 80,
+        "passing": 82,
+        "perimeter_defense": 60,
+        "interior_defense": 35,
+        "rebounding": 40,
+        "speed": 78,
+        "strength": 50,
+        "stamina": 75
+      },
+      "potential": 85,
+      "recruiting": { "stars": 5, "hometown": "City, ST", "transfer_from": null },
+      "status": "active"
+    }
+  ]
+}

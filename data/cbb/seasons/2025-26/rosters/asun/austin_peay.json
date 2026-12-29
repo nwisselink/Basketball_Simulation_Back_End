@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "austin_peay",
+  "season": "2025-26",
+  "program_talent": 56.8,
+  "coach": {
+    "id": "coach_austin_peay",
+    "name": "Austin Peay Head Coach",
+    "tendencies": {
+      "pace": 0.74,
+      "three_point_emphasis": 0.85
+    }
+  },
+  "players": [
+    {
+      "id": "austin_peay_2025_01",
+      "first_name": "Luke",
+      "last_name": "Wells",
+      "jersey": 19,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.6,
+        "finishing": 74.4,
+        "ball_handling": 50.6,
+        "passing": 46.8,
+        "perimeter_defense": 52.7,
+        "interior_defense": 50.5,
+        "rebounding": 43.7,
+        "speed": 61.7,
+        "strength": 46.9,
+        "stamina": 52.6
+      },
+      "potential": 65.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_02",
+      "first_name": "Trey",
+      "last_name": "Campbell",
+      "jersey": 4,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 186
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 50.2,
+        "finishing": 47.4,
+        "ball_handling": 44.0,
+        "passing": 46.4,
+        "perimeter_defense": 53.6,
+        "interior_defense": 66.7,
+        "rebounding": 54.4,
+        "speed": 39.3,
+        "strength": 44.2,
+        "stamina": 43.6
+      },
+      "potential": 56.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_03",
+      "first_name": "Dante",
+      "last_name": "Kennedy",
+      "jersey": 20,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 64.7,
+        "ball_handling": 70.1,
+        "passing": 60.6,
+        "perimeter_defense": 63.5,
+        "interior_defense": 60.3,
+        "rebounding": 65.4,
+        "speed": 79.5,
+        "strength": 64.7,
+        "stamina": 59.4
+      },
+      "potential": 76.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_04",
+      "first_name": "Luke",
+      "last_name": "Pierce",
+      "jersey": 21,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 53.0,
+        "finishing": 50.5,
+        "ball_handling": 46.7,
+        "passing": 56.1,
+        "perimeter_defense": 66.0,
+        "interior_defense": 54.8,
+        "rebounding": 43.6,
+        "speed": 39.8,
+        "strength": 51.2,
+        "stamina": 42.1
+      },
+      "potential": 57.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_05",
+      "first_name": "Lamar",
+      "last_name": "Porter",
+      "jersey": 31,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 38.9,
+        "finishing": 49.8,
+        "ball_handling": 37.0,
+        "passing": 49.3,
+        "perimeter_defense": 41.6,
+        "interior_defense": 39.9,
+        "rebounding": 39.1,
+        "speed": 50.2,
+        "strength": 43.2,
+        "stamina": 43.4
+      },
+      "potential": 50.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_06",
+      "first_name": "Nico",
+      "last_name": "Porter",
+      "jersey": 27,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 80.0,
+        "ball_handling": 57.7,
+        "passing": 58.0,
+        "perimeter_defense": 69.4,
+        "interior_defense": 59.5,
+        "rebounding": 62.0,
+        "speed": 68.5,
+        "strength": 77.2,
+        "stamina": 57.1
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_07",
+      "first_name": "Cole",
+      "last_name": "Alvarez",
+      "jersey": 17,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.5,
+        "finishing": 68.6,
+        "ball_handling": 64.2,
+        "passing": 63.5,
+        "perimeter_defense": 60.3,
+        "interior_defense": 52.6,
+        "rebounding": 57.3,
+        "speed": 54.2,
+        "strength": 73.7,
+        "stamina": 63.1
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_08",
+      "first_name": "Preston",
+      "last_name": "Holmes",
+      "jersey": 10,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.8,
+        "finishing": 55.5,
+        "ball_handling": 67.4,
+        "passing": 78.5,
+        "perimeter_defense": 59.1,
+        "interior_defense": 66.4,
+        "rebounding": 58.3,
+        "speed": 58.4,
+        "strength": 56.9,
+        "stamina": 65.4
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_09",
+      "first_name": "Parker",
+      "last_name": "Woods",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 207
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 67.8,
+        "ball_handling": 61.4,
+        "passing": 63.6,
+        "perimeter_defense": 51.8,
+        "interior_defense": 58.2,
+        "rebounding": 61.6,
+        "speed": 62.3,
+        "strength": 58.1,
+        "stamina": 53.9
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_10",
+      "first_name": "Garrett",
+      "last_name": "Collins",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.8,
+        "finishing": 65.8,
+        "ball_handling": 57.6,
+        "passing": 51.5,
+        "perimeter_defense": 53.4,
+        "interior_defense": 49.8,
+        "rebounding": 48.7,
+        "speed": 61.6,
+        "strength": 55.3,
+        "stamina": 55.8
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_11",
+      "first_name": "Nnamdi",
+      "last_name": "Simmons",
+      "jersey": 22,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 57.6,
+        "ball_handling": 55.8,
+        "passing": 56.5,
+        "perimeter_defense": 72.6,
+        "interior_defense": 58.8,
+        "rebounding": 59.7,
+        "speed": 56.0,
+        "strength": 49.6,
+        "stamina": 57.4
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_12",
+      "first_name": "Damian",
+      "last_name": "Hughes",
+      "jersey": 5,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 67.2,
+        "finishing": 58.3,
+        "ball_handling": 66.2,
+        "passing": 65.1,
+        "perimeter_defense": 63.1,
+        "interior_defense": 63.9,
+        "rebounding": 71.8,
+        "speed": 64.0,
+        "strength": 66.5,
+        "stamina": 71.4
+      },
+      "potential": 72.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "austin_peay_2025_13",
+      "first_name": "Liam",
+      "last_name": "Boyd",
+      "jersey": 29,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.3,
+        "finishing": 54.4,
+        "ball_handling": 63.6,
+        "passing": 52.2,
+        "perimeter_defense": 67.9,
+        "interior_defense": 50.7,
+        "rebounding": 52.5,
+        "speed": 53.1,
+        "strength": 54.5,
+        "stamina": 50.5
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

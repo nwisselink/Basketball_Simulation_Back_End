@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://render.com/schema/render.yaml.json
+# The API on Render. In the dashboard: New > Blueprint, then pick this repository. See backend/README.md.
+services:
+  - type: web
+    name: basketball-simulation-api
+    runtime: python
+    plan: starter # the free plan has no disk, so every career would be gone after a restart
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: python -m uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    disk: # careers, lab data and uploaded names. It can grow later, but not shrink
+      name: saves
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: SAVES_DIR
+        value: /var/data
+      - key: FRONTEND_ORIGINS # Render asks for it: the address of the app, such as https://my-app.vercel.app
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: OPENBLAS_NUM_THREADS # one small processor, so more threads only cost memory
+        value: "1"
+    buildFilter: # a deploy restarts the server, so not for changes it doesn't use
+      ignoredPaths:
+        - app/**
+        - tests/**
+        - scripts/**
+        - reports/**
+        - "**/*.md"

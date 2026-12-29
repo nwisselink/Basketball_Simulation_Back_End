@@ -1,0 +1,119 @@
+{
+  "schema": "cbb.ncaa_tournament/v1",
+  "description": "NCAA Tournament structure. Auto bids go to each conference tournament champion; the rest are at-large.",
+  "field_size": 68,
+  "auto_bids": "one_per_conference",
+  "at_large_bids": "field_size_minus_auto_bids",
+  "regions": [
+    "East",
+    "West",
+    "South",
+    "Midwest"
+  ],
+  "seeds_per_region": 16,
+  "first_four": [
+    {
+      "type": "auto_bid",
+      "seed": 16,
+      "games": 2
+    },
+    {
+      "type": "at_large",
+      "seed": "lowest_at_large",
+      "games": 2
+    }
+  ],
+  "first_round_matchups": [
+    [
+      1,
+      16
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      2,
+      15
+    ]
+  ],
+  "rounds": [
+    {
+      "id": "first_four",
+      "name": "First Four",
+      "teams": 8,
+      "days_after_selection": [2, 3]
+    },
+    {
+      "id": "r64",
+      "name": "First Round",
+      "teams": 64,
+      "days_after_selection": [4, 5]
+    },
+    {
+      "id": "r32",
+      "name": "Second Round",
+      "teams": 32,
+      "days_after_selection": [6, 7]
+    },
+    {
+      "id": "s16",
+      "name": "Sweet 16",
+      "teams": 16,
+      "days_after_selection": [11, 12]
+    },
+    {
+      "id": "e8",
+      "name": "Elite Eight",
+      "teams": 8,
+      "days_after_selection": [13, 14]
+    },
+    {
+      "id": "f4",
+      "name": "Final Four",
+      "teams": 4,
+      "days_after_selection": [20]
+    },
+    {
+      "id": "final",
+      "name": "National Championship",
+      "teams": 2,
+      "days_after_selection": [22]
+    }
+  ],
+  "final_four_pairings": [
+    [
+      "East",
+      "West"
+    ],
+    [
+      "South",
+      "Midwest"
+    ]
+  ],
+  "all_games_neutral_site": true,
+  "selection": {
+    "method": "srs_rank",
+    "note": "Field and seeds ranked by SRS (margin of victory adjusted for opponents)."
+  }
+}

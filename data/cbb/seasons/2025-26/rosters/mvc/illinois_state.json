@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "illinois_state",
+  "season": "2025-26",
+  "program_talent": 61.8,
+  "coach": {
+    "id": "coach_illinois_state",
+    "name": "Illinois State Head Coach",
+    "tendencies": {
+      "pace": 0.63,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "illinois_state_2025_01",
+      "first_name": "Lucas",
+      "last_name": "Bailey",
+      "jersey": 29,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 55.7,
+        "ball_handling": 59.6,
+        "passing": 57.8,
+        "perimeter_defense": 67.5,
+        "interior_defense": 54.6,
+        "rebounding": 59.0,
+        "speed": 53.7,
+        "strength": 58.6,
+        "stamina": 61.0
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_02",
+      "first_name": "Wendell",
+      "last_name": "Diallo",
+      "jersey": 31,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 54.6,
+        "finishing": 70.0,
+        "ball_handling": 55.5,
+        "passing": 57.6,
+        "perimeter_defense": 63.3,
+        "interior_defense": 65.5,
+        "rebounding": 48.0,
+        "speed": 47.3,
+        "strength": 70.0,
+        "stamina": 38.9
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_03",
+      "first_name": "Jaylen",
+      "last_name": "Campbell",
+      "jersey": 1,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 187
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 70.6,
+        "ball_handling": 59.1,
+        "passing": 60.6,
+        "perimeter_defense": 63.9,
+        "interior_defense": 54.0,
+        "rebounding": 62.2,
+        "speed": 56.7,
+        "strength": 61.9,
+        "stamina": 60.9
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_04",
+      "first_name": "Gavin",
+      "last_name": "Achiuwa",
+      "jersey": 19,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 186
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 57.8,
+        "finishing": 65.1,
+        "ball_handling": 54.4,
+        "passing": 61.6,
+        "perimeter_defense": 74.4,
+        "interior_defense": 51.8,
+        "rebounding": 57.4,
+        "speed": 63.6,
+        "strength": 54.4,
+        "stamina": 60.7
+      },
+      "potential": 64.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_05",
+      "first_name": "Zaire",
+      "last_name": "Moreno",
+      "jersey": 2,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 59.6,
+        "ball_handling": 67.5,
+        "passing": 67.7,
+        "perimeter_defense": 55.4,
+        "interior_defense": 71.1,
+        "rebounding": 69.5,
+        "speed": 65.9,
+        "strength": 65.7,
+        "stamina": 67.4
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_06",
+      "first_name": "Mateo",
+      "last_name": "Powell",
+      "jersey": 21,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.1,
+        "finishing": 87.3,
+        "ball_handling": 65.4,
+        "passing": 74.3,
+        "perimeter_defense": 70.1,
+        "interior_defense": 64.1,
+        "rebounding": 63.2,
+        "speed": 71.2,
+        "strength": 67.7,
+        "stamina": 71.6
+      },
+      "potential": 76.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_07",
+      "first_name": "Ivan",
+      "last_name": "Fox",
+      "jersey": 5,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 189
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 70.3,
+        "finishing": 76.8,
+        "ball_handling": 56.5,
+        "passing": 62.5,
+        "perimeter_defense": 56.4,
+        "interior_defense": 52.4,
+        "rebounding": 65.4,
+        "speed": 66.0,
+        "strength": 73.4,
+        "stamina": 64.6
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_08",
+      "first_name": "Riley",
+      "last_name": "Reynolds",
+      "jersey": 12,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 201
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 65.1,
+        "ball_handling": 63.7,
+        "passing": 73.2,
+        "perimeter_defense": 59.5,
+        "interior_defense": 58.5,
+        "rebounding": 61.9,
+        "speed": 62.1,
+        "strength": 68.3,
+        "stamina": 63.9
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_09",
+      "first_name": "Noah",
+      "last_name": "Stewart",
+      "jersey": 22,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 58.7,
+        "ball_handling": 58.2,
+        "passing": 58.1,
+        "perimeter_defense": 69.0,
+        "interior_defense": 51.7,
+        "rebounding": 55.5,
+        "speed": 62.6,
+        "strength": 57.1,
+        "stamina": 48.1
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_10",
+      "first_name": "Trey",
+      "last_name": "Reynolds",
+      "jersey": 26,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 69.9,
+        "finishing": 88.6,
+        "ball_handling": 72.5,
+        "passing": 71.6,
+        "perimeter_defense": 65.9,
+        "interior_defense": 69.6,
+        "rebounding": 71.7,
+        "speed": 78.3,
+        "strength": 63.4,
+        "stamina": 61.5
+      },
+      "potential": 76.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_11",
+      "first_name": "Jaden",
+      "last_name": "Mason",
+      "jersey": 23,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 67.0,
+        "ball_handling": 70.3,
+        "passing": 52.4,
+        "perimeter_defense": 77.7,
+        "interior_defense": 59.3,
+        "rebounding": 64.1,
+        "speed": 53.0,
+        "strength": 54.5,
+        "stamina": 72.6
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_12",
+      "first_name": "Walker",
+      "last_name": "Torres",
+      "jersey": 24,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 186
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 90.7,
+        "ball_handling": 72.7,
+        "passing": 71.0,
+        "perimeter_defense": 66.1,
+        "interior_defense": 69.4,
+        "rebounding": 77.1,
+        "speed": 88.9,
+        "strength": 78.8,
+        "stamina": 70.5
+      },
+      "potential": 86.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "illinois_state_2025_13",
+      "first_name": "Ethan",
+      "last_name": "Patel",
+      "jersey": 34,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 91.7,
+        "finishing": 72.2,
+        "ball_handling": 60.2,
+        "passing": 68.2,
+        "perimeter_defense": 78.3,
+        "interior_defense": 65.1,
+        "rebounding": 68.4,
+        "speed": 61.8,
+        "strength": 73.4,
+        "stamina": 72.7
+      },
+      "potential": 76.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

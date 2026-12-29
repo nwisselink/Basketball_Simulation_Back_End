@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "gardner_webb",
+  "season": "2025-26",
+  "program_talent": 56.5,
+  "coach": {
+    "id": "coach_gardner_webb",
+    "name": "Gardner-Webb Head Coach",
+    "tendencies": {
+      "pace": 0.25,
+      "three_point_emphasis": 0.32
+    }
+  },
+  "players": [
+    {
+      "id": "gardner_webb_2025_01",
+      "first_name": "Wesley",
+      "last_name": "Burns",
+      "jersey": 34,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 42.8,
+        "ball_handling": 63.1,
+        "passing": 73.5,
+        "perimeter_defense": 45.7,
+        "interior_defense": 47.5,
+        "rebounding": 55.4,
+        "speed": 38.9,
+        "strength": 51.1,
+        "stamina": 51.6
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_02",
+      "first_name": "Wendell",
+      "last_name": "Cooper",
+      "jersey": 22,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 73.5,
+        "ball_handling": 61.4,
+        "passing": 58.3,
+        "perimeter_defense": 55.8,
+        "interior_defense": 60.2,
+        "rebounding": 55.6,
+        "speed": 62.1,
+        "strength": 81.7,
+        "stamina": 60.7
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_03",
+      "first_name": "Oliver",
+      "last_name": "Rice",
+      "jersey": 10,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 55.9,
+        "finishing": 64.9,
+        "ball_handling": 53.3,
+        "passing": 48.2,
+        "perimeter_defense": 59.8,
+        "interior_defense": 65.9,
+        "rebounding": 70.2,
+        "speed": 58.4,
+        "strength": 56.7,
+        "stamina": 54.8
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_04",
+      "first_name": "Zaire",
+      "last_name": "Chavez",
+      "jersey": 0,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 67.1,
+        "finishing": 55.2,
+        "ball_handling": 58.4,
+        "passing": 47.9,
+        "perimeter_defense": 66.0,
+        "interior_defense": 52.3,
+        "rebounding": 57.6,
+        "speed": 57.7,
+        "strength": 54.3,
+        "stamina": 57.8
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_05",
+      "first_name": "Marcus",
+      "last_name": "Holmes",
+      "jersey": 27,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 192
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.5,
+        "finishing": 52.0,
+        "ball_handling": 43.8,
+        "passing": 52.1,
+        "perimeter_defense": 58.5,
+        "interior_defense": 48.6,
+        "rebounding": 45.5,
+        "speed": 47.5,
+        "strength": 52.4,
+        "stamina": 48.0
+      },
+      "potential": 55.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_06",
+      "first_name": "Mekhi",
+      "last_name": "Castro",
+      "jersey": 17,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 186
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.0,
+        "finishing": 63.7,
+        "ball_handling": 53.5,
+        "passing": 58.1,
+        "perimeter_defense": 61.5,
+        "interior_defense": 60.9,
+        "rebounding": 55.1,
+        "speed": 54.5,
+        "strength": 59.4,
+        "stamina": 58.7
+      },
+      "potential": 70.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_07",
+      "first_name": "Jordan",
+      "last_name": "Griffin",
+      "jersey": 23,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 69.4,
+        "ball_handling": 62.9,
+        "passing": 51.2,
+        "perimeter_defense": 52.7,
+        "interior_defense": 66.2,
+        "rebounding": 52.6,
+        "speed": 56.6,
+        "strength": 64.7,
+        "stamina": 51.4
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_08",
+      "first_name": "Michael",
+      "last_name": "Hunt",
+      "jersey": 4,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.8,
+        "finishing": 61.4,
+        "ball_handling": 65.0,
+        "passing": 61.2,
+        "perimeter_defense": 57.3,
+        "interior_defense": 55.8,
+        "rebounding": 55.7,
+        "speed": 64.1,
+        "strength": 60.5,
+        "stamina": 53.6
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_09",
+      "first_name": "Kyrie",
+      "last_name": "Murphy",
+      "jersey": 1,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.7,
+        "finishing": 74.7,
+        "ball_handling": 55.2,
+        "passing": 53.1,
+        "perimeter_defense": 55.4,
+        "interior_defense": 51.9,
+        "rebounding": 58.4,
+        "speed": 67.8,
+        "strength": 47.8,
+        "stamina": 61.3
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_10",
+      "first_name": "Omari",
+      "last_name": "James",
+      "jersey": 12,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 57.6,
+        "finishing": 65.7,
+        "ball_handling": 65.1,
+        "passing": 58.7,
+        "perimeter_defense": 70.1,
+        "interior_defense": 57.5,
+        "rebounding": 49.3,
+        "speed": 64.6,
+        "strength": 60.5,
+        "stamina": 60.0
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_11",
+      "first_name": "Hayden",
+      "last_name": "Ndiaye",
+      "jersey": 33,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 64.4,
+        "ball_handling": 55.4,
+        "passing": 55.5,
+        "perimeter_defense": 62.1,
+        "interior_defense": 73.9,
+        "rebounding": 64.4,
+        "speed": 59.8,
+        "strength": 57.7,
+        "stamina": 52.8
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_12",
+      "first_name": "Walker",
+      "last_name": "Cruz",
+      "jersey": 18,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 187
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.6,
+        "finishing": 67.2,
+        "ball_handling": 70.7,
+        "passing": 87.8,
+        "perimeter_defense": 60.5,
+        "interior_defense": 59.3,
+        "rebounding": 67.8,
+        "speed": 60.2,
+        "strength": 55.0,
+        "stamina": 50.4
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gardner_webb_2025_13",
+      "first_name": "Lamar",
+      "last_name": "Hayes",
+      "jersey": 30,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.9,
+        "finishing": 63.9,
+        "ball_handling": 67.5,
+        "passing": 62.8,
+        "perimeter_defense": 65.7,
+        "interior_defense": 64.8,
+        "rebounding": 67.9,
+        "speed": 69.2,
+        "strength": 66.0,
+        "stamina": 66.3
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

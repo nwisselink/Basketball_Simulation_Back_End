@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "memphis",
+  "season": "2025-26",
+  "program_talent": 60.4,
+  "coach": {
+    "id": "coach_memphis",
+    "name": "Memphis Head Coach",
+    "tendencies": {
+      "pace": 0.46,
+      "three_point_emphasis": 0.45
+    }
+  },
+  "players": [
+    {
+      "id": "memphis_2025_01",
+      "first_name": "Bryce",
+      "last_name": "Stone",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.4,
+        "finishing": 80.1,
+        "ball_handling": 60.4,
+        "passing": 49.9,
+        "perimeter_defense": 64.3,
+        "interior_defense": 66.6,
+        "rebounding": 63.3,
+        "speed": 62.0,
+        "strength": 66.4,
+        "stamina": 57.1
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_02",
+      "first_name": "Anthony",
+      "last_name": "Roberts",
+      "jersey": 23,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 53.4,
+        "ball_handling": 51.5,
+        "passing": 57.5,
+        "perimeter_defense": 54.7,
+        "interior_defense": 60.4,
+        "rebounding": 46.3,
+        "speed": 56.9,
+        "strength": 49.6,
+        "stamina": 50.0
+      },
+      "potential": 58.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_03",
+      "first_name": "Zion",
+      "last_name": "Diaz",
+      "jersey": 5,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 182
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.6,
+        "finishing": 58.5,
+        "ball_handling": 60.5,
+        "passing": 51.3,
+        "perimeter_defense": 51.7,
+        "interior_defense": 59.8,
+        "rebounding": 57.5,
+        "speed": 61.0,
+        "strength": 58.6,
+        "stamina": 49.6
+      },
+      "potential": 72.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_04",
+      "first_name": "Logan",
+      "last_name": "Jimenez",
+      "jersey": 10,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 63.0,
+        "ball_handling": 54.0,
+        "passing": 69.6,
+        "perimeter_defense": 61.0,
+        "interior_defense": 52.2,
+        "rebounding": 62.9,
+        "speed": 56.5,
+        "strength": 49.4,
+        "stamina": 66.9
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_05",
+      "first_name": "Preston",
+      "last_name": "Boyd",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 51.0,
+        "finishing": 61.0,
+        "ball_handling": 60.0,
+        "passing": 67.2,
+        "perimeter_defense": 57.8,
+        "interior_defense": 50.7,
+        "rebounding": 51.1,
+        "speed": 54.7,
+        "strength": 52.7,
+        "stamina": 64.9
+      },
+      "potential": 61.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_06",
+      "first_name": "Andre",
+      "last_name": "Alvarez",
+      "jersey": 15,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 60.6,
+        "ball_handling": 69.7,
+        "passing": 91.3,
+        "perimeter_defense": 56.2,
+        "interior_defense": 65.8,
+        "rebounding": 54.3,
+        "speed": 59.0,
+        "strength": 61.3,
+        "stamina": 72.3
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_07",
+      "first_name": "Jamal",
+      "last_name": "Green",
+      "jersey": 24,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.3,
+        "finishing": 55.0,
+        "ball_handling": 62.4,
+        "passing": 67.9,
+        "perimeter_defense": 57.9,
+        "interior_defense": 61.1,
+        "rebounding": 58.4,
+        "speed": 57.5,
+        "strength": 62.7,
+        "stamina": 72.0
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_08",
+      "first_name": "Hassan",
+      "last_name": "Nelson",
+      "jersey": 14,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.2,
+        "finishing": 79.8,
+        "ball_handling": 75.6,
+        "passing": 74.1,
+        "perimeter_defense": 66.2,
+        "interior_defense": 62.8,
+        "rebounding": 55.7,
+        "speed": 64.8,
+        "strength": 65.8,
+        "stamina": 58.0
+      },
+      "potential": 76.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_09",
+      "first_name": "Grant",
+      "last_name": "Ruiz",
+      "jersey": 2,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 61.3,
+        "finishing": 63.8,
+        "ball_handling": 57.3,
+        "passing": 52.4,
+        "perimeter_defense": 67.2,
+        "interior_defense": 60.1,
+        "rebounding": 71.0,
+        "speed": 64.7,
+        "strength": 69.8,
+        "stamina": 52.1
+      },
+      "potential": 70.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_10",
+      "first_name": "Reid",
+      "last_name": "Okoro",
+      "jersey": 34,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 190
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 69.6,
+        "finishing": 80.0,
+        "ball_handling": 74.2,
+        "passing": 68.4,
+        "perimeter_defense": 65.9,
+        "interior_defense": 67.8,
+        "rebounding": 68.2,
+        "speed": 71.4,
+        "strength": 61.4,
+        "stamina": 65.1
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_11",
+      "first_name": "Cormac",
+      "last_name": "Kelley",
+      "jersey": 4,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.8,
+        "finishing": 73.7,
+        "ball_handling": 60.1,
+        "passing": 66.4,
+        "perimeter_defense": 61.2,
+        "interior_defense": 58.2,
+        "rebounding": 62.5,
+        "speed": 65.8,
+        "strength": 60.5,
+        "stamina": 62.8
+      },
+      "potential": 74.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_12",
+      "first_name": "Tyler",
+      "last_name": "Richardson",
+      "jersey": 19,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 194
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 71.9,
+        "finishing": 66.6,
+        "ball_handling": 70.2,
+        "passing": 60.5,
+        "perimeter_defense": 67.8,
+        "interior_defense": 76.9,
+        "rebounding": 79.0,
+        "speed": 64.3,
+        "strength": 63.9,
+        "stamina": 62.0
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "memphis_2025_13",
+      "first_name": "Elijah",
+      "last_name": "Cole",
+      "jersey": 3,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 65.1,
+        "finishing": 66.1,
+        "ball_handling": 53.8,
+        "passing": 57.9,
+        "perimeter_defense": 71.1,
+        "interior_defense": 62.8,
+        "rebounding": 53.4,
+        "speed": 65.0,
+        "strength": 60.3,
+        "stamina": 59.7
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

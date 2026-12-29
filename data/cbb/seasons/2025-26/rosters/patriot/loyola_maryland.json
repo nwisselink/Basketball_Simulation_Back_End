@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "loyola_maryland",
+  "season": "2025-26",
+  "program_talent": 59.1,
+  "coach": {
+    "id": "coach_loyola_maryland",
+    "name": "Loyola Maryland Head Coach",
+    "tendencies": {
+      "pace": 0.42,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "loyola_maryland_2025_01",
+      "first_name": "Cormac",
+      "last_name": "Hunter",
+      "jersey": 24,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 70.9,
+        "ball_handling": 54.0,
+        "passing": 55.4,
+        "perimeter_defense": 59.8,
+        "interior_defense": 54.5,
+        "rebounding": 63.5,
+        "speed": 66.8,
+        "strength": 62.3,
+        "stamina": 55.0
+      },
+      "potential": 67.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_02",
+      "first_name": "Bennett",
+      "last_name": "Marshall",
+      "jersey": 15,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 183
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 50.0,
+        "finishing": 46.4,
+        "ball_handling": 39.5,
+        "passing": 67.9,
+        "perimeter_defense": 56.8,
+        "interior_defense": 56.4,
+        "rebounding": 64.5,
+        "speed": 46.9,
+        "strength": 55.6,
+        "stamina": 58.1
+      },
+      "potential": 64.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_03",
+      "first_name": "Luke",
+      "last_name": "Rogers",
+      "jersey": 27,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 178
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 49.9,
+        "ball_handling": 33.1,
+        "passing": 45.3,
+        "perimeter_defense": 53.9,
+        "interior_defense": 68.4,
+        "rebounding": 56.4,
+        "speed": 51.1,
+        "strength": 44.3,
+        "stamina": 42.9
+      },
+      "potential": 57.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_04",
+      "first_name": "Anthony",
+      "last_name": "Mitchell",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 70.4,
+        "finishing": 54.0,
+        "ball_handling": 64.9,
+        "passing": 66.5,
+        "perimeter_defense": 47.7,
+        "interior_defense": 67.3,
+        "rebounding": 65.1,
+        "speed": 74.6,
+        "strength": 59.7,
+        "stamina": 70.5
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_05",
+      "first_name": "Jake",
+      "last_name": "Woods",
+      "jersey": 25,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 59.6,
+        "ball_handling": 56.5,
+        "passing": 75.7,
+        "perimeter_defense": 49.9,
+        "interior_defense": 59.7,
+        "rebounding": 55.6,
+        "speed": 45.3,
+        "strength": 56.1,
+        "stamina": 64.2
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_06",
+      "first_name": "Wesley",
+      "last_name": "Griffin",
+      "jersey": 0,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.1,
+        "finishing": 75.7,
+        "ball_handling": 52.6,
+        "passing": 60.6,
+        "perimeter_defense": 53.3,
+        "interior_defense": 62.1,
+        "rebounding": 58.2,
+        "speed": 68.3,
+        "strength": 63.4,
+        "stamina": 56.0
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_07",
+      "first_name": "James",
+      "last_name": "Campbell",
+      "jersey": 22,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 83.7,
+        "finishing": 68.5,
+        "ball_handling": 76.8,
+        "passing": 56.8,
+        "perimeter_defense": 68.9,
+        "interior_defense": 75.0,
+        "rebounding": 72.3,
+        "speed": 66.6,
+        "strength": 74.6,
+        "stamina": 70.2
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_08",
+      "first_name": "Nolan",
+      "last_name": "Morgan",
+      "jersey": 16,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.5,
+        "finishing": 53.0,
+        "ball_handling": 58.9,
+        "passing": 53.4,
+        "perimeter_defense": 52.8,
+        "interior_defense": 50.4,
+        "rebounding": 52.5,
+        "speed": 58.2,
+        "strength": 56.8,
+        "stamina": 53.9
+      },
+      "potential": 63.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_09",
+      "first_name": "Logan",
+      "last_name": "Hill",
+      "jersey": 12,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 52.9,
+        "ball_handling": 43.2,
+        "passing": 46.4,
+        "perimeter_defense": 51.1,
+        "interior_defense": 60.8,
+        "rebounding": 48.0,
+        "speed": 52.8,
+        "strength": 48.9,
+        "stamina": 46.2
+      },
+      "potential": 58.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_10",
+      "first_name": "Keegan",
+      "last_name": "Taylor",
+      "jersey": 19,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 195
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.0,
+        "finishing": 58.1,
+        "ball_handling": 61.9,
+        "passing": 59.1,
+        "perimeter_defense": 62.2,
+        "interior_defense": 64.8,
+        "rebounding": 63.8,
+        "speed": 71.5,
+        "strength": 54.5,
+        "stamina": 76.0
+      },
+      "potential": 73.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_11",
+      "first_name": "Jabari",
+      "last_name": "Cunningham",
+      "jersey": 29,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.0,
+        "finishing": 61.0,
+        "ball_handling": 59.9,
+        "passing": 58.6,
+        "perimeter_defense": 60.1,
+        "interior_defense": 60.5,
+        "rebounding": 56.2,
+        "speed": 59.3,
+        "strength": 55.2,
+        "stamina": 59.0
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_12",
+      "first_name": "Nate",
+      "last_name": "Tucker",
+      "jersey": 34,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.3,
+        "finishing": 57.1,
+        "ball_handling": 60.7,
+        "passing": 78.1,
+        "perimeter_defense": 64.6,
+        "interior_defense": 65.1,
+        "rebounding": 55.9,
+        "speed": 68.1,
+        "strength": 69.1,
+        "stamina": 74.2
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loyola_maryland_2025_13",
+      "first_name": "Stephon",
+      "last_name": "Herrera",
+      "jersey": 18,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 78.7,
+        "finishing": 62.4,
+        "ball_handling": 67.9,
+        "passing": 70.0,
+        "perimeter_defense": 69.2,
+        "interior_defense": 66.2,
+        "rebounding": 65.7,
+        "speed": 63.7,
+        "strength": 69.3,
+        "stamina": 70.0
+      },
+      "potential": 81.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

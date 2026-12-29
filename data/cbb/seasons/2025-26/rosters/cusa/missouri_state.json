@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "missouri_state",
+  "season": "2025-26",
+  "program_talent": 56.8,
+  "coach": {
+    "id": "coach_missouri_state",
+    "name": "Missouri State Head Coach",
+    "tendencies": {
+      "pace": 0.42,
+      "three_point_emphasis": 0.32
+    }
+  },
+  "players": [
+    {
+      "id": "missouri_state_2025_01",
+      "first_name": "Eli",
+      "last_name": "Foster",
+      "jersey": 31,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.1,
+        "finishing": 68.7,
+        "ball_handling": 61.1,
+        "passing": 54.1,
+        "perimeter_defense": 56.5,
+        "interior_defense": 62.0,
+        "rebounding": 55.7,
+        "speed": 69.3,
+        "strength": 62.7,
+        "stamina": 57.3
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_02",
+      "first_name": "Lamar",
+      "last_name": "White",
+      "jersey": 16,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.6,
+        "finishing": 60.3,
+        "ball_handling": 58.9,
+        "passing": 52.7,
+        "perimeter_defense": 62.5,
+        "interior_defense": 60.4,
+        "rebounding": 55.9,
+        "speed": 59.1,
+        "strength": 56.0,
+        "stamina": 57.3
+      },
+      "potential": 64.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_03",
+      "first_name": "Carter",
+      "last_name": "Hunter",
+      "jersey": 28,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 196
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.4,
+        "finishing": 75.4,
+        "ball_handling": 56.0,
+        "passing": 68.1,
+        "perimeter_defense": 59.6,
+        "interior_defense": 66.8,
+        "rebounding": 57.4,
+        "speed": 68.2,
+        "strength": 62.9,
+        "stamina": 57.8
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_04",
+      "first_name": "Drew",
+      "last_name": "Peterson",
+      "jersey": 5,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.4,
+        "finishing": 60.9,
+        "ball_handling": 51.0,
+        "passing": 60.6,
+        "perimeter_defense": 67.0,
+        "interior_defense": 42.3,
+        "rebounding": 56.4,
+        "speed": 58.4,
+        "strength": 48.7,
+        "stamina": 54.3
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_05",
+      "first_name": "Wesley",
+      "last_name": "Hamilton",
+      "jersey": 12,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 47.7,
+        "ball_handling": 54.3,
+        "passing": 53.8,
+        "perimeter_defense": 68.6,
+        "interior_defense": 55.7,
+        "rebounding": 54.0,
+        "speed": 56.2,
+        "strength": 63.1,
+        "stamina": 54.6
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_06",
+      "first_name": "Kobe",
+      "last_name": "Sullivan",
+      "jersey": 34,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 58.8,
+        "ball_handling": 50.2,
+        "passing": 57.5,
+        "perimeter_defense": 65.9,
+        "interior_defense": 47.1,
+        "rebounding": 58.3,
+        "speed": 55.9,
+        "strength": 47.6,
+        "stamina": 52.2
+      },
+      "potential": 61.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_07",
+      "first_name": "Tobias",
+      "last_name": "Jackson",
+      "jersey": 24,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 59.1,
+        "finishing": 65.8,
+        "ball_handling": 64.9,
+        "passing": 60.0,
+        "perimeter_defense": 51.5,
+        "interior_defense": 50.0,
+        "rebounding": 50.6,
+        "speed": 62.1,
+        "strength": 54.5,
+        "stamina": 48.4
+      },
+      "potential": 64.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_08",
+      "first_name": "Rodney",
+      "last_name": "Moreno",
+      "jersey": 21,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 50.9,
+        "finishing": 57.6,
+        "ball_handling": 44.1,
+        "passing": 76.7,
+        "perimeter_defense": 62.6,
+        "interior_defense": 54.0,
+        "rebounding": 49.7,
+        "speed": 53.6,
+        "strength": 44.5,
+        "stamina": 68.0
+      },
+      "potential": 65.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_09",
+      "first_name": "Darius",
+      "last_name": "Reed",
+      "jersey": 14,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 190
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 58.6,
+        "ball_handling": 55.1,
+        "passing": 57.6,
+        "perimeter_defense": 63.9,
+        "interior_defense": 54.9,
+        "rebounding": 57.0,
+        "speed": 63.6,
+        "strength": 46.5,
+        "stamina": 59.9
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_10",
+      "first_name": "Preston",
+      "last_name": "Diallo",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 52.8,
+        "finishing": 67.8,
+        "ball_handling": 54.0,
+        "passing": 55.6,
+        "perimeter_defense": 41.7,
+        "interior_defense": 47.2,
+        "rebounding": 57.6,
+        "speed": 48.8,
+        "strength": 62.5,
+        "stamina": 50.4
+      },
+      "potential": 63.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_11",
+      "first_name": "Kyrie",
+      "last_name": "Gibson",
+      "jersey": 22,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.5,
+        "finishing": 59.6,
+        "ball_handling": 51.9,
+        "passing": 50.8,
+        "perimeter_defense": 57.0,
+        "interior_defense": 48.6,
+        "rebounding": 58.0,
+        "speed": 51.6,
+        "strength": 45.1,
+        "stamina": 52.9
+      },
+      "potential": 57.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_12",
+      "first_name": "Keegan",
+      "last_name": "Murray",
+      "jersey": 19,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.8,
+        "finishing": 57.4,
+        "ball_handling": 60.3,
+        "passing": 63.4,
+        "perimeter_defense": 51.6,
+        "interior_defense": 52.4,
+        "rebounding": 60.6,
+        "speed": 61.0,
+        "strength": 63.7,
+        "stamina": 64.7
+      },
+      "potential": 62.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "missouri_state_2025_13",
+      "first_name": "Femi",
+      "last_name": "Taylor",
+      "jersey": 29,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 188
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 64.7,
+        "finishing": 59.6,
+        "ball_handling": 64.8,
+        "passing": 63.8,
+        "perimeter_defense": 70.9,
+        "interior_defense": 86.5,
+        "rebounding": 73.6,
+        "speed": 52.0,
+        "strength": 66.8,
+        "stamina": 66.5
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

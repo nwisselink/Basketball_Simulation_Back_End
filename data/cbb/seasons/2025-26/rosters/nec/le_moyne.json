@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "le_moyne",
+  "season": "2025-26",
+  "program_talent": 57.2,
+  "coach": {
+    "id": "coach_le_moyne",
+    "name": "Le Moyne Head Coach",
+    "tendencies": {
+      "pace": 0.28,
+      "three_point_emphasis": 0.33
+    }
+  },
+  "players": [
+    {
+      "id": "le_moyne_2025_01",
+      "first_name": "Anthony",
+      "last_name": "Okoro",
+      "jersey": 22,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 65.5,
+        "finishing": 40.5,
+        "ball_handling": 54.7,
+        "passing": 47.3,
+        "perimeter_defense": 54.2,
+        "interior_defense": 50.7,
+        "rebounding": 41.0,
+        "speed": 45.8,
+        "strength": 37.2,
+        "stamina": 55.6
+      },
+      "potential": 55.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_02",
+      "first_name": "Jake",
+      "last_name": "Reynolds",
+      "jersey": 30,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 187
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.3,
+        "finishing": 68.8,
+        "ball_handling": 46.3,
+        "passing": 61.9,
+        "perimeter_defense": 52.5,
+        "interior_defense": 52.1,
+        "rebounding": 50.2,
+        "speed": 51.1,
+        "strength": 70.5,
+        "stamina": 58.1
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_03",
+      "first_name": "Collin",
+      "last_name": "Ortiz",
+      "jersey": 11,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 61.6,
+        "ball_handling": 55.2,
+        "passing": 65.3,
+        "perimeter_defense": 73.3,
+        "interior_defense": 52.3,
+        "rebounding": 58.7,
+        "speed": 55.9,
+        "strength": 63.6,
+        "stamina": 56.6
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_04",
+      "first_name": "Evan",
+      "last_name": "Edwards",
+      "jersey": 34,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 68.0,
+        "finishing": 61.7,
+        "ball_handling": 52.9,
+        "passing": 51.8,
+        "perimeter_defense": 52.7,
+        "interior_defense": 55.4,
+        "rebounding": 55.3,
+        "speed": 63.2,
+        "strength": 66.3,
+        "stamina": 55.7
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_05",
+      "first_name": "Nnamdi",
+      "last_name": "Gomez",
+      "jersey": 18,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 47.1,
+        "finishing": 51.0,
+        "ball_handling": 48.0,
+        "passing": 74.9,
+        "perimeter_defense": 57.0,
+        "interior_defense": 47.6,
+        "rebounding": 55.8,
+        "speed": 53.1,
+        "strength": 57.6,
+        "stamina": 56.8
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_06",
+      "first_name": "Noah",
+      "last_name": "Shaw",
+      "jersey": 1,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 51.5,
+        "finishing": 50.6,
+        "ball_handling": 54.0,
+        "passing": 52.8,
+        "perimeter_defense": 49.2,
+        "interior_defense": 58.6,
+        "rebounding": 67.3,
+        "speed": 52.7,
+        "strength": 47.3,
+        "stamina": 51.9
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_07",
+      "first_name": "Jabari",
+      "last_name": "Sow",
+      "jersey": 14,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 86.5,
+        "finishing": 67.8,
+        "ball_handling": 68.4,
+        "passing": 58.6,
+        "perimeter_defense": 55.5,
+        "interior_defense": 61.2,
+        "rebounding": 66.5,
+        "speed": 55.5,
+        "strength": 55.2,
+        "stamina": 65.7
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_08",
+      "first_name": "Bilal",
+      "last_name": "White",
+      "jersey": 25,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 60.9,
+        "ball_handling": 68.6,
+        "passing": 76.1,
+        "perimeter_defense": 55.2,
+        "interior_defense": 56.1,
+        "rebounding": 47.8,
+        "speed": 56.9,
+        "strength": 44.0,
+        "stamina": 66.6
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_09",
+      "first_name": "Liam",
+      "last_name": "Miller",
+      "jersey": 13,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.3,
+        "finishing": 53.7,
+        "ball_handling": 56.9,
+        "passing": 46.5,
+        "perimeter_defense": 54.6,
+        "interior_defense": 55.2,
+        "rebounding": 56.5,
+        "speed": 59.7,
+        "strength": 53.2,
+        "stamina": 48.6
+      },
+      "potential": 61.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_10",
+      "first_name": "Dante",
+      "last_name": "Arnold",
+      "jersey": 12,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 197
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 49.6,
+        "finishing": 63.9,
+        "ball_handling": 53.1,
+        "passing": 48.1,
+        "perimeter_defense": 53.0,
+        "interior_defense": 56.7,
+        "rebounding": 56.3,
+        "speed": 55.7,
+        "strength": 59.7,
+        "stamina": 49.5
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_11",
+      "first_name": "Zion",
+      "last_name": "Schmidt",
+      "jersey": 26,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 69.7,
+        "finishing": 63.6,
+        "ball_handling": 55.8,
+        "passing": 64.1,
+        "perimeter_defense": 62.9,
+        "interior_defense": 63.4,
+        "rebounding": 76.2,
+        "speed": 62.5,
+        "strength": 69.0,
+        "stamina": 66.6
+      },
+      "potential": 74.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_12",
+      "first_name": "Wendell",
+      "last_name": "Spencer",
+      "jersey": 2,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 56.7,
+        "ball_handling": 58.7,
+        "passing": 50.3,
+        "perimeter_defense": 71.3,
+        "interior_defense": 53.6,
+        "rebounding": 55.7,
+        "speed": 60.9,
+        "strength": 55.4,
+        "stamina": 49.8
+      },
+      "potential": 64.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "le_moyne_2025_13",
+      "first_name": "Pierre",
+      "last_name": "Ortiz",
+      "jersey": 16,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 193
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 78.7,
+        "ball_handling": 56.1,
+        "passing": 58.7,
+        "perimeter_defense": 54.8,
+        "interior_defense": 56.7,
+        "rebounding": 59.4,
+        "speed": 72.7,
+        "strength": 59.4,
+        "stamina": 69.5
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

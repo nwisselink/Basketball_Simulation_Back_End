@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "vermont",
+  "season": "2025-26",
+  "program_talent": 58.1,
+  "coach": {
+    "id": "coach_vermont",
+    "name": "Vermont Head Coach",
+    "tendencies": {
+      "pace": 0.53,
+      "three_point_emphasis": 0.37
+    }
+  },
+  "players": [
+    {
+      "id": "vermont_2025_01",
+      "first_name": "Evan",
+      "last_name": "West",
+      "jersey": 25,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.6,
+        "finishing": 53.4,
+        "ball_handling": 54.7,
+        "passing": 49.7,
+        "perimeter_defense": 54.1,
+        "interior_defense": 53.1,
+        "rebounding": 56.5,
+        "speed": 62.5,
+        "strength": 51.8,
+        "stamina": 56.3
+      },
+      "potential": 64.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_02",
+      "first_name": "Emeka",
+      "last_name": "Castro",
+      "jersey": 19,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 57.4,
+        "ball_handling": 52.4,
+        "passing": 57.2,
+        "perimeter_defense": 48.7,
+        "interior_defense": 52.9,
+        "rebounding": 45.1,
+        "speed": 55.8,
+        "strength": 57.0,
+        "stamina": 53.9
+      },
+      "potential": 59.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_03",
+      "first_name": "Amari",
+      "last_name": "Moreno",
+      "jersey": 0,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 40.7,
+        "finishing": 49.8,
+        "ball_handling": 52.1,
+        "passing": 47.4,
+        "perimeter_defense": 45.0,
+        "interior_defense": 57.2,
+        "rebounding": 57.6,
+        "speed": 46.5,
+        "strength": 46.7,
+        "stamina": 46.2
+      },
+      "potential": 55.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_04",
+      "first_name": "Vince",
+      "last_name": "Dixon",
+      "jersey": 32,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 218
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.6,
+        "finishing": 59.3,
+        "ball_handling": 55.5,
+        "passing": 52.2,
+        "perimeter_defense": 57.4,
+        "interior_defense": 51.7,
+        "rebounding": 58.1,
+        "speed": 62.4,
+        "strength": 65.0,
+        "stamina": 50.7
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_05",
+      "first_name": "Devin",
+      "last_name": "Walker",
+      "jersey": 30,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 62.7,
+        "ball_handling": 71.7,
+        "passing": 77.4,
+        "perimeter_defense": 63.1,
+        "interior_defense": 62.5,
+        "rebounding": 65.3,
+        "speed": 65.0,
+        "strength": 70.7,
+        "stamina": 75.5
+      },
+      "potential": 77.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_06",
+      "first_name": "Evan",
+      "last_name": "Jimenez",
+      "jersey": 33,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 183
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 51.7,
+        "finishing": 76.3,
+        "ball_handling": 61.6,
+        "passing": 61.2,
+        "perimeter_defense": 55.1,
+        "interior_defense": 61.9,
+        "rebounding": 58.5,
+        "speed": 74.9,
+        "strength": 67.2,
+        "stamina": 67.6
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_07",
+      "first_name": "Nnamdi",
+      "last_name": "Ford",
+      "jersey": 3,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 191
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.4,
+        "finishing": 61.9,
+        "ball_handling": 53.0,
+        "passing": 52.5,
+        "perimeter_defense": 58.8,
+        "interior_defense": 68.7,
+        "rebounding": 58.7,
+        "speed": 64.8,
+        "strength": 56.7,
+        "stamina": 56.9
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_08",
+      "first_name": "Grant",
+      "last_name": "Dixon",
+      "jersey": 11,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 69.1,
+        "ball_handling": 43.6,
+        "passing": 50.8,
+        "perimeter_defense": 55.1,
+        "interior_defense": 50.6,
+        "rebounding": 57.8,
+        "speed": 49.3,
+        "strength": 57.9,
+        "stamina": 58.4
+      },
+      "potential": 63.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_09",
+      "first_name": "Wyatt",
+      "last_name": "Peters",
+      "jersey": 10,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 196
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 56.9,
+        "ball_handling": 58.9,
+        "passing": 63.2,
+        "perimeter_defense": 71.3,
+        "interior_defense": 79.8,
+        "rebounding": 71.7,
+        "speed": 60.3,
+        "strength": 59.8,
+        "stamina": 64.0
+      },
+      "potential": 77.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_10",
+      "first_name": "Nnamdi",
+      "last_name": "Diaz",
+      "jersey": 24,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.1,
+        "finishing": 63.5,
+        "ball_handling": 57.6,
+        "passing": 61.2,
+        "perimeter_defense": 67.6,
+        "interior_defense": 50.9,
+        "rebounding": 61.7,
+        "speed": 68.8,
+        "strength": 49.6,
+        "stamina": 57.7
+      },
+      "potential": 65.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_11",
+      "first_name": "Bryce",
+      "last_name": "Rose",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 202
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 79.8,
+        "ball_handling": 60.1,
+        "passing": 65.1,
+        "perimeter_defense": 60.9,
+        "interior_defense": 68.6,
+        "rebounding": 67.2,
+        "speed": 75.8,
+        "strength": 59.8,
+        "stamina": 70.6
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_12",
+      "first_name": "Anthony",
+      "last_name": "Rice",
+      "jersey": 20,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 56.9,
+        "finishing": 47.0,
+        "ball_handling": 63.5,
+        "passing": 69.3,
+        "perimeter_defense": 76.8,
+        "interior_defense": 63.2,
+        "rebounding": 56.9,
+        "speed": 53.3,
+        "strength": 59.2,
+        "stamina": 64.9
+      },
+      "potential": 71.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "vermont_2025_13",
+      "first_name": "Quinn",
+      "last_name": "Alexander",
+      "jersey": 2,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 185
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 55.4,
+        "ball_handling": 62.9,
+        "passing": 57.2,
+        "perimeter_defense": 50.5,
+        "interior_defense": 65.1,
+        "rebounding": 53.5,
+        "speed": 60.5,
+        "strength": 52.3,
+        "stamina": 60.1
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

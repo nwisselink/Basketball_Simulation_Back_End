@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cbb.roster/v1",
+  "type": "object",
+  "required": ["schema", "team_id", "season", "players"],
+  "$defs": {
+    "rating": { "type": "number", "minimum": 0, "maximum": 99 }
+  },
+  "properties": {
+    "schema": { "const": "cbb.roster/v1" },
+    "team_id": { "type": "string" },
+    "season": { "type": "string" },
+    "coach": { "type": "object" },
+    "players": {
+      "type": "array",
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "required": ["id", "first_name", "last_name", "position", "class", "ratings"],
+        "properties": {
+          "id": { "type": "string" },
+          "first_name": { "type": "string" },
+          "last_name": { "type": "string" },
+          "jersey": { "type": "integer", "minimum": 0, "maximum": 99 },
+          "position": { "enum": ["PG", "SG", "SF", "PF", "C", "G", "F", "G/F", "F/C"] },
+          "class": { "enum": ["FR", "SO", "JR", "SR", "GR"] },
+          "redshirt": { "type": "boolean" },
+          "eligibility_remaining": { "type": "integer", "minimum": 0, "maximum": 4 },
+          "measurables": {
+            "type": "object",
+            "properties": {
+              "height_in": { "type": "number" },
+              "weight_lb": { "type": "number" },
+              "wingspan_in": { "type": "number" }
+            }
+          },
+          "archetype": { "type": "string" },
+          "ratings": {
+            "type": "object",
+            "required": ["shooting", "finishing", "ball_handling", "passing", "perimeter_defense", "interior_defense", "rebounding", "speed", "strength", "stamina"],
+            "additionalProperties": { "$ref": "#/$defs/rating" }
+          },
+          "potential": { "$ref": "#/$defs/rating" },
+          "recruiting": { "type": "object" },
+          "status": { "enum": ["active", "injured", "redshirting", "suspended", "transferred"] }
+        }
+      }
+    }
+  }
+}

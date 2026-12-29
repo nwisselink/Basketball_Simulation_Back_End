@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "ut_rio_grande_valley",
+  "season": "2025-26",
+  "program_talent": 57.5,
+  "coach": {
+    "id": "coach_ut_rio_grande_valley",
+    "name": "UT Rio Grande Valley Head Coach",
+    "tendencies": {
+      "pace": 0.31,
+      "three_point_emphasis": 0.51
+    }
+  },
+  "players": [
+    {
+      "id": "ut_rio_grande_valley_2025_01",
+      "first_name": "Liam",
+      "last_name": "Robertson",
+      "jersey": 26,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 72.1,
+        "ball_handling": 62.1,
+        "passing": 65.5,
+        "perimeter_defense": 68.6,
+        "interior_defense": 54.1,
+        "rebounding": 64.9,
+        "speed": 84.5,
+        "strength": 69.5,
+        "stamina": 65.4
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_02",
+      "first_name": "Ugo",
+      "last_name": "Olson",
+      "jersey": 29,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.3,
+        "finishing": 54.6,
+        "ball_handling": 47.8,
+        "passing": 72.8,
+        "perimeter_defense": 54.4,
+        "interior_defense": 54.0,
+        "rebounding": 59.5,
+        "speed": 52.1,
+        "strength": 56.4,
+        "stamina": 59.2
+      },
+      "potential": 64.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_03",
+      "first_name": "Lucas",
+      "last_name": "Payne",
+      "jersey": 22,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 66.7,
+        "finishing": 50.7,
+        "ball_handling": 55.5,
+        "passing": 43.9,
+        "perimeter_defense": 49.8,
+        "interior_defense": 51.5,
+        "rebounding": 58.8,
+        "speed": 52.5,
+        "strength": 54.9,
+        "stamina": 46.3
+      },
+      "potential": 69.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_04",
+      "first_name": "Eli",
+      "last_name": "Ortiz",
+      "jersey": 31,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 54.7,
+        "finishing": 46.6,
+        "ball_handling": 49.9,
+        "passing": 65.6,
+        "perimeter_defense": 51.0,
+        "interior_defense": 53.7,
+        "rebounding": 51.9,
+        "speed": 58.2,
+        "strength": 48.9,
+        "stamina": 58.2
+      },
+      "potential": 59.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_05",
+      "first_name": "Andre",
+      "last_name": "Cunningham",
+      "jersey": 2,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 48.6,
+        "finishing": 50.7,
+        "ball_handling": 57.0,
+        "passing": 53.8,
+        "perimeter_defense": 58.9,
+        "interior_defense": 39.1,
+        "rebounding": 44.8,
+        "speed": 53.5,
+        "strength": 36.8,
+        "stamina": 52.3
+      },
+      "potential": 51.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_06",
+      "first_name": "Collin",
+      "last_name": "Cook",
+      "jersey": 33,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 49.1,
+        "finishing": 62.9,
+        "ball_handling": 57.0,
+        "passing": 58.3,
+        "perimeter_defense": 50.2,
+        "interior_defense": 57.4,
+        "rebounding": 56.4,
+        "speed": 50.7,
+        "strength": 59.3,
+        "stamina": 57.8
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_07",
+      "first_name": "Caleb",
+      "last_name": "Gardner",
+      "jersey": 1,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 65.3,
+        "finishing": 80.8,
+        "ball_handling": 70.9,
+        "passing": 60.3,
+        "perimeter_defense": 67.0,
+        "interior_defense": 61.1,
+        "rebounding": 62.1,
+        "speed": 71.7,
+        "strength": 56.4,
+        "stamina": 61.5
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_08",
+      "first_name": "Gabe",
+      "last_name": "Harrison",
+      "jersey": 20,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 76.2,
+        "ball_handling": 63.4,
+        "passing": 59.3,
+        "perimeter_defense": 54.5,
+        "interior_defense": 61.0,
+        "rebounding": 63.2,
+        "speed": 60.5,
+        "strength": 74.2,
+        "stamina": 56.8
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_09",
+      "first_name": "Shawn",
+      "last_name": "Wood",
+      "jersey": 25,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 68.7,
+        "ball_handling": 65.1,
+        "passing": 65.6,
+        "perimeter_defense": 72.9,
+        "interior_defense": 59.8,
+        "rebounding": 70.5,
+        "speed": 71.1,
+        "strength": 65.5,
+        "stamina": 68.7
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_10",
+      "first_name": "Miles",
+      "last_name": "Martin",
+      "jersey": 28,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 186
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 64.9,
+        "ball_handling": 57.8,
+        "passing": 60.2,
+        "perimeter_defense": 65.5,
+        "interior_defense": 70.4,
+        "rebounding": 61.1,
+        "speed": 66.2,
+        "strength": 53.3,
+        "stamina": 56.3
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_11",
+      "first_name": "Ivan",
+      "last_name": "Weaver",
+      "jersey": 11,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 56.2,
+        "ball_handling": 49.3,
+        "passing": 52.6,
+        "perimeter_defense": 46.0,
+        "interior_defense": 52.3,
+        "rebounding": 57.1,
+        "speed": 53.4,
+        "strength": 55.7,
+        "stamina": 48.9
+      },
+      "potential": 55.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_12",
+      "first_name": "Ugo",
+      "last_name": "Cole",
+      "jersey": 23,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 68.0,
+        "ball_handling": 49.0,
+        "passing": 54.2,
+        "perimeter_defense": 60.0,
+        "interior_defense": 54.0,
+        "rebounding": 54.6,
+        "speed": 54.2,
+        "strength": 78.0,
+        "stamina": 54.2
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ut_rio_grande_valley_2025_13",
+      "first_name": "Wendell",
+      "last_name": "Parker",
+      "jersey": 34,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 191
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 63.6,
+        "ball_handling": 67.0,
+        "passing": 68.4,
+        "perimeter_defense": 62.5,
+        "interior_defense": 58.5,
+        "rebounding": 68.6,
+        "speed": 64.4,
+        "strength": 56.8,
+        "stamina": 68.6
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

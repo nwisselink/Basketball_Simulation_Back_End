@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "lindenwood",
+  "season": "2025-26",
+  "program_talent": 56.4,
+  "coach": {
+    "id": "coach_lindenwood",
+    "name": "Lindenwood Head Coach",
+    "tendencies": {
+      "pace": 0.51,
+      "three_point_emphasis": 0.12
+    }
+  },
+  "players": [
+    {
+      "id": "lindenwood_2025_01",
+      "first_name": "Wyatt",
+      "last_name": "Baker",
+      "jersey": 25,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 209
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 64.7,
+        "finishing": 55.2,
+        "ball_handling": 55.4,
+        "passing": 55.1,
+        "perimeter_defense": 58.8,
+        "interior_defense": 56.4,
+        "rebounding": 56.4,
+        "speed": 55.5,
+        "strength": 57.8,
+        "stamina": 42.2
+      },
+      "potential": 62.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_02",
+      "first_name": "Damian",
+      "last_name": "Olson",
+      "jersey": 21,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 179
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.6,
+        "finishing": 50.4,
+        "ball_handling": 56.7,
+        "passing": 51.0,
+        "perimeter_defense": 68.7,
+        "interior_defense": 56.8,
+        "rebounding": 52.2,
+        "speed": 49.2,
+        "strength": 55.4,
+        "stamina": 57.7
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_03",
+      "first_name": "Aiden",
+      "last_name": "Wright",
+      "jersey": 32,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 55.2,
+        "finishing": 62.2,
+        "ball_handling": 60.1,
+        "passing": 64.3,
+        "perimeter_defense": 52.5,
+        "interior_defense": 52.3,
+        "rebounding": 49.6,
+        "speed": 44.8,
+        "strength": 62.7,
+        "stamina": 53.3
+      },
+      "potential": 61.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_04",
+      "first_name": "Wesley",
+      "last_name": "Gomez",
+      "jersey": 31,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 183
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 47.1,
+        "finishing": 66.5,
+        "ball_handling": 57.0,
+        "passing": 49.0,
+        "perimeter_defense": 58.3,
+        "interior_defense": 41.3,
+        "rebounding": 42.4,
+        "speed": 49.0,
+        "strength": 56.7,
+        "stamina": 47.5
+      },
+      "potential": 58.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_05",
+      "first_name": "Parker",
+      "last_name": "Parker",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 79.1,
+        "ball_handling": 60.3,
+        "passing": 54.1,
+        "perimeter_defense": 57.5,
+        "interior_defense": 60.2,
+        "rebounding": 57.5,
+        "speed": 69.2,
+        "strength": 59.9,
+        "stamina": 59.0
+      },
+      "potential": 65.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_06",
+      "first_name": "Keegan",
+      "last_name": "Snyder",
+      "jersey": 10,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.8,
+        "finishing": 68.0,
+        "ball_handling": 56.5,
+        "passing": 50.6,
+        "perimeter_defense": 55.0,
+        "interior_defense": 51.6,
+        "rebounding": 52.9,
+        "speed": 51.0,
+        "strength": 60.5,
+        "stamina": 50.0
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_07",
+      "first_name": "Michael",
+      "last_name": "Pierce",
+      "jersey": 15,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 67.2,
+        "ball_handling": 58.3,
+        "passing": 63.3,
+        "perimeter_defense": 57.8,
+        "interior_defense": 56.0,
+        "rebounding": 49.2,
+        "speed": 56.2,
+        "strength": 41.1,
+        "stamina": 51.4
+      },
+      "potential": 55.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_08",
+      "first_name": "Lucas",
+      "last_name": "Smith",
+      "jersey": 33,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 55.5,
+        "finishing": 44.6,
+        "ball_handling": 53.6,
+        "passing": 45.9,
+        "perimeter_defense": 71.2,
+        "interior_defense": 50.0,
+        "rebounding": 53.0,
+        "speed": 55.4,
+        "strength": 54.8,
+        "stamina": 42.4
+      },
+      "potential": 59.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_09",
+      "first_name": "Yves",
+      "last_name": "Kennedy",
+      "jersey": 27,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 53.7,
+        "ball_handling": 50.2,
+        "passing": 58.0,
+        "perimeter_defense": 60.0,
+        "interior_defense": 64.1,
+        "rebounding": 51.8,
+        "speed": 51.7,
+        "strength": 58.3,
+        "stamina": 53.9
+      },
+      "potential": 60.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_10",
+      "first_name": "Marcus",
+      "last_name": "Campbell",
+      "jersey": 22,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 188
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.5,
+        "finishing": 61.8,
+        "ball_handling": 48.9,
+        "passing": 51.8,
+        "perimeter_defense": 60.8,
+        "interior_defense": 54.0,
+        "rebounding": 49.7,
+        "speed": 60.3,
+        "strength": 49.4,
+        "stamina": 60.5
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_11",
+      "first_name": "Nolan",
+      "last_name": "Black",
+      "jersey": 14,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 197
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 68.4,
+        "ball_handling": 65.3,
+        "passing": 59.8,
+        "perimeter_defense": 62.2,
+        "interior_defense": 50.4,
+        "rebounding": 62.5,
+        "speed": 65.9,
+        "strength": 58.5,
+        "stamina": 62.2
+      },
+      "potential": 63.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_12",
+      "first_name": "Liam",
+      "last_name": "Russell",
+      "jersey": 28,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 62.0,
+        "ball_handling": 55.2,
+        "passing": 63.0,
+        "perimeter_defense": 68.2,
+        "interior_defense": 57.8,
+        "rebounding": 65.8,
+        "speed": 61.2,
+        "strength": 61.0,
+        "stamina": 60.0
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lindenwood_2025_13",
+      "first_name": "Anthony",
+      "last_name": "Brooks",
+      "jersey": 23,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.6,
+        "finishing": 55.3,
+        "ball_handling": 78.6,
+        "passing": 77.3,
+        "perimeter_defense": 63.1,
+        "interior_defense": 65.4,
+        "rebounding": 68.3,
+        "speed": 59.4,
+        "strength": 64.3,
+        "stamina": 58.3
+      },
+      "potential": 69.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

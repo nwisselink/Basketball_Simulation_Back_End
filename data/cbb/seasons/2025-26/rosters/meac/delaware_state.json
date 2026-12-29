@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "delaware_state",
+  "season": "2025-26",
+  "program_talent": 56.3,
+  "coach": {
+    "id": "coach_delaware_state",
+    "name": "Delaware State Head Coach",
+    "tendencies": {
+      "pace": 0.47,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "delaware_state_2025_01",
+      "first_name": "Drew",
+      "last_name": "Reynolds",
+      "jersey": 2,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 46.8,
+        "ball_handling": 58.3,
+        "passing": 60.8,
+        "perimeter_defense": 61.3,
+        "interior_defense": 53.6,
+        "rebounding": 50.0,
+        "speed": 44.4,
+        "strength": 54.8,
+        "stamina": 65.3
+      },
+      "potential": 62.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_02",
+      "first_name": "Anthony",
+      "last_name": "Myers",
+      "jersey": 34,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 56.3,
+        "finishing": 58.0,
+        "ball_handling": 50.1,
+        "passing": 71.4,
+        "perimeter_defense": 59.6,
+        "interior_defense": 69.4,
+        "rebounding": 77.5,
+        "speed": 52.6,
+        "strength": 59.6,
+        "stamina": 57.2
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_03",
+      "first_name": "Jack",
+      "last_name": "Butler",
+      "jersey": 3,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 182
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 47.9,
+        "finishing": 45.0,
+        "ball_handling": 38.5,
+        "passing": 67.3,
+        "perimeter_defense": 61.7,
+        "interior_defense": 48.7,
+        "rebounding": 41.3,
+        "speed": 49.2,
+        "strength": 51.7,
+        "stamina": 47.0
+      },
+      "potential": 51.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_04",
+      "first_name": "Cameron",
+      "last_name": "Gibson",
+      "jersey": 32,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 188
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 47.0,
+        "finishing": 69.7,
+        "ball_handling": 48.1,
+        "passing": 49.5,
+        "perimeter_defense": 49.7,
+        "interior_defense": 53.3,
+        "rebounding": 54.1,
+        "speed": 56.4,
+        "strength": 47.7,
+        "stamina": 48.4
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_05",
+      "first_name": "Noah",
+      "last_name": "Hart",
+      "jersey": 27,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 189
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 58.5,
+        "ball_handling": 56.3,
+        "passing": 65.3,
+        "perimeter_defense": 69.0,
+        "interior_defense": 58.9,
+        "rebounding": 57.6,
+        "speed": 65.4,
+        "strength": 59.4,
+        "stamina": 57.3
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_06",
+      "first_name": "Evan",
+      "last_name": "Black",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 180
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 52.5,
+        "finishing": 45.1,
+        "ball_handling": 42.9,
+        "passing": 46.7,
+        "perimeter_defense": 59.6,
+        "interior_defense": 63.5,
+        "rebounding": 52.2,
+        "speed": 51.5,
+        "strength": 48.5,
+        "stamina": 41.7
+      },
+      "potential": 62.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_07",
+      "first_name": "Nico",
+      "last_name": "James",
+      "jersey": 25,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 185
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 65.9,
+        "ball_handling": 60.3,
+        "passing": 63.2,
+        "perimeter_defense": 76.8,
+        "interior_defense": 71.4,
+        "rebounding": 56.0,
+        "speed": 57.1,
+        "strength": 59.3,
+        "stamina": 51.3
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_08",
+      "first_name": "Cole",
+      "last_name": "Medina",
+      "jersey": 33,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 53.9,
+        "finishing": 55.1,
+        "ball_handling": 71.6,
+        "passing": 75.0,
+        "perimeter_defense": 57.2,
+        "interior_defense": 53.4,
+        "rebounding": 58.6,
+        "speed": 59.6,
+        "strength": 51.2,
+        "stamina": 52.8
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_09",
+      "first_name": "Jaylen",
+      "last_name": "Alexander",
+      "jersey": 1,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 65.3,
+        "ball_handling": 54.8,
+        "passing": 63.1,
+        "perimeter_defense": 61.7,
+        "interior_defense": 57.7,
+        "rebounding": 57.2,
+        "speed": 61.9,
+        "strength": 58.1,
+        "stamina": 63.2
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_10",
+      "first_name": "Marcus",
+      "last_name": "Evans",
+      "jersey": 22,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 42.9,
+        "ball_handling": 59.8,
+        "passing": 66.4,
+        "perimeter_defense": 47.7,
+        "interior_defense": 49.8,
+        "rebounding": 47.8,
+        "speed": 51.9,
+        "strength": 53.5,
+        "stamina": 58.6
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_11",
+      "first_name": "Bronny",
+      "last_name": "Wood",
+      "jersey": 28,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.6,
+        "finishing": 63.9,
+        "ball_handling": 68.4,
+        "passing": 71.1,
+        "perimeter_defense": 87.7,
+        "interior_defense": 65.4,
+        "rebounding": 67.1,
+        "speed": 66.8,
+        "strength": 62.1,
+        "stamina": 63.2
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_12",
+      "first_name": "Ethan",
+      "last_name": "Barnes",
+      "jersey": 30,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 47.4,
+        "finishing": 60.5,
+        "ball_handling": 51.6,
+        "passing": 66.9,
+        "perimeter_defense": 56.4,
+        "interior_defense": 60.9,
+        "rebounding": 54.7,
+        "speed": 61.5,
+        "strength": 58.7,
+        "stamina": 60.7
+      },
+      "potential": 65.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "delaware_state_2025_13",
+      "first_name": "Mekhi",
+      "last_name": "Hunter",
+      "jersey": 17,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.5,
+        "finishing": 56.0,
+        "ball_handling": 54.5,
+        "passing": 62.2,
+        "perimeter_defense": 70.4,
+        "interior_defense": 54.8,
+        "rebounding": 59.1,
+        "speed": 61.5,
+        "strength": 58.2,
+        "stamina": 49.6
+      },
+      "potential": 65.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "mcneese",
+  "season": "2025-26",
+  "program_talent": 57.4,
+  "coach": {
+    "id": "coach_mcneese",
+    "name": "McNeese Head Coach",
+    "tendencies": {
+      "pace": 0.56,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "mcneese_2025_01",
+      "first_name": "Ian",
+      "last_name": "Ford",
+      "jersey": 4,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.4,
+        "finishing": 68.2,
+        "ball_handling": 64.2,
+        "passing": 62.7,
+        "perimeter_defense": 65.3,
+        "interior_defense": 60.2,
+        "rebounding": 58.5,
+        "speed": 59.8,
+        "strength": 52.2,
+        "stamina": 45.3
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_02",
+      "first_name": "Ian",
+      "last_name": "Rogers",
+      "jersey": 28,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 49.9,
+        "finishing": 49.9,
+        "ball_handling": 37.9,
+        "passing": 53.8,
+        "perimeter_defense": 61.1,
+        "interior_defense": 53.6,
+        "rebounding": 44.4,
+        "speed": 43.3,
+        "strength": 44.5,
+        "stamina": 41.8
+      },
+      "potential": 60.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_03",
+      "first_name": "Tobias",
+      "last_name": "Powell",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 49.2,
+        "ball_handling": 45.5,
+        "passing": 44.1,
+        "perimeter_defense": 53.2,
+        "interior_defense": 56.3,
+        "rebounding": 55.6,
+        "speed": 43.6,
+        "strength": 53.2,
+        "stamina": 53.9
+      },
+      "potential": 60.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_04",
+      "first_name": "Josiah",
+      "last_name": "Gardner",
+      "jersey": 13,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.2,
+        "finishing": 57.5,
+        "ball_handling": 57.2,
+        "passing": 57.8,
+        "perimeter_defense": 54.0,
+        "interior_defense": 59.6,
+        "rebounding": 59.0,
+        "speed": 59.8,
+        "strength": 54.5,
+        "stamina": 64.3
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_05",
+      "first_name": "Ian",
+      "last_name": "Butler",
+      "jersey": 22,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 203
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.2,
+        "finishing": 55.6,
+        "ball_handling": 63.7,
+        "passing": 69.2,
+        "perimeter_defense": 54.2,
+        "interior_defense": 57.4,
+        "rebounding": 67.6,
+        "speed": 60.6,
+        "strength": 52.8,
+        "stamina": 60.3
+      },
+      "potential": 64.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_06",
+      "first_name": "Tariq",
+      "last_name": "Schmidt",
+      "jersey": 3,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 192
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 67.6,
+        "ball_handling": 57.5,
+        "passing": 69.7,
+        "perimeter_defense": 65.3,
+        "interior_defense": 66.6,
+        "rebounding": 50.8,
+        "speed": 65.9,
+        "strength": 67.2,
+        "stamina": 62.9
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_07",
+      "first_name": "Mateo",
+      "last_name": "Lewis",
+      "jersey": 33,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 53.6,
+        "ball_handling": 48.3,
+        "passing": 48.9,
+        "perimeter_defense": 47.2,
+        "interior_defense": 73.4,
+        "rebounding": 58.3,
+        "speed": 52.5,
+        "strength": 45.9,
+        "stamina": 60.7
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_08",
+      "first_name": "Collin",
+      "last_name": "Mbaye",
+      "jersey": 29,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 65.7,
+        "ball_handling": 64.3,
+        "passing": 77.1,
+        "perimeter_defense": 66.0,
+        "interior_defense": 59.6,
+        "rebounding": 72.3,
+        "speed": 67.6,
+        "strength": 59.5,
+        "stamina": 65.2
+      },
+      "potential": 66.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_09",
+      "first_name": "Hassan",
+      "last_name": "Smith",
+      "jersey": 2,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 58.4,
+        "ball_handling": 57.4,
+        "passing": 61.6,
+        "perimeter_defense": 69.7,
+        "interior_defense": 74.4,
+        "rebounding": 71.5,
+        "speed": 72.5,
+        "strength": 65.3,
+        "stamina": 61.1
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_10",
+      "first_name": "Ian",
+      "last_name": "Barnes",
+      "jersey": 20,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.2,
+        "finishing": 58.6,
+        "ball_handling": 55.9,
+        "passing": 65.2,
+        "perimeter_defense": 59.6,
+        "interior_defense": 57.7,
+        "rebounding": 58.4,
+        "speed": 70.0,
+        "strength": 62.7,
+        "stamina": 54.8
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_11",
+      "first_name": "Noah",
+      "last_name": "Porter",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 177
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.0,
+        "finishing": 62.3,
+        "ball_handling": 60.5,
+        "passing": 54.7,
+        "perimeter_defense": 52.6,
+        "interior_defense": 56.8,
+        "rebounding": 47.9,
+        "speed": 59.9,
+        "strength": 59.5,
+        "stamina": 47.0
+      },
+      "potential": 58.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_12",
+      "first_name": "Parker",
+      "last_name": "Peters",
+      "jersey": 5,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 49.7,
+        "ball_handling": 60.8,
+        "passing": 76.6,
+        "perimeter_defense": 52.0,
+        "interior_defense": 53.4,
+        "rebounding": 56.2,
+        "speed": 60.3,
+        "strength": 53.8,
+        "stamina": 61.5
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mcneese_2025_13",
+      "first_name": "Wendell",
+      "last_name": "Okoro",
+      "jersey": 1,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.7,
+        "finishing": 66.1,
+        "ball_handling": 66.2,
+        "passing": 67.1,
+        "perimeter_defense": 75.3,
+        "interior_defense": 65.2,
+        "rebounding": 69.7,
+        "speed": 66.1,
+        "strength": 63.9,
+        "stamina": 65.1
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

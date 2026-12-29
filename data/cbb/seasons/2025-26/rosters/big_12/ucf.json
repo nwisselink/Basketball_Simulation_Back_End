@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "ucf",
+  "season": "2025-26",
+  "program_talent": 65.6,
+  "coach": {
+    "id": "coach_ucf",
+    "name": "UCF Head Coach",
+    "tendencies": {
+      "pace": 0.41,
+      "three_point_emphasis": 0.29
+    }
+  },
+  "players": [
+    {
+      "id": "ucf_2025_01",
+      "first_name": "Victor",
+      "last_name": "Washington",
+      "jersey": 22,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 56.2,
+        "finishing": 61.4,
+        "ball_handling": 59.0,
+        "passing": 64.5,
+        "perimeter_defense": 76.3,
+        "interior_defense": 62.3,
+        "rebounding": 60.2,
+        "speed": 62.7,
+        "strength": 61.2,
+        "stamina": 58.9
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_02",
+      "first_name": "Mason",
+      "last_name": "Gordon",
+      "jersey": 0,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 58.7,
+        "ball_handling": 63.1,
+        "passing": 79.3,
+        "perimeter_defense": 59.4,
+        "interior_defense": 74.7,
+        "rebounding": 70.5,
+        "speed": 56.9,
+        "strength": 64.0,
+        "stamina": 75.2
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_03",
+      "first_name": "Cedric",
+      "last_name": "Sow",
+      "jersey": 23,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 80.6,
+        "finishing": 67.0,
+        "ball_handling": 66.1,
+        "passing": 61.8,
+        "perimeter_defense": 65.2,
+        "interior_defense": 60.7,
+        "rebounding": 60.9,
+        "speed": 68.6,
+        "strength": 71.3,
+        "stamina": 61.0
+      },
+      "potential": 84.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_04",
+      "first_name": "Vince",
+      "last_name": "Weaver",
+      "jersey": 33,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 71.1,
+        "finishing": 76.9,
+        "ball_handling": 71.2,
+        "passing": 64.9,
+        "perimeter_defense": 68.5,
+        "interior_defense": 66.8,
+        "rebounding": 64.8,
+        "speed": 69.3,
+        "strength": 70.6,
+        "stamina": 63.8
+      },
+      "potential": 78.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_05",
+      "first_name": "Zaire",
+      "last_name": "Young",
+      "jersey": 17,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 183
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 73.2,
+        "finishing": 64.9,
+        "ball_handling": 70.7,
+        "passing": 85.6,
+        "perimeter_defense": 76.8,
+        "interior_defense": 77.5,
+        "rebounding": 75.9,
+        "speed": 67.5,
+        "strength": 71.1,
+        "stamina": 90.5
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_06",
+      "first_name": "Femi",
+      "last_name": "Snyder",
+      "jersey": 19,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.3,
+        "finishing": 60.8,
+        "ball_handling": 63.3,
+        "passing": 57.3,
+        "perimeter_defense": 69.1,
+        "interior_defense": 65.5,
+        "rebounding": 63.8,
+        "speed": 66.2,
+        "strength": 68.7,
+        "stamina": 64.9
+      },
+      "potential": 69.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_07",
+      "first_name": "Ian",
+      "last_name": "Tucker",
+      "jersey": 34,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 85.3,
+        "finishing": 77.7,
+        "ball_handling": 62.2,
+        "passing": 78.3,
+        "perimeter_defense": 70.4,
+        "interior_defense": 64.5,
+        "rebounding": 66.3,
+        "speed": 62.6,
+        "strength": 68.4,
+        "stamina": 71.5
+      },
+      "potential": 82.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_08",
+      "first_name": "Bryce",
+      "last_name": "Owens",
+      "jersey": 32,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 81.1,
+        "finishing": 63.0,
+        "ball_handling": 67.6,
+        "passing": 55.4,
+        "perimeter_defense": 68.9,
+        "interior_defense": 65.9,
+        "rebounding": 57.9,
+        "speed": 56.5,
+        "strength": 69.2,
+        "stamina": 59.1
+      },
+      "potential": 79.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_09",
+      "first_name": "Nolan",
+      "last_name": "Wagner",
+      "jersey": 29,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 65.2,
+        "finishing": 81.5,
+        "ball_handling": 69.4,
+        "passing": 63.6,
+        "perimeter_defense": 61.6,
+        "interior_defense": 63.4,
+        "rebounding": 73.6,
+        "speed": 66.2,
+        "strength": 67.8,
+        "stamina": 54.6
+      },
+      "potential": 74.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_10",
+      "first_name": "Oliver",
+      "last_name": "Weaver",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.6,
+        "finishing": 65.9,
+        "ball_handling": 64.5,
+        "passing": 64.0,
+        "perimeter_defense": 82.1,
+        "interior_defense": 68.3,
+        "rebounding": 76.2,
+        "speed": 76.3,
+        "strength": 59.4,
+        "stamina": 66.5
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_11",
+      "first_name": "Pierre",
+      "last_name": "James",
+      "jersey": 25,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.8,
+        "finishing": 68.9,
+        "ball_handling": 67.8,
+        "passing": 57.9,
+        "perimeter_defense": 81.2,
+        "interior_defense": 69.0,
+        "rebounding": 70.4,
+        "speed": 73.0,
+        "strength": 73.4,
+        "stamina": 66.5
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_12",
+      "first_name": "Lucas",
+      "last_name": "Stevens",
+      "jersey": 20,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 71.2,
+        "ball_handling": 78.0,
+        "passing": 74.1,
+        "perimeter_defense": 85.7,
+        "interior_defense": 71.2,
+        "rebounding": 73.6,
+        "speed": 68.9,
+        "strength": 73.8,
+        "stamina": 75.5
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ucf_2025_13",
+      "first_name": "Gavin",
+      "last_name": "Sullivan",
+      "jersey": 21,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 68.9,
+        "finishing": 84.9,
+        "ball_handling": 62.2,
+        "passing": 76.7,
+        "perimeter_defense": 66.1,
+        "interior_defense": 72.5,
+        "rebounding": 67.1,
+        "speed": 80.0,
+        "strength": 70.9,
+        "stamina": 76.5
+      },
+      "potential": 80.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

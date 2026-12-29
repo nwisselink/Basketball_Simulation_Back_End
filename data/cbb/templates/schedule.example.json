@@ -1,0 +1,25 @@
+{
+  "schema": "cbb.schedule/v1",
+  "season": "2025-26",
+  "games": [
+    {
+      "game_id": "2025-11-03_norfolk_state_at_duke",
+      "date": "2025-11-03",
+      "home": "duke",
+      "away": "norfolk_state",
+      "neutral_site": false,
+      "type": "non_conference",
+      "venue": null
+    },
+    {
+      "game_id": "2026-03-12_acc_qf_1",
+      "date": "2026-03-12",
+      "home": "duke",
+      "away": "nc_state",
+      "neutral_site": true,
+      "type": "conference_tournament",
+      "conference": "acc",
+      "round": "quarterfinal"
+    }
+  ]
+}

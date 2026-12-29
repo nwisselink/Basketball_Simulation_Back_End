@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "liberty",
+  "season": "2025-26",
+  "program_talent": 64.6,
+  "coach": {
+    "id": "coach_liberty",
+    "name": "Liberty Head Coach",
+    "tendencies": {
+      "pace": 0.3,
+      "three_point_emphasis": 0.55
+    }
+  },
+  "players": [
+    {
+      "id": "liberty_2025_01",
+      "first_name": "Gavin",
+      "last_name": "Diallo",
+      "jersey": 12,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 183
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 71.7,
+        "ball_handling": 62.4,
+        "passing": 63.8,
+        "perimeter_defense": 64.7,
+        "interior_defense": 60.1,
+        "rebounding": 64.2,
+        "speed": 69.4,
+        "strength": 61.1,
+        "stamina": 62.4
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_02",
+      "first_name": "Cedric",
+      "last_name": "Davis",
+      "jersey": 1,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.1,
+        "finishing": 55.4,
+        "ball_handling": 64.2,
+        "passing": 64.9,
+        "perimeter_defense": 68.1,
+        "interior_defense": 50.6,
+        "rebounding": 65.8,
+        "speed": 65.1,
+        "strength": 61.7,
+        "stamina": 57.5
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_03",
+      "first_name": "Nico",
+      "last_name": "Gomez",
+      "jersey": 10,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.2,
+        "finishing": 61.8,
+        "ball_handling": 51.1,
+        "passing": 55.2,
+        "perimeter_defense": 76.3,
+        "interior_defense": 61.3,
+        "rebounding": 60.4,
+        "speed": 69.6,
+        "strength": 57.3,
+        "stamina": 64.6
+      },
+      "potential": 72.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_04",
+      "first_name": "Bronny",
+      "last_name": "Robinson",
+      "jersey": 0,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 186
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 84.2,
+        "finishing": 84.5,
+        "ball_handling": 73.3,
+        "passing": 73.2,
+        "perimeter_defense": 65.8,
+        "interior_defense": 73.4,
+        "rebounding": 66.6,
+        "speed": 73.3,
+        "strength": 64.1,
+        "stamina": 78.3
+      },
+      "potential": 84.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_05",
+      "first_name": "Hayden",
+      "last_name": "Fox",
+      "jersey": 18,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 45.9,
+        "finishing": 56.5,
+        "ball_handling": 64.3,
+        "passing": 65.7,
+        "perimeter_defense": 54.7,
+        "interior_defense": 57.0,
+        "rebounding": 51.0,
+        "speed": 45.0,
+        "strength": 46.7,
+        "stamina": 54.1
+      },
+      "potential": 66.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_06",
+      "first_name": "Yves",
+      "last_name": "Butler",
+      "jersey": 2,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.4,
+        "finishing": 61.8,
+        "ball_handling": 55.3,
+        "passing": 71.2,
+        "perimeter_defense": 71.3,
+        "interior_defense": 62.4,
+        "rebounding": 63.1,
+        "speed": 55.1,
+        "strength": 56.4,
+        "stamina": 64.8
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_07",
+      "first_name": "Quinn",
+      "last_name": "Okafor",
+      "jersey": 34,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 58.2,
+        "finishing": 68.3,
+        "ball_handling": 57.4,
+        "passing": 49.4,
+        "perimeter_defense": 58.0,
+        "interior_defense": 61.0,
+        "rebounding": 58.6,
+        "speed": 73.1,
+        "strength": 58.7,
+        "stamina": 57.5
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_08",
+      "first_name": "Isaiah",
+      "last_name": "Cole",
+      "jersey": 32,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.1,
+        "finishing": 74.6,
+        "ball_handling": 66.4,
+        "passing": 63.0,
+        "perimeter_defense": 64.1,
+        "interior_defense": 61.4,
+        "rebounding": 54.1,
+        "speed": 64.4,
+        "strength": 63.9,
+        "stamina": 61.7
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_09",
+      "first_name": "Caleb",
+      "last_name": "Baker",
+      "jersey": 22,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.6,
+        "finishing": 52.3,
+        "ball_handling": 50.3,
+        "passing": 50.8,
+        "perimeter_defense": 63.1,
+        "interior_defense": 58.0,
+        "rebounding": 61.1,
+        "speed": 56.6,
+        "strength": 59.2,
+        "stamina": 55.5
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_10",
+      "first_name": "Preston",
+      "last_name": "Martin",
+      "jersey": 28,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 73.5,
+        "finishing": 79.2,
+        "ball_handling": 77.9,
+        "passing": 82.3,
+        "perimeter_defense": 74.3,
+        "interior_defense": 68.2,
+        "rebounding": 79.8,
+        "speed": 79.9,
+        "strength": 74.3,
+        "stamina": 75.9
+      },
+      "potential": 82.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_11",
+      "first_name": "Kobe",
+      "last_name": "Henderson",
+      "jersey": 20,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 80.8,
+        "finishing": 60.8,
+        "ball_handling": 66.8,
+        "passing": 56.9,
+        "perimeter_defense": 61.0,
+        "interior_defense": 73.5,
+        "rebounding": 58.1,
+        "speed": 61.1,
+        "strength": 60.9,
+        "stamina": 69.5
+      },
+      "potential": 80.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_12",
+      "first_name": "Chase",
+      "last_name": "Bell",
+      "jersey": 31,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 78.1,
+        "ball_handling": 66.9,
+        "passing": 65.6,
+        "perimeter_defense": 62.4,
+        "interior_defense": 58.1,
+        "rebounding": 64.3,
+        "speed": 67.9,
+        "strength": 61.9,
+        "stamina": 64.5
+      },
+      "potential": 67.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "liberty_2025_13",
+      "first_name": "Evan",
+      "last_name": "Wells",
+      "jersey": 13,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 61.8,
+        "ball_handling": 61.2,
+        "passing": 62.4,
+        "perimeter_defense": 70.9,
+        "interior_defense": 66.0,
+        "rebounding": 58.5,
+        "speed": 61.1,
+        "strength": 55.3,
+        "stamina": 57.5
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

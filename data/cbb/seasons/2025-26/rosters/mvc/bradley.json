@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "bradley",
+  "season": "2025-26",
+  "program_talent": 63.2,
+  "coach": {
+    "id": "coach_bradley",
+    "name": "Bradley Head Coach",
+    "tendencies": {
+      "pace": 0.45,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "bradley_2025_01",
+      "first_name": "Mason",
+      "last_name": "Hayes",
+      "jersey": 29,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 64.0,
+        "ball_handling": 61.2,
+        "passing": 52.4,
+        "perimeter_defense": 60.1,
+        "interior_defense": 60.4,
+        "rebounding": 58.2,
+        "speed": 56.9,
+        "strength": 62.1,
+        "stamina": 56.8
+      },
+      "potential": 63.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_02",
+      "first_name": "Carter",
+      "last_name": "Wood",
+      "jersey": 27,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 185
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 52.5,
+        "ball_handling": 52.0,
+        "passing": 55.0,
+        "perimeter_defense": 59.3,
+        "interior_defense": 72.9,
+        "rebounding": 56.1,
+        "speed": 63.1,
+        "strength": 49.8,
+        "stamina": 49.3
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_03",
+      "first_name": "Hunter",
+      "last_name": "Howard",
+      "jersey": 32,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 65.3,
+        "finishing": 58.8,
+        "ball_handling": 67.7,
+        "passing": 78.9,
+        "perimeter_defense": 50.7,
+        "interior_defense": 62.2,
+        "rebounding": 61.5,
+        "speed": 60.2,
+        "strength": 62.3,
+        "stamina": 67.8
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_04",
+      "first_name": "Zaire",
+      "last_name": "Tran",
+      "jersey": 17,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.6,
+        "finishing": 69.4,
+        "ball_handling": 60.1,
+        "passing": 66.1,
+        "perimeter_defense": 61.3,
+        "interior_defense": 67.6,
+        "rebounding": 71.4,
+        "speed": 58.0,
+        "strength": 69.8,
+        "stamina": 64.1
+      },
+      "potential": 76.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_05",
+      "first_name": "Devin",
+      "last_name": "Wells",
+      "jersey": 22,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.9,
+        "finishing": 68.4,
+        "ball_handling": 63.8,
+        "passing": 75.8,
+        "perimeter_defense": 71.3,
+        "interior_defense": 70.0,
+        "rebounding": 63.7,
+        "speed": 63.6,
+        "strength": 64.9,
+        "stamina": 74.7
+      },
+      "potential": 77.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_06",
+      "first_name": "Mateo",
+      "last_name": "Rose",
+      "jersey": 34,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 185
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 64.6,
+        "ball_handling": 57.6,
+        "passing": 63.3,
+        "perimeter_defense": 58.5,
+        "interior_defense": 63.2,
+        "rebounding": 55.0,
+        "speed": 48.4,
+        "strength": 67.6,
+        "stamina": 62.3
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_07",
+      "first_name": "Grant",
+      "last_name": "James",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.0,
+        "finishing": 60.8,
+        "ball_handling": 58.6,
+        "passing": 66.3,
+        "perimeter_defense": 67.3,
+        "interior_defense": 71.0,
+        "rebounding": 76.0,
+        "speed": 71.4,
+        "strength": 57.8,
+        "stamina": 53.3
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_08",
+      "first_name": "Liam",
+      "last_name": "Holmes",
+      "jersey": 10,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 60.8,
+        "ball_handling": 57.0,
+        "passing": 67.9,
+        "perimeter_defense": 64.9,
+        "interior_defense": 57.4,
+        "rebounding": 54.4,
+        "speed": 63.9,
+        "strength": 64.7,
+        "stamina": 61.7
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_09",
+      "first_name": "Reid",
+      "last_name": "Hayes",
+      "jersey": 2,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 78.3,
+        "finishing": 70.3,
+        "ball_handling": 64.1,
+        "passing": 78.8,
+        "perimeter_defense": 80.0,
+        "interior_defense": 69.0,
+        "rebounding": 74.6,
+        "speed": 75.6,
+        "strength": 62.9,
+        "stamina": 77.0
+      },
+      "potential": 76.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_10",
+      "first_name": "Hunter",
+      "last_name": "Alvarez",
+      "jersey": 18,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 91.2,
+        "finishing": 79.4,
+        "ball_handling": 71.0,
+        "passing": 83.7,
+        "perimeter_defense": 73.9,
+        "interior_defense": 77.0,
+        "rebounding": 73.6,
+        "speed": 74.5,
+        "strength": 69.3,
+        "stamina": 73.7
+      },
+      "potential": 91.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_11",
+      "first_name": "Cedric",
+      "last_name": "Henry",
+      "jersey": 21,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 188
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 75.4,
+        "finishing": 67.8,
+        "ball_handling": 61.4,
+        "passing": 58.7,
+        "perimeter_defense": 65.6,
+        "interior_defense": 73.0,
+        "rebounding": 62.4,
+        "speed": 85.5,
+        "strength": 68.9,
+        "stamina": 65.9
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_12",
+      "first_name": "Hakeem",
+      "last_name": "Murray",
+      "jersey": 20,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 185
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.7,
+        "finishing": 76.6,
+        "ball_handling": 65.0,
+        "passing": 64.6,
+        "perimeter_defense": 61.6,
+        "interior_defense": 65.8,
+        "rebounding": 63.1,
+        "speed": 71.6,
+        "strength": 64.7,
+        "stamina": 64.1
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bradley_2025_13",
+      "first_name": "Rodney",
+      "last_name": "Coleman",
+      "jersey": 0,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 73.4,
+        "ball_handling": 69.3,
+        "passing": 71.1,
+        "perimeter_defense": 57.6,
+        "interior_defense": 77.4,
+        "rebounding": 85.2,
+        "speed": 75.6,
+        "strength": 64.0,
+        "stamina": 63.4
+      },
+      "potential": 82.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

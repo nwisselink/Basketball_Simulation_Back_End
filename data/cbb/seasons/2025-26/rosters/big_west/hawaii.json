@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "hawaii",
+  "season": "2025-26",
+  "program_talent": 59.5,
+  "coach": {
+    "id": "coach_hawaii",
+    "name": "Hawaii Head Coach",
+    "tendencies": {
+      "pace": 0.33,
+      "three_point_emphasis": 0.42
+    }
+  },
+  "players": [
+    {
+      "id": "hawaii_2025_01",
+      "first_name": "Terrence",
+      "last_name": "Warren",
+      "jersey": 21,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 193
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 86.8,
+        "finishing": 60.5,
+        "ball_handling": 69.1,
+        "passing": 63.6,
+        "perimeter_defense": 57.5,
+        "interior_defense": 63.2,
+        "rebounding": 69.2,
+        "speed": 69.1,
+        "strength": 62.6,
+        "stamina": 59.1
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_02",
+      "first_name": "Liam",
+      "last_name": "Graham",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 67.7,
+        "ball_handling": 60.9,
+        "passing": 67.9,
+        "perimeter_defense": 57.9,
+        "interior_defense": 71.8,
+        "rebounding": 64.4,
+        "speed": 65.7,
+        "strength": 67.5,
+        "stamina": 72.4
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_03",
+      "first_name": "Pierre",
+      "last_name": "Chavez",
+      "jersey": 0,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.8,
+        "finishing": 47.9,
+        "ball_handling": 44.3,
+        "passing": 56.6,
+        "perimeter_defense": 54.7,
+        "interior_defense": 50.4,
+        "rebounding": 42.4,
+        "speed": 50.2,
+        "strength": 47.3,
+        "stamina": 46.6
+      },
+      "potential": 57.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_04",
+      "first_name": "Xavier",
+      "last_name": "Patel",
+      "jersey": 23,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 51.9,
+        "finishing": 65.2,
+        "ball_handling": 59.5,
+        "passing": 52.6,
+        "perimeter_defense": 56.2,
+        "interior_defense": 50.6,
+        "rebounding": 66.0,
+        "speed": 59.4,
+        "strength": 48.6,
+        "stamina": 55.6
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_05",
+      "first_name": "Lucas",
+      "last_name": "Dunn",
+      "jersey": 13,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 190
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 80.2,
+        "ball_handling": 57.8,
+        "passing": 57.3,
+        "perimeter_defense": 63.2,
+        "interior_defense": 59.9,
+        "rebounding": 65.0,
+        "speed": 60.9,
+        "strength": 60.5,
+        "stamina": 60.8
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_06",
+      "first_name": "Rodney",
+      "last_name": "Scott",
+      "jersey": 17,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 82.9,
+        "finishing": 66.6,
+        "ball_handling": 64.8,
+        "passing": 62.6,
+        "perimeter_defense": 68.1,
+        "interior_defense": 73.8,
+        "rebounding": 66.8,
+        "speed": 57.8,
+        "strength": 63.4,
+        "stamina": 58.3
+      },
+      "potential": 66.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_07",
+      "first_name": "Tyrese",
+      "last_name": "Phillips",
+      "jersey": 27,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 43.8,
+        "finishing": 54.8,
+        "ball_handling": 50.9,
+        "passing": 39.5,
+        "perimeter_defense": 77.1,
+        "interior_defense": 41.9,
+        "rebounding": 46.9,
+        "speed": 41.6,
+        "strength": 40.0,
+        "stamina": 52.1
+      },
+      "potential": 61.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_08",
+      "first_name": "Mason",
+      "last_name": "Pierce",
+      "jersey": 31,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 60.9,
+        "ball_handling": 47.2,
+        "passing": 62.5,
+        "perimeter_defense": 63.4,
+        "interior_defense": 64.6,
+        "rebounding": 65.4,
+        "speed": 60.3,
+        "strength": 62.9,
+        "stamina": 60.2
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_09",
+      "first_name": "DeShawn",
+      "last_name": "Owens",
+      "jersey": 25,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 198
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 66.4,
+        "finishing": 70.5,
+        "ball_handling": 73.8,
+        "passing": 71.2,
+        "perimeter_defense": 70.8,
+        "interior_defense": 70.5,
+        "rebounding": 58.5,
+        "speed": 61.5,
+        "strength": 61.3,
+        "stamina": 58.2
+      },
+      "potential": 72.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_10",
+      "first_name": "Terrence",
+      "last_name": "Moreno",
+      "jersey": 10,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.6,
+        "finishing": 62.7,
+        "ball_handling": 55.4,
+        "passing": 53.1,
+        "perimeter_defense": 64.1,
+        "interior_defense": 65.5,
+        "rebounding": 61.1,
+        "speed": 68.0,
+        "strength": 56.8,
+        "stamina": 71.7
+      },
+      "potential": 70.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_11",
+      "first_name": "Nate",
+      "last_name": "Ward",
+      "jersey": 24,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.7,
+        "finishing": 53.8,
+        "ball_handling": 46.5,
+        "passing": 64.7,
+        "perimeter_defense": 67.0,
+        "interior_defense": 59.3,
+        "rebounding": 59.2,
+        "speed": 58.7,
+        "strength": 64.7,
+        "stamina": 47.3
+      },
+      "potential": 66.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_12",
+      "first_name": "Gabe",
+      "last_name": "Torres",
+      "jersey": 26,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 184
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.3,
+        "finishing": 69.5,
+        "ball_handling": 63.0,
+        "passing": 55.7,
+        "perimeter_defense": 61.6,
+        "interior_defense": 60.9,
+        "rebounding": 63.5,
+        "speed": 75.1,
+        "strength": 66.5,
+        "stamina": 64.5
+      },
+      "potential": 76.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hawaii_2025_13",
+      "first_name": "Hassan",
+      "last_name": "Cook",
+      "jersey": 4,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 52.2,
+        "finishing": 71.9,
+        "ball_handling": 50.9,
+        "passing": 57.1,
+        "perimeter_defense": 60.8,
+        "interior_defense": 65.9,
+        "rebounding": 58.0,
+        "speed": 56.4,
+        "strength": 61.6,
+        "stamina": 60.2
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

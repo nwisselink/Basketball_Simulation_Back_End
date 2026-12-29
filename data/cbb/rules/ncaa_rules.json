@@ -1,0 +1,34 @@
+{
+  "schema": "cbb.rules/v1",
+  "description": "NCAA men's basketball game rules. The engine reads these instead of hard-coding NBA values.",
+  "game": {
+    "periods": 2,
+    "period_length_minutes": 20,
+    "overtime_length_minutes": 5,
+    "players_on_court": 5
+  },
+  "shot_clock": {
+    "full_seconds": 30,
+    "offensive_rebound_reset_seconds": 20
+  },
+  "backcourt_seconds": 10,
+  "three_point_distance_ft": 22.15,
+  "fouls": {
+    "personal_foul_limit": 5,
+    "team_fouls_reset": "per_half",
+    "one_and_one_at": 7,
+    "double_bonus_at": 10,
+    "overtime_counts_as": "second_half"
+  },
+  "timeouts": {
+    "per_game": 4,
+    "max_carry_to_second_half": 3,
+    "added_per_overtime": 1,
+    "media_timeouts_at_minutes_remaining": [16, 12, 8, 4]
+  },
+  "roster": {
+    "max_scholarships": 15,
+    "max_dressed": 15,
+    "max_eligibility_years": 4
+  }
+}

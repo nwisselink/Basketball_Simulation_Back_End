@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "troy",
+  "season": "2025-26",
+  "program_talent": 60.0,
+  "coach": {
+    "id": "coach_troy",
+    "name": "Troy Head Coach",
+    "tendencies": {
+      "pace": 0.41,
+      "three_point_emphasis": 0.48
+    }
+  },
+  "players": [
+    {
+      "id": "troy_2025_01",
+      "first_name": "Nico",
+      "last_name": "Meyer",
+      "jersey": 16,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 185
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 53.9,
+        "finishing": 63.3,
+        "ball_handling": 50.1,
+        "passing": 57.3,
+        "perimeter_defense": 81.8,
+        "interior_defense": 58.8,
+        "rebounding": 49.4,
+        "speed": 60.7,
+        "strength": 57.8,
+        "stamina": 51.8
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_02",
+      "first_name": "Marcus",
+      "last_name": "Peters",
+      "jersey": 10,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 60.4,
+        "ball_handling": 60.5,
+        "passing": 65.3,
+        "perimeter_defense": 82.1,
+        "interior_defense": 57.2,
+        "rebounding": 65.9,
+        "speed": 65.7,
+        "strength": 64.9,
+        "stamina": 65.1
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_03",
+      "first_name": "Jack",
+      "last_name": "Butler",
+      "jersey": 12,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 61.0,
+        "finishing": 45.4,
+        "ball_handling": 45.6,
+        "passing": 46.9,
+        "perimeter_defense": 53.2,
+        "interior_defense": 43.2,
+        "rebounding": 50.5,
+        "speed": 50.2,
+        "strength": 40.8,
+        "stamina": 57.5
+      },
+      "potential": 52.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_04",
+      "first_name": "Amari",
+      "last_name": "Tran",
+      "jersey": 30,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 55.6,
+        "ball_handling": 73.8,
+        "passing": 48.2,
+        "perimeter_defense": 56.6,
+        "interior_defense": 57.0,
+        "rebounding": 64.5,
+        "speed": 50.6,
+        "strength": 54.9,
+        "stamina": 57.9
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_05",
+      "first_name": "Dylan",
+      "last_name": "Graham",
+      "jersey": 27,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 55.2,
+        "finishing": 51.0,
+        "ball_handling": 58.2,
+        "passing": 56.1,
+        "perimeter_defense": 71.9,
+        "interior_defense": 53.0,
+        "rebounding": 45.2,
+        "speed": 49.5,
+        "strength": 53.3,
+        "stamina": 54.7
+      },
+      "potential": 60.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_06",
+      "first_name": "Pierre",
+      "last_name": "Reynolds",
+      "jersey": 25,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 73.1,
+        "ball_handling": 61.9,
+        "passing": 78.0,
+        "perimeter_defense": 64.0,
+        "interior_defense": 61.4,
+        "rebounding": 65.1,
+        "speed": 59.1,
+        "strength": 53.6,
+        "stamina": 75.7
+      },
+      "potential": 77.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_07",
+      "first_name": "Grant",
+      "last_name": "Mitchell",
+      "jersey": 0,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 75.6,
+        "ball_handling": 71.8,
+        "passing": 63.5,
+        "perimeter_defense": 72.3,
+        "interior_defense": 52.4,
+        "rebounding": 56.0,
+        "speed": 73.3,
+        "strength": 70.4,
+        "stamina": 60.6
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_08",
+      "first_name": "Hakeem",
+      "last_name": "Medina",
+      "jersey": 2,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 78.9,
+        "finishing": 60.5,
+        "ball_handling": 63.9,
+        "passing": 61.1,
+        "perimeter_defense": 62.9,
+        "interior_defense": 59.8,
+        "rebounding": 60.2,
+        "speed": 56.9,
+        "strength": 65.1,
+        "stamina": 68.7
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_09",
+      "first_name": "Gavin",
+      "last_name": "Sanders",
+      "jersey": 23,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.4,
+        "finishing": 67.3,
+        "ball_handling": 58.6,
+        "passing": 63.6,
+        "perimeter_defense": 73.9,
+        "interior_defense": 61.3,
+        "rebounding": 60.2,
+        "speed": 58.9,
+        "strength": 71.6,
+        "stamina": 59.7
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_10",
+      "first_name": "Andre",
+      "last_name": "Porter",
+      "jersey": 20,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 185
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 67.5,
+        "finishing": 86.3,
+        "ball_handling": 74.1,
+        "passing": 59.6,
+        "perimeter_defense": 79.6,
+        "interior_defense": 72.9,
+        "rebounding": 73.5,
+        "speed": 84.4,
+        "strength": 72.0,
+        "stamina": 73.4
+      },
+      "potential": 86.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_11",
+      "first_name": "Logan",
+      "last_name": "Lewis",
+      "jersey": 17,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 47.3,
+        "finishing": 60.8,
+        "ball_handling": 59.0,
+        "passing": 70.0,
+        "perimeter_defense": 42.7,
+        "interior_defense": 54.2,
+        "rebounding": 51.4,
+        "speed": 54.9,
+        "strength": 57.7,
+        "stamina": 68.4
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_12",
+      "first_name": "Walker",
+      "last_name": "Marshall",
+      "jersey": 1,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 65.7,
+        "ball_handling": 70.4,
+        "passing": 74.8,
+        "perimeter_defense": 51.3,
+        "interior_defense": 56.4,
+        "rebounding": 61.8,
+        "speed": 64.9,
+        "strength": 67.6,
+        "stamina": 84.3
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "troy_2025_13",
+      "first_name": "Brady",
+      "last_name": "King",
+      "jersey": 19,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 189
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.9,
+        "finishing": 60.1,
+        "ball_handling": 67.0,
+        "passing": 67.1,
+        "perimeter_defense": 79.3,
+        "interior_defense": 70.2,
+        "rebounding": 59.4,
+        "speed": 67.6,
+        "strength": 71.7,
+        "stamina": 67.6
+      },
+      "potential": 80.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "eastern_illinois",
+  "season": "2025-26",
+  "program_talent": 56.6,
+  "coach": {
+    "id": "coach_eastern_illinois",
+    "name": "Eastern Illinois Head Coach",
+    "tendencies": {
+      "pace": 0.64,
+      "three_point_emphasis": 0.54
+    }
+  },
+  "players": [
+    {
+      "id": "eastern_illinois_2025_01",
+      "first_name": "Paolo",
+      "last_name": "Collins",
+      "jersey": 10,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 49.1,
+        "ball_handling": 49.1,
+        "passing": 47.5,
+        "perimeter_defense": 60.3,
+        "interior_defense": 53.9,
+        "rebounding": 45.1,
+        "speed": 53.5,
+        "strength": 38.4,
+        "stamina": 50.6
+      },
+      "potential": 57.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_02",
+      "first_name": "Jalen",
+      "last_name": "Powell",
+      "jersey": 3,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 184
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 66.0,
+        "finishing": 67.4,
+        "ball_handling": 58.3,
+        "passing": 67.8,
+        "perimeter_defense": 59.2,
+        "interior_defense": 65.1,
+        "rebounding": 61.6,
+        "speed": 59.6,
+        "strength": 60.2,
+        "stamina": 61.5
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_03",
+      "first_name": "Andre",
+      "last_name": "Kelly",
+      "jersey": 17,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 40.8,
+        "finishing": 56.8,
+        "ball_handling": 44.4,
+        "passing": 38.5,
+        "perimeter_defense": 46.5,
+        "interior_defense": 40.6,
+        "rebounding": 48.7,
+        "speed": 52.4,
+        "strength": 35.7,
+        "stamina": 40.5
+      },
+      "potential": 50.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_04",
+      "first_name": "Terrence",
+      "last_name": "Adebayo",
+      "jersey": 4,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 183
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.5,
+        "finishing": 57.7,
+        "ball_handling": 65.0,
+        "passing": 69.5,
+        "perimeter_defense": 75.6,
+        "interior_defense": 74.7,
+        "rebounding": 65.6,
+        "speed": 63.3,
+        "strength": 63.1,
+        "stamina": 60.7
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_05",
+      "first_name": "Preston",
+      "last_name": "Boyd",
+      "jersey": 29,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 186
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 71.2,
+        "ball_handling": 61.1,
+        "passing": 65.4,
+        "perimeter_defense": 60.4,
+        "interior_defense": 55.4,
+        "rebounding": 60.3,
+        "speed": 68.3,
+        "strength": 53.3,
+        "stamina": 65.3
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_06",
+      "first_name": "Grant",
+      "last_name": "Peterson",
+      "jersey": 18,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.6,
+        "finishing": 66.6,
+        "ball_handling": 60.5,
+        "passing": 54.4,
+        "perimeter_defense": 70.4,
+        "interior_defense": 62.0,
+        "rebounding": 62.2,
+        "speed": 65.2,
+        "strength": 62.2,
+        "stamina": 61.1
+      },
+      "potential": 74.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_07",
+      "first_name": "Owen",
+      "last_name": "Ferguson",
+      "jersey": 2,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 188
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 79.9,
+        "finishing": 52.5,
+        "ball_handling": 57.5,
+        "passing": 57.7,
+        "perimeter_defense": 62.0,
+        "interior_defense": 63.0,
+        "rebounding": 56.3,
+        "speed": 49.3,
+        "strength": 49.4,
+        "stamina": 48.6
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_08",
+      "first_name": "Sekou",
+      "last_name": "Kelly",
+      "jersey": 25,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 61.0,
+        "ball_handling": 67.9,
+        "passing": 69.7,
+        "perimeter_defense": 62.8,
+        "interior_defense": 62.1,
+        "rebounding": 61.2,
+        "speed": 67.2,
+        "strength": 56.1,
+        "stamina": 67.7
+      },
+      "potential": 78.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_09",
+      "first_name": "Jake",
+      "last_name": "Owens",
+      "jersey": 33,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 64.4,
+        "ball_handling": 46.4,
+        "passing": 57.5,
+        "perimeter_defense": 51.0,
+        "interior_defense": 58.6,
+        "rebounding": 52.5,
+        "speed": 55.9,
+        "strength": 58.7,
+        "stamina": 58.3
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_10",
+      "first_name": "Hunter",
+      "last_name": "Alvarez",
+      "jersey": 28,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 31.2,
+        "finishing": 57.5,
+        "ball_handling": 51.0,
+        "passing": 52.5,
+        "perimeter_defense": 52.8,
+        "interior_defense": 58.4,
+        "rebounding": 50.8,
+        "speed": 54.9,
+        "strength": 45.4,
+        "stamina": 49.0
+      },
+      "potential": 53.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_11",
+      "first_name": "Miles",
+      "last_name": "Baker",
+      "jersey": 1,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 208
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 55.6,
+        "finishing": 45.3,
+        "ball_handling": 47.3,
+        "passing": 44.1,
+        "perimeter_defense": 64.6,
+        "interior_defense": 48.7,
+        "rebounding": 45.1,
+        "speed": 47.6,
+        "strength": 44.2,
+        "stamina": 45.7
+      },
+      "potential": 61.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_12",
+      "first_name": "Luke",
+      "last_name": "Murray",
+      "jersey": 23,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 191
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.3,
+        "finishing": 57.0,
+        "ball_handling": 53.4,
+        "passing": 50.1,
+        "perimeter_defense": 66.5,
+        "interior_defense": 47.7,
+        "rebounding": 54.8,
+        "speed": 65.9,
+        "strength": 56.1,
+        "stamina": 50.6
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "eastern_illinois_2025_13",
+      "first_name": "Dante",
+      "last_name": "Rice",
+      "jersey": 34,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 67.4,
+        "ball_handling": 67.0,
+        "passing": 58.4,
+        "perimeter_defense": 69.3,
+        "interior_defense": 59.8,
+        "rebounding": 65.5,
+        "speed": 68.0,
+        "strength": 58.8,
+        "stamina": 58.0
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

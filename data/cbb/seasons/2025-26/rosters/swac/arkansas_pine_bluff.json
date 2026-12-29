@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "arkansas_pine_bluff",
+  "season": "2025-26",
+  "program_talent": 56.3,
+  "coach": {
+    "id": "coach_arkansas_pine_bluff",
+    "name": "Arkansas-Pine Bluff Head Coach",
+    "tendencies": {
+      "pace": 0.42,
+      "three_point_emphasis": 0.42
+    }
+  },
+  "players": [
+    {
+      "id": "arkansas_pine_bluff_2025_01",
+      "first_name": "Jack",
+      "last_name": "Cunningham",
+      "jersey": 18,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 40.7,
+        "finishing": 42.6,
+        "ball_handling": 53.0,
+        "passing": 59.9,
+        "perimeter_defense": 43.5,
+        "interior_defense": 43.6,
+        "rebounding": 40.8,
+        "speed": 49.9,
+        "strength": 45.2,
+        "stamina": 54.7
+      },
+      "potential": 58.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_02",
+      "first_name": "Walker",
+      "last_name": "Powell",
+      "jersey": 26,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 190
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 47.7,
+        "finishing": 51.0,
+        "ball_handling": 57.8,
+        "passing": 69.2,
+        "perimeter_defense": 56.1,
+        "interior_defense": 43.5,
+        "rebounding": 55.0,
+        "speed": 52.6,
+        "strength": 46.4,
+        "stamina": 48.1
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_03",
+      "first_name": "Wesley",
+      "last_name": "Bailey",
+      "jersey": 2,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 48.7,
+        "finishing": 49.5,
+        "ball_handling": 38.3,
+        "passing": 45.4,
+        "perimeter_defense": 45.5,
+        "interior_defense": 35.3,
+        "rebounding": 47.7,
+        "speed": 49.7,
+        "strength": 44.4,
+        "stamina": 47.4
+      },
+      "potential": 50.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_04",
+      "first_name": "Nico",
+      "last_name": "Brooks",
+      "jersey": 12,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 183
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 68.9,
+        "ball_handling": 72.4,
+        "passing": 85.3,
+        "perimeter_defense": 66.7,
+        "interior_defense": 73.5,
+        "rebounding": 72.2,
+        "speed": 68.0,
+        "strength": 68.4,
+        "stamina": 72.4
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_05",
+      "first_name": "Vince",
+      "last_name": "Payne",
+      "jersey": 29,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 48.0,
+        "ball_handling": 48.5,
+        "passing": 49.9,
+        "perimeter_defense": 53.4,
+        "interior_defense": 56.5,
+        "rebounding": 52.2,
+        "speed": 51.2,
+        "strength": 49.0,
+        "stamina": 52.0
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_06",
+      "first_name": "Tyler",
+      "last_name": "Murphy",
+      "jersey": 31,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 179
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.5,
+        "finishing": 53.4,
+        "ball_handling": 70.7,
+        "passing": 75.1,
+        "perimeter_defense": 55.1,
+        "interior_defense": 58.0,
+        "rebounding": 62.1,
+        "speed": 59.1,
+        "strength": 52.0,
+        "stamina": 59.2
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_07",
+      "first_name": "Emeka",
+      "last_name": "Russell",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 53.6,
+        "ball_handling": 55.3,
+        "passing": 58.4,
+        "perimeter_defense": 49.8,
+        "interior_defense": 61.3,
+        "rebounding": 65.0,
+        "speed": 55.8,
+        "strength": 55.5,
+        "stamina": 73.2
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_08",
+      "first_name": "Jack",
+      "last_name": "Freeman",
+      "jersey": 16,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 185
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.6,
+        "finishing": 66.5,
+        "ball_handling": 61.6,
+        "passing": 62.7,
+        "perimeter_defense": 70.6,
+        "interior_defense": 57.8,
+        "rebounding": 54.4,
+        "speed": 69.5,
+        "strength": 59.8,
+        "stamina": 63.9
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_09",
+      "first_name": "Wendell",
+      "last_name": "Scott",
+      "jersey": 32,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.9,
+        "finishing": 66.5,
+        "ball_handling": 62.3,
+        "passing": 66.6,
+        "perimeter_defense": 81.4,
+        "interior_defense": 64.8,
+        "rebounding": 54.1,
+        "speed": 61.5,
+        "strength": 58.1,
+        "stamina": 62.0
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_10",
+      "first_name": "Xavier",
+      "last_name": "Ferguson",
+      "jersey": 28,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 186
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.6,
+        "finishing": 56.1,
+        "ball_handling": 59.9,
+        "passing": 66.1,
+        "perimeter_defense": 49.3,
+        "interior_defense": 42.8,
+        "rebounding": 60.4,
+        "speed": 55.0,
+        "strength": 54.3,
+        "stamina": 61.8
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_11",
+      "first_name": "Devin",
+      "last_name": "Young",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 59.4,
+        "ball_handling": 59.6,
+        "passing": 59.2,
+        "perimeter_defense": 64.5,
+        "interior_defense": 74.5,
+        "rebounding": 82.0,
+        "speed": 56.9,
+        "strength": 65.7,
+        "stamina": 59.1
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_12",
+      "first_name": "Kobe",
+      "last_name": "Carter",
+      "jersey": 19,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 184
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.6,
+        "finishing": 58.6,
+        "ball_handling": 48.5,
+        "passing": 48.5,
+        "perimeter_defense": 42.7,
+        "interior_defense": 41.4,
+        "rebounding": 50.5,
+        "speed": 44.4,
+        "strength": 53.5,
+        "stamina": 46.6
+      },
+      "potential": 62.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arkansas_pine_bluff_2025_13",
+      "first_name": "Miles",
+      "last_name": "Howard",
+      "jersey": 20,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 72.8,
+        "ball_handling": 67.1,
+        "passing": 67.7,
+        "perimeter_defense": 71.7,
+        "interior_defense": 74.3,
+        "rebounding": 74.1,
+        "speed": 65.9,
+        "strength": 65.6,
+        "stamina": 62.6
+      },
+      "potential": 79.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

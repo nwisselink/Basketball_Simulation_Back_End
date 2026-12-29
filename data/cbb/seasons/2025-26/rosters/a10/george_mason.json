@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "george_mason",
+  "season": "2025-26",
+  "program_talent": 60.8,
+  "coach": {
+    "id": "coach_george_mason",
+    "name": "George Mason Head Coach",
+    "tendencies": {
+      "pace": 0.24,
+      "three_point_emphasis": 0.67
+    }
+  },
+  "players": [
+    {
+      "id": "george_mason_2025_01",
+      "first_name": "Ryan",
+      "last_name": "Peters",
+      "jersey": 10,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 65.1,
+        "ball_handling": 60.6,
+        "passing": 64.5,
+        "perimeter_defense": 60.2,
+        "interior_defense": 85.2,
+        "rebounding": 73.2,
+        "speed": 58.6,
+        "strength": 53.1,
+        "stamina": 61.5
+      },
+      "potential": 71.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_02",
+      "first_name": "Andre",
+      "last_name": "Diaz",
+      "jersey": 32,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 189
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 60.0,
+        "ball_handling": 51.1,
+        "passing": 53.6,
+        "perimeter_defense": 45.7,
+        "interior_defense": 61.3,
+        "rebounding": 56.1,
+        "speed": 50.5,
+        "strength": 60.1,
+        "stamina": 51.2
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_03",
+      "first_name": "Evan",
+      "last_name": "Graham",
+      "jersey": 18,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 74.7,
+        "finishing": 71.1,
+        "ball_handling": 60.9,
+        "passing": 86.9,
+        "perimeter_defense": 69.0,
+        "interior_defense": 59.9,
+        "rebounding": 68.5,
+        "speed": 66.8,
+        "strength": 61.4,
+        "stamina": 66.9
+      },
+      "potential": 83.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_04",
+      "first_name": "Trey",
+      "last_name": "Bamba",
+      "jersey": 11,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 188
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 73.1,
+        "finishing": 82.3,
+        "ball_handling": 76.9,
+        "passing": 67.8,
+        "perimeter_defense": 75.2,
+        "interior_defense": 65.5,
+        "rebounding": 73.1,
+        "speed": 63.9,
+        "strength": 89.6,
+        "stamina": 72.5
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_05",
+      "first_name": "Miles",
+      "last_name": "Elliott",
+      "jersey": 25,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 85.9,
+        "finishing": 69.4,
+        "ball_handling": 61.8,
+        "passing": 69.3,
+        "perimeter_defense": 60.1,
+        "interior_defense": 67.5,
+        "rebounding": 63.9,
+        "speed": 53.3,
+        "strength": 55.6,
+        "stamina": 60.7
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_06",
+      "first_name": "Garrett",
+      "last_name": "Okafor",
+      "jersey": 14,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 187
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 75.3,
+        "ball_handling": 58.6,
+        "passing": 51.5,
+        "perimeter_defense": 57.3,
+        "interior_defense": 60.0,
+        "rebounding": 61.7,
+        "speed": 68.5,
+        "strength": 65.2,
+        "stamina": 56.5
+      },
+      "potential": 64.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_07",
+      "first_name": "James",
+      "last_name": "Palmer",
+      "jersey": 21,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 69.0,
+        "finishing": 76.5,
+        "ball_handling": 72.3,
+        "passing": 67.0,
+        "perimeter_defense": 65.1,
+        "interior_defense": 61.2,
+        "rebounding": 58.4,
+        "speed": 71.3,
+        "strength": 65.1,
+        "stamina": 69.2
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_08",
+      "first_name": "Darius",
+      "last_name": "Howard",
+      "jersey": 17,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 50.8,
+        "finishing": 64.1,
+        "ball_handling": 51.5,
+        "passing": 59.3,
+        "perimeter_defense": 56.1,
+        "interior_defense": 50.2,
+        "rebounding": 54.1,
+        "speed": 65.5,
+        "strength": 60.5,
+        "stamina": 54.0
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_09",
+      "first_name": "Gavin",
+      "last_name": "Achiuwa",
+      "jersey": 22,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 48.3,
+        "finishing": 66.1,
+        "ball_handling": 62.4,
+        "passing": 55.9,
+        "perimeter_defense": 51.0,
+        "interior_defense": 56.6,
+        "rebounding": 57.3,
+        "speed": 54.0,
+        "strength": 60.4,
+        "stamina": 53.3
+      },
+      "potential": 58.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_10",
+      "first_name": "Jabari",
+      "last_name": "Hunt",
+      "jersey": 20,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 69.6,
+        "finishing": 81.7,
+        "ball_handling": 67.9,
+        "passing": 62.4,
+        "perimeter_defense": 63.5,
+        "interior_defense": 68.3,
+        "rebounding": 63.3,
+        "speed": 65.5,
+        "strength": 75.7,
+        "stamina": 68.3
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_11",
+      "first_name": "Collin",
+      "last_name": "Marshall",
+      "jersey": 13,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 76.6,
+        "finishing": 72.3,
+        "ball_handling": 60.8,
+        "passing": 68.5,
+        "perimeter_defense": 75.2,
+        "interior_defense": 63.6,
+        "rebounding": 65.9,
+        "speed": 65.8,
+        "strength": 65.6,
+        "stamina": 73.8
+      },
+      "potential": 73.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_12",
+      "first_name": "Paolo",
+      "last_name": "Burns",
+      "jersey": 12,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 87.0,
+        "finishing": 52.1,
+        "ball_handling": 60.9,
+        "passing": 56.5,
+        "perimeter_defense": 51.4,
+        "interior_defense": 48.5,
+        "rebounding": 63.3,
+        "speed": 51.3,
+        "strength": 53.2,
+        "stamina": 55.5
+      },
+      "potential": 62.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "george_mason_2025_13",
+      "first_name": "Gerald",
+      "last_name": "Howard",
+      "jersey": 24,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 72.9,
+        "finishing": 77.6,
+        "ball_handling": 68.4,
+        "passing": 65.7,
+        "perimeter_defense": 67.7,
+        "interior_defense": 69.4,
+        "rebounding": 81.8,
+        "speed": 78.5,
+        "strength": 80.6,
+        "stamina": 71.2
+      },
+      "potential": 80.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

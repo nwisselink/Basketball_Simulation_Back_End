@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "incarnate_word",
+  "season": "2025-26",
+  "program_talent": 59.8,
+  "coach": {
+    "id": "coach_incarnate_word",
+    "name": "Incarnate Word Head Coach",
+    "tendencies": {
+      "pace": 0.3,
+      "three_point_emphasis": 0.36
+    }
+  },
+  "players": [
+    {
+      "id": "incarnate_word_2025_01",
+      "first_name": "Riley",
+      "last_name": "Moreno",
+      "jersey": 22,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 66.7,
+        "finishing": 53.8,
+        "ball_handling": 58.5,
+        "passing": 53.0,
+        "perimeter_defense": 57.4,
+        "interior_defense": 54.2,
+        "rebounding": 53.3,
+        "speed": 61.9,
+        "strength": 51.5,
+        "stamina": 57.1
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_02",
+      "first_name": "Jamal",
+      "last_name": "Schmidt",
+      "jersey": 11,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.9,
+        "finishing": 42.1,
+        "ball_handling": 50.1,
+        "passing": 50.0,
+        "perimeter_defense": 44.0,
+        "interior_defense": 42.2,
+        "rebounding": 59.0,
+        "speed": 51.8,
+        "strength": 45.2,
+        "stamina": 51.0
+      },
+      "potential": 63.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_03",
+      "first_name": "Vince",
+      "last_name": "Hansen",
+      "jersey": 18,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 185
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 49.2,
+        "finishing": 61.8,
+        "ball_handling": 47.3,
+        "passing": 46.5,
+        "perimeter_defense": 50.5,
+        "interior_defense": 57.7,
+        "rebounding": 43.4,
+        "speed": 61.8,
+        "strength": 47.0,
+        "stamina": 43.8
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_04",
+      "first_name": "Hayden",
+      "last_name": "White",
+      "jersey": 34,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 80.2,
+        "finishing": 64.8,
+        "ball_handling": 73.7,
+        "passing": 77.1,
+        "perimeter_defense": 50.3,
+        "interior_defense": 67.5,
+        "rebounding": 65.3,
+        "speed": 70.7,
+        "strength": 55.5,
+        "stamina": 71.6
+      },
+      "potential": 80.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_05",
+      "first_name": "Josiah",
+      "last_name": "Shaw",
+      "jersey": 16,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 188
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 70.0,
+        "finishing": 58.9,
+        "ball_handling": 57.9,
+        "passing": 74.4,
+        "perimeter_defense": 62.5,
+        "interior_defense": 59.9,
+        "rebounding": 65.6,
+        "speed": 66.5,
+        "strength": 64.9,
+        "stamina": 76.4
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_06",
+      "first_name": "Emeka",
+      "last_name": "Murphy",
+      "jersey": 23,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 48.0,
+        "finishing": 54.6,
+        "ball_handling": 64.1,
+        "passing": 67.6,
+        "perimeter_defense": 48.2,
+        "interior_defense": 56.7,
+        "rebounding": 56.0,
+        "speed": 55.0,
+        "strength": 56.4,
+        "stamina": 56.8
+      },
+      "potential": 62.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_07",
+      "first_name": "Blake",
+      "last_name": "Adebayo",
+      "jersey": 26,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 183
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 62.2,
+        "ball_handling": 46.6,
+        "passing": 62.2,
+        "perimeter_defense": 57.7,
+        "interior_defense": 58.6,
+        "rebounding": 49.1,
+        "speed": 52.2,
+        "strength": 67.7,
+        "stamina": 56.8
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_08",
+      "first_name": "Grant",
+      "last_name": "Nichols",
+      "jersey": 2,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 73.5,
+        "finishing": 53.0,
+        "ball_handling": 72.1,
+        "passing": 86.2,
+        "perimeter_defense": 63.6,
+        "interior_defense": 64.4,
+        "rebounding": 66.7,
+        "speed": 65.4,
+        "strength": 65.6,
+        "stamina": 79.9
+      },
+      "potential": 78.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_09",
+      "first_name": "Tanner",
+      "last_name": "Cole",
+      "jersey": 17,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 76.0,
+        "ball_handling": 61.5,
+        "passing": 73.5,
+        "perimeter_defense": 66.0,
+        "interior_defense": 73.3,
+        "rebounding": 61.4,
+        "speed": 64.3,
+        "strength": 81.3,
+        "stamina": 65.7
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_10",
+      "first_name": "Cormac",
+      "last_name": "Wells",
+      "jersey": 20,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 77.3,
+        "finishing": 58.3,
+        "ball_handling": 58.2,
+        "passing": 57.2,
+        "perimeter_defense": 68.0,
+        "interior_defense": 64.5,
+        "rebounding": 68.2,
+        "speed": 62.7,
+        "strength": 67.9,
+        "stamina": 67.4
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_11",
+      "first_name": "Drew",
+      "last_name": "Martin",
+      "jersey": 10,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 61.6,
+        "finishing": 42.4,
+        "ball_handling": 46.0,
+        "passing": 65.5,
+        "perimeter_defense": 53.8,
+        "interior_defense": 61.2,
+        "rebounding": 50.6,
+        "speed": 52.8,
+        "strength": 47.9,
+        "stamina": 44.8
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_12",
+      "first_name": "Gerald",
+      "last_name": "Hill",
+      "jersey": 30,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 63.2,
+        "ball_handling": 62.0,
+        "passing": 63.2,
+        "perimeter_defense": 78.1,
+        "interior_defense": 68.7,
+        "rebounding": 68.9,
+        "speed": 63.3,
+        "strength": 55.8,
+        "stamina": 58.1
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "incarnate_word_2025_13",
+      "first_name": "Bronny",
+      "last_name": "Cunningham",
+      "jersey": 19,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 55.3,
+        "finishing": 61.3,
+        "ball_handling": 67.4,
+        "passing": 62.2,
+        "perimeter_defense": 59.0,
+        "interior_defense": 67.3,
+        "rebounding": 58.6,
+        "speed": 65.9,
+        "strength": 61.3,
+        "stamina": 68.0
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

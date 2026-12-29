@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "kennesaw_state",
+  "season": "2025-26",
+  "program_talent": 62.9,
+  "coach": {
+    "id": "coach_kennesaw_state",
+    "name": "Kennesaw State Head Coach",
+    "tendencies": {
+      "pace": 0.57,
+      "three_point_emphasis": 0.4
+    }
+  },
+  "players": [
+    {
+      "id": "kennesaw_state_2025_01",
+      "first_name": "Omari",
+      "last_name": "Henderson",
+      "jersey": 30,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 194
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 66.9,
+        "finishing": 64.9,
+        "ball_handling": 68.6,
+        "passing": 80.9,
+        "perimeter_defense": 69.7,
+        "interior_defense": 66.5,
+        "rebounding": 66.0,
+        "speed": 67.7,
+        "strength": 64.2,
+        "stamina": 69.3
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_02",
+      "first_name": "Shawn",
+      "last_name": "Olson",
+      "jersey": 25,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 49.6,
+        "finishing": 52.9,
+        "ball_handling": 64.8,
+        "passing": 75.5,
+        "perimeter_defense": 48.0,
+        "interior_defense": 56.5,
+        "rebounding": 53.2,
+        "speed": 58.1,
+        "strength": 53.5,
+        "stamina": 55.1
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_03",
+      "first_name": "Dylan",
+      "last_name": "Mitchell",
+      "jersey": 19,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 70.8,
+        "ball_handling": 60.9,
+        "passing": 67.4,
+        "perimeter_defense": 61.4,
+        "interior_defense": 63.3,
+        "rebounding": 62.8,
+        "speed": 69.3,
+        "strength": 74.5,
+        "stamina": 62.1
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_04",
+      "first_name": "Lamar",
+      "last_name": "Holmes",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 196
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 43.8,
+        "finishing": 66.5,
+        "ball_handling": 60.1,
+        "passing": 58.7,
+        "perimeter_defense": 55.7,
+        "interior_defense": 58.4,
+        "rebounding": 61.1,
+        "speed": 59.5,
+        "strength": 62.7,
+        "stamina": 63.1
+      },
+      "potential": 59.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_05",
+      "first_name": "Owen",
+      "last_name": "Achiuwa",
+      "jersey": 10,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.9,
+        "finishing": 59.1,
+        "ball_handling": 66.5,
+        "passing": 59.3,
+        "perimeter_defense": 58.3,
+        "interior_defense": 68.2,
+        "rebounding": 57.2,
+        "speed": 54.4,
+        "strength": 62.7,
+        "stamina": 61.1
+      },
+      "potential": 79.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_06",
+      "first_name": "Nico",
+      "last_name": "Reed",
+      "jersey": 4,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 177
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 88.4,
+        "finishing": 70.6,
+        "ball_handling": 70.2,
+        "passing": 69.3,
+        "perimeter_defense": 74.9,
+        "interior_defense": 78.2,
+        "rebounding": 74.3,
+        "speed": 65.1,
+        "strength": 72.1,
+        "stamina": 63.4
+      },
+      "potential": 84.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_07",
+      "first_name": "Brady",
+      "last_name": "Gonzales",
+      "jersey": 23,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 56.0,
+        "ball_handling": 60.2,
+        "passing": 66.4,
+        "perimeter_defense": 46.9,
+        "interior_defense": 45.9,
+        "rebounding": 46.7,
+        "speed": 56.4,
+        "strength": 52.5,
+        "stamina": 59.3
+      },
+      "potential": 65.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_08",
+      "first_name": "Emeka",
+      "last_name": "Cole",
+      "jersey": 28,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 190
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 78.0,
+        "ball_handling": 65.7,
+        "passing": 67.6,
+        "perimeter_defense": 74.4,
+        "interior_defense": 66.9,
+        "rebounding": 66.5,
+        "speed": 75.2,
+        "strength": 74.8,
+        "stamina": 67.2
+      },
+      "potential": 79.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_09",
+      "first_name": "Pierre",
+      "last_name": "Griffin",
+      "jersey": 0,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 68.2,
+        "finishing": 78.7,
+        "ball_handling": 60.7,
+        "passing": 71.3,
+        "perimeter_defense": 81.6,
+        "interior_defense": 63.0,
+        "rebounding": 66.0,
+        "speed": 70.1,
+        "strength": 70.4,
+        "stamina": 70.1
+      },
+      "potential": 79.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_10",
+      "first_name": "Nolan",
+      "last_name": "Porter",
+      "jersey": 29,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 59.5,
+        "finishing": 53.4,
+        "ball_handling": 55.9,
+        "passing": 61.7,
+        "perimeter_defense": 52.7,
+        "interior_defense": 61.3,
+        "rebounding": 56.8,
+        "speed": 58.9,
+        "strength": 60.4,
+        "stamina": 57.8
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_11",
+      "first_name": "Walker",
+      "last_name": "Warren",
+      "jersey": 31,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 59.1,
+        "finishing": 49.4,
+        "ball_handling": 72.5,
+        "passing": 73.8,
+        "perimeter_defense": 65.1,
+        "interior_defense": 58.7,
+        "rebounding": 57.7,
+        "speed": 64.8,
+        "strength": 65.0,
+        "stamina": 58.1
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_12",
+      "first_name": "Tyrese",
+      "last_name": "Stewart",
+      "jersey": 18,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 182
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 51.0,
+        "finishing": 63.1,
+        "ball_handling": 60.1,
+        "passing": 58.8,
+        "perimeter_defense": 63.3,
+        "interior_defense": 78.1,
+        "rebounding": 69.0,
+        "speed": 63.2,
+        "strength": 56.6,
+        "stamina": 53.8
+      },
+      "potential": 70.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kennesaw_state_2025_13",
+      "first_name": "Tre",
+      "last_name": "Peterson",
+      "jersey": 3,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 79.7,
+        "finishing": 89.2,
+        "ball_handling": 78.1,
+        "passing": 68.0,
+        "perimeter_defense": 73.4,
+        "interior_defense": 70.5,
+        "rebounding": 69.3,
+        "speed": 73.1,
+        "strength": 71.0,
+        "stamina": 58.1
+      },
+      "potential": 86.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

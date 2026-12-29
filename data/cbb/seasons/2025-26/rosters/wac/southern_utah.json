@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "southern_utah",
+  "season": "2025-26",
+  "program_talent": 57.0,
+  "coach": {
+    "id": "coach_southern_utah",
+    "name": "Southern Utah Head Coach",
+    "tendencies": {
+      "pace": 0.66,
+      "three_point_emphasis": 0.58
+    }
+  },
+  "players": [
+    {
+      "id": "southern_utah_2025_01",
+      "first_name": "Kobe",
+      "last_name": "Adams",
+      "jersey": 11,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 66.7,
+        "finishing": 47.1,
+        "ball_handling": 38.3,
+        "passing": 57.0,
+        "perimeter_defense": 48.6,
+        "interior_defense": 59.6,
+        "rebounding": 57.1,
+        "speed": 53.9,
+        "strength": 52.4,
+        "stamina": 49.9
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_02",
+      "first_name": "Mateo",
+      "last_name": "Simmons",
+      "jersey": 26,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 184
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.9,
+        "finishing": 70.2,
+        "ball_handling": 50.7,
+        "passing": 52.2,
+        "perimeter_defense": 51.2,
+        "interior_defense": 52.5,
+        "rebounding": 51.5,
+        "speed": 56.2,
+        "strength": 64.2,
+        "stamina": 48.9
+      },
+      "potential": 61.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_03",
+      "first_name": "Stephon",
+      "last_name": "Taylor",
+      "jersey": 27,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 180
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 71.7,
+        "ball_handling": 65.7,
+        "passing": 56.7,
+        "perimeter_defense": 64.1,
+        "interior_defense": 72.8,
+        "rebounding": 72.6,
+        "speed": 56.4,
+        "strength": 53.5,
+        "stamina": 47.1
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_04",
+      "first_name": "Reid",
+      "last_name": "Russell",
+      "jersey": 0,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 62.5,
+        "finishing": 48.5,
+        "ball_handling": 59.1,
+        "passing": 56.6,
+        "perimeter_defense": 70.6,
+        "interior_defense": 54.6,
+        "rebounding": 47.5,
+        "speed": 49.0,
+        "strength": 61.1,
+        "stamina": 61.7
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_05",
+      "first_name": "Trey",
+      "last_name": "Ruiz",
+      "jersey": 4,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 182
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 32.4,
+        "finishing": 45.3,
+        "ball_handling": 44.6,
+        "passing": 45.4,
+        "perimeter_defense": 40.5,
+        "interior_defense": 50.8,
+        "rebounding": 49.9,
+        "speed": 38.7,
+        "strength": 37.8,
+        "stamina": 41.2
+      },
+      "potential": 49.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_06",
+      "first_name": "Sam",
+      "last_name": "Rice",
+      "jersey": 25,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 59.8,
+        "ball_handling": 58.3,
+        "passing": 50.5,
+        "perimeter_defense": 56.3,
+        "interior_defense": 46.8,
+        "rebounding": 52.5,
+        "speed": 53.5,
+        "strength": 63.8,
+        "stamina": 43.1
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_07",
+      "first_name": "Brady",
+      "last_name": "Bell",
+      "jersey": 5,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 177
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 61.4,
+        "finishing": 61.2,
+        "ball_handling": 58.8,
+        "passing": 65.6,
+        "perimeter_defense": 66.5,
+        "interior_defense": 80.7,
+        "rebounding": 74.8,
+        "speed": 64.4,
+        "strength": 58.5,
+        "stamina": 72.6
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_08",
+      "first_name": "Femi",
+      "last_name": "Scott",
+      "jersey": 18,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 47.7,
+        "finishing": 66.4,
+        "ball_handling": 54.0,
+        "passing": 48.5,
+        "perimeter_defense": 58.9,
+        "interior_defense": 58.0,
+        "rebounding": 52.1,
+        "speed": 48.2,
+        "strength": 59.0,
+        "stamina": 49.0
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_09",
+      "first_name": "Josiah",
+      "last_name": "Reynolds",
+      "jersey": 33,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 71.6,
+        "ball_handling": 61.5,
+        "passing": 62.1,
+        "perimeter_defense": 63.2,
+        "interior_defense": 59.6,
+        "rebounding": 61.5,
+        "speed": 65.8,
+        "strength": 69.2,
+        "stamina": 73.3
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_10",
+      "first_name": "Marcus",
+      "last_name": "Spencer",
+      "jersey": 19,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 198
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 73.1,
+        "ball_handling": 66.9,
+        "passing": 62.0,
+        "perimeter_defense": 80.8,
+        "interior_defense": 64.4,
+        "rebounding": 62.9,
+        "speed": 65.9,
+        "strength": 56.8,
+        "stamina": 70.9
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_11",
+      "first_name": "Bronny",
+      "last_name": "Gomez",
+      "jersey": 29,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 71.4,
+        "finishing": 70.8,
+        "ball_handling": 75.3,
+        "passing": 83.5,
+        "perimeter_defense": 66.5,
+        "interior_defense": 67.4,
+        "rebounding": 62.1,
+        "speed": 62.5,
+        "strength": 64.4,
+        "stamina": 53.9
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_12",
+      "first_name": "Sekou",
+      "last_name": "Davis",
+      "jersey": 34,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.6,
+        "finishing": 50.6,
+        "ball_handling": 64.5,
+        "passing": 81.7,
+        "perimeter_defense": 59.4,
+        "interior_defense": 59.7,
+        "rebounding": 58.8,
+        "speed": 60.8,
+        "strength": 67.2,
+        "stamina": 74.1
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "southern_utah_2025_13",
+      "first_name": "Lamar",
+      "last_name": "Clark",
+      "jersey": 16,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 51.4,
+        "ball_handling": 55.1,
+        "passing": 45.4,
+        "perimeter_defense": 77.7,
+        "interior_defense": 49.0,
+        "rebounding": 69.2,
+        "speed": 57.8,
+        "strength": 60.8,
+        "stamina": 59.4
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

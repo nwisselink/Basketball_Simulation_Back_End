@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "mount_st_marys",
+  "season": "2025-26",
+  "program_talent": 58.6,
+  "coach": {
+    "id": "coach_mount_st_marys",
+    "name": "Mount St. Mary's Head Coach",
+    "tendencies": {
+      "pace": 0.45,
+      "three_point_emphasis": 0.57
+    }
+  },
+  "players": [
+    {
+      "id": "mount_st_marys_2025_01",
+      "first_name": "Tyrese",
+      "last_name": "Warren",
+      "jersey": 10,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 184
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.6,
+        "finishing": 70.4,
+        "ball_handling": 63.8,
+        "passing": 66.2,
+        "perimeter_defense": 67.5,
+        "interior_defense": 67.7,
+        "rebounding": 58.4,
+        "speed": 58.9,
+        "strength": 56.0,
+        "stamina": 60.3
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_02",
+      "first_name": "Jack",
+      "last_name": "Kone",
+      "jersey": 27,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 57.7,
+        "ball_handling": 58.1,
+        "passing": 51.1,
+        "perimeter_defense": 70.8,
+        "interior_defense": 59.9,
+        "rebounding": 56.4,
+        "speed": 51.7,
+        "strength": 64.4,
+        "stamina": 46.1
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_03",
+      "first_name": "Dante",
+      "last_name": "Herrera",
+      "jersey": 11,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 71.2,
+        "finishing": 60.7,
+        "ball_handling": 63.4,
+        "passing": 52.1,
+        "perimeter_defense": 58.0,
+        "interior_defense": 57.7,
+        "rebounding": 61.3,
+        "speed": 47.0,
+        "strength": 60.1,
+        "stamina": 49.8
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_04",
+      "first_name": "Zaire",
+      "last_name": "Jimenez",
+      "jersey": 32,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 55.6,
+        "ball_handling": 73.2,
+        "passing": 60.1,
+        "perimeter_defense": 75.4,
+        "interior_defense": 52.6,
+        "rebounding": 57.7,
+        "speed": 54.7,
+        "strength": 58.9,
+        "stamina": 64.3
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_05",
+      "first_name": "Cedric",
+      "last_name": "Simpson",
+      "jersey": 13,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 69.1,
+        "finishing": 62.6,
+        "ball_handling": 60.2,
+        "passing": 64.6,
+        "perimeter_defense": 57.4,
+        "interior_defense": 66.9,
+        "rebounding": 52.8,
+        "speed": 59.6,
+        "strength": 61.5,
+        "stamina": 59.9
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_06",
+      "first_name": "Keegan",
+      "last_name": "Adebayo",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 46.1,
+        "finishing": 51.9,
+        "ball_handling": 50.6,
+        "passing": 54.9,
+        "perimeter_defense": 64.9,
+        "interior_defense": 49.5,
+        "rebounding": 45.5,
+        "speed": 54.3,
+        "strength": 46.1,
+        "stamina": 54.5
+      },
+      "potential": 59.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_07",
+      "first_name": "Sekou",
+      "last_name": "Ramos",
+      "jersey": 28,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 71.4,
+        "finishing": 78.5,
+        "ball_handling": 68.9,
+        "passing": 66.3,
+        "perimeter_defense": 73.5,
+        "interior_defense": 69.9,
+        "rebounding": 67.1,
+        "speed": 60.4,
+        "strength": 71.9,
+        "stamina": 66.2
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_08",
+      "first_name": "Ugo",
+      "last_name": "Ross",
+      "jersey": 31,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 80.6,
+        "ball_handling": 56.8,
+        "passing": 51.7,
+        "perimeter_defense": 53.0,
+        "interior_defense": 55.9,
+        "rebounding": 57.0,
+        "speed": 55.3,
+        "strength": 65.7,
+        "stamina": 61.4
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_09",
+      "first_name": "Cormac",
+      "last_name": "Hart",
+      "jersey": 1,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 50.5,
+        "finishing": 60.9,
+        "ball_handling": 50.1,
+        "passing": 71.7,
+        "perimeter_defense": 54.6,
+        "interior_defense": 54.6,
+        "rebounding": 61.9,
+        "speed": 56.4,
+        "strength": 63.1,
+        "stamina": 57.6
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_10",
+      "first_name": "Mateo",
+      "last_name": "Coleman",
+      "jersey": 34,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.7,
+        "finishing": 52.8,
+        "ball_handling": 78.5,
+        "passing": 74.0,
+        "perimeter_defense": 62.0,
+        "interior_defense": 59.5,
+        "rebounding": 63.8,
+        "speed": 67.7,
+        "strength": 61.4,
+        "stamina": 65.7
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_11",
+      "first_name": "Paolo",
+      "last_name": "Graham",
+      "jersey": 18,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 60.7,
+        "ball_handling": 59.4,
+        "passing": 59.6,
+        "perimeter_defense": 81.5,
+        "interior_defense": 74.4,
+        "rebounding": 64.7,
+        "speed": 59.6,
+        "strength": 71.4,
+        "stamina": 69.5
+      },
+      "potential": 72.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_12",
+      "first_name": "Yves",
+      "last_name": "Kone",
+      "jersey": 29,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.6,
+        "finishing": 80.9,
+        "ball_handling": 63.0,
+        "passing": 66.1,
+        "perimeter_defense": 69.6,
+        "interior_defense": 60.5,
+        "rebounding": 68.5,
+        "speed": 62.8,
+        "strength": 66.6,
+        "stamina": 56.9
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_marys_2025_13",
+      "first_name": "Mekhi",
+      "last_name": "Dunn",
+      "jersey": 14,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 74.1,
+        "finishing": 58.4,
+        "ball_handling": 57.1,
+        "passing": 58.7,
+        "perimeter_defense": 71.1,
+        "interior_defense": 77.8,
+        "rebounding": 65.6,
+        "speed": 64.6,
+        "strength": 50.3,
+        "stamina": 53.6
+      },
+      "potential": 64.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

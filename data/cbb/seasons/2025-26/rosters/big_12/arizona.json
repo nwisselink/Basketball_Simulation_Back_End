@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "arizona",
+  "season": "2025-26",
+  "program_talent": 66.0,
+  "coach": {
+    "id": "coach_arizona",
+    "name": "Arizona Head Coach",
+    "tendencies": {
+      "pace": 0.3,
+      "three_point_emphasis": 0.36
+    }
+  },
+  "players": [
+    {
+      "id": "arizona_2025_01",
+      "first_name": "Damian",
+      "last_name": "Fox",
+      "jersey": 21,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 192
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 73.0,
+        "finishing": 79.0,
+        "ball_handling": 59.6,
+        "passing": 70.2,
+        "perimeter_defense": 65.1,
+        "interior_defense": 68.1,
+        "rebounding": 65.9,
+        "speed": 66.7,
+        "strength": 76.1,
+        "stamina": 69.1
+      },
+      "potential": 77.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_02",
+      "first_name": "Cole",
+      "last_name": "Harris",
+      "jersey": 10,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 200
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 62.9,
+        "ball_handling": 53.1,
+        "passing": 68.5,
+        "perimeter_defense": 65.3,
+        "interior_defense": 90.7,
+        "rebounding": 82.8,
+        "speed": 60.0,
+        "strength": 66.3,
+        "stamina": 64.7
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_03",
+      "first_name": "Caleb",
+      "last_name": "Knight",
+      "jersey": 15,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 179
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 55.2,
+        "ball_handling": 69.1,
+        "passing": 76.4,
+        "perimeter_defense": 64.6,
+        "interior_defense": 73.3,
+        "rebounding": 64.9,
+        "speed": 68.2,
+        "strength": 60.8,
+        "stamina": 56.4
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_04",
+      "first_name": "Tanner",
+      "last_name": "Holmes",
+      "jersey": 20,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 69.1,
+        "finishing": 82.7,
+        "ball_handling": 66.1,
+        "passing": 71.4,
+        "perimeter_defense": 74.2,
+        "interior_defense": 71.6,
+        "rebounding": 72.6,
+        "speed": 61.3,
+        "strength": 68.4,
+        "stamina": 65.9
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_05",
+      "first_name": "Ian",
+      "last_name": "Gonzales",
+      "jersey": 12,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 79.2,
+        "finishing": 56.7,
+        "ball_handling": 62.7,
+        "passing": 63.7,
+        "perimeter_defense": 53.7,
+        "interior_defense": 71.2,
+        "rebounding": 58.0,
+        "speed": 65.3,
+        "strength": 64.2,
+        "stamina": 54.0
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_06",
+      "first_name": "Vince",
+      "last_name": "Arnold",
+      "jersey": 16,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.8,
+        "finishing": 74.5,
+        "ball_handling": 65.4,
+        "passing": 74.8,
+        "perimeter_defense": 84.3,
+        "interior_defense": 76.5,
+        "rebounding": 70.1,
+        "speed": 55.3,
+        "strength": 70.8,
+        "stamina": 67.0
+      },
+      "potential": 82.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_07",
+      "first_name": "Tre",
+      "last_name": "Alvarez",
+      "jersey": 31,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 79.1,
+        "finishing": 69.4,
+        "ball_handling": 54.2,
+        "passing": 79.2,
+        "perimeter_defense": 81.9,
+        "interior_defense": 68.8,
+        "rebounding": 75.1,
+        "speed": 75.6,
+        "strength": 73.0,
+        "stamina": 61.1
+      },
+      "potential": 82.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_08",
+      "first_name": "Collin",
+      "last_name": "Wells",
+      "jersey": 5,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 197
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 72.3,
+        "ball_handling": 59.9,
+        "passing": 67.4,
+        "perimeter_defense": 55.6,
+        "interior_defense": 55.0,
+        "rebounding": 61.0,
+        "speed": 68.4,
+        "strength": 65.5,
+        "stamina": 58.3
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_09",
+      "first_name": "Nolan",
+      "last_name": "McDonald",
+      "jersey": 3,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 65.2,
+        "ball_handling": 61.3,
+        "passing": 59.3,
+        "perimeter_defense": 66.9,
+        "interior_defense": 53.1,
+        "rebounding": 63.8,
+        "speed": 70.3,
+        "strength": 65.3,
+        "stamina": 66.5
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_10",
+      "first_name": "Jake",
+      "last_name": "Rogers",
+      "jersey": 17,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.8,
+        "finishing": 72.8,
+        "ball_handling": 74.4,
+        "passing": 73.1,
+        "perimeter_defense": 67.8,
+        "interior_defense": 70.8,
+        "rebounding": 69.9,
+        "speed": 67.9,
+        "strength": 69.5,
+        "stamina": 72.1
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_11",
+      "first_name": "Ivan",
+      "last_name": "Reynolds",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 77.9,
+        "finishing": 85.1,
+        "ball_handling": 85.0,
+        "passing": 98.4,
+        "perimeter_defense": 86.0,
+        "interior_defense": 82.5,
+        "rebounding": 91.1,
+        "speed": 84.1,
+        "strength": 85.6,
+        "stamina": 92.9
+      },
+      "potential": 92.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_12",
+      "first_name": "Cole",
+      "last_name": "Kone",
+      "jersey": 26,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 86.0,
+        "ball_handling": 67.6,
+        "passing": 72.7,
+        "perimeter_defense": 79.7,
+        "interior_defense": 61.1,
+        "rebounding": 65.6,
+        "speed": 91.3,
+        "strength": 68.8,
+        "stamina": 70.7
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "arizona_2025_13",
+      "first_name": "Evan",
+      "last_name": "Castro",
+      "jersey": 18,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 86.9,
+        "finishing": 79.7,
+        "ball_handling": 67.0,
+        "passing": 93.2,
+        "perimeter_defense": 70.1,
+        "interior_defense": 78.7,
+        "rebounding": 76.3,
+        "speed": 81.5,
+        "strength": 74.6,
+        "stamina": 90.5
+      },
+      "potential": 94.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

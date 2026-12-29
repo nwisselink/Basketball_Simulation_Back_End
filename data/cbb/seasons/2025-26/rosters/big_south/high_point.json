@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "high_point",
+  "season": "2025-26",
+  "program_talent": 59.2,
+  "coach": {
+    "id": "coach_high_point",
+    "name": "High Point Head Coach",
+    "tendencies": {
+      "pace": 0.42,
+      "three_point_emphasis": 0.47
+    }
+  },
+  "players": [
+    {
+      "id": "high_point_2025_01",
+      "first_name": "Parker",
+      "last_name": "Hansen",
+      "jersey": 2,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 47.2,
+        "finishing": 44.5,
+        "ball_handling": 49.7,
+        "passing": 43.8,
+        "perimeter_defense": 62.3,
+        "interior_defense": 51.9,
+        "rebounding": 54.4,
+        "speed": 47.9,
+        "strength": 48.0,
+        "stamina": 49.6
+      },
+      "potential": 55.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_02",
+      "first_name": "Elijah",
+      "last_name": "Reynolds",
+      "jersey": 28,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 50.8,
+        "ball_handling": 55.1,
+        "passing": 59.8,
+        "perimeter_defense": 66.3,
+        "interior_defense": 62.0,
+        "rebounding": 58.2,
+        "speed": 52.1,
+        "strength": 60.0,
+        "stamina": 51.6
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_03",
+      "first_name": "Trey",
+      "last_name": "Cook",
+      "jersey": 25,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.7,
+        "finishing": 72.0,
+        "ball_handling": 58.4,
+        "passing": 57.2,
+        "perimeter_defense": 65.2,
+        "interior_defense": 60.4,
+        "rebounding": 55.7,
+        "speed": 61.5,
+        "strength": 70.8,
+        "stamina": 57.8
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_04",
+      "first_name": "Aiden",
+      "last_name": "Reed",
+      "jersey": 23,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 55.4,
+        "ball_handling": 57.3,
+        "passing": 51.4,
+        "perimeter_defense": 56.4,
+        "interior_defense": 58.3,
+        "rebounding": 56.6,
+        "speed": 55.8,
+        "strength": 55.1,
+        "stamina": 69.7
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_05",
+      "first_name": "Paolo",
+      "last_name": "Burns",
+      "jersey": 17,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.3,
+        "finishing": 75.6,
+        "ball_handling": 56.9,
+        "passing": 55.0,
+        "perimeter_defense": 64.4,
+        "interior_defense": 62.9,
+        "rebounding": 63.2,
+        "speed": 61.6,
+        "strength": 56.3,
+        "stamina": 64.2
+      },
+      "potential": 76.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_06",
+      "first_name": "Tre",
+      "last_name": "Herrera",
+      "jersey": 1,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 48.9,
+        "finishing": 54.2,
+        "ball_handling": 71.7,
+        "passing": 72.3,
+        "perimeter_defense": 53.4,
+        "interior_defense": 55.1,
+        "rebounding": 57.3,
+        "speed": 50.5,
+        "strength": 65.0,
+        "stamina": 59.0
+      },
+      "potential": 59.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_07",
+      "first_name": "Liam",
+      "last_name": "Cole",
+      "jersey": 5,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 69.7,
+        "finishing": 67.0,
+        "ball_handling": 63.9,
+        "passing": 65.1,
+        "perimeter_defense": 65.5,
+        "interior_defense": 83.4,
+        "rebounding": 76.9,
+        "speed": 66.1,
+        "strength": 57.2,
+        "stamina": 64.4
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_08",
+      "first_name": "Ryan",
+      "last_name": "Anderson",
+      "jersey": 27,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 65.0,
+        "finishing": 66.1,
+        "ball_handling": 59.3,
+        "passing": 62.3,
+        "perimeter_defense": 77.4,
+        "interior_defense": 62.1,
+        "rebounding": 72.0,
+        "speed": 65.2,
+        "strength": 64.3,
+        "stamina": 62.2
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_09",
+      "first_name": "Wesley",
+      "last_name": "Cruz",
+      "jersey": 11,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 67.5,
+        "ball_handling": 56.3,
+        "passing": 45.8,
+        "perimeter_defense": 50.7,
+        "interior_defense": 53.5,
+        "rebounding": 60.8,
+        "speed": 63.9,
+        "strength": 76.2,
+        "stamina": 64.5
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_10",
+      "first_name": "Isaiah",
+      "last_name": "Morgan",
+      "jersey": 14,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 187
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 56.5,
+        "ball_handling": 68.3,
+        "passing": 78.7,
+        "perimeter_defense": 60.0,
+        "interior_defense": 57.0,
+        "rebounding": 54.5,
+        "speed": 63.0,
+        "strength": 51.9,
+        "stamina": 61.4
+      },
+      "potential": 71.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_11",
+      "first_name": "Liam",
+      "last_name": "Stephens",
+      "jersey": 21,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 189
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 49.1,
+        "finishing": 64.4,
+        "ball_handling": 49.0,
+        "passing": 47.5,
+        "perimeter_defense": 55.5,
+        "interior_defense": 51.9,
+        "rebounding": 50.7,
+        "speed": 64.4,
+        "strength": 53.3,
+        "stamina": 53.1
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_12",
+      "first_name": "Carter",
+      "last_name": "Schmidt",
+      "jersey": 20,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.4,
+        "finishing": 76.4,
+        "ball_handling": 70.5,
+        "passing": 75.7,
+        "perimeter_defense": 73.9,
+        "interior_defense": 81.2,
+        "rebounding": 82.7,
+        "speed": 60.6,
+        "strength": 74.9,
+        "stamina": 65.9
+      },
+      "potential": 82.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "high_point_2025_13",
+      "first_name": "Grant",
+      "last_name": "Brown",
+      "jersey": 34,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 71.9,
+        "ball_handling": 57.5,
+        "passing": 51.0,
+        "perimeter_defense": 58.6,
+        "interior_defense": 59.7,
+        "rebounding": 56.1,
+        "speed": 60.2,
+        "strength": 62.3,
+        "stamina": 54.6
+      },
+      "potential": 61.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

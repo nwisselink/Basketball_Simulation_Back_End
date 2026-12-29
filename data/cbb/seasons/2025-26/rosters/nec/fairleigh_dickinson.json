@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "fairleigh_dickinson",
+  "season": "2025-26",
+  "program_talent": 57.7,
+  "coach": {
+    "id": "coach_fairleigh_dickinson",
+    "name": "Fairleigh Dickinson Head Coach",
+    "tendencies": {
+      "pace": 0.43,
+      "three_point_emphasis": 0.61
+    }
+  },
+  "players": [
+    {
+      "id": "fairleigh_dickinson_2025_01",
+      "first_name": "Aiden",
+      "last_name": "Phillips",
+      "jersey": 30,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 184
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.1,
+        "finishing": 46.3,
+        "ball_handling": 61.1,
+        "passing": 55.6,
+        "perimeter_defense": 83.2,
+        "interior_defense": 63.0,
+        "rebounding": 67.1,
+        "speed": 69.1,
+        "strength": 63.4,
+        "stamina": 49.7
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_02",
+      "first_name": "Darius",
+      "last_name": "Jimenez",
+      "jersey": 23,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.3,
+        "finishing": 59.2,
+        "ball_handling": 65.0,
+        "passing": 67.7,
+        "perimeter_defense": 72.4,
+        "interior_defense": 61.9,
+        "rebounding": 57.0,
+        "speed": 62.0,
+        "strength": 60.7,
+        "stamina": 61.9
+      },
+      "potential": 74.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_03",
+      "first_name": "Grant",
+      "last_name": "Ortiz",
+      "jersey": 26,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 52.1,
+        "finishing": 46.5,
+        "ball_handling": 58.8,
+        "passing": 49.6,
+        "perimeter_defense": 56.1,
+        "interior_defense": 67.5,
+        "rebounding": 59.4,
+        "speed": 53.5,
+        "strength": 55.3,
+        "stamina": 54.9
+      },
+      "potential": 62.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_04",
+      "first_name": "Liam",
+      "last_name": "Adebayo",
+      "jersey": 11,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 49.2,
+        "finishing": 63.8,
+        "ball_handling": 57.4,
+        "passing": 53.6,
+        "perimeter_defense": 50.9,
+        "interior_defense": 59.7,
+        "rebounding": 55.3,
+        "speed": 61.5,
+        "strength": 44.6,
+        "stamina": 59.3
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_05",
+      "first_name": "Femi",
+      "last_name": "Rice",
+      "jersey": 20,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.7,
+        "finishing": 56.7,
+        "ball_handling": 58.4,
+        "passing": 54.4,
+        "perimeter_defense": 72.9,
+        "interior_defense": 40.8,
+        "rebounding": 60.4,
+        "speed": 54.8,
+        "strength": 61.2,
+        "stamina": 61.2
+      },
+      "potential": 72.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_06",
+      "first_name": "Devin",
+      "last_name": "Snyder",
+      "jersey": 27,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 51.7,
+        "finishing": 49.0,
+        "ball_handling": 52.3,
+        "passing": 66.5,
+        "perimeter_defense": 52.7,
+        "interior_defense": 61.2,
+        "rebounding": 58.6,
+        "speed": 47.2,
+        "strength": 55.1,
+        "stamina": 56.8
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_07",
+      "first_name": "Tanner",
+      "last_name": "Wallace",
+      "jersey": 31,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.3,
+        "finishing": 53.1,
+        "ball_handling": 62.0,
+        "passing": 52.8,
+        "perimeter_defense": 57.3,
+        "interior_defense": 50.7,
+        "rebounding": 62.9,
+        "speed": 59.9,
+        "strength": 58.1,
+        "stamina": 59.9
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_08",
+      "first_name": "Jack",
+      "last_name": "Allen",
+      "jersey": 4,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 74.4,
+        "ball_handling": 62.3,
+        "passing": 54.2,
+        "perimeter_defense": 54.5,
+        "interior_defense": 62.0,
+        "rebounding": 66.5,
+        "speed": 62.9,
+        "strength": 72.0,
+        "stamina": 67.6
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_09",
+      "first_name": "Anthony",
+      "last_name": "Schmidt",
+      "jersey": 2,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 187
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 50.1,
+        "finishing": 51.4,
+        "ball_handling": 68.9,
+        "passing": 66.6,
+        "perimeter_defense": 57.9,
+        "interior_defense": 74.3,
+        "rebounding": 73.3,
+        "speed": 65.6,
+        "strength": 52.9,
+        "stamina": 53.3
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_10",
+      "first_name": "Emeka",
+      "last_name": "Richardson",
+      "jersey": 15,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 189
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.1,
+        "finishing": 51.9,
+        "ball_handling": 55.2,
+        "passing": 51.1,
+        "perimeter_defense": 60.4,
+        "interior_defense": 54.5,
+        "rebounding": 55.7,
+        "speed": 51.6,
+        "strength": 57.5,
+        "stamina": 55.8
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_11",
+      "first_name": "Bilal",
+      "last_name": "Jackson",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.6,
+        "finishing": 55.2,
+        "ball_handling": 50.3,
+        "passing": 48.5,
+        "perimeter_defense": 53.1,
+        "interior_defense": 55.6,
+        "rebounding": 52.5,
+        "speed": 44.5,
+        "strength": 37.7,
+        "stamina": 50.6
+      },
+      "potential": 61.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_12",
+      "first_name": "Gerald",
+      "last_name": "Miller",
+      "jersey": 19,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 53.9,
+        "finishing": 58.6,
+        "ball_handling": 53.1,
+        "passing": 65.2,
+        "perimeter_defense": 50.5,
+        "interior_defense": 69.4,
+        "rebounding": 71.8,
+        "speed": 45.7,
+        "strength": 55.2,
+        "stamina": 48.7
+      },
+      "potential": 59.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairleigh_dickinson_2025_13",
+      "first_name": "Tyler",
+      "last_name": "Owens",
+      "jersey": 5,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 69.6,
+        "finishing": 58.5,
+        "ball_handling": 56.2,
+        "passing": 62.4,
+        "perimeter_defense": 62.2,
+        "interior_defense": 64.2,
+        "rebounding": 57.1,
+        "speed": 61.0,
+        "strength": 65.5,
+        "stamina": 54.5
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

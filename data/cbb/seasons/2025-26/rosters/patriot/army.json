@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "army",
+  "season": "2025-26",
+  "program_talent": 57.2,
+  "coach": {
+    "id": "coach_army",
+    "name": "Army Head Coach",
+    "tendencies": {
+      "pace": 0.36,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "army_2025_01",
+      "first_name": "Parker",
+      "last_name": "Fisher",
+      "jersey": 12,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 188
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 65.2,
+        "finishing": 77.2,
+        "ball_handling": 59.4,
+        "passing": 61.1,
+        "perimeter_defense": 60.0,
+        "interior_defense": 75.1,
+        "rebounding": 47.8,
+        "speed": 72.7,
+        "strength": 59.7,
+        "stamina": 54.5
+      },
+      "potential": 74.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_02",
+      "first_name": "Wendell",
+      "last_name": "Romero",
+      "jersey": 4,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 193
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.8,
+        "finishing": 61.2,
+        "ball_handling": 59.2,
+        "passing": 66.3,
+        "perimeter_defense": 66.3,
+        "interior_defense": 80.9,
+        "rebounding": 70.2,
+        "speed": 58.4,
+        "strength": 63.7,
+        "stamina": 69.6
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_03",
+      "first_name": "Anthony",
+      "last_name": "Sow",
+      "jersey": 18,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 189
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 40.1,
+        "finishing": 59.2,
+        "ball_handling": 45.7,
+        "passing": 44.1,
+        "perimeter_defense": 61.8,
+        "interior_defense": 43.1,
+        "rebounding": 45.8,
+        "speed": 39.6,
+        "strength": 41.0,
+        "stamina": 44.4
+      },
+      "potential": 56.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_04",
+      "first_name": "Rashad",
+      "last_name": "Jimenez",
+      "jersey": 3,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 73.2,
+        "ball_handling": 52.2,
+        "passing": 65.7,
+        "perimeter_defense": 59.7,
+        "interior_defense": 58.8,
+        "rebounding": 57.6,
+        "speed": 71.8,
+        "strength": 58.1,
+        "stamina": 64.0
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_05",
+      "first_name": "Trey",
+      "last_name": "Marshall",
+      "jersey": 29,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 47.1,
+        "finishing": 67.2,
+        "ball_handling": 53.5,
+        "passing": 52.8,
+        "perimeter_defense": 47.0,
+        "interior_defense": 56.5,
+        "rebounding": 59.6,
+        "speed": 57.9,
+        "strength": 54.0,
+        "stamina": 53.9
+      },
+      "potential": 64.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_06",
+      "first_name": "Xavier",
+      "last_name": "Robinson",
+      "jersey": 11,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 65.4,
+        "finishing": 58.6,
+        "ball_handling": 59.2,
+        "passing": 56.1,
+        "perimeter_defense": 49.2,
+        "interior_defense": 54.9,
+        "rebounding": 59.6,
+        "speed": 53.6,
+        "strength": 55.2,
+        "stamina": 63.3
+      },
+      "potential": 64.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_07",
+      "first_name": "Keegan",
+      "last_name": "McDonald",
+      "jersey": 13,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 53.6,
+        "finishing": 66.0,
+        "ball_handling": 48.5,
+        "passing": 56.9,
+        "perimeter_defense": 52.9,
+        "interior_defense": 62.0,
+        "rebounding": 54.1,
+        "speed": 59.3,
+        "strength": 49.8,
+        "stamina": 48.2
+      },
+      "potential": 59.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_08",
+      "first_name": "Reggie",
+      "last_name": "Nichols",
+      "jersey": 32,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.1,
+        "finishing": 78.6,
+        "ball_handling": 67.8,
+        "passing": 61.8,
+        "perimeter_defense": 58.4,
+        "interior_defense": 60.6,
+        "rebounding": 50.2,
+        "speed": 67.3,
+        "strength": 65.7,
+        "stamina": 62.0
+      },
+      "potential": 64.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_09",
+      "first_name": "Vince",
+      "last_name": "Parker",
+      "jersey": 21,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 57.1,
+        "ball_handling": 62.9,
+        "passing": 61.5,
+        "perimeter_defense": 78.1,
+        "interior_defense": 68.6,
+        "rebounding": 60.7,
+        "speed": 56.1,
+        "strength": 58.6,
+        "stamina": 57.3
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_10",
+      "first_name": "Ugo",
+      "last_name": "Ross",
+      "jersey": 15,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 47.5,
+        "finishing": 64.4,
+        "ball_handling": 67.9,
+        "passing": 62.7,
+        "perimeter_defense": 53.1,
+        "interior_defense": 54.3,
+        "rebounding": 55.1,
+        "speed": 56.6,
+        "strength": 51.8,
+        "stamina": 50.8
+      },
+      "potential": 62.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_11",
+      "first_name": "Bryce",
+      "last_name": "Mendoza",
+      "jersey": 17,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.1,
+        "finishing": 58.5,
+        "ball_handling": 70.2,
+        "passing": 63.9,
+        "perimeter_defense": 55.6,
+        "interior_defense": 48.9,
+        "rebounding": 58.9,
+        "speed": 46.2,
+        "strength": 53.9,
+        "stamina": 49.5
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_12",
+      "first_name": "Rashad",
+      "last_name": "Stevens",
+      "jersey": 2,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 188
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 71.2,
+        "finishing": 75.1,
+        "ball_handling": 72.8,
+        "passing": 73.2,
+        "perimeter_defense": 70.1,
+        "interior_defense": 82.6,
+        "rebounding": 69.2,
+        "speed": 83.3,
+        "strength": 58.5,
+        "stamina": 64.1
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "army_2025_13",
+      "first_name": "Nate",
+      "last_name": "Scott",
+      "jersey": 28,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.5,
+        "finishing": 66.4,
+        "ball_handling": 64.8,
+        "passing": 68.9,
+        "perimeter_defense": 57.5,
+        "interior_defense": 73.0,
+        "rebounding": 65.4,
+        "speed": 67.3,
+        "strength": 72.8,
+        "stamina": 73.0
+      },
+      "potential": 79.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

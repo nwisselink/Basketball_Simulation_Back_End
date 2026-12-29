@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "uconn",
+  "season": "2025-26",
+  "program_talent": 63.5,
+  "coach": {
+    "id": "coach_uconn",
+    "name": "UConn Head Coach",
+    "tendencies": {
+      "pace": 0.74,
+      "three_point_emphasis": 0.45
+    }
+  },
+  "players": [
+    {
+      "id": "uconn_2025_01",
+      "first_name": "Drew",
+      "last_name": "Edwards",
+      "jersey": 16,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.4,
+        "finishing": 68.0,
+        "ball_handling": 58.5,
+        "passing": 58.5,
+        "perimeter_defense": 60.3,
+        "interior_defense": 50.9,
+        "rebounding": 51.8,
+        "speed": 57.9,
+        "strength": 56.3,
+        "stamina": 47.8
+      },
+      "potential": 66.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_02",
+      "first_name": "Hayden",
+      "last_name": "Jenkins",
+      "jersey": 1,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 207
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 59.4,
+        "ball_handling": 56.6,
+        "passing": 70.7,
+        "perimeter_defense": 50.7,
+        "interior_defense": 44.8,
+        "rebounding": 54.7,
+        "speed": 51.7,
+        "strength": 66.1,
+        "stamina": 61.8
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_03",
+      "first_name": "DeShawn",
+      "last_name": "Fox",
+      "jersey": 13,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 83.4,
+        "finishing": 67.8,
+        "ball_handling": 68.4,
+        "passing": 75.0,
+        "perimeter_defense": 55.8,
+        "interior_defense": 58.7,
+        "rebounding": 60.7,
+        "speed": 67.8,
+        "strength": 58.9,
+        "stamina": 74.9
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_04",
+      "first_name": "Grant",
+      "last_name": "Grant",
+      "jersey": 0,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 198
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 82.9,
+        "finishing": 75.4,
+        "ball_handling": 64.8,
+        "passing": 67.7,
+        "perimeter_defense": 77.1,
+        "interior_defense": 83.2,
+        "rebounding": 68.6,
+        "speed": 65.8,
+        "strength": 61.9,
+        "stamina": 73.6
+      },
+      "potential": 84.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_05",
+      "first_name": "Nnamdi",
+      "last_name": "Ford",
+      "jersey": 4,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 178
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 58.3,
+        "ball_handling": 52.8,
+        "passing": 57.1,
+        "perimeter_defense": 72.8,
+        "interior_defense": 52.1,
+        "rebounding": 55.9,
+        "speed": 55.8,
+        "strength": 60.5,
+        "stamina": 54.3
+      },
+      "potential": 70.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_06",
+      "first_name": "Reggie",
+      "last_name": "Medina",
+      "jersey": 17,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.5,
+        "finishing": 66.6,
+        "ball_handling": 72.6,
+        "passing": 69.9,
+        "perimeter_defense": 60.6,
+        "interior_defense": 65.9,
+        "rebounding": 69.9,
+        "speed": 74.2,
+        "strength": 67.1,
+        "stamina": 60.6
+      },
+      "potential": 81.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_07",
+      "first_name": "Sekou",
+      "last_name": "Stephens",
+      "jersey": 25,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.7,
+        "finishing": 69.8,
+        "ball_handling": 67.0,
+        "passing": 69.8,
+        "perimeter_defense": 69.0,
+        "interior_defense": 66.5,
+        "rebounding": 66.2,
+        "speed": 62.6,
+        "strength": 65.4,
+        "stamina": 61.5
+      },
+      "potential": 78.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_08",
+      "first_name": "Chase",
+      "last_name": "Tucker",
+      "jersey": 12,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 73.0,
+        "finishing": 69.1,
+        "ball_handling": 68.0,
+        "passing": 58.2,
+        "perimeter_defense": 83.5,
+        "interior_defense": 72.1,
+        "rebounding": 66.1,
+        "speed": 73.3,
+        "strength": 62.9,
+        "stamina": 82.4
+      },
+      "potential": 76.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_09",
+      "first_name": "Caleb",
+      "last_name": "Cunningham",
+      "jersey": 15,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 68.2,
+        "finishing": 80.0,
+        "ball_handling": 61.7,
+        "passing": 70.7,
+        "perimeter_defense": 66.0,
+        "interior_defense": 74.1,
+        "rebounding": 69.8,
+        "speed": 68.0,
+        "strength": 78.2,
+        "stamina": 61.3
+      },
+      "potential": 85.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_10",
+      "first_name": "Aiden",
+      "last_name": "Morgan",
+      "jersey": 14,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 60.8,
+        "ball_handling": 56.4,
+        "passing": 66.4,
+        "perimeter_defense": 64.9,
+        "interior_defense": 52.2,
+        "rebounding": 54.8,
+        "speed": 52.5,
+        "strength": 60.8,
+        "stamina": 53.6
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_11",
+      "first_name": "Andre",
+      "last_name": "Herrera",
+      "jersey": 18,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 180
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 51.7,
+        "finishing": 74.2,
+        "ball_handling": 59.5,
+        "passing": 61.3,
+        "perimeter_defense": 58.1,
+        "interior_defense": 68.2,
+        "rebounding": 57.3,
+        "speed": 66.2,
+        "strength": 61.3,
+        "stamina": 57.9
+      },
+      "potential": 72.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_12",
+      "first_name": "Kyle",
+      "last_name": "Jimenez",
+      "jersey": 11,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 65.9,
+        "ball_handling": 56.4,
+        "passing": 56.3,
+        "perimeter_defense": 55.5,
+        "interior_defense": 61.7,
+        "rebounding": 63.5,
+        "speed": 70.4,
+        "strength": 49.6,
+        "stamina": 57.1
+      },
+      "potential": 64.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uconn_2025_13",
+      "first_name": "Hayden",
+      "last_name": "Mendoza",
+      "jersey": 22,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.1,
+        "finishing": 71.5,
+        "ball_handling": 78.9,
+        "passing": 86.8,
+        "perimeter_defense": 68.9,
+        "interior_defense": 71.2,
+        "rebounding": 67.6,
+        "speed": 74.7,
+        "strength": 75.2,
+        "stamina": 71.6
+      },
+      "potential": 81.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

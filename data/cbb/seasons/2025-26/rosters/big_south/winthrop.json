@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "winthrop",
+  "season": "2025-26",
+  "program_talent": 58.9,
+  "coach": {
+    "id": "coach_winthrop",
+    "name": "Winthrop Head Coach",
+    "tendencies": {
+      "pace": 0.47,
+      "three_point_emphasis": 0.45
+    }
+  },
+  "players": [
+    {
+      "id": "winthrop_2025_01",
+      "first_name": "Collin",
+      "last_name": "Kelly",
+      "jersey": 33,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 188
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.3,
+        "finishing": 50.4,
+        "ball_handling": 52.3,
+        "passing": 59.5,
+        "perimeter_defense": 53.9,
+        "interior_defense": 51.4,
+        "rebounding": 47.7,
+        "speed": 50.0,
+        "strength": 49.5,
+        "stamina": 60.8
+      },
+      "potential": 61.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_02",
+      "first_name": "Michael",
+      "last_name": "Gibson",
+      "jersey": 17,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 53.3,
+        "finishing": 53.5,
+        "ball_handling": 67.8,
+        "passing": 76.3,
+        "perimeter_defense": 49.0,
+        "interior_defense": 52.0,
+        "rebounding": 53.8,
+        "speed": 49.4,
+        "strength": 47.5,
+        "stamina": 44.7
+      },
+      "potential": 59.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_03",
+      "first_name": "Preston",
+      "last_name": "Bailey",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 196
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.9,
+        "finishing": 60.4,
+        "ball_handling": 59.3,
+        "passing": 55.5,
+        "perimeter_defense": 61.1,
+        "interior_defense": 54.6,
+        "rebounding": 56.8,
+        "speed": 64.4,
+        "strength": 53.0,
+        "stamina": 54.8
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_04",
+      "first_name": "Zion",
+      "last_name": "Hicks",
+      "jersey": 26,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.5,
+        "finishing": 66.6,
+        "ball_handling": 48.8,
+        "passing": 44.4,
+        "perimeter_defense": 55.5,
+        "interior_defense": 63.1,
+        "rebounding": 46.1,
+        "speed": 56.1,
+        "strength": 55.4,
+        "stamina": 58.0
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_05",
+      "first_name": "Zach",
+      "last_name": "Patterson",
+      "jersey": 4,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 187
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 46.4,
+        "finishing": 40.8,
+        "ball_handling": 59.8,
+        "passing": 47.6,
+        "perimeter_defense": 41.2,
+        "interior_defense": 54.7,
+        "rebounding": 62.0,
+        "speed": 49.3,
+        "strength": 55.1,
+        "stamina": 56.7
+      },
+      "potential": 60.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_06",
+      "first_name": "Cedric",
+      "last_name": "Palmer",
+      "jersey": 2,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 61.7,
+        "ball_handling": 52.3,
+        "passing": 50.9,
+        "perimeter_defense": 50.2,
+        "interior_defense": 53.5,
+        "rebounding": 51.5,
+        "speed": 47.7,
+        "strength": 56.2,
+        "stamina": 59.3
+      },
+      "potential": 59.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_07",
+      "first_name": "Blake",
+      "last_name": "Reynolds",
+      "jersey": 19,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 86.6,
+        "finishing": 60.9,
+        "ball_handling": 60.3,
+        "passing": 68.5,
+        "perimeter_defense": 69.1,
+        "interior_defense": 70.7,
+        "rebounding": 61.5,
+        "speed": 58.9,
+        "strength": 57.9,
+        "stamina": 58.4
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_08",
+      "first_name": "Drew",
+      "last_name": "Marshall",
+      "jersey": 0,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.7,
+        "finishing": 59.1,
+        "ball_handling": 69.3,
+        "passing": 72.1,
+        "perimeter_defense": 56.7,
+        "interior_defense": 72.0,
+        "rebounding": 63.4,
+        "speed": 63.7,
+        "strength": 63.3,
+        "stamina": 65.8
+      },
+      "potential": 77.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_09",
+      "first_name": "Riley",
+      "last_name": "Ellis",
+      "jersey": 11,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 71.8,
+        "ball_handling": 50.3,
+        "passing": 53.7,
+        "perimeter_defense": 59.8,
+        "interior_defense": 61.0,
+        "rebounding": 53.8,
+        "speed": 54.8,
+        "strength": 66.7,
+        "stamina": 51.5
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_10",
+      "first_name": "Shawn",
+      "last_name": "Harrison",
+      "jersey": 13,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 183
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.4,
+        "finishing": 48.8,
+        "ball_handling": 50.8,
+        "passing": 52.9,
+        "perimeter_defense": 66.3,
+        "interior_defense": 58.6,
+        "rebounding": 52.3,
+        "speed": 41.7,
+        "strength": 60.0,
+        "stamina": 53.7
+      },
+      "potential": 63.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_11",
+      "first_name": "Grant",
+      "last_name": "Collins",
+      "jersey": 32,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 185
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 84.8,
+        "finishing": 85.6,
+        "ball_handling": 79.9,
+        "passing": 89.1,
+        "perimeter_defense": 99,
+        "interior_defense": 80.3,
+        "rebounding": 82.5,
+        "speed": 82.0,
+        "strength": 78.9,
+        "stamina": 91.3
+      },
+      "potential": 99.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_12",
+      "first_name": "Tobias",
+      "last_name": "Powell",
+      "jersey": 12,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 191
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 56.3,
+        "finishing": 54.2,
+        "ball_handling": 57.1,
+        "passing": 59.2,
+        "perimeter_defense": 56.5,
+        "interior_defense": 74.0,
+        "rebounding": 79.2,
+        "speed": 64.4,
+        "strength": 58.6,
+        "stamina": 62.5
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "winthrop_2025_13",
+      "first_name": "Michael",
+      "last_name": "Sullivan",
+      "jersey": 28,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 51.2,
+        "finishing": 67.2,
+        "ball_handling": 44.3,
+        "passing": 50.7,
+        "perimeter_defense": 39.1,
+        "interior_defense": 53.6,
+        "rebounding": 57.3,
+        "speed": 66.9,
+        "strength": 63.4,
+        "stamina": 47.8
+      },
+      "potential": 58.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

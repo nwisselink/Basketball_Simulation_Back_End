@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "ball_state",
+  "season": "2025-26",
+  "program_talent": 58.0,
+  "coach": {
+    "id": "coach_ball_state",
+    "name": "Ball State Head Coach",
+    "tendencies": {
+      "pace": 0.45,
+      "three_point_emphasis": 0.51
+    }
+  },
+  "players": [
+    {
+      "id": "ball_state_2025_01",
+      "first_name": "Gavin",
+      "last_name": "Price",
+      "jersey": 12,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 55.1,
+        "ball_handling": 48.8,
+        "passing": 57.6,
+        "perimeter_defense": 70.2,
+        "interior_defense": 70.0,
+        "rebounding": 61.2,
+        "speed": 68.0,
+        "strength": 58.7,
+        "stamina": 62.5
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_02",
+      "first_name": "Cedric",
+      "last_name": "Kone",
+      "jersey": 2,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.0,
+        "finishing": 59.8,
+        "ball_handling": 59.9,
+        "passing": 48.3,
+        "perimeter_defense": 52.5,
+        "interior_defense": 49.1,
+        "rebounding": 59.2,
+        "speed": 54.6,
+        "strength": 55.8,
+        "stamina": 45.4
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_03",
+      "first_name": "Wesley",
+      "last_name": "Ward",
+      "jersey": 25,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 50.1,
+        "finishing": 60.5,
+        "ball_handling": 49.2,
+        "passing": 54.2,
+        "perimeter_defense": 51.6,
+        "interior_defense": 52.7,
+        "rebounding": 53.2,
+        "speed": 56.7,
+        "strength": 55.6,
+        "stamina": 59.0
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_04",
+      "first_name": "Amari",
+      "last_name": "Gordon",
+      "jersey": 31,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 66.5,
+        "ball_handling": 60.5,
+        "passing": 58.3,
+        "perimeter_defense": 63.0,
+        "interior_defense": 57.6,
+        "rebounding": 58.1,
+        "speed": 69.3,
+        "strength": 61.6,
+        "stamina": 66.1
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_05",
+      "first_name": "Kendall",
+      "last_name": "Ross",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.9,
+        "finishing": 64.6,
+        "ball_handling": 63.1,
+        "passing": 70.8,
+        "perimeter_defense": 77.4,
+        "interior_defense": 65.0,
+        "rebounding": 56.5,
+        "speed": 68.3,
+        "strength": 56.0,
+        "stamina": 57.4
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_06",
+      "first_name": "Gavin",
+      "last_name": "Cox",
+      "jersey": 26,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.5,
+        "finishing": 71.4,
+        "ball_handling": 61.2,
+        "passing": 49.5,
+        "perimeter_defense": 42.9,
+        "interior_defense": 43.9,
+        "rebounding": 52.2,
+        "speed": 54.2,
+        "strength": 54.4,
+        "stamina": 59.0
+      },
+      "potential": 66.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_07",
+      "first_name": "Emeka",
+      "last_name": "Henderson",
+      "jersey": 33,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 66.8,
+        "ball_handling": 57.7,
+        "passing": 66.2,
+        "perimeter_defense": 51.2,
+        "interior_defense": 59.9,
+        "rebounding": 62.0,
+        "speed": 75.1,
+        "strength": 67.9,
+        "stamina": 70.6
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_08",
+      "first_name": "Nolan",
+      "last_name": "Traore",
+      "jersey": 19,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 55.1,
+        "ball_handling": 60.3,
+        "passing": 56.5,
+        "perimeter_defense": 58.9,
+        "interior_defense": 58.7,
+        "rebounding": 62.6,
+        "speed": 54.2,
+        "strength": 54.9,
+        "stamina": 57.9
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_09",
+      "first_name": "Victor",
+      "last_name": "Ross",
+      "jersey": 16,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 68.3,
+        "finishing": 58.6,
+        "ball_handling": 61.2,
+        "passing": 65.4,
+        "perimeter_defense": 81.0,
+        "interior_defense": 52.8,
+        "rebounding": 60.3,
+        "speed": 64.8,
+        "strength": 59.5,
+        "stamina": 70.2
+      },
+      "potential": 69.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_10",
+      "first_name": "Gabe",
+      "last_name": "Ruiz",
+      "jersey": 29,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 71.5,
+        "ball_handling": 56.5,
+        "passing": 71.4,
+        "perimeter_defense": 68.8,
+        "interior_defense": 66.2,
+        "rebounding": 66.8,
+        "speed": 66.1,
+        "strength": 68.1,
+        "stamina": 68.6
+      },
+      "potential": 80.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_11",
+      "first_name": "Gerald",
+      "last_name": "Simmons",
+      "jersey": 5,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.2,
+        "finishing": 68.6,
+        "ball_handling": 49.9,
+        "passing": 47.9,
+        "perimeter_defense": 56.3,
+        "interior_defense": 59.4,
+        "rebounding": 51.9,
+        "speed": 55.5,
+        "strength": 64.1,
+        "stamina": 49.1
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_12",
+      "first_name": "Andre",
+      "last_name": "White",
+      "jersey": 15,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 81.3,
+        "finishing": 66.9,
+        "ball_handling": 69.5,
+        "passing": 68.5,
+        "perimeter_defense": 67.8,
+        "interior_defense": 71.7,
+        "rebounding": 70.4,
+        "speed": 63.5,
+        "strength": 68.2,
+        "stamina": 65.6
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ball_state_2025_13",
+      "first_name": "Hassan",
+      "last_name": "Patterson",
+      "jersey": 3,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 57.5,
+        "ball_handling": 60.8,
+        "passing": 65.5,
+        "perimeter_defense": 73.6,
+        "interior_defense": 62.6,
+        "rebounding": 63.3,
+        "speed": 64.2,
+        "strength": 57.2,
+        "stamina": 76.9
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

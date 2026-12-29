@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "northwestern",
+  "season": "2025-26",
+  "program_talent": 64.8,
+  "coach": {
+    "id": "coach_northwestern",
+    "name": "Northwestern Head Coach",
+    "tendencies": {
+      "pace": 0.66,
+      "three_point_emphasis": 0.42
+    }
+  },
+  "players": [
+    {
+      "id": "northwestern_2025_01",
+      "first_name": "Cameron",
+      "last_name": "Achiuwa",
+      "jersey": 10,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 88.8,
+        "finishing": 70.9,
+        "ball_handling": 67.0,
+        "passing": 66.7,
+        "perimeter_defense": 68.9,
+        "interior_defense": 79.4,
+        "rebounding": 75.2,
+        "speed": 66.5,
+        "strength": 63.9,
+        "stamina": 70.3
+      },
+      "potential": 82.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_02",
+      "first_name": "Jack",
+      "last_name": "Gray",
+      "jersey": 19,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 68.2,
+        "finishing": 60.3,
+        "ball_handling": 51.3,
+        "passing": 61.7,
+        "perimeter_defense": 77.6,
+        "interior_defense": 62.7,
+        "rebounding": 66.5,
+        "speed": 59.3,
+        "strength": 55.1,
+        "stamina": 62.6
+      },
+      "potential": 62.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_03",
+      "first_name": "Reggie",
+      "last_name": "Ellis",
+      "jersey": 15,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 186
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 73.5,
+        "finishing": 53.8,
+        "ball_handling": 69.7,
+        "passing": 71.4,
+        "perimeter_defense": 54.2,
+        "interior_defense": 54.6,
+        "rebounding": 59.0,
+        "speed": 61.6,
+        "strength": 57.4,
+        "stamina": 65.3
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_04",
+      "first_name": "Rodney",
+      "last_name": "Thompson",
+      "jersey": 2,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 82.7,
+        "finishing": 65.3,
+        "ball_handling": 75.7,
+        "passing": 69.0,
+        "perimeter_defense": 77.9,
+        "interior_defense": 72.0,
+        "rebounding": 68.2,
+        "speed": 73.0,
+        "strength": 71.8,
+        "stamina": 77.2
+      },
+      "potential": 83.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_05",
+      "first_name": "Caleb",
+      "last_name": "Mills",
+      "jersey": 14,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.1,
+        "finishing": 63.2,
+        "ball_handling": 72.5,
+        "passing": 61.1,
+        "perimeter_defense": 79.1,
+        "interior_defense": 67.5,
+        "rebounding": 73.6,
+        "speed": 66.8,
+        "strength": 67.5,
+        "stamina": 58.9
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_06",
+      "first_name": "Yves",
+      "last_name": "Pierce",
+      "jersey": 3,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 193
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 58.0,
+        "finishing": 69.7,
+        "ball_handling": 64.7,
+        "passing": 58.0,
+        "perimeter_defense": 66.4,
+        "interior_defense": 52.7,
+        "rebounding": 71.1,
+        "speed": 74.3,
+        "strength": 66.5,
+        "stamina": 64.1
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_07",
+      "first_name": "Caleb",
+      "last_name": "Kelly",
+      "jersey": 30,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 68.5,
+        "ball_handling": 57.7,
+        "passing": 60.2,
+        "perimeter_defense": 68.8,
+        "interior_defense": 66.6,
+        "rebounding": 76.2,
+        "speed": 71.8,
+        "strength": 63.0,
+        "stamina": 60.0
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_08",
+      "first_name": "Blake",
+      "last_name": "Howard",
+      "jersey": 12,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 84.8,
+        "finishing": 87.1,
+        "ball_handling": 69.9,
+        "passing": 74.5,
+        "perimeter_defense": 65.5,
+        "interior_defense": 76.6,
+        "rebounding": 74.8,
+        "speed": 83.2,
+        "strength": 67.5,
+        "stamina": 76.9
+      },
+      "potential": 93.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_09",
+      "first_name": "Mason",
+      "last_name": "Ford",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.7,
+        "finishing": 66.2,
+        "ball_handling": 76.8,
+        "passing": 69.1,
+        "perimeter_defense": 73.4,
+        "interior_defense": 61.0,
+        "rebounding": 50.4,
+        "speed": 61.3,
+        "strength": 69.7,
+        "stamina": 62.8
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_10",
+      "first_name": "Chase",
+      "last_name": "Bennett",
+      "jersey": 25,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 63.5,
+        "ball_handling": 56.2,
+        "passing": 86.2,
+        "perimeter_defense": 66.1,
+        "interior_defense": 71.1,
+        "rebounding": 58.5,
+        "speed": 58.7,
+        "strength": 65.4,
+        "stamina": 76.2
+      },
+      "potential": 81.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_11",
+      "first_name": "Gavin",
+      "last_name": "Diallo",
+      "jersey": 28,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.1,
+        "finishing": 59.6,
+        "ball_handling": 70.5,
+        "passing": 74.5,
+        "perimeter_defense": 69.5,
+        "interior_defense": 60.8,
+        "rebounding": 69.9,
+        "speed": 63.4,
+        "strength": 69.6,
+        "stamina": 59.6
+      },
+      "potential": 77.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_12",
+      "first_name": "Tanner",
+      "last_name": "McDonald",
+      "jersey": 21,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.6,
+        "finishing": 68.4,
+        "ball_handling": 62.3,
+        "passing": 67.6,
+        "perimeter_defense": 63.3,
+        "interior_defense": 58.2,
+        "rebounding": 66.8,
+        "speed": 61.0,
+        "strength": 73.4,
+        "stamina": 68.1
+      },
+      "potential": 82.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northwestern_2025_13",
+      "first_name": "Kyrie",
+      "last_name": "Davis",
+      "jersey": 33,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 188
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 81.3,
+        "finishing": 76.7,
+        "ball_handling": 74.2,
+        "passing": 83.4,
+        "perimeter_defense": 77.5,
+        "interior_defense": 75.0,
+        "rebounding": 73.2,
+        "speed": 68.1,
+        "strength": 87.7,
+        "stamina": 84.6
+      },
+      "potential": 90.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

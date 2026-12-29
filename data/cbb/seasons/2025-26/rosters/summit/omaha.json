@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "omaha",
+  "season": "2025-26",
+  "program_talent": 58.4,
+  "coach": {
+    "id": "coach_omaha",
+    "name": "Omaha Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.55
+    }
+  },
+  "players": [
+    {
+      "id": "omaha_2025_01",
+      "first_name": "Tyler",
+      "last_name": "Russell",
+      "jersey": 2,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 69.4,
+        "finishing": 77.6,
+        "ball_handling": 67.2,
+        "passing": 60.8,
+        "perimeter_defense": 68.5,
+        "interior_defense": 54.5,
+        "rebounding": 61.4,
+        "speed": 73.2,
+        "strength": 60.1,
+        "stamina": 61.6
+      },
+      "potential": 77.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_02",
+      "first_name": "Wesley",
+      "last_name": "Morales",
+      "jersey": 27,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 198
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.6,
+        "finishing": 59.7,
+        "ball_handling": 60.8,
+        "passing": 51.9,
+        "perimeter_defense": 54.0,
+        "interior_defense": 64.5,
+        "rebounding": 55.2,
+        "speed": 56.6,
+        "strength": 53.9,
+        "stamina": 53.9
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_03",
+      "first_name": "Mekhi",
+      "last_name": "Murphy",
+      "jersey": 26,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 53.6,
+        "finishing": 55.6,
+        "ball_handling": 51.1,
+        "passing": 56.7,
+        "perimeter_defense": 48.4,
+        "interior_defense": 59.5,
+        "rebounding": 58.2,
+        "speed": 46.3,
+        "strength": 62.9,
+        "stamina": 57.9
+      },
+      "potential": 60.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_04",
+      "first_name": "Chase",
+      "last_name": "Turner",
+      "jersey": 4,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 59.3,
+        "ball_handling": 69.1,
+        "passing": 71.0,
+        "perimeter_defense": 65.6,
+        "interior_defense": 62.9,
+        "rebounding": 75.0,
+        "speed": 54.5,
+        "strength": 59.3,
+        "stamina": 54.2
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_05",
+      "first_name": "Kyrie",
+      "last_name": "Edwards",
+      "jersey": 21,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 178
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.3,
+        "finishing": 53.7,
+        "ball_handling": 55.7,
+        "passing": 55.4,
+        "perimeter_defense": 65.6,
+        "interior_defense": 62.3,
+        "rebounding": 70.9,
+        "speed": 54.4,
+        "strength": 58.9,
+        "stamina": 68.9
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_06",
+      "first_name": "Rodney",
+      "last_name": "Fisher",
+      "jersey": 32,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 58.2,
+        "finishing": 73.0,
+        "ball_handling": 64.1,
+        "passing": 60.5,
+        "perimeter_defense": 63.7,
+        "interior_defense": 50.6,
+        "rebounding": 58.8,
+        "speed": 51.7,
+        "strength": 73.7,
+        "stamina": 53.7
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_07",
+      "first_name": "Malik",
+      "last_name": "Boyd",
+      "jersey": 33,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 66.7,
+        "ball_handling": 57.1,
+        "passing": 70.9,
+        "perimeter_defense": 59.8,
+        "interior_defense": 58.1,
+        "rebounding": 62.1,
+        "speed": 58.8,
+        "strength": 75.8,
+        "stamina": 63.7
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_08",
+      "first_name": "Omari",
+      "last_name": "White",
+      "jersey": 24,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 86.0,
+        "finishing": 63.2,
+        "ball_handling": 69.3,
+        "passing": 59.0,
+        "perimeter_defense": 66.2,
+        "interior_defense": 48.5,
+        "rebounding": 61.0,
+        "speed": 64.6,
+        "strength": 67.0,
+        "stamina": 60.9
+      },
+      "potential": 74.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_09",
+      "first_name": "Zion",
+      "last_name": "Morales",
+      "jersey": 30,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 51.2,
+        "ball_handling": 59.1,
+        "passing": 63.6,
+        "perimeter_defense": 66.2,
+        "interior_defense": 79.9,
+        "rebounding": 71.5,
+        "speed": 58.4,
+        "strength": 60.7,
+        "stamina": 56.8
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_10",
+      "first_name": "Kyle",
+      "last_name": "Ellis",
+      "jersey": 29,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 70.1,
+        "finishing": 66.6,
+        "ball_handling": 58.5,
+        "passing": 74.6,
+        "perimeter_defense": 61.3,
+        "interior_defense": 56.5,
+        "rebounding": 62.0,
+        "speed": 49.9,
+        "strength": 56.9,
+        "stamina": 72.4
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_11",
+      "first_name": "Cormac",
+      "last_name": "James",
+      "jersey": 23,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 196
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.9,
+        "finishing": 65.9,
+        "ball_handling": 48.3,
+        "passing": 75.5,
+        "perimeter_defense": 58.3,
+        "interior_defense": 60.9,
+        "rebounding": 63.0,
+        "speed": 53.2,
+        "strength": 61.4,
+        "stamina": 69.3
+      },
+      "potential": 62.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_12",
+      "first_name": "Malik",
+      "last_name": "Alexander",
+      "jersey": 31,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 67.0,
+        "ball_handling": 61.6,
+        "passing": 63.7,
+        "perimeter_defense": 77.1,
+        "interior_defense": 58.3,
+        "rebounding": 66.0,
+        "speed": 59.6,
+        "strength": 62.0,
+        "stamina": 64.2
+      },
+      "potential": 75.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "omaha_2025_13",
+      "first_name": "Sekou",
+      "last_name": "Fisher",
+      "jersey": 0,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.5,
+        "finishing": 70.0,
+        "ball_handling": 69.2,
+        "passing": 69.7,
+        "perimeter_defense": 68.6,
+        "interior_defense": 66.7,
+        "rebounding": 80.0,
+        "speed": 65.9,
+        "strength": 68.5,
+        "stamina": 73.7
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

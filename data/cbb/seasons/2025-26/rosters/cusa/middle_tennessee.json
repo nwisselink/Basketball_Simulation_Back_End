@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "middle_tennessee",
+  "season": "2025-26",
+  "program_talent": 60.3,
+  "coach": {
+    "id": "coach_middle_tennessee",
+    "name": "Middle Tennessee Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.71
+    }
+  },
+  "players": [
+    {
+      "id": "middle_tennessee_2025_01",
+      "first_name": "Liam",
+      "last_name": "Kim",
+      "jersey": 28,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 193
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 51.8,
+        "finishing": 64.4,
+        "ball_handling": 66.6,
+        "passing": 59.9,
+        "perimeter_defense": 50.7,
+        "interior_defense": 55.4,
+        "rebounding": 58.5,
+        "speed": 63.9,
+        "strength": 62.0,
+        "stamina": 61.6
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_02",
+      "first_name": "Kyrie",
+      "last_name": "Morris",
+      "jersey": 16,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 192
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 53.3,
+        "finishing": 60.4,
+        "ball_handling": 44.6,
+        "passing": 49.2,
+        "perimeter_defense": 44.2,
+        "interior_defense": 55.0,
+        "rebounding": 50.3,
+        "speed": 60.6,
+        "strength": 42.4,
+        "stamina": 39.4
+      },
+      "potential": 53.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_03",
+      "first_name": "Bilal",
+      "last_name": "Castro",
+      "jersey": 25,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.9,
+        "finishing": 75.2,
+        "ball_handling": 57.2,
+        "passing": 58.4,
+        "perimeter_defense": 60.4,
+        "interior_defense": 61.2,
+        "rebounding": 51.9,
+        "speed": 61.0,
+        "strength": 51.0,
+        "stamina": 52.0
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_04",
+      "first_name": "Ethan",
+      "last_name": "Wood",
+      "jersey": 21,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 188
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 50.7,
+        "ball_handling": 63.5,
+        "passing": 71.4,
+        "perimeter_defense": 51.7,
+        "interior_defense": 66.4,
+        "rebounding": 49.8,
+        "speed": 59.2,
+        "strength": 52.8,
+        "stamina": 60.8
+      },
+      "potential": 71.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_05",
+      "first_name": "Leon",
+      "last_name": "Tran",
+      "jersey": 12,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.4,
+        "finishing": 66.9,
+        "ball_handling": 48.2,
+        "passing": 59.8,
+        "perimeter_defense": 53.7,
+        "interior_defense": 55.8,
+        "rebounding": 52.7,
+        "speed": 50.7,
+        "strength": 54.2,
+        "stamina": 51.6
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_06",
+      "first_name": "Hakeem",
+      "last_name": "Alvarez",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.8,
+        "finishing": 70.2,
+        "ball_handling": 60.3,
+        "passing": 90.2,
+        "perimeter_defense": 60.6,
+        "interior_defense": 68.2,
+        "rebounding": 74.2,
+        "speed": 69.9,
+        "strength": 74.8,
+        "stamina": 73.7
+      },
+      "potential": 83.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_07",
+      "first_name": "Collin",
+      "last_name": "Tran",
+      "jersey": 19,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 183
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 69.5,
+        "ball_handling": 64.0,
+        "passing": 65.0,
+        "perimeter_defense": 71.9,
+        "interior_defense": 63.3,
+        "rebounding": 57.6,
+        "speed": 64.1,
+        "strength": 63.5,
+        "stamina": 58.1
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_08",
+      "first_name": "Wyatt",
+      "last_name": "Reynolds",
+      "jersey": 27,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.1,
+        "finishing": 72.2,
+        "ball_handling": 56.9,
+        "passing": 62.5,
+        "perimeter_defense": 57.6,
+        "interior_defense": 58.4,
+        "rebounding": 62.4,
+        "speed": 67.1,
+        "strength": 62.2,
+        "stamina": 57.6
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_09",
+      "first_name": "Ethan",
+      "last_name": "Ramos",
+      "jersey": 32,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 63.3,
+        "ball_handling": 60.8,
+        "passing": 60.8,
+        "perimeter_defense": 66.3,
+        "interior_defense": 58.9,
+        "rebounding": 58.4,
+        "speed": 60.3,
+        "strength": 64.0,
+        "stamina": 60.2
+      },
+      "potential": 70.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_10",
+      "first_name": "Parker",
+      "last_name": "Hunter",
+      "jersey": 14,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 65.4,
+        "finishing": 61.9,
+        "ball_handling": 53.6,
+        "passing": 57.7,
+        "perimeter_defense": 70.1,
+        "interior_defense": 64.4,
+        "rebounding": 51.9,
+        "speed": 53.7,
+        "strength": 64.3,
+        "stamina": 56.8
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_11",
+      "first_name": "Ulysses",
+      "last_name": "Cruz",
+      "jersey": 10,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.2,
+        "finishing": 67.2,
+        "ball_handling": 68.1,
+        "passing": 61.8,
+        "perimeter_defense": 66.1,
+        "interior_defense": 54.8,
+        "rebounding": 68.2,
+        "speed": 84.1,
+        "strength": 55.8,
+        "stamina": 60.0
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_12",
+      "first_name": "Nico",
+      "last_name": "Mason",
+      "jersey": 23,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.7,
+        "finishing": 85.6,
+        "ball_handling": 70.0,
+        "passing": 65.2,
+        "perimeter_defense": 63.7,
+        "interior_defense": 68.4,
+        "rebounding": 68.4,
+        "speed": 73.6,
+        "strength": 57.6,
+        "stamina": 61.2
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "middle_tennessee_2025_13",
+      "first_name": "Oscar",
+      "last_name": "Snyder",
+      "jersey": 24,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 71.1,
+        "finishing": 72.6,
+        "ball_handling": 81.6,
+        "passing": 82.4,
+        "perimeter_defense": 74.8,
+        "interior_defense": 70.8,
+        "rebounding": 68.8,
+        "speed": 79.7,
+        "strength": 72.1,
+        "stamina": 68.8
+      },
+      "potential": 91.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "siena",
+  "season": "2025-26",
+  "program_talent": 58.9,
+  "coach": {
+    "id": "coach_siena",
+    "name": "Siena Head Coach",
+    "tendencies": {
+      "pace": 0.22,
+      "three_point_emphasis": 0.43
+    }
+  },
+  "players": [
+    {
+      "id": "siena_2025_01",
+      "first_name": "Jalen",
+      "last_name": "Carter",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 79.3,
+        "finishing": 59.5,
+        "ball_handling": 59.5,
+        "passing": 69.1,
+        "perimeter_defense": 70.0,
+        "interior_defense": 57.4,
+        "rebounding": 51.6,
+        "speed": 58.3,
+        "strength": 70.6,
+        "stamina": 64.9
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_02",
+      "first_name": "Jalen",
+      "last_name": "Meyer",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 47.9,
+        "finishing": 63.3,
+        "ball_handling": 53.3,
+        "passing": 45.4,
+        "perimeter_defense": 46.3,
+        "interior_defense": 47.8,
+        "rebounding": 52.3,
+        "speed": 50.8,
+        "strength": 50.9,
+        "stamina": 50.6
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_03",
+      "first_name": "Dylan",
+      "last_name": "Howard",
+      "jersey": 0,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 183
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 65.4,
+        "ball_handling": 83.3,
+        "passing": 97.3,
+        "perimeter_defense": 74.8,
+        "interior_defense": 76.4,
+        "rebounding": 78.2,
+        "speed": 68.3,
+        "strength": 69.1,
+        "stamina": 77.2
+      },
+      "potential": 85.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_04",
+      "first_name": "Tobias",
+      "last_name": "Morgan",
+      "jersey": 27,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 56.7,
+        "ball_handling": 67.7,
+        "passing": 69.5,
+        "perimeter_defense": 52.2,
+        "interior_defense": 56.2,
+        "rebounding": 64.6,
+        "speed": 51.7,
+        "strength": 64.6,
+        "stamina": 62.5
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_05",
+      "first_name": "Jordan",
+      "last_name": "Bryant",
+      "jersey": 33,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.5,
+        "finishing": 64.4,
+        "ball_handling": 68.2,
+        "passing": 60.3,
+        "perimeter_defense": 65.6,
+        "interior_defense": 59.4,
+        "rebounding": 58.4,
+        "speed": 66.1,
+        "strength": 60.3,
+        "stamina": 66.1
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_06",
+      "first_name": "Tyler",
+      "last_name": "Johnson",
+      "jersey": 31,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 60.4,
+        "finishing": 51.6,
+        "ball_handling": 53.4,
+        "passing": 55.6,
+        "perimeter_defense": 39.1,
+        "interior_defense": 58.5,
+        "rebounding": 52.2,
+        "speed": 49.8,
+        "strength": 41.8,
+        "stamina": 45.2
+      },
+      "potential": 54.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_07",
+      "first_name": "Ian",
+      "last_name": "Snyder",
+      "jersey": 1,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 67.0,
+        "ball_handling": 52.3,
+        "passing": 55.8,
+        "perimeter_defense": 52.2,
+        "interior_defense": 62.2,
+        "rebounding": 52.8,
+        "speed": 54.9,
+        "strength": 57.7,
+        "stamina": 61.0
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_08",
+      "first_name": "Dylan",
+      "last_name": "Schmidt",
+      "jersey": 10,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 47.3,
+        "finishing": 48.7,
+        "ball_handling": 60.1,
+        "passing": 65.3,
+        "perimeter_defense": 48.0,
+        "interior_defense": 44.1,
+        "rebounding": 46.7,
+        "speed": 56.8,
+        "strength": 48.7,
+        "stamina": 51.8
+      },
+      "potential": 57.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_09",
+      "first_name": "Devin",
+      "last_name": "Schmidt",
+      "jersey": 24,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 48.1,
+        "finishing": 71.4,
+        "ball_handling": 55.0,
+        "passing": 59.6,
+        "perimeter_defense": 54.4,
+        "interior_defense": 49.2,
+        "rebounding": 54.5,
+        "speed": 53.1,
+        "strength": 56.1,
+        "stamina": 60.3
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_10",
+      "first_name": "Anthony",
+      "last_name": "Simpson",
+      "jersey": 12,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 61.4,
+        "ball_handling": 66.5,
+        "passing": 73.4,
+        "perimeter_defense": 65.1,
+        "interior_defense": 66.1,
+        "rebounding": 61.2,
+        "speed": 66.1,
+        "strength": 65.9,
+        "stamina": 51.7
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_11",
+      "first_name": "Kyle",
+      "last_name": "Gardner",
+      "jersey": 28,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 185
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 83.3,
+        "finishing": 62.7,
+        "ball_handling": 63.1,
+        "passing": 65.9,
+        "perimeter_defense": 65.8,
+        "interior_defense": 62.6,
+        "rebounding": 68.0,
+        "speed": 69.2,
+        "strength": 61.8,
+        "stamina": 62.6
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_12",
+      "first_name": "Jabari",
+      "last_name": "Hoffman",
+      "jersey": 29,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 60.3,
+        "ball_handling": 54.2,
+        "passing": 62.0,
+        "perimeter_defense": 83.5,
+        "interior_defense": 61.3,
+        "rebounding": 57.2,
+        "speed": 60.3,
+        "strength": 55.8,
+        "stamina": 72.1
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "siena_2025_13",
+      "first_name": "Tobias",
+      "last_name": "Fisher",
+      "jersey": 3,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 74.8,
+        "finishing": 75.2,
+        "ball_handling": 79.4,
+        "passing": 90.9,
+        "perimeter_defense": 73.3,
+        "interior_defense": 68.6,
+        "rebounding": 79.3,
+        "speed": 64.9,
+        "strength": 80.3,
+        "stamina": 69.3
+      },
+      "potential": 84.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

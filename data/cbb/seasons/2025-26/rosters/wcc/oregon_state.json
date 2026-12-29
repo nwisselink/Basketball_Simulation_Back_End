@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "oregon_state",
+  "season": "2025-26",
+  "program_talent": 63.3,
+  "coach": {
+    "id": "coach_oregon_state",
+    "name": "Oregon State Head Coach",
+    "tendencies": {
+      "pace": 0.31,
+      "three_point_emphasis": 0.1
+    }
+  },
+  "players": [
+    {
+      "id": "oregon_state_2025_01",
+      "first_name": "Elijah",
+      "last_name": "Gardner",
+      "jersey": 12,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.6,
+        "finishing": 74.4,
+        "ball_handling": 70.9,
+        "passing": 83.6,
+        "perimeter_defense": 80.3,
+        "interior_defense": 63.3,
+        "rebounding": 71.4,
+        "speed": 67.4,
+        "strength": 80.5,
+        "stamina": 83.8
+      },
+      "potential": 85.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_02",
+      "first_name": "Reid",
+      "last_name": "Bell",
+      "jersey": 25,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 193
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 72.4,
+        "ball_handling": 73.8,
+        "passing": 68.5,
+        "perimeter_defense": 55.3,
+        "interior_defense": 64.3,
+        "rebounding": 67.0,
+        "speed": 75.1,
+        "strength": 61.4,
+        "stamina": 70.4
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_03",
+      "first_name": "Tyler",
+      "last_name": "Ryan",
+      "jersey": 11,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 198
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 56.7,
+        "finishing": 59.4,
+        "ball_handling": 52.6,
+        "passing": 51.7,
+        "perimeter_defense": 51.2,
+        "interior_defense": 53.4,
+        "rebounding": 59.1,
+        "speed": 57.3,
+        "strength": 46.2,
+        "stamina": 40.4
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_04",
+      "first_name": "Tre",
+      "last_name": "Gardner",
+      "jersey": 18,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 79.7,
+        "finishing": 64.3,
+        "ball_handling": 57.8,
+        "passing": 64.4,
+        "perimeter_defense": 69.5,
+        "interior_defense": 58.8,
+        "rebounding": 78.0,
+        "speed": 61.8,
+        "strength": 65.5,
+        "stamina": 70.9
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_05",
+      "first_name": "Cole",
+      "last_name": "Stewart",
+      "jersey": 29,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.8,
+        "finishing": 92.5,
+        "ball_handling": 67.8,
+        "passing": 56.4,
+        "perimeter_defense": 60.9,
+        "interior_defense": 72.6,
+        "rebounding": 65.0,
+        "speed": 80.7,
+        "strength": 79.0,
+        "stamina": 60.3
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_06",
+      "first_name": "Garrett",
+      "last_name": "Young",
+      "jersey": 13,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 74.3,
+        "finishing": 76.7,
+        "ball_handling": 62.9,
+        "passing": 62.3,
+        "perimeter_defense": 76.7,
+        "interior_defense": 67.0,
+        "rebounding": 65.5,
+        "speed": 66.0,
+        "strength": 72.3,
+        "stamina": 60.5
+      },
+      "potential": 82.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_07",
+      "first_name": "Jack",
+      "last_name": "Powell",
+      "jersey": 30,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.5,
+        "finishing": 62.5,
+        "ball_handling": 60.2,
+        "passing": 59.7,
+        "perimeter_defense": 64.9,
+        "interior_defense": 55.6,
+        "rebounding": 55.5,
+        "speed": 58.8,
+        "strength": 61.0,
+        "stamina": 54.8
+      },
+      "potential": 61.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_08",
+      "first_name": "Xavier",
+      "last_name": "Elliott",
+      "jersey": 22,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 187
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.5,
+        "finishing": 58.0,
+        "ball_handling": 55.6,
+        "passing": 66.5,
+        "perimeter_defense": 68.6,
+        "interior_defense": 61.3,
+        "rebounding": 63.8,
+        "speed": 65.1,
+        "strength": 43.7,
+        "stamina": 51.2
+      },
+      "potential": 64.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_09",
+      "first_name": "Sam",
+      "last_name": "Kelly",
+      "jersey": 17,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 180
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.4,
+        "finishing": 58.0,
+        "ball_handling": 56.7,
+        "passing": 69.6,
+        "perimeter_defense": 58.7,
+        "interior_defense": 58.3,
+        "rebounding": 63.6,
+        "speed": 56.8,
+        "strength": 65.5,
+        "stamina": 67.3
+      },
+      "potential": 84.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_10",
+      "first_name": "Drew",
+      "last_name": "Kelly",
+      "jersey": 33,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 64.0,
+        "ball_handling": 64.6,
+        "passing": 61.4,
+        "perimeter_defense": 75.9,
+        "interior_defense": 72.6,
+        "rebounding": 65.7,
+        "speed": 71.6,
+        "strength": 69.7,
+        "stamina": 56.5
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_11",
+      "first_name": "Jaylen",
+      "last_name": "Wood",
+      "jersey": 20,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 79.0,
+        "finishing": 72.2,
+        "ball_handling": 73.2,
+        "passing": 66.7,
+        "perimeter_defense": 71.2,
+        "interior_defense": 77.1,
+        "rebounding": 63.6,
+        "speed": 78.3,
+        "strength": 65.7,
+        "stamina": 70.4
+      },
+      "potential": 81.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_12",
+      "first_name": "Caleb",
+      "last_name": "Dixon",
+      "jersey": 14,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.0,
+        "finishing": 69.6,
+        "ball_handling": 65.0,
+        "passing": 55.0,
+        "perimeter_defense": 58.3,
+        "interior_defense": 69.6,
+        "rebounding": 60.1,
+        "speed": 72.3,
+        "strength": 64.2,
+        "stamina": 62.5
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oregon_state_2025_13",
+      "first_name": "Mateo",
+      "last_name": "Barnes",
+      "jersey": 5,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 67.8,
+        "finishing": 68.1,
+        "ball_handling": 59.4,
+        "passing": 73.9,
+        "perimeter_defense": 71.0,
+        "interior_defense": 82.2,
+        "rebounding": 78.2,
+        "speed": 64.6,
+        "strength": 64.1,
+        "stamina": 64.4
+      },
+      "potential": 79.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "belmont",
+  "season": "2025-26",
+  "program_talent": 57.7,
+  "coach": {
+    "id": "coach_belmont",
+    "name": "Belmont Head Coach",
+    "tendencies": {
+      "pace": 0.7,
+      "three_point_emphasis": 0.57
+    }
+  },
+  "players": [
+    {
+      "id": "belmont_2025_01",
+      "first_name": "Brandon",
+      "last_name": "Ellis",
+      "jersey": 34,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 191
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.4,
+        "finishing": 53.7,
+        "ball_handling": 52.2,
+        "passing": 51.3,
+        "perimeter_defense": 51.4,
+        "interior_defense": 61.0,
+        "rebounding": 47.8,
+        "speed": 56.9,
+        "strength": 48.3,
+        "stamina": 50.1
+      },
+      "potential": 58.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_02",
+      "first_name": "Pierre",
+      "last_name": "Bamba",
+      "jersey": 24,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 51.6,
+        "finishing": 67.7,
+        "ball_handling": 60.6,
+        "passing": 50.7,
+        "perimeter_defense": 58.5,
+        "interior_defense": 46.4,
+        "rebounding": 45.6,
+        "speed": 57.6,
+        "strength": 47.8,
+        "stamina": 50.6
+      },
+      "potential": 59.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_03",
+      "first_name": "Tre",
+      "last_name": "Hansen",
+      "jersey": 22,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.4,
+        "finishing": 54.4,
+        "ball_handling": 55.0,
+        "passing": 48.2,
+        "perimeter_defense": 64.3,
+        "interior_defense": 57.1,
+        "rebounding": 53.7,
+        "speed": 57.9,
+        "strength": 52.0,
+        "stamina": 53.8
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_04",
+      "first_name": "Ulysses",
+      "last_name": "Alexander",
+      "jersey": 16,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 59.8,
+        "ball_handling": 57.7,
+        "passing": 58.2,
+        "perimeter_defense": 49.5,
+        "interior_defense": 52.4,
+        "rebounding": 44.1,
+        "speed": 56.0,
+        "strength": 63.4,
+        "stamina": 49.2
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_05",
+      "first_name": "Isaiah",
+      "last_name": "Patterson",
+      "jersey": 2,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 179
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 56.2,
+        "finishing": 51.8,
+        "ball_handling": 61.1,
+        "passing": 53.6,
+        "perimeter_defense": 54.6,
+        "interior_defense": 71.8,
+        "rebounding": 54.6,
+        "speed": 52.6,
+        "strength": 54.1,
+        "stamina": 58.5
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_06",
+      "first_name": "Michael",
+      "last_name": "Evans",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 52.1,
+        "finishing": 65.2,
+        "ball_handling": 53.3,
+        "passing": 53.9,
+        "perimeter_defense": 60.0,
+        "interior_defense": 45.8,
+        "rebounding": 54.7,
+        "speed": 51.0,
+        "strength": 61.4,
+        "stamina": 56.5
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_07",
+      "first_name": "Brady",
+      "last_name": "Butler",
+      "jersey": 5,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 66.8,
+        "ball_handling": 66.9,
+        "passing": 66.0,
+        "perimeter_defense": 82.0,
+        "interior_defense": 68.0,
+        "rebounding": 72.0,
+        "speed": 63.5,
+        "strength": 67.4,
+        "stamina": 67.0
+      },
+      "potential": 78.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_08",
+      "first_name": "Hakeem",
+      "last_name": "Simpson",
+      "jersey": 3,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 69.6,
+        "finishing": 75.6,
+        "ball_handling": 65.7,
+        "passing": 60.6,
+        "perimeter_defense": 55.5,
+        "interior_defense": 58.9,
+        "rebounding": 56.5,
+        "speed": 59.1,
+        "strength": 65.0,
+        "stamina": 64.8
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_09",
+      "first_name": "Emeka",
+      "last_name": "King",
+      "jersey": 31,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 188
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 74.6,
+        "ball_handling": 68.7,
+        "passing": 63.3,
+        "perimeter_defense": 60.9,
+        "interior_defense": 62.2,
+        "rebounding": 60.5,
+        "speed": 66.2,
+        "strength": 73.3,
+        "stamina": 68.8
+      },
+      "potential": 66.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_10",
+      "first_name": "Mason",
+      "last_name": "Holmes",
+      "jersey": 13,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 79.2,
+        "ball_handling": 62.3,
+        "passing": 70.5,
+        "perimeter_defense": 67.2,
+        "interior_defense": 84.3,
+        "rebounding": 72.9,
+        "speed": 73.2,
+        "strength": 81.6,
+        "stamina": 69.1
+      },
+      "potential": 89.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_11",
+      "first_name": "Emeka",
+      "last_name": "Roberts",
+      "jersey": 1,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 73.8,
+        "ball_handling": 64.2,
+        "passing": 61.5,
+        "perimeter_defense": 62.4,
+        "interior_defense": 55.8,
+        "rebounding": 61.4,
+        "speed": 67.8,
+        "strength": 67.4,
+        "stamina": 65.2
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_12",
+      "first_name": "Grant",
+      "last_name": "Jenkins",
+      "jersey": 0,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.2,
+        "finishing": 54.6,
+        "ball_handling": 70.2,
+        "passing": 75.4,
+        "perimeter_defense": 65.0,
+        "interior_defense": 56.9,
+        "rebounding": 60.0,
+        "speed": 61.8,
+        "strength": 62.7,
+        "stamina": 60.9
+      },
+      "potential": 66.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "belmont_2025_13",
+      "first_name": "Ugo",
+      "last_name": "Elliott",
+      "jersey": 17,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 52.6,
+        "ball_handling": 53.0,
+        "passing": 56.7,
+        "perimeter_defense": 61.0,
+        "interior_defense": 57.1,
+        "rebounding": 66.7,
+        "speed": 55.7,
+        "strength": 46.9,
+        "stamina": 55.9
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

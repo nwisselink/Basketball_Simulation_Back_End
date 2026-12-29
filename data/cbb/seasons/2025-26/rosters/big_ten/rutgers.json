@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "rutgers",
+  "season": "2025-26",
+  "program_talent": 64.2,
+  "coach": {
+    "id": "coach_rutgers",
+    "name": "Rutgers Head Coach",
+    "tendencies": {
+      "pace": 0.55,
+      "three_point_emphasis": 0.41
+    }
+  },
+  "players": [
+    {
+      "id": "rutgers_2025_01",
+      "first_name": "Miles",
+      "last_name": "Ford",
+      "jersey": 17,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 83.7,
+        "finishing": 59.7,
+        "ball_handling": 52.1,
+        "passing": 61.2,
+        "perimeter_defense": 66.1,
+        "interior_defense": 65.3,
+        "rebounding": 51.5,
+        "speed": 60.5,
+        "strength": 56.7,
+        "stamina": 59.1
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_02",
+      "first_name": "Ugo",
+      "last_name": "Hunt",
+      "jersey": 5,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 56.9,
+        "ball_handling": 59.6,
+        "passing": 60.3,
+        "perimeter_defense": 62.9,
+        "interior_defense": 58.9,
+        "rebounding": 50.0,
+        "speed": 58.6,
+        "strength": 53.0,
+        "stamina": 46.3
+      },
+      "potential": 64.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_03",
+      "first_name": "Bryce",
+      "last_name": "Murray",
+      "jersey": 25,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 85.0,
+        "finishing": 74.5,
+        "ball_handling": 73.8,
+        "passing": 70.7,
+        "perimeter_defense": 67.5,
+        "interior_defense": 73.5,
+        "rebounding": 75.3,
+        "speed": 78.2,
+        "strength": 72.0,
+        "stamina": 61.9
+      },
+      "potential": 81.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_04",
+      "first_name": "Dante",
+      "last_name": "Dixon",
+      "jersey": 4,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.5,
+        "finishing": 75.3,
+        "ball_handling": 81.5,
+        "passing": 84.9,
+        "perimeter_defense": 67.7,
+        "interior_defense": 64.6,
+        "rebounding": 75.0,
+        "speed": 63.3,
+        "strength": 63.2,
+        "stamina": 68.0
+      },
+      "potential": 77.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_05",
+      "first_name": "Tariq",
+      "last_name": "Reed",
+      "jersey": 0,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 78.9,
+        "finishing": 76.4,
+        "ball_handling": 73.1,
+        "passing": 73.8,
+        "perimeter_defense": 73.8,
+        "interior_defense": 89.0,
+        "rebounding": 84.9,
+        "speed": 57.4,
+        "strength": 72.9,
+        "stamina": 70.3
+      },
+      "potential": 83.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_06",
+      "first_name": "Stephon",
+      "last_name": "Kelly",
+      "jersey": 15,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 68.8,
+        "ball_handling": 76.0,
+        "passing": 56.1,
+        "perimeter_defense": 62.1,
+        "interior_defense": 67.0,
+        "rebounding": 63.0,
+        "speed": 56.4,
+        "strength": 60.5,
+        "stamina": 56.0
+      },
+      "potential": 75.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_07",
+      "first_name": "Garrett",
+      "last_name": "Washington",
+      "jersey": 32,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 65.0,
+        "ball_handling": 67.6,
+        "passing": 57.7,
+        "perimeter_defense": 66.7,
+        "interior_defense": 71.1,
+        "rebounding": 62.4,
+        "speed": 65.0,
+        "strength": 67.3,
+        "stamina": 62.0
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_08",
+      "first_name": "Hayden",
+      "last_name": "Nelson",
+      "jersey": 3,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 185
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.4,
+        "finishing": 61.3,
+        "ball_handling": 69.9,
+        "passing": 76.9,
+        "perimeter_defense": 56.2,
+        "interior_defense": 49.7,
+        "rebounding": 49.9,
+        "speed": 59.6,
+        "strength": 57.5,
+        "stamina": 59.5
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_09",
+      "first_name": "Shawn",
+      "last_name": "Peters",
+      "jersey": 27,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.5,
+        "finishing": 68.8,
+        "ball_handling": 63.9,
+        "passing": 62.1,
+        "perimeter_defense": 82.4,
+        "interior_defense": 65.9,
+        "rebounding": 61.8,
+        "speed": 62.2,
+        "strength": 69.3,
+        "stamina": 60.0
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_10",
+      "first_name": "Gerald",
+      "last_name": "James",
+      "jersey": 20,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 69.8,
+        "finishing": 68.0,
+        "ball_handling": 74.5,
+        "passing": 69.9,
+        "perimeter_defense": 68.0,
+        "interior_defense": 72.1,
+        "rebounding": 71.8,
+        "speed": 69.9,
+        "strength": 60.6,
+        "stamina": 65.6
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_11",
+      "first_name": "Reggie",
+      "last_name": "Traore",
+      "jersey": 1,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.6,
+        "finishing": 63.9,
+        "ball_handling": 60.0,
+        "passing": 67.9,
+        "perimeter_defense": 56.7,
+        "interior_defense": 64.9,
+        "rebounding": 60.2,
+        "speed": 57.9,
+        "strength": 51.3,
+        "stamina": 52.6
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_12",
+      "first_name": "Jack",
+      "last_name": "Wood",
+      "jersey": 19,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.7,
+        "finishing": 49.3,
+        "ball_handling": 50.3,
+        "passing": 69.6,
+        "perimeter_defense": 53.4,
+        "interior_defense": 48.6,
+        "rebounding": 50.5,
+        "speed": 62.1,
+        "strength": 49.8,
+        "stamina": 72.8
+      },
+      "potential": 65.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rutgers_2025_13",
+      "first_name": "Oliver",
+      "last_name": "Watson",
+      "jersey": 33,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 186
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.6,
+        "finishing": 62.6,
+        "ball_handling": 67.2,
+        "passing": 68.3,
+        "perimeter_defense": 64.4,
+        "interior_defense": 80.3,
+        "rebounding": 77.3,
+        "speed": 62.7,
+        "strength": 69.5,
+        "stamina": 70.8
+      },
+      "potential": 72.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "nebraska",
+  "season": "2025-26",
+  "program_talent": 64.9,
+  "coach": {
+    "id": "coach_nebraska",
+    "name": "Nebraska Head Coach",
+    "tendencies": {
+      "pace": 0.58,
+      "three_point_emphasis": 0.24
+    }
+  },
+  "players": [
+    {
+      "id": "nebraska_2025_01",
+      "first_name": "Tanner",
+      "last_name": "Ford",
+      "jersey": 10,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 68.2,
+        "ball_handling": 61.2,
+        "passing": 56.7,
+        "perimeter_defense": 57.0,
+        "interior_defense": 52.3,
+        "rebounding": 59.7,
+        "speed": 52.9,
+        "strength": 60.2,
+        "stamina": 56.2
+      },
+      "potential": 66.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_02",
+      "first_name": "Ulysses",
+      "last_name": "Sullivan",
+      "jersey": 3,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 62.3,
+        "finishing": 47.6,
+        "ball_handling": 50.5,
+        "passing": 48.0,
+        "perimeter_defense": 59.1,
+        "interior_defense": 45.9,
+        "rebounding": 53.0,
+        "speed": 50.8,
+        "strength": 57.0,
+        "stamina": 62.3
+      },
+      "potential": 63.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_03",
+      "first_name": "Ivan",
+      "last_name": "Wallace",
+      "jersey": 18,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.5,
+        "finishing": 81.6,
+        "ball_handling": 61.2,
+        "passing": 63.8,
+        "perimeter_defense": 57.7,
+        "interior_defense": 67.1,
+        "rebounding": 60.1,
+        "speed": 67.2,
+        "strength": 64.8,
+        "stamina": 58.6
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_04",
+      "first_name": "Gavin",
+      "last_name": "Olson",
+      "jersey": 0,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 59.5,
+        "ball_handling": 75.1,
+        "passing": 64.1,
+        "perimeter_defense": 58.8,
+        "interior_defense": 81.2,
+        "rebounding": 70.8,
+        "speed": 66.0,
+        "strength": 59.5,
+        "stamina": 62.9
+      },
+      "potential": 70.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_05",
+      "first_name": "Felix",
+      "last_name": "Mitchell",
+      "jersey": 11,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 179
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.3,
+        "finishing": 57.5,
+        "ball_handling": 81.6,
+        "passing": 82.1,
+        "perimeter_defense": 68.2,
+        "interior_defense": 65.6,
+        "rebounding": 65.4,
+        "speed": 59.6,
+        "strength": 60.3,
+        "stamina": 66.7
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_06",
+      "first_name": "Emeka",
+      "last_name": "Adams",
+      "jersey": 23,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 55.7,
+        "ball_handling": 59.1,
+        "passing": 58.1,
+        "perimeter_defense": 63.9,
+        "interior_defense": 57.9,
+        "rebounding": 55.7,
+        "speed": 54.3,
+        "strength": 56.4,
+        "stamina": 60.8
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_07",
+      "first_name": "Felix",
+      "last_name": "Woods",
+      "jersey": 14,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 55.4,
+        "ball_handling": 52.1,
+        "passing": 50.6,
+        "perimeter_defense": 58.3,
+        "interior_defense": 50.9,
+        "rebounding": 59.0,
+        "speed": 60.5,
+        "strength": 53.1,
+        "stamina": 54.4
+      },
+      "potential": 64.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_08",
+      "first_name": "Noah",
+      "last_name": "Cole",
+      "jersey": 21,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 88.4,
+        "finishing": 68.9,
+        "ball_handling": 73.7,
+        "passing": 73.3,
+        "perimeter_defense": 86.3,
+        "interior_defense": 70.6,
+        "rebounding": 63.3,
+        "speed": 74.2,
+        "strength": 76.8,
+        "stamina": 77.1
+      },
+      "potential": 89.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_09",
+      "first_name": "Mason",
+      "last_name": "Adebayo",
+      "jersey": 28,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 74.0,
+        "finishing": 82.3,
+        "ball_handling": 66.1,
+        "passing": 66.6,
+        "perimeter_defense": 69.5,
+        "interior_defense": 68.7,
+        "rebounding": 68.6,
+        "speed": 65.1,
+        "strength": 64.1,
+        "stamina": 68.4
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_10",
+      "first_name": "Bronny",
+      "last_name": "Hicks",
+      "jersey": 20,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 78.6,
+        "finishing": 79.7,
+        "ball_handling": 77.0,
+        "passing": 82.8,
+        "perimeter_defense": 78.5,
+        "interior_defense": 99,
+        "rebounding": 94.3,
+        "speed": 81.1,
+        "strength": 74.9,
+        "stamina": 90.2
+      },
+      "potential": 94.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_11",
+      "first_name": "Nate",
+      "last_name": "Ford",
+      "jersey": 1,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 74.7,
+        "finishing": 77.5,
+        "ball_handling": 57.4,
+        "passing": 71.2,
+        "perimeter_defense": 66.4,
+        "interior_defense": 68.0,
+        "rebounding": 72.8,
+        "speed": 67.2,
+        "strength": 77.1,
+        "stamina": 66.8
+      },
+      "potential": 82.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_12",
+      "first_name": "Jaylen",
+      "last_name": "Cunningham",
+      "jersey": 30,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 90.7,
+        "finishing": 62.9,
+        "ball_handling": 63.5,
+        "passing": 74.7,
+        "perimeter_defense": 76.5,
+        "interior_defense": 67.4,
+        "rebounding": 63.6,
+        "speed": 66.1,
+        "strength": 59.3,
+        "stamina": 66.0
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nebraska_2025_13",
+      "first_name": "Lucas",
+      "last_name": "Ndiaye",
+      "jersey": 26,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 205
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 80.6,
+        "ball_handling": 68.2,
+        "passing": 65.8,
+        "perimeter_defense": 63.9,
+        "interior_defense": 67.9,
+        "rebounding": 73.4,
+        "speed": 81.2,
+        "strength": 65.3,
+        "stamina": 66.8
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

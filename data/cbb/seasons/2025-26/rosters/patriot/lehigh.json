@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "lehigh",
+  "season": "2025-26",
+  "program_talent": 59.6,
+  "coach": {
+    "id": "coach_lehigh",
+    "name": "Lehigh Head Coach",
+    "tendencies": {
+      "pace": 0.22,
+      "three_point_emphasis": 0.54
+    }
+  },
+  "players": [
+    {
+      "id": "lehigh_2025_01",
+      "first_name": "Cormac",
+      "last_name": "Morris",
+      "jersey": 26,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 48.2,
+        "finishing": 53.9,
+        "ball_handling": 61.5,
+        "passing": 71.2,
+        "perimeter_defense": 57.7,
+        "interior_defense": 51.9,
+        "rebounding": 54.0,
+        "speed": 60.5,
+        "strength": 54.9,
+        "stamina": 49.1
+      },
+      "potential": 60.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_02",
+      "first_name": "Malik",
+      "last_name": "Hawkins",
+      "jersey": 29,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 53.9,
+        "finishing": 69.1,
+        "ball_handling": 54.9,
+        "passing": 54.9,
+        "perimeter_defense": 59.9,
+        "interior_defense": 50.1,
+        "rebounding": 62.7,
+        "speed": 65.3,
+        "strength": 58.8,
+        "stamina": 65.6
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_03",
+      "first_name": "Drew",
+      "last_name": "Kim",
+      "jersey": 10,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 187
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 49.1,
+        "finishing": 71.8,
+        "ball_handling": 50.0,
+        "passing": 59.4,
+        "perimeter_defense": 51.6,
+        "interior_defense": 53.1,
+        "rebounding": 57.0,
+        "speed": 63.7,
+        "strength": 55.2,
+        "stamina": 47.7
+      },
+      "potential": 64.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_04",
+      "first_name": "Xavier",
+      "last_name": "Mbaye",
+      "jersey": 18,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 59.9,
+        "ball_handling": 54.0,
+        "passing": 60.8,
+        "perimeter_defense": 70.1,
+        "interior_defense": 51.5,
+        "rebounding": 52.7,
+        "speed": 51.6,
+        "strength": 59.8,
+        "stamina": 52.9
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_05",
+      "first_name": "Jalen",
+      "last_name": "White",
+      "jersey": 33,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 203
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 51.6,
+        "ball_handling": 45.5,
+        "passing": 60.6,
+        "perimeter_defense": 60.7,
+        "interior_defense": 65.2,
+        "rebounding": 46.3,
+        "speed": 48.1,
+        "strength": 57.7,
+        "stamina": 48.0
+      },
+      "potential": 59.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_06",
+      "first_name": "Gabe",
+      "last_name": "Jimenez",
+      "jersey": 22,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 64.9,
+        "finishing": 79.3,
+        "ball_handling": 66.1,
+        "passing": 63.1,
+        "perimeter_defense": 67.7,
+        "interior_defense": 67.7,
+        "rebounding": 68.2,
+        "speed": 81.8,
+        "strength": 69.0,
+        "stamina": 70.5
+      },
+      "potential": 83.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_07",
+      "first_name": "Gerald",
+      "last_name": "Hart",
+      "jersey": 13,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 200
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.8,
+        "finishing": 72.4,
+        "ball_handling": 62.5,
+        "passing": 59.2,
+        "perimeter_defense": 53.5,
+        "interior_defense": 70.8,
+        "rebounding": 57.2,
+        "speed": 71.0,
+        "strength": 56.2,
+        "stamina": 67.5
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_08",
+      "first_name": "Drew",
+      "last_name": "Roberts",
+      "jersey": 1,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 186
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 66.8,
+        "ball_handling": 63.9,
+        "passing": 78.5,
+        "perimeter_defense": 65.6,
+        "interior_defense": 58.7,
+        "rebounding": 63.7,
+        "speed": 69.1,
+        "strength": 61.7,
+        "stamina": 71.9
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_09",
+      "first_name": "Emeka",
+      "last_name": "Diallo",
+      "jersey": 15,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.0,
+        "finishing": 56.3,
+        "ball_handling": 58.2,
+        "passing": 65.3,
+        "perimeter_defense": 83.4,
+        "interior_defense": 61.9,
+        "rebounding": 53.6,
+        "speed": 67.0,
+        "strength": 54.7,
+        "stamina": 66.1
+      },
+      "potential": 63.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_10",
+      "first_name": "Tyrese",
+      "last_name": "Butler",
+      "jersey": 12,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 82.9,
+        "finishing": 64.3,
+        "ball_handling": 71.3,
+        "passing": 59.6,
+        "perimeter_defense": 64.2,
+        "interior_defense": 78.7,
+        "rebounding": 63.1,
+        "speed": 55.7,
+        "strength": 61.3,
+        "stamina": 63.3
+      },
+      "potential": 83.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_11",
+      "first_name": "Ian",
+      "last_name": "Hamilton",
+      "jersey": 30,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 68.2,
+        "ball_handling": 56.8,
+        "passing": 58.5,
+        "perimeter_defense": 60.8,
+        "interior_defense": 63.3,
+        "rebounding": 54.5,
+        "speed": 56.5,
+        "strength": 53.5,
+        "stamina": 61.1
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_12",
+      "first_name": "Hunter",
+      "last_name": "Herrera",
+      "jersey": 31,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.4,
+        "finishing": 68.8,
+        "ball_handling": 57.7,
+        "passing": 52.1,
+        "perimeter_defense": 72.0,
+        "interior_defense": 62.8,
+        "rebounding": 69.1,
+        "speed": 62.8,
+        "strength": 63.3,
+        "stamina": 62.8
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lehigh_2025_13",
+      "first_name": "DeShawn",
+      "last_name": "Boyd",
+      "jersey": 5,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 186
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 68.5,
+        "ball_handling": 54.6,
+        "passing": 60.7,
+        "perimeter_defense": 56.6,
+        "interior_defense": 69.2,
+        "rebounding": 58.6,
+        "speed": 66.9,
+        "strength": 51.4,
+        "stamina": 55.4
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

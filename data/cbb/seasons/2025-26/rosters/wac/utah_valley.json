@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "utah_valley",
+  "season": "2025-26",
+  "program_talent": 59.4,
+  "coach": {
+    "id": "coach_utah_valley",
+    "name": "Utah Valley Head Coach",
+    "tendencies": {
+      "pace": 0.56,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "utah_valley_2025_01",
+      "first_name": "Walker",
+      "last_name": "James",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.0,
+        "finishing": 47.1,
+        "ball_handling": 64.1,
+        "passing": 55.2,
+        "perimeter_defense": 45.8,
+        "interior_defense": 48.6,
+        "rebounding": 43.1,
+        "speed": 56.7,
+        "strength": 46.5,
+        "stamina": 47.8
+      },
+      "potential": 52.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_02",
+      "first_name": "Blake",
+      "last_name": "Anderson",
+      "jersey": 25,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 51.8,
+        "finishing": 65.9,
+        "ball_handling": 49.8,
+        "passing": 54.3,
+        "perimeter_defense": 53.2,
+        "interior_defense": 47.4,
+        "rebounding": 55.3,
+        "speed": 55.1,
+        "strength": 65.6,
+        "stamina": 54.8
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_03",
+      "first_name": "Victor",
+      "last_name": "Adams",
+      "jersey": 30,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 55.3,
+        "finishing": 52.3,
+        "ball_handling": 45.5,
+        "passing": 54.4,
+        "perimeter_defense": 45.4,
+        "interior_defense": 59.6,
+        "rebounding": 51.3,
+        "speed": 48.4,
+        "strength": 43.0,
+        "stamina": 53.6
+      },
+      "potential": 60.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_04",
+      "first_name": "Mason",
+      "last_name": "Morgan",
+      "jersey": 11,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 54.0,
+        "ball_handling": 60.0,
+        "passing": 61.2,
+        "perimeter_defense": 61.1,
+        "interior_defense": 63.0,
+        "rebounding": 57.2,
+        "speed": 56.3,
+        "strength": 64.7,
+        "stamina": 65.6
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_05",
+      "first_name": "Jaden",
+      "last_name": "Adams",
+      "jersey": 13,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 65.9,
+        "finishing": 54.4,
+        "ball_handling": 51.8,
+        "passing": 52.0,
+        "perimeter_defense": 71.6,
+        "interior_defense": 44.6,
+        "rebounding": 52.1,
+        "speed": 50.7,
+        "strength": 61.7,
+        "stamina": 64.2
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_06",
+      "first_name": "Garrett",
+      "last_name": "Wood",
+      "jersey": 18,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.0,
+        "finishing": 66.5,
+        "ball_handling": 60.5,
+        "passing": 54.1,
+        "perimeter_defense": 57.0,
+        "interior_defense": 62.0,
+        "rebounding": 56.8,
+        "speed": 61.8,
+        "strength": 71.5,
+        "stamina": 55.8
+      },
+      "potential": 65.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_07",
+      "first_name": "Wendell",
+      "last_name": "Miller",
+      "jersey": 2,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 59.8,
+        "ball_handling": 66.9,
+        "passing": 73.9,
+        "perimeter_defense": 60.9,
+        "interior_defense": 57.3,
+        "rebounding": 56.6,
+        "speed": 65.8,
+        "strength": 60.3,
+        "stamina": 64.2
+      },
+      "potential": 76.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_08",
+      "first_name": "Yves",
+      "last_name": "Chavez",
+      "jersey": 4,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 50.9,
+        "finishing": 69.7,
+        "ball_handling": 71.8,
+        "passing": 61.5,
+        "perimeter_defense": 93.2,
+        "interior_defense": 66.8,
+        "rebounding": 58.5,
+        "speed": 66.9,
+        "strength": 61.2,
+        "stamina": 58.6
+      },
+      "potential": 74.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_09",
+      "first_name": "Hassan",
+      "last_name": "Smith",
+      "jersey": 26,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 182
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 70.5,
+        "finishing": 75.6,
+        "ball_handling": 72.8,
+        "passing": 73.8,
+        "perimeter_defense": 63.4,
+        "interior_defense": 75.3,
+        "rebounding": 75.2,
+        "speed": 73.8,
+        "strength": 82.9,
+        "stamina": 65.9
+      },
+      "potential": 83.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_10",
+      "first_name": "Zaire",
+      "last_name": "Myers",
+      "jersey": 16,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.1,
+        "finishing": 59.2,
+        "ball_handling": 63.4,
+        "passing": 66.5,
+        "perimeter_defense": 73.8,
+        "interior_defense": 64.9,
+        "rebounding": 68.8,
+        "speed": 64.1,
+        "strength": 68.0,
+        "stamina": 62.2
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_11",
+      "first_name": "Jalen",
+      "last_name": "Bryant",
+      "jersey": 12,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 74.3,
+        "ball_handling": 75.7,
+        "passing": 62.4,
+        "perimeter_defense": 62.7,
+        "interior_defense": 66.6,
+        "rebounding": 59.5,
+        "speed": 78.2,
+        "strength": 56.2,
+        "stamina": 60.4
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_12",
+      "first_name": "Dylan",
+      "last_name": "Kennedy",
+      "jersey": 5,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 90.3,
+        "finishing": 72.7,
+        "ball_handling": 67.6,
+        "passing": 74.9,
+        "perimeter_defense": 78.9,
+        "interior_defense": 76.3,
+        "rebounding": 78.1,
+        "speed": 70.6,
+        "strength": 81.8,
+        "stamina": 71.8
+      },
+      "potential": 90.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utah_valley_2025_13",
+      "first_name": "Hassan",
+      "last_name": "Stephens",
+      "jersey": 1,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 185
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 65.5,
+        "finishing": 62.2,
+        "ball_handling": 60.5,
+        "passing": 60.5,
+        "perimeter_defense": 52.1,
+        "interior_defense": 64.7,
+        "rebounding": 56.9,
+        "speed": 52.1,
+        "strength": 57.5,
+        "stamina": 55.8
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

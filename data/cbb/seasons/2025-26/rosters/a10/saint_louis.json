@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "saint_louis",
+  "season": "2025-26",
+  "program_talent": 60.2,
+  "coach": {
+    "id": "coach_saint_louis",
+    "name": "Saint Louis Head Coach",
+    "tendencies": {
+      "pace": 0.52,
+      "three_point_emphasis": 0.49
+    }
+  },
+  "players": [
+    {
+      "id": "saint_louis_2025_01",
+      "first_name": "Zion",
+      "last_name": "Hoffman",
+      "jersey": 18,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 218
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.0,
+        "finishing": 69.8,
+        "ball_handling": 58.2,
+        "passing": 56.5,
+        "perimeter_defense": 54.3,
+        "interior_defense": 47.8,
+        "rebounding": 56.1,
+        "speed": 48.1,
+        "strength": 69.8,
+        "stamina": 52.3
+      },
+      "potential": 57.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_02",
+      "first_name": "Cedric",
+      "last_name": "Taylor",
+      "jersey": 30,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.4,
+        "finishing": 52.3,
+        "ball_handling": 47.3,
+        "passing": 44.6,
+        "perimeter_defense": 66.9,
+        "interior_defense": 54.7,
+        "rebounding": 55.7,
+        "speed": 58.7,
+        "strength": 58.0,
+        "stamina": 53.7
+      },
+      "potential": 58.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_03",
+      "first_name": "Shawn",
+      "last_name": "Arnold",
+      "jersey": 31,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 50.9,
+        "finishing": 57.6,
+        "ball_handling": 53.1,
+        "passing": 56.1,
+        "perimeter_defense": 59.4,
+        "interior_defense": 55.2,
+        "rebounding": 52.9,
+        "speed": 60.5,
+        "strength": 59.6,
+        "stamina": 61.1
+      },
+      "potential": 66.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_04",
+      "first_name": "Hassan",
+      "last_name": "Hoffman",
+      "jersey": 3,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 200
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.2,
+        "finishing": 50.4,
+        "ball_handling": 44.1,
+        "passing": 48.3,
+        "perimeter_defense": 53.5,
+        "interior_defense": 66.7,
+        "rebounding": 60.4,
+        "speed": 53.0,
+        "strength": 45.0,
+        "stamina": 57.6
+      },
+      "potential": 63.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_05",
+      "first_name": "Ryan",
+      "last_name": "Kone",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 70.3,
+        "ball_handling": 72.4,
+        "passing": 83.9,
+        "perimeter_defense": 71.4,
+        "interior_defense": 58.9,
+        "rebounding": 59.8,
+        "speed": 63.2,
+        "strength": 67.0,
+        "stamina": 68.1
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_06",
+      "first_name": "Dylan",
+      "last_name": "Wagner",
+      "jersey": 21,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.1,
+        "finishing": 63.1,
+        "ball_handling": 75.6,
+        "passing": 75.8,
+        "perimeter_defense": 63.8,
+        "interior_defense": 58.8,
+        "rebounding": 70.7,
+        "speed": 71.6,
+        "strength": 72.4,
+        "stamina": 73.7
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_07",
+      "first_name": "Xavier",
+      "last_name": "Medina",
+      "jersey": 24,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.5,
+        "finishing": 64.7,
+        "ball_handling": 62.0,
+        "passing": 52.0,
+        "perimeter_defense": 65.4,
+        "interior_defense": 56.8,
+        "rebounding": 51.4,
+        "speed": 56.1,
+        "strength": 66.0,
+        "stamina": 52.6
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_08",
+      "first_name": "Bronny",
+      "last_name": "Barnes",
+      "jersey": 27,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.4,
+        "finishing": 61.1,
+        "ball_handling": 49.6,
+        "passing": 53.2,
+        "perimeter_defense": 51.7,
+        "interior_defense": 55.4,
+        "rebounding": 46.9,
+        "speed": 56.5,
+        "strength": 51.5,
+        "stamina": 59.0
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_09",
+      "first_name": "Gerald",
+      "last_name": "Foster",
+      "jersey": 1,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.7,
+        "finishing": 71.8,
+        "ball_handling": 58.9,
+        "passing": 64.3,
+        "perimeter_defense": 67.9,
+        "interior_defense": 62.1,
+        "rebounding": 64.5,
+        "speed": 57.4,
+        "strength": 55.6,
+        "stamina": 57.5
+      },
+      "potential": 71.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_10",
+      "first_name": "Lamar",
+      "last_name": "Diallo",
+      "jersey": 12,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 81.0,
+        "finishing": 57.7,
+        "ball_handling": 57.9,
+        "passing": 68.9,
+        "perimeter_defense": 79.1,
+        "interior_defense": 64.9,
+        "rebounding": 61.8,
+        "speed": 57.8,
+        "strength": 65.6,
+        "stamina": 64.3
+      },
+      "potential": 72.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_11",
+      "first_name": "Walker",
+      "last_name": "Gibson",
+      "jersey": 16,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.3,
+        "finishing": 78.1,
+        "ball_handling": 68.3,
+        "passing": 62.4,
+        "perimeter_defense": 62.8,
+        "interior_defense": 63.6,
+        "rebounding": 64.9,
+        "speed": 61.1,
+        "strength": 78.8,
+        "stamina": 62.0
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_12",
+      "first_name": "Josiah",
+      "last_name": "Taylor",
+      "jersey": 11,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 56.7,
+        "finishing": 62.9,
+        "ball_handling": 58.0,
+        "passing": 55.6,
+        "perimeter_defense": 74.1,
+        "interior_defense": 58.3,
+        "rebounding": 57.0,
+        "speed": 48.3,
+        "strength": 66.0,
+        "stamina": 55.4
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "saint_louis_2025_13",
+      "first_name": "Nico",
+      "last_name": "Freeman",
+      "jersey": 13,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.1,
+        "finishing": 61.4,
+        "ball_handling": 79.5,
+        "passing": 79.1,
+        "perimeter_defense": 53.0,
+        "interior_defense": 59.7,
+        "rebounding": 63.8,
+        "speed": 61.0,
+        "strength": 60.9,
+        "stamina": 56.5
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

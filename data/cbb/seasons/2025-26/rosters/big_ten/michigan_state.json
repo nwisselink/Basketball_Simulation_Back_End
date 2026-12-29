@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "michigan_state",
+  "season": "2025-26",
+  "program_talent": 61.8,
+  "coach": {
+    "id": "coach_michigan_state",
+    "name": "Michigan State Head Coach",
+    "tendencies": {
+      "pace": 0.6,
+      "three_point_emphasis": 0.49
+    }
+  },
+  "players": [
+    {
+      "id": "michigan_state_2025_01",
+      "first_name": "Luke",
+      "last_name": "Washington",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 51.7,
+        "ball_handling": 59.0,
+        "passing": 78.7,
+        "perimeter_defense": 64.1,
+        "interior_defense": 61.0,
+        "rebounding": 60.0,
+        "speed": 61.3,
+        "strength": 58.5,
+        "stamina": 75.5
+      },
+      "potential": 74.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_02",
+      "first_name": "Wyatt",
+      "last_name": "Simmons",
+      "jersey": 25,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 77.2,
+        "ball_handling": 55.2,
+        "passing": 64.5,
+        "perimeter_defense": 56.7,
+        "interior_defense": 61.5,
+        "rebounding": 57.8,
+        "speed": 67.5,
+        "strength": 78.7,
+        "stamina": 63.8
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_03",
+      "first_name": "Vince",
+      "last_name": "Daniels",
+      "jersey": 32,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 55.3,
+        "finishing": 60.6,
+        "ball_handling": 60.1,
+        "passing": 68.0,
+        "perimeter_defense": 53.9,
+        "interior_defense": 59.0,
+        "rebounding": 56.2,
+        "speed": 56.6,
+        "strength": 60.8,
+        "stamina": 68.5
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_04",
+      "first_name": "Jamal",
+      "last_name": "Watson",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 55.9,
+        "finishing": 50.6,
+        "ball_handling": 46.3,
+        "passing": 49.3,
+        "perimeter_defense": 62.6,
+        "interior_defense": 49.4,
+        "rebounding": 52.9,
+        "speed": 61.8,
+        "strength": 55.9,
+        "stamina": 48.5
+      },
+      "potential": 56.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_05",
+      "first_name": "Hayden",
+      "last_name": "Price",
+      "jersey": 0,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 183
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 60.5,
+        "ball_handling": 65.5,
+        "passing": 79.3,
+        "perimeter_defense": 56.5,
+        "interior_defense": 50.5,
+        "rebounding": 57.1,
+        "speed": 57.4,
+        "strength": 64.7,
+        "stamina": 77.9
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_06",
+      "first_name": "Owen",
+      "last_name": "Long",
+      "jersey": 5,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 186
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 67.7,
+        "ball_handling": 58.1,
+        "passing": 55.9,
+        "perimeter_defense": 52.4,
+        "interior_defense": 55.7,
+        "rebounding": 48.7,
+        "speed": 66.0,
+        "strength": 55.8,
+        "stamina": 58.2
+      },
+      "potential": 68.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_07",
+      "first_name": "Reggie",
+      "last_name": "Fernandez",
+      "jersey": 4,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 197
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 66.4,
+        "finishing": 62.7,
+        "ball_handling": 72.7,
+        "passing": 65.6,
+        "perimeter_defense": 62.6,
+        "interior_defense": 82.1,
+        "rebounding": 74.9,
+        "speed": 60.8,
+        "strength": 67.5,
+        "stamina": 59.6
+      },
+      "potential": 79.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_08",
+      "first_name": "Bennett",
+      "last_name": "Cole",
+      "jersey": 21,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 86.8,
+        "finishing": 67.4,
+        "ball_handling": 65.3,
+        "passing": 72.1,
+        "perimeter_defense": 67.0,
+        "interior_defense": 75.2,
+        "rebounding": 60.3,
+        "speed": 70.0,
+        "strength": 73.8,
+        "stamina": 72.8
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_09",
+      "first_name": "Michael",
+      "last_name": "Kelly",
+      "jersey": 10,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 186
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 68.0,
+        "finishing": 61.0,
+        "ball_handling": 62.7,
+        "passing": 62.9,
+        "perimeter_defense": 64.3,
+        "interior_defense": 56.6,
+        "rebounding": 62.1,
+        "speed": 63.7,
+        "strength": 59.5,
+        "stamina": 59.4
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_10",
+      "first_name": "Mekhi",
+      "last_name": "Snyder",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 69.2,
+        "finishing": 71.3,
+        "ball_handling": 63.6,
+        "passing": 69.2,
+        "perimeter_defense": 56.9,
+        "interior_defense": 75.6,
+        "rebounding": 70.3,
+        "speed": 70.2,
+        "strength": 63.3,
+        "stamina": 64.1
+      },
+      "potential": 77.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_11",
+      "first_name": "Yves",
+      "last_name": "Edwards",
+      "jersey": 14,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 183
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 64.5,
+        "ball_handling": 52.1,
+        "passing": 60.1,
+        "perimeter_defense": 62.7,
+        "interior_defense": 55.1,
+        "rebounding": 49.2,
+        "speed": 61.2,
+        "strength": 52.7,
+        "stamina": 55.8
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_12",
+      "first_name": "Zion",
+      "last_name": "Hart",
+      "jersey": 24,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 179
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.1,
+        "finishing": 63.7,
+        "ball_handling": 58.6,
+        "passing": 69.7,
+        "perimeter_defense": 60.7,
+        "interior_defense": 55.3,
+        "rebounding": 55.6,
+        "speed": 58.0,
+        "strength": 62.9,
+        "stamina": 58.3
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "michigan_state_2025_13",
+      "first_name": "Paolo",
+      "last_name": "Gray",
+      "jersey": 2,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 179
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 65.9,
+        "ball_handling": 65.6,
+        "passing": 76.0,
+        "perimeter_defense": 67.3,
+        "interior_defense": 62.3,
+        "rebounding": 63.1,
+        "speed": 64.9,
+        "strength": 66.0,
+        "stamina": 68.1
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

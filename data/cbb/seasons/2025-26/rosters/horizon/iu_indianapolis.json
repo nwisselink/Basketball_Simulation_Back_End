@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "iu_indianapolis",
+  "season": "2025-26",
+  "program_talent": 56.4,
+  "coach": {
+    "id": "coach_iu_indianapolis",
+    "name": "IU Indianapolis Head Coach",
+    "tendencies": {
+      "pace": 0.47,
+      "three_point_emphasis": 0.74
+    }
+  },
+  "players": [
+    {
+      "id": "iu_indianapolis_2025_01",
+      "first_name": "Nate",
+      "last_name": "Phillips",
+      "jersey": 14,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 47.4,
+        "ball_handling": 46.9,
+        "passing": 67.9,
+        "perimeter_defense": 53.4,
+        "interior_defense": 54.0,
+        "rebounding": 60.4,
+        "speed": 54.1,
+        "strength": 53.6,
+        "stamina": 60.6
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_02",
+      "first_name": "Aiden",
+      "last_name": "Evans",
+      "jersey": 2,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 185
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 74.1,
+        "ball_handling": 65.7,
+        "passing": 64.8,
+        "perimeter_defense": 55.6,
+        "interior_defense": 56.2,
+        "rebounding": 56.5,
+        "speed": 64.6,
+        "strength": 56.5,
+        "stamina": 63.9
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_03",
+      "first_name": "Nnamdi",
+      "last_name": "Sow",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 196
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.4,
+        "finishing": 57.7,
+        "ball_handling": 58.1,
+        "passing": 61.6,
+        "perimeter_defense": 68.5,
+        "interior_defense": 55.2,
+        "rebounding": 56.5,
+        "speed": 55.6,
+        "strength": 47.1,
+        "stamina": 61.0
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_04",
+      "first_name": "Andre",
+      "last_name": "Hicks",
+      "jersey": 24,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.0,
+        "finishing": 64.3,
+        "ball_handling": 70.4,
+        "passing": 73.8,
+        "perimeter_defense": 60.1,
+        "interior_defense": 62.1,
+        "rebounding": 58.0,
+        "speed": 59.3,
+        "strength": 51.3,
+        "stamina": 60.2
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_05",
+      "first_name": "Malik",
+      "last_name": "Moore",
+      "jersey": 12,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 191
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 62.5,
+        "finishing": 55.8,
+        "ball_handling": 57.8,
+        "passing": 49.0,
+        "perimeter_defense": 58.5,
+        "interior_defense": 57.7,
+        "rebounding": 60.4,
+        "speed": 56.8,
+        "strength": 57.6,
+        "stamina": 55.4
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_06",
+      "first_name": "Nolan",
+      "last_name": "Robertson",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 58.5,
+        "ball_handling": 79.5,
+        "passing": 70.7,
+        "perimeter_defense": 54.4,
+        "interior_defense": 55.8,
+        "rebounding": 58.0,
+        "speed": 51.2,
+        "strength": 58.1,
+        "stamina": 55.2
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_07",
+      "first_name": "Kendall",
+      "last_name": "King",
+      "jersey": 31,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 62.9,
+        "ball_handling": 62.6,
+        "passing": 57.5,
+        "perimeter_defense": 58.6,
+        "interior_defense": 55.0,
+        "rebounding": 54.8,
+        "speed": 53.2,
+        "strength": 75.2,
+        "stamina": 61.3
+      },
+      "potential": 62.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_08",
+      "first_name": "Dante",
+      "last_name": "Howard",
+      "jersey": 19,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 49.9,
+        "finishing": 64.0,
+        "ball_handling": 60.3,
+        "passing": 56.5,
+        "perimeter_defense": 53.2,
+        "interior_defense": 47.2,
+        "rebounding": 56.6,
+        "speed": 53.4,
+        "strength": 68.6,
+        "stamina": 66.0
+      },
+      "potential": 61.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_09",
+      "first_name": "Femi",
+      "last_name": "Kelly",
+      "jersey": 13,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 190
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.8,
+        "finishing": 70.1,
+        "ball_handling": 54.8,
+        "passing": 62.4,
+        "perimeter_defense": 57.3,
+        "interior_defense": 57.6,
+        "rebounding": 62.8,
+        "speed": 64.2,
+        "strength": 69.8,
+        "stamina": 58.5
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_10",
+      "first_name": "Luke",
+      "last_name": "Parker",
+      "jersey": 3,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 56.4,
+        "finishing": 51.3,
+        "ball_handling": 58.2,
+        "passing": 44.9,
+        "perimeter_defense": 67.2,
+        "interior_defense": 56.7,
+        "rebounding": 56.5,
+        "speed": 50.9,
+        "strength": 47.7,
+        "stamina": 55.4
+      },
+      "potential": 61.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_11",
+      "first_name": "Omari",
+      "last_name": "Murray",
+      "jersey": 27,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.9,
+        "finishing": 50.4,
+        "ball_handling": 62.0,
+        "passing": 71.8,
+        "perimeter_defense": 62.6,
+        "interior_defense": 55.5,
+        "rebounding": 55.0,
+        "speed": 57.1,
+        "strength": 63.6,
+        "stamina": 74.4
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_12",
+      "first_name": "Felix",
+      "last_name": "Wood",
+      "jersey": 0,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 63.4,
+        "finishing": 76.3,
+        "ball_handling": 55.0,
+        "passing": 59.8,
+        "perimeter_defense": 56.3,
+        "interior_defense": 64.1,
+        "rebounding": 57.1,
+        "speed": 60.1,
+        "strength": 55.8,
+        "stamina": 65.6
+      },
+      "potential": 68.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iu_indianapolis_2025_13",
+      "first_name": "Sekou",
+      "last_name": "Graham",
+      "jersey": 17,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 59.0,
+        "ball_handling": 74.7,
+        "passing": 56.4,
+        "perimeter_defense": 77.6,
+        "interior_defense": 61.1,
+        "rebounding": 66.0,
+        "speed": 60.2,
+        "strength": 60.2,
+        "stamina": 61.1
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

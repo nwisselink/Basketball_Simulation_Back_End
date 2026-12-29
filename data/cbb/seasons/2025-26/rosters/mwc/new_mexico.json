@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "new_mexico",
+  "season": "2025-26",
+  "program_talent": 61.2,
+  "coach": {
+    "id": "coach_new_mexico",
+    "name": "New Mexico Head Coach",
+    "tendencies": {
+      "pace": 0.26,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "new_mexico_2025_01",
+      "first_name": "Keegan",
+      "last_name": "Porter",
+      "jersey": 13,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 189
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 49.2,
+        "finishing": 44.3,
+        "ball_handling": 45.6,
+        "passing": 49.5,
+        "perimeter_defense": 46.0,
+        "interior_defense": 65.0,
+        "rebounding": 63.4,
+        "speed": 49.5,
+        "strength": 57.5,
+        "stamina": 47.7
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_02",
+      "first_name": "Owen",
+      "last_name": "Price",
+      "jersey": 20,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.3,
+        "finishing": 56.7,
+        "ball_handling": 54.0,
+        "passing": 57.5,
+        "perimeter_defense": 55.9,
+        "interior_defense": 76.5,
+        "rebounding": 55.4,
+        "speed": 53.1,
+        "strength": 49.3,
+        "stamina": 56.8
+      },
+      "potential": 60.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_03",
+      "first_name": "Jack",
+      "last_name": "Sullivan",
+      "jersey": 17,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 182
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 57.2,
+        "ball_handling": 61.2,
+        "passing": 59.9,
+        "perimeter_defense": 59.5,
+        "interior_defense": 37.5,
+        "rebounding": 46.6,
+        "speed": 46.1,
+        "strength": 45.0,
+        "stamina": 55.6
+      },
+      "potential": 58.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_04",
+      "first_name": "Ian",
+      "last_name": "Hart",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 58.8,
+        "ball_handling": 51.6,
+        "passing": 45.3,
+        "perimeter_defense": 68.0,
+        "interior_defense": 50.7,
+        "rebounding": 56.2,
+        "speed": 61.4,
+        "strength": 54.2,
+        "stamina": 56.6
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_05",
+      "first_name": "Kyle",
+      "last_name": "Gordon",
+      "jersey": 16,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 179
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 60.1,
+        "ball_handling": 68.6,
+        "passing": 76.5,
+        "perimeter_defense": 59.2,
+        "interior_defense": 65.6,
+        "rebounding": 62.3,
+        "speed": 58.9,
+        "strength": 64.5,
+        "stamina": 63.2
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_06",
+      "first_name": "Cole",
+      "last_name": "Taylor",
+      "jersey": 29,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 45.1,
+        "ball_handling": 57.9,
+        "passing": 49.2,
+        "perimeter_defense": 55.2,
+        "interior_defense": 61.8,
+        "rebounding": 59.3,
+        "speed": 45.6,
+        "strength": 55.7,
+        "stamina": 53.7
+      },
+      "potential": 59.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_07",
+      "first_name": "Mekhi",
+      "last_name": "Scott",
+      "jersey": 27,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 201
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 66.9,
+        "ball_handling": 67.3,
+        "passing": 69.3,
+        "perimeter_defense": 83.2,
+        "interior_defense": 65.3,
+        "rebounding": 65.3,
+        "speed": 72.7,
+        "strength": 62.5,
+        "stamina": 71.9
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_08",
+      "first_name": "Ulysses",
+      "last_name": "Gomez",
+      "jersey": 15,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 184
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 71.4,
+        "finishing": 93.1,
+        "ball_handling": 64.6,
+        "passing": 70.5,
+        "perimeter_defense": 76.9,
+        "interior_defense": 78.5,
+        "rebounding": 77.9,
+        "speed": 91.9,
+        "strength": 70.7,
+        "stamina": 74.7
+      },
+      "potential": 85.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_09",
+      "first_name": "Logan",
+      "last_name": "Sullivan",
+      "jersey": 1,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 51.1,
+        "finishing": 71.5,
+        "ball_handling": 50.9,
+        "passing": 58.1,
+        "perimeter_defense": 55.5,
+        "interior_defense": 58.8,
+        "rebounding": 47.0,
+        "speed": 60.1,
+        "strength": 70.7,
+        "stamina": 54.7
+      },
+      "potential": 63.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_10",
+      "first_name": "Riley",
+      "last_name": "Hicks",
+      "jersey": 32,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 64.9,
+        "ball_handling": 59.4,
+        "passing": 65.8,
+        "perimeter_defense": 83.7,
+        "interior_defense": 66.0,
+        "rebounding": 60.0,
+        "speed": 62.9,
+        "strength": 67.3,
+        "stamina": 62.7
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_11",
+      "first_name": "Wesley",
+      "last_name": "Rose",
+      "jersey": 31,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 181
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.0,
+        "finishing": 65.7,
+        "ball_handling": 80.6,
+        "passing": 70.2,
+        "perimeter_defense": 65.9,
+        "interior_defense": 66.1,
+        "rebounding": 70.2,
+        "speed": 60.3,
+        "strength": 70.8,
+        "stamina": 73.2
+      },
+      "potential": 80.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_12",
+      "first_name": "Terrence",
+      "last_name": "Ward",
+      "jersey": 19,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 54.5,
+        "ball_handling": 57.3,
+        "passing": 71.3,
+        "perimeter_defense": 64.3,
+        "interior_defense": 57.9,
+        "rebounding": 57.8,
+        "speed": 55.3,
+        "strength": 56.2,
+        "stamina": 63.7
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_mexico_2025_13",
+      "first_name": "Wesley",
+      "last_name": "Jackson",
+      "jersey": 21,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 198
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.9,
+        "finishing": 60.9,
+        "ball_handling": 66.4,
+        "passing": 76.4,
+        "perimeter_defense": 69.7,
+        "interior_defense": 59.4,
+        "rebounding": 70.2,
+        "speed": 55.6,
+        "strength": 68.6,
+        "stamina": 66.1
+      },
+      "potential": 80.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

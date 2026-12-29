@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "cal_state_northridge",
+  "season": "2025-26",
+  "program_talent": 59.5,
+  "coach": {
+    "id": "coach_cal_state_northridge",
+    "name": "Cal State Northridge Head Coach",
+    "tendencies": {
+      "pace": 0.28,
+      "three_point_emphasis": 0.57
+    }
+  },
+  "players": [
+    {
+      "id": "cal_state_northridge_2025_01",
+      "first_name": "Parker",
+      "last_name": "Fox",
+      "jersey": 3,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.2,
+        "finishing": 54.0,
+        "ball_handling": 62.1,
+        "passing": 63.7,
+        "perimeter_defense": 71.9,
+        "interior_defense": 50.5,
+        "rebounding": 59.9,
+        "speed": 61.0,
+        "strength": 61.5,
+        "stamina": 67.6
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_02",
+      "first_name": "Jaylen",
+      "last_name": "Vasquez",
+      "jersey": 13,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.7,
+        "finishing": 68.9,
+        "ball_handling": 58.6,
+        "passing": 56.3,
+        "perimeter_defense": 62.8,
+        "interior_defense": 72.6,
+        "rebounding": 60.9,
+        "speed": 57.5,
+        "strength": 61.8,
+        "stamina": 62.2
+      },
+      "potential": 65.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_03",
+      "first_name": "Liam",
+      "last_name": "Spencer",
+      "jersey": 10,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 54.6,
+        "ball_handling": 74.6,
+        "passing": 77.9,
+        "perimeter_defense": 64.7,
+        "interior_defense": 58.6,
+        "rebounding": 59.6,
+        "speed": 56.2,
+        "strength": 59.4,
+        "stamina": 55.3
+      },
+      "potential": 64.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_04",
+      "first_name": "Cameron",
+      "last_name": "Wood",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 46.0,
+        "finishing": 66.7,
+        "ball_handling": 54.9,
+        "passing": 54.9,
+        "perimeter_defense": 60.2,
+        "interior_defense": 59.4,
+        "rebounding": 53.7,
+        "speed": 49.4,
+        "strength": 61.5,
+        "stamina": 56.1
+      },
+      "potential": 64.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_05",
+      "first_name": "Collin",
+      "last_name": "Medina",
+      "jersey": 4,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 192
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.9,
+        "finishing": 61.7,
+        "ball_handling": 75.8,
+        "passing": 75.5,
+        "perimeter_defense": 65.3,
+        "interior_defense": 56.4,
+        "rebounding": 65.0,
+        "speed": 51.5,
+        "strength": 64.4,
+        "stamina": 60.6
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_06",
+      "first_name": "Rodney",
+      "last_name": "Brooks",
+      "jersey": 11,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.3,
+        "finishing": 64.5,
+        "ball_handling": 57.9,
+        "passing": 53.5,
+        "perimeter_defense": 79.9,
+        "interior_defense": 55.3,
+        "rebounding": 59.4,
+        "speed": 54.8,
+        "strength": 56.0,
+        "stamina": 64.0
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_07",
+      "first_name": "Amari",
+      "last_name": "Reed",
+      "jersey": 14,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 194
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 55.7,
+        "ball_handling": 61.2,
+        "passing": 55.2,
+        "perimeter_defense": 53.9,
+        "interior_defense": 66.8,
+        "rebounding": 48.2,
+        "speed": 60.7,
+        "strength": 60.3,
+        "stamina": 57.7
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_08",
+      "first_name": "Amari",
+      "last_name": "Dixon",
+      "jersey": 2,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.1,
+        "finishing": 41.8,
+        "ball_handling": 66.4,
+        "passing": 59.2,
+        "perimeter_defense": 47.7,
+        "interior_defense": 52.9,
+        "rebounding": 54.3,
+        "speed": 56.1,
+        "strength": 49.5,
+        "stamina": 59.5
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_09",
+      "first_name": "Malik",
+      "last_name": "Davis",
+      "jersey": 28,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 82.1,
+        "ball_handling": 62.1,
+        "passing": 62.9,
+        "perimeter_defense": 80.5,
+        "interior_defense": 65.2,
+        "rebounding": 73.2,
+        "speed": 65.7,
+        "strength": 76.8,
+        "stamina": 67.9
+      },
+      "potential": 81.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_10",
+      "first_name": "Mason",
+      "last_name": "Rose",
+      "jersey": 1,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 64.9,
+        "finishing": 63.5,
+        "ball_handling": 45.5,
+        "passing": 52.7,
+        "perimeter_defense": 51.6,
+        "interior_defense": 58.4,
+        "rebounding": 55.0,
+        "speed": 60.0,
+        "strength": 44.4,
+        "stamina": 52.5
+      },
+      "potential": 56.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_11",
+      "first_name": "Femi",
+      "last_name": "Hoffman",
+      "jersey": 18,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 80.0,
+        "finishing": 65.7,
+        "ball_handling": 60.8,
+        "passing": 54.3,
+        "perimeter_defense": 63.6,
+        "interior_defense": 61.5,
+        "rebounding": 70.6,
+        "speed": 70.1,
+        "strength": 66.3,
+        "stamina": 66.4
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_12",
+      "first_name": "Tyrese",
+      "last_name": "Stevens",
+      "jersey": 12,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 50.3,
+        "finishing": 68.7,
+        "ball_handling": 64.6,
+        "passing": 81.3,
+        "perimeter_defense": 62.4,
+        "interior_defense": 64.9,
+        "rebounding": 68.1,
+        "speed": 60.7,
+        "strength": 64.7,
+        "stamina": 81.7
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cal_state_northridge_2025_13",
+      "first_name": "Bryce",
+      "last_name": "Diaz",
+      "jersey": 31,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 187
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 54.9,
+        "ball_handling": 79.2,
+        "passing": 70.9,
+        "perimeter_defense": 73.5,
+        "interior_defense": 66.4,
+        "rebounding": 59.2,
+        "speed": 59.4,
+        "strength": 61.4,
+        "stamina": 61.2
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

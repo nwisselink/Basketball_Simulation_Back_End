@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "montana_state",
+  "season": "2025-26",
+  "program_talent": 56.9,
+  "coach": {
+    "id": "coach_montana_state",
+    "name": "Montana State Head Coach",
+    "tendencies": {
+      "pace": 0.38,
+      "three_point_emphasis": 0.39
+    }
+  },
+  "players": [
+    {
+      "id": "montana_state_2025_01",
+      "first_name": "Cole",
+      "last_name": "Campbell",
+      "jersey": 21,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 189
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 38.9,
+        "ball_handling": 57.8,
+        "passing": 49.1,
+        "perimeter_defense": 45.4,
+        "interior_defense": 52.1,
+        "rebounding": 55.8,
+        "speed": 42.0,
+        "strength": 45.5,
+        "stamina": 50.6
+      },
+      "potential": 52.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_02",
+      "first_name": "Oscar",
+      "last_name": "Okafor",
+      "jersey": 12,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 191
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 48.6,
+        "finishing": 68.6,
+        "ball_handling": 56.7,
+        "passing": 51.1,
+        "perimeter_defense": 53.7,
+        "interior_defense": 60.7,
+        "rebounding": 53.6,
+        "speed": 69.7,
+        "strength": 49.0,
+        "stamina": 56.9
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_03",
+      "first_name": "Cormac",
+      "last_name": "Mills",
+      "jersey": 2,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 48.3,
+        "finishing": 57.0,
+        "ball_handling": 57.0,
+        "passing": 69.2,
+        "perimeter_defense": 56.1,
+        "interior_defense": 51.9,
+        "rebounding": 53.0,
+        "speed": 56.1,
+        "strength": 53.0,
+        "stamina": 52.6
+      },
+      "potential": 61.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_04",
+      "first_name": "Hakeem",
+      "last_name": "Stone",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 69.2,
+        "finishing": 55.1,
+        "ball_handling": 48.3,
+        "passing": 57.1,
+        "perimeter_defense": 61.6,
+        "interior_defense": 47.8,
+        "rebounding": 58.5,
+        "speed": 50.1,
+        "strength": 58.3,
+        "stamina": 54.4
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_05",
+      "first_name": "Evan",
+      "last_name": "Taylor",
+      "jersey": 0,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.6,
+        "finishing": 81.2,
+        "ball_handling": 60.5,
+        "passing": 66.9,
+        "perimeter_defense": 61.5,
+        "interior_defense": 50.9,
+        "rebounding": 63.2,
+        "speed": 62.4,
+        "strength": 69.8,
+        "stamina": 66.0
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_06",
+      "first_name": "Aiden",
+      "last_name": "Sullivan",
+      "jersey": 18,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 59.3,
+        "ball_handling": 58.8,
+        "passing": 78.0,
+        "perimeter_defense": 64.1,
+        "interior_defense": 64.5,
+        "rebounding": 79.3,
+        "speed": 68.4,
+        "strength": 64.0,
+        "stamina": 71.1
+      },
+      "potential": 71.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_07",
+      "first_name": "Josiah",
+      "last_name": "Adams",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.2,
+        "finishing": 77.5,
+        "ball_handling": 54.5,
+        "passing": 60.0,
+        "perimeter_defense": 57.1,
+        "interior_defense": 56.3,
+        "rebounding": 51.5,
+        "speed": 66.9,
+        "strength": 59.4,
+        "stamina": 58.3
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_08",
+      "first_name": "Collin",
+      "last_name": "Tucker",
+      "jersey": 31,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 65.3,
+        "finishing": 56.1,
+        "ball_handling": 76.6,
+        "passing": 81.3,
+        "perimeter_defense": 59.4,
+        "interior_defense": 67.6,
+        "rebounding": 62.1,
+        "speed": 67.7,
+        "strength": 62.4,
+        "stamina": 65.0
+      },
+      "potential": 66.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_09",
+      "first_name": "Nico",
+      "last_name": "Mitchell",
+      "jersey": 3,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 52.5,
+        "finishing": 65.3,
+        "ball_handling": 57.9,
+        "passing": 67.2,
+        "perimeter_defense": 76.6,
+        "interior_defense": 66.8,
+        "rebounding": 50.9,
+        "speed": 61.6,
+        "strength": 50.5,
+        "stamina": 50.7
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_10",
+      "first_name": "Tre",
+      "last_name": "Griffin",
+      "jersey": 24,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.7,
+        "finishing": 63.8,
+        "ball_handling": 57.1,
+        "passing": 54.9,
+        "perimeter_defense": 54.0,
+        "interior_defense": 57.9,
+        "rebounding": 65.4,
+        "speed": 69.8,
+        "strength": 64.6,
+        "stamina": 62.4
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_11",
+      "first_name": "Stephon",
+      "last_name": "Harrison",
+      "jersey": 16,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.7,
+        "finishing": 62.7,
+        "ball_handling": 48.5,
+        "passing": 49.6,
+        "perimeter_defense": 54.8,
+        "interior_defense": 51.2,
+        "rebounding": 54.8,
+        "speed": 65.1,
+        "strength": 61.0,
+        "stamina": 60.3
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_12",
+      "first_name": "Ulysses",
+      "last_name": "Davis",
+      "jersey": 27,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 39.6,
+        "finishing": 60.0,
+        "ball_handling": 53.6,
+        "passing": 57.3,
+        "perimeter_defense": 56.0,
+        "interior_defense": 56.6,
+        "rebounding": 65.7,
+        "speed": 47.8,
+        "strength": 54.3,
+        "stamina": 50.9
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "montana_state_2025_13",
+      "first_name": "Miles",
+      "last_name": "Wagner",
+      "jersey": 28,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.5,
+        "finishing": 60.8,
+        "ball_handling": 67.0,
+        "passing": 62.7,
+        "perimeter_defense": 69.2,
+        "interior_defense": 62.1,
+        "rebounding": 67.9,
+        "speed": 51.1,
+        "strength": 69.3,
+        "stamina": 60.5
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

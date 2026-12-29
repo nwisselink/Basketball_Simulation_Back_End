@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "uc_santa_barbara",
+  "season": "2025-26",
+  "program_talent": 56.5,
+  "coach": {
+    "id": "coach_uc_santa_barbara",
+    "name": "UC Santa Barbara Head Coach",
+    "tendencies": {
+      "pace": 0.17,
+      "three_point_emphasis": 0.35
+    }
+  },
+  "players": [
+    {
+      "id": "uc_santa_barbara_2025_01",
+      "first_name": "Amari",
+      "last_name": "Walker",
+      "jersey": 22,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 53.8,
+        "ball_handling": 51.1,
+        "passing": 55.6,
+        "perimeter_defense": 71.0,
+        "interior_defense": 49.8,
+        "rebounding": 58.2,
+        "speed": 60.7,
+        "strength": 47.4,
+        "stamina": 60.5
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_02",
+      "first_name": "Terrence",
+      "last_name": "Davis",
+      "jersey": 11,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 48.8,
+        "finishing": 39.7,
+        "ball_handling": 47.4,
+        "passing": 53.3,
+        "perimeter_defense": 45.8,
+        "interior_defense": 64.0,
+        "rebounding": 52.4,
+        "speed": 53.7,
+        "strength": 57.3,
+        "stamina": 55.3
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_03",
+      "first_name": "Hayden",
+      "last_name": "Bryant",
+      "jersey": 16,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 179
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.7,
+        "finishing": 58.3,
+        "ball_handling": 48.4,
+        "passing": 58.5,
+        "perimeter_defense": 66.8,
+        "interior_defense": 49.6,
+        "rebounding": 53.0,
+        "speed": 50.9,
+        "strength": 52.6,
+        "stamina": 59.8
+      },
+      "potential": 61.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_04",
+      "first_name": "Eli",
+      "last_name": "Simmons",
+      "jersey": 29,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 78.2,
+        "ball_handling": 64.8,
+        "passing": 53.1,
+        "perimeter_defense": 63.2,
+        "interior_defense": 55.6,
+        "rebounding": 54.5,
+        "speed": 66.8,
+        "strength": 72.5,
+        "stamina": 58.8
+      },
+      "potential": 64.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_05",
+      "first_name": "Yves",
+      "last_name": "Harrison",
+      "jersey": 13,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 51.3,
+        "finishing": 46.9,
+        "ball_handling": 62.9,
+        "passing": 64.4,
+        "perimeter_defense": 63.9,
+        "interior_defense": 49.9,
+        "rebounding": 52.1,
+        "speed": 53.3,
+        "strength": 45.6,
+        "stamina": 44.3
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_06",
+      "first_name": "Stephon",
+      "last_name": "Harris",
+      "jersey": 17,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 65.5,
+        "finishing": 69.4,
+        "ball_handling": 51.5,
+        "passing": 49.3,
+        "perimeter_defense": 58.5,
+        "interior_defense": 47.1,
+        "rebounding": 55.1,
+        "speed": 54.2,
+        "strength": 59.9,
+        "stamina": 49.7
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_07",
+      "first_name": "Miles",
+      "last_name": "Burns",
+      "jersey": 32,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.4,
+        "finishing": 61.1,
+        "ball_handling": 58.6,
+        "passing": 57.2,
+        "perimeter_defense": 78.5,
+        "interior_defense": 55.2,
+        "rebounding": 61.4,
+        "speed": 57.1,
+        "strength": 54.9,
+        "stamina": 60.7
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_08",
+      "first_name": "Reggie",
+      "last_name": "Henry",
+      "jersey": 0,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.4,
+        "finishing": 57.1,
+        "ball_handling": 72.1,
+        "passing": 74.9,
+        "perimeter_defense": 57.0,
+        "interior_defense": 64.0,
+        "rebounding": 66.9,
+        "speed": 63.2,
+        "strength": 59.3,
+        "stamina": 50.9
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_09",
+      "first_name": "Noah",
+      "last_name": "Murphy",
+      "jersey": 12,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 50.9,
+        "finishing": 66.1,
+        "ball_handling": 54.8,
+        "passing": 51.1,
+        "perimeter_defense": 58.3,
+        "interior_defense": 60.2,
+        "rebounding": 60.5,
+        "speed": 56.9,
+        "strength": 61.0,
+        "stamina": 56.2
+      },
+      "potential": 71.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_10",
+      "first_name": "Tyler",
+      "last_name": "Ellis",
+      "jersey": 25,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 183
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 55.5,
+        "finishing": 67.9,
+        "ball_handling": 55.6,
+        "passing": 57.9,
+        "perimeter_defense": 80.4,
+        "interior_defense": 55.4,
+        "rebounding": 62.4,
+        "speed": 59.5,
+        "strength": 55.7,
+        "stamina": 59.2
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_11",
+      "first_name": "Liam",
+      "last_name": "Hansen",
+      "jersey": 5,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 59.1,
+        "ball_handling": 70.1,
+        "passing": 56.7,
+        "perimeter_defense": 63.6,
+        "interior_defense": 75.8,
+        "rebounding": 68.2,
+        "speed": 67.3,
+        "strength": 64.1,
+        "stamina": 62.7
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_12",
+      "first_name": "Shawn",
+      "last_name": "Butler",
+      "jersey": 21,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 54.0,
+        "finishing": 76.2,
+        "ball_handling": 60.1,
+        "passing": 68.2,
+        "perimeter_defense": 65.5,
+        "interior_defense": 54.0,
+        "rebounding": 60.2,
+        "speed": 70.0,
+        "strength": 66.4,
+        "stamina": 58.7
+      },
+      "potential": 67.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_santa_barbara_2025_13",
+      "first_name": "Bennett",
+      "last_name": "Young",
+      "jersey": 33,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 47.1,
+        "ball_handling": 59.2,
+        "passing": 71.5,
+        "perimeter_defense": 49.5,
+        "interior_defense": 49.2,
+        "rebounding": 48.3,
+        "speed": 45.5,
+        "strength": 55.1,
+        "stamina": 54.0
+      },
+      "potential": 62.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

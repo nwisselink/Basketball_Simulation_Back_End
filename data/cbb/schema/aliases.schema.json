@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cbb.aliases/v1",
+  "type": "object",
+  "required": ["schema", "normalization", "aliases", "ambiguous"],
+  "properties": {
+    "schema": { "const": "cbb.aliases/v1" },
+    "normalization": { "type": "object" },
+    "aliases": {
+      "type": "object",
+      "description": "team id -> every known spelling. After normalization each spelling must map to exactly one team.",
+      "propertyNames": { "pattern": "^[a-z0-9_]+$" },
+      "additionalProperties": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+    },
+    "ambiguous": {
+      "type": "object",
+      "description": "Spellings that could mean several teams. Lookups on these must fail with the candidate list.",
+      "additionalProperties": { "type": "array", "items": { "type": "string" }, "minItems": 2 }
+    }
+  }
+}

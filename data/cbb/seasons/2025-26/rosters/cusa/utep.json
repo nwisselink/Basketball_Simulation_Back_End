@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "utep",
+  "season": "2025-26",
+  "program_talent": 60.6,
+  "coach": {
+    "id": "coach_utep",
+    "name": "UTEP Head Coach",
+    "tendencies": {
+      "pace": 0.65,
+      "three_point_emphasis": 0.54
+    }
+  },
+  "players": [
+    {
+      "id": "utep_2025_01",
+      "first_name": "Gabe",
+      "last_name": "Campbell",
+      "jersey": 31,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 184
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 66.2,
+        "finishing": 44.9,
+        "ball_handling": 47.3,
+        "passing": 47.5,
+        "perimeter_defense": 44.7,
+        "interior_defense": 46.7,
+        "rebounding": 51.4,
+        "speed": 46.4,
+        "strength": 52.4,
+        "stamina": 48.6
+      },
+      "potential": 56.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_02",
+      "first_name": "Drew",
+      "last_name": "Turner",
+      "jersey": 12,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.0,
+        "finishing": 60.8,
+        "ball_handling": 69.3,
+        "passing": 77.9,
+        "perimeter_defense": 58.8,
+        "interior_defense": 57.0,
+        "rebounding": 56.5,
+        "speed": 65.4,
+        "strength": 58.8,
+        "stamina": 54.2
+      },
+      "potential": 67.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_03",
+      "first_name": "Malik",
+      "last_name": "Richardson",
+      "jersey": 3,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 72.4,
+        "ball_handling": 42.0,
+        "passing": 46.5,
+        "perimeter_defense": 50.1,
+        "interior_defense": 44.5,
+        "rebounding": 48.3,
+        "speed": 67.8,
+        "strength": 57.3,
+        "stamina": 53.5
+      },
+      "potential": 66.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_04",
+      "first_name": "Carter",
+      "last_name": "Porter",
+      "jersey": 5,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 185
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 62.5,
+        "finishing": 63.6,
+        "ball_handling": 47.3,
+        "passing": 56.3,
+        "perimeter_defense": 53.6,
+        "interior_defense": 51.9,
+        "rebounding": 48.3,
+        "speed": 58.9,
+        "strength": 42.0,
+        "stamina": 62.1
+      },
+      "potential": 56.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_05",
+      "first_name": "Ulysses",
+      "last_name": "Ramos",
+      "jersey": 26,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 59.2,
+        "ball_handling": 57.1,
+        "passing": 63.3,
+        "perimeter_defense": 68.5,
+        "interior_defense": 56.4,
+        "rebounding": 54.9,
+        "speed": 65.4,
+        "strength": 67.5,
+        "stamina": 60.7
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_06",
+      "first_name": "Evan",
+      "last_name": "Kone",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 200
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.4,
+        "finishing": 51.0,
+        "ball_handling": 65.2,
+        "passing": 65.4,
+        "perimeter_defense": 63.1,
+        "interior_defense": 65.9,
+        "rebounding": 56.4,
+        "speed": 66.4,
+        "strength": 54.7,
+        "stamina": 64.0
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_07",
+      "first_name": "Gabe",
+      "last_name": "Kone",
+      "jersey": 28,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 48.6,
+        "finishing": 57.2,
+        "ball_handling": 54.8,
+        "passing": 59.0,
+        "perimeter_defense": 67.1,
+        "interior_defense": 48.6,
+        "rebounding": 60.4,
+        "speed": 54.4,
+        "strength": 57.7,
+        "stamina": 57.6
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_08",
+      "first_name": "Kendall",
+      "last_name": "Moreno",
+      "jersey": 18,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 50.3,
+        "finishing": 71.4,
+        "ball_handling": 52.9,
+        "passing": 56.3,
+        "perimeter_defense": 51.6,
+        "interior_defense": 54.9,
+        "rebounding": 55.6,
+        "speed": 62.3,
+        "strength": 48.7,
+        "stamina": 55.5
+      },
+      "potential": 71.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_09",
+      "first_name": "Tanner",
+      "last_name": "Alexander",
+      "jersey": 19,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.7,
+        "finishing": 56.5,
+        "ball_handling": 50.3,
+        "passing": 51.2,
+        "perimeter_defense": 48.8,
+        "interior_defense": 59.3,
+        "rebounding": 52.7,
+        "speed": 62.4,
+        "strength": 55.9,
+        "stamina": 59.9
+      },
+      "potential": 65.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_10",
+      "first_name": "Dylan",
+      "last_name": "Weaver",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 61.2,
+        "ball_handling": 64.7,
+        "passing": 59.9,
+        "perimeter_defense": 67.4,
+        "interior_defense": 85.9,
+        "rebounding": 82.5,
+        "speed": 70.1,
+        "strength": 73.2,
+        "stamina": 72.2
+      },
+      "potential": 87.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_11",
+      "first_name": "Felix",
+      "last_name": "Freeman",
+      "jersey": 33,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 79.3,
+        "finishing": 59.9,
+        "ball_handling": 67.0,
+        "passing": 68.6,
+        "perimeter_defense": 54.3,
+        "interior_defense": 65.8,
+        "rebounding": 57.4,
+        "speed": 61.1,
+        "strength": 59.9,
+        "stamina": 62.6
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_12",
+      "first_name": "Caleb",
+      "last_name": "Ruiz",
+      "jersey": 4,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 66.0,
+        "finishing": 78.5,
+        "ball_handling": 70.9,
+        "passing": 64.4,
+        "perimeter_defense": 52.5,
+        "interior_defense": 72.3,
+        "rebounding": 62.6,
+        "speed": 60.1,
+        "strength": 74.2,
+        "stamina": 54.8
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "utep_2025_13",
+      "first_name": "Devin",
+      "last_name": "Moore",
+      "jersey": 11,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 183
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.5,
+        "finishing": 40.1,
+        "ball_handling": 41.8,
+        "passing": 43.5,
+        "perimeter_defense": 40.9,
+        "interior_defense": 52.1,
+        "rebounding": 49.4,
+        "speed": 48.8,
+        "strength": 48.6,
+        "stamina": 54.1
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

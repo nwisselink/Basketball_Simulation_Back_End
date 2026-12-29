@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "radford",
+  "season": "2025-26",
+  "program_talent": 58.3,
+  "coach": {
+    "id": "coach_radford",
+    "name": "Radford Head Coach",
+    "tendencies": {
+      "pace": 0.59,
+      "three_point_emphasis": 0.71
+    }
+  },
+  "players": [
+    {
+      "id": "radford_2025_01",
+      "first_name": "DeShawn",
+      "last_name": "Morgan",
+      "jersey": 20,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.2,
+        "finishing": 73.7,
+        "ball_handling": 49.5,
+        "passing": 62.1,
+        "perimeter_defense": 51.6,
+        "interior_defense": 54.6,
+        "rebounding": 62.8,
+        "speed": 66.2,
+        "strength": 48.1,
+        "stamina": 56.5
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_02",
+      "first_name": "Sam",
+      "last_name": "Rose",
+      "jersey": 11,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 42.8,
+        "finishing": 58.7,
+        "ball_handling": 40.4,
+        "passing": 45.4,
+        "perimeter_defense": 50.3,
+        "interior_defense": 46.7,
+        "rebounding": 41.6,
+        "speed": 46.9,
+        "strength": 39.7,
+        "stamina": 51.0
+      },
+      "potential": 48.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_03",
+      "first_name": "Evan",
+      "last_name": "Alvarez",
+      "jersey": 5,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 177
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 56.0,
+        "ball_handling": 60.6,
+        "passing": 65.0,
+        "perimeter_defense": 43.5,
+        "interior_defense": 57.9,
+        "rebounding": 57.6,
+        "speed": 59.3,
+        "strength": 55.9,
+        "stamina": 47.1
+      },
+      "potential": 58.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_04",
+      "first_name": "Jalen",
+      "last_name": "Ortiz",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 70.1,
+        "finishing": 62.2,
+        "ball_handling": 56.6,
+        "passing": 61.6,
+        "perimeter_defense": 61.1,
+        "interior_defense": 54.1,
+        "rebounding": 57.1,
+        "speed": 54.6,
+        "strength": 64.8,
+        "stamina": 56.3
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_05",
+      "first_name": "Kobe",
+      "last_name": "Morales",
+      "jersey": 15,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 47.4,
+        "ball_handling": 41.1,
+        "passing": 48.9,
+        "perimeter_defense": 55.7,
+        "interior_defense": 44.2,
+        "rebounding": 48.9,
+        "speed": 52.7,
+        "strength": 46.0,
+        "stamina": 50.6
+      },
+      "potential": 53.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_06",
+      "first_name": "Liam",
+      "last_name": "Brown",
+      "jersey": 23,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 67.9,
+        "finishing": 71.9,
+        "ball_handling": 57.7,
+        "passing": 69.7,
+        "perimeter_defense": 64.8,
+        "interior_defense": 74.9,
+        "rebounding": 64.6,
+        "speed": 80.8,
+        "strength": 60.1,
+        "stamina": 69.6
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_07",
+      "first_name": "Bilal",
+      "last_name": "Herrera",
+      "jersey": 33,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.0,
+        "finishing": 58.9,
+        "ball_handling": 54.4,
+        "passing": 76.3,
+        "perimeter_defense": 61.2,
+        "interior_defense": 61.6,
+        "rebounding": 65.8,
+        "speed": 58.6,
+        "strength": 67.4,
+        "stamina": 72.9
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_08",
+      "first_name": "Andre",
+      "last_name": "Henry",
+      "jersey": 1,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 183
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 69.8,
+        "finishing": 92.2,
+        "ball_handling": 60.8,
+        "passing": 69.0,
+        "perimeter_defense": 61.8,
+        "interior_defense": 68.3,
+        "rebounding": 64.8,
+        "speed": 82.9,
+        "strength": 78.0,
+        "stamina": 74.5
+      },
+      "potential": 77.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_09",
+      "first_name": "Paolo",
+      "last_name": "Warren",
+      "jersey": 13,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 59.9,
+        "ball_handling": 67.9,
+        "passing": 59.4,
+        "perimeter_defense": 70.1,
+        "interior_defense": 61.7,
+        "rebounding": 56.7,
+        "speed": 63.2,
+        "strength": 69.8,
+        "stamina": 62.7
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_10",
+      "first_name": "Ian",
+      "last_name": "Gibson",
+      "jersey": 21,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 50.2,
+        "finishing": 70.4,
+        "ball_handling": 54.5,
+        "passing": 52.4,
+        "perimeter_defense": 49.2,
+        "interior_defense": 55.3,
+        "rebounding": 52.0,
+        "speed": 64.7,
+        "strength": 49.2,
+        "stamina": 44.0
+      },
+      "potential": 58.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_11",
+      "first_name": "Dante",
+      "last_name": "Peters",
+      "jersey": 18,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 51.4,
+        "ball_handling": 54.4,
+        "passing": 64.2,
+        "perimeter_defense": 47.6,
+        "interior_defense": 54.0,
+        "rebounding": 53.9,
+        "speed": 57.8,
+        "strength": 59.6,
+        "stamina": 68.7
+      },
+      "potential": 63.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_12",
+      "first_name": "Anthony",
+      "last_name": "Adams",
+      "jersey": 31,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 80.4,
+        "finishing": 55.6,
+        "ball_handling": 58.5,
+        "passing": 47.5,
+        "perimeter_defense": 55.0,
+        "interior_defense": 51.8,
+        "rebounding": 57.8,
+        "speed": 57.1,
+        "strength": 60.4,
+        "stamina": 57.8
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "radford_2025_13",
+      "first_name": "Michael",
+      "last_name": "Burns",
+      "jersey": 30,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.1,
+        "finishing": 50.7,
+        "ball_handling": 59.3,
+        "passing": 57.7,
+        "perimeter_defense": 75.3,
+        "interior_defense": 55.7,
+        "rebounding": 62.7,
+        "speed": 68.6,
+        "strength": 62.6,
+        "stamina": 49.7
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

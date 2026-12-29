@@ -1,0 +1,23 @@
+{
+  "schema": "cbb.game_result/v1",
+  "game_id": "2025-11-03_norfolk_state_at_duke",
+  "season": "2025-26",
+  "seed": 12345,
+  "final": { "home": 84, "away": 61, "overtimes": 0 },
+  "periods": [
+    { "period": 1, "home": 41, "away": 30 },
+    { "period": 2, "home": 43, "away": 31 }
+  ],
+  "possessions": 68,
+  "team_stats": {
+    "home": { "fgm": 31, "fga": 60, "tpm": 10, "tpa": 25, "ftm": 12, "fta": 16, "oreb": 9, "dreb": 28, "ast": 18, "stl": 7, "blk": 5, "tov": 9, "pf": 14 },
+    "away": { "fgm": 22, "fga": 58, "tpm": 6, "tpa": 22, "ftm": 11, "fta": 15, "oreb": 8, "dreb": 22, "ast": 10, "stl": 5, "blk": 2, "tov": 14, "pf": 17 }
+  },
+  "box_score": {
+    "home": [
+      { "player_id": "duke_2025_01", "min": 32, "pts": 18, "fgm": 7, "fga": 12, "tpm": 2, "tpa": 5, "ftm": 2, "fta": 2, "oreb": 1, "dreb": 4, "ast": 6, "stl": 2, "blk": 0, "tov": 2, "pf": 1 }
+    ],
+    "away": []
+  },
+  "play_by_play_file": null
+}

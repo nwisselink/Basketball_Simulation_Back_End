@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "baylor",
+  "season": "2025-26",
+  "program_talent": 65.0,
+  "coach": {
+    "id": "coach_baylor",
+    "name": "Baylor Head Coach",
+    "tendencies": {
+      "pace": 0.59,
+      "three_point_emphasis": 0.3
+    }
+  },
+  "players": [
+    {
+      "id": "baylor_2025_01",
+      "first_name": "Hayden",
+      "last_name": "Payne",
+      "jersey": 15,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 194
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 57.1,
+        "ball_handling": 57.2,
+        "passing": 63.3,
+        "perimeter_defense": 61.6,
+        "interior_defense": 78.5,
+        "rebounding": 76.3,
+        "speed": 59.2,
+        "strength": 65.5,
+        "stamina": 68.5
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_02",
+      "first_name": "Emeka",
+      "last_name": "Richardson",
+      "jersey": 19,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 81.7,
+        "finishing": 80.3,
+        "ball_handling": 72.8,
+        "passing": 94.1,
+        "perimeter_defense": 77.6,
+        "interior_defense": 82.8,
+        "rebounding": 80.8,
+        "speed": 71.7,
+        "strength": 72.4,
+        "stamina": 85.5
+      },
+      "potential": 89.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_03",
+      "first_name": "Evan",
+      "last_name": "Stevens",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 179
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.2,
+        "finishing": 52.9,
+        "ball_handling": 76.5,
+        "passing": 78.6,
+        "perimeter_defense": 64.0,
+        "interior_defense": 56.0,
+        "rebounding": 57.4,
+        "speed": 61.1,
+        "strength": 60.3,
+        "stamina": 63.4
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_04",
+      "first_name": "Eli",
+      "last_name": "Weaver",
+      "jersey": 20,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 189
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.8,
+        "finishing": 66.1,
+        "ball_handling": 66.8,
+        "passing": 68.3,
+        "perimeter_defense": 77.4,
+        "interior_defense": 63.4,
+        "rebounding": 67.4,
+        "speed": 66.3,
+        "strength": 62.5,
+        "stamina": 70.7
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_05",
+      "first_name": "Wendell",
+      "last_name": "James",
+      "jersey": 0,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.1,
+        "finishing": 80.4,
+        "ball_handling": 65.8,
+        "passing": 65.1,
+        "perimeter_defense": 58.8,
+        "interior_defense": 64.6,
+        "rebounding": 61.3,
+        "speed": 60.6,
+        "strength": 58.0,
+        "stamina": 57.6
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_06",
+      "first_name": "Dylan",
+      "last_name": "Hawkins",
+      "jersey": 18,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 182
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.6,
+        "finishing": 65.8,
+        "ball_handling": 71.3,
+        "passing": 76.9,
+        "perimeter_defense": 62.9,
+        "interior_defense": 58.6,
+        "rebounding": 59.4,
+        "speed": 66.3,
+        "strength": 58.7,
+        "stamina": 55.8
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_07",
+      "first_name": "Oliver",
+      "last_name": "Campbell",
+      "jersey": 26,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 75.3,
+        "finishing": 94.2,
+        "ball_handling": 73.2,
+        "passing": 73.3,
+        "perimeter_defense": 71.2,
+        "interior_defense": 72.5,
+        "rebounding": 79.8,
+        "speed": 89.5,
+        "strength": 72.2,
+        "stamina": 69.4
+      },
+      "potential": 82.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_08",
+      "first_name": "Zaire",
+      "last_name": "Traore",
+      "jersey": 24,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.8,
+        "finishing": 60.0,
+        "ball_handling": 63.0,
+        "passing": 68.9,
+        "perimeter_defense": 66.7,
+        "interior_defense": 55.7,
+        "rebounding": 67.6,
+        "speed": 65.4,
+        "strength": 64.1,
+        "stamina": 59.9
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_09",
+      "first_name": "Wyatt",
+      "last_name": "Washington",
+      "jersey": 32,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 179
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 91.9,
+        "finishing": 67.8,
+        "ball_handling": 79.0,
+        "passing": 70.3,
+        "perimeter_defense": 72.0,
+        "interior_defense": 74.5,
+        "rebounding": 68.8,
+        "speed": 68.0,
+        "strength": 70.4,
+        "stamina": 78.2
+      },
+      "potential": 78.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_10",
+      "first_name": "Tariq",
+      "last_name": "Cox",
+      "jersey": 10,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 194
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.5,
+        "finishing": 70.4,
+        "ball_handling": 71.9,
+        "passing": 76.2,
+        "perimeter_defense": 66.8,
+        "interior_defense": 64.1,
+        "rebounding": 62.9,
+        "speed": 67.1,
+        "strength": 64.9,
+        "stamina": 67.1
+      },
+      "potential": 81.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_11",
+      "first_name": "Eli",
+      "last_name": "Olson",
+      "jersey": 11,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 77.1,
+        "finishing": 78.8,
+        "ball_handling": 66.8,
+        "passing": 64.4,
+        "perimeter_defense": 65.8,
+        "interior_defense": 68.6,
+        "rebounding": 57.7,
+        "speed": 77.3,
+        "strength": 72.5,
+        "stamina": 68.2
+      },
+      "potential": 81.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_12",
+      "first_name": "Jaden",
+      "last_name": "Barnes",
+      "jersey": 23,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 199
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 77.6,
+        "finishing": 67.6,
+        "ball_handling": 73.5,
+        "passing": 74.8,
+        "perimeter_defense": 71.6,
+        "interior_defense": 73.4,
+        "rebounding": 68.7,
+        "speed": 72.5,
+        "strength": 65.4,
+        "stamina": 76.7
+      },
+      "potential": 87.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "baylor_2025_13",
+      "first_name": "Jaden",
+      "last_name": "Green",
+      "jersey": 25,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 47.1,
+        "finishing": 71.8,
+        "ball_handling": 66.7,
+        "passing": 60.4,
+        "perimeter_defense": 63.2,
+        "interior_defense": 60.0,
+        "rebounding": 58.1,
+        "speed": 73.2,
+        "strength": 64.5,
+        "stamina": 69.4
+      },
+      "potential": 74.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

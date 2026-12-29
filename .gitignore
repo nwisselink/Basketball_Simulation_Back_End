@@ -1,0 +1,34 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# The React app, if you put a copy of its repository here
+node_modules/
+frontend/
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Your saved careers
+data/cbb/careers/
+
+# Data you uploaded to the Analytics Lab
+data/cbb/lab/
+
+# Written by batch sims (scripts/run_season.py makes them again). The starting season's rosters stay in.
+data/cbb/stats/
+data/cbb/history.json
+data/cbb/seasons/*
+!data/cbb/seasons/2025-26/
+data/cbb/seasons/2025-26/results/
+data/cbb/seasons/2025-26/schedule.json

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "fordham",
+  "season": "2025-26",
+  "program_talent": 62.4,
+  "coach": {
+    "id": "coach_fordham",
+    "name": "Fordham Head Coach",
+    "tendencies": {
+      "pace": 0.66,
+      "three_point_emphasis": 0.56
+    }
+  },
+  "players": [
+    {
+      "id": "fordham_2025_01",
+      "first_name": "Jordan",
+      "last_name": "Moreno",
+      "jersey": 16,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 67.2,
+        "ball_handling": 65.5,
+        "passing": 66.8,
+        "perimeter_defense": 68.8,
+        "interior_defense": 70.5,
+        "rebounding": 55.1,
+        "speed": 68.0,
+        "strength": 60.3,
+        "stamina": 62.8
+      },
+      "potential": 72.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_02",
+      "first_name": "Ryan",
+      "last_name": "Lewis",
+      "jersey": 31,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.7,
+        "finishing": 56.4,
+        "ball_handling": 67.8,
+        "passing": 46.6,
+        "perimeter_defense": 76.9,
+        "interior_defense": 57.3,
+        "rebounding": 56.0,
+        "speed": 56.0,
+        "strength": 52.5,
+        "stamina": 53.9
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_03",
+      "first_name": "Bryce",
+      "last_name": "Ford",
+      "jersey": 26,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 68.5,
+        "ball_handling": 60.8,
+        "passing": 58.2,
+        "perimeter_defense": 59.9,
+        "interior_defense": 58.6,
+        "rebounding": 63.3,
+        "speed": 59.6,
+        "strength": 72.3,
+        "stamina": 61.5
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_04",
+      "first_name": "Zach",
+      "last_name": "Freeman",
+      "jersey": 12,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 51.8,
+        "finishing": 60.5,
+        "ball_handling": 60.2,
+        "passing": 57.1,
+        "perimeter_defense": 55.1,
+        "interior_defense": 62.1,
+        "rebounding": 65.7,
+        "speed": 63.6,
+        "strength": 61.3,
+        "stamina": 51.3
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_05",
+      "first_name": "Ethan",
+      "last_name": "Ruiz",
+      "jersey": 17,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 64.4,
+        "ball_handling": 67.8,
+        "passing": 74.9,
+        "perimeter_defense": 55.9,
+        "interior_defense": 68.3,
+        "rebounding": 65.3,
+        "speed": 63.0,
+        "strength": 61.4,
+        "stamina": 64.8
+      },
+      "potential": 70.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_06",
+      "first_name": "Pierre",
+      "last_name": "Taylor",
+      "jersey": 22,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 182
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.5,
+        "finishing": 62.8,
+        "ball_handling": 61.4,
+        "passing": 58.6,
+        "perimeter_defense": 56.5,
+        "interior_defense": 74.3,
+        "rebounding": 56.1,
+        "speed": 73.5,
+        "strength": 62.7,
+        "stamina": 53.0
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_07",
+      "first_name": "Brady",
+      "last_name": "Wallace",
+      "jersey": 0,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.3,
+        "finishing": 67.4,
+        "ball_handling": 68.1,
+        "passing": 65.3,
+        "perimeter_defense": 81.1,
+        "interior_defense": 68.6,
+        "rebounding": 59.9,
+        "speed": 64.7,
+        "strength": 71.1,
+        "stamina": 62.9
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_08",
+      "first_name": "Bryce",
+      "last_name": "Adams",
+      "jersey": 25,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.3,
+        "finishing": 70.5,
+        "ball_handling": 54.4,
+        "passing": 66.7,
+        "perimeter_defense": 56.2,
+        "interior_defense": 55.6,
+        "rebounding": 70.7,
+        "speed": 69.1,
+        "strength": 65.1,
+        "stamina": 66.4
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_09",
+      "first_name": "Oliver",
+      "last_name": "Hill",
+      "jersey": 34,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 90.1,
+        "finishing": 69.0,
+        "ball_handling": 68.3,
+        "passing": 79.7,
+        "perimeter_defense": 68.3,
+        "interior_defense": 73.1,
+        "rebounding": 71.7,
+        "speed": 73.3,
+        "strength": 77.7,
+        "stamina": 73.2
+      },
+      "potential": 83.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_10",
+      "first_name": "Kyrie",
+      "last_name": "Adams",
+      "jersey": 19,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 69.5,
+        "finishing": 70.6,
+        "ball_handling": 61.0,
+        "passing": 81.9,
+        "perimeter_defense": 71.4,
+        "interior_defense": 76.7,
+        "rebounding": 71.3,
+        "speed": 68.7,
+        "strength": 65.0,
+        "stamina": 66.8
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_11",
+      "first_name": "Wendell",
+      "last_name": "Daniels",
+      "jersey": 30,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.3,
+        "finishing": 59.4,
+        "ball_handling": 61.5,
+        "passing": 67.8,
+        "perimeter_defense": 61.8,
+        "interior_defense": 59.1,
+        "rebounding": 64.4,
+        "speed": 61.5,
+        "strength": 62.4,
+        "stamina": 54.2
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_12",
+      "first_name": "Amari",
+      "last_name": "Woods",
+      "jersey": 15,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 195
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 55.0,
+        "ball_handling": 61.0,
+        "passing": 70.5,
+        "perimeter_defense": 65.0,
+        "interior_defense": 69.5,
+        "rebounding": 54.6,
+        "speed": 63.6,
+        "strength": 68.1,
+        "stamina": 70.2
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fordham_2025_13",
+      "first_name": "Omari",
+      "last_name": "Snyder",
+      "jersey": 24,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 56.9,
+        "finishing": 53.0,
+        "ball_handling": 63.7,
+        "passing": 61.8,
+        "perimeter_defense": 76.6,
+        "interior_defense": 54.0,
+        "rebounding": 61.9,
+        "speed": 61.6,
+        "strength": 65.0,
+        "stamina": 66.1
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

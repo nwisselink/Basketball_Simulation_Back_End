@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "northern_colorado",
+  "season": "2025-26",
+  "program_talent": 61.2,
+  "coach": {
+    "id": "coach_northern_colorado",
+    "name": "Northern Colorado Head Coach",
+    "tendencies": {
+      "pace": 0.38,
+      "three_point_emphasis": 0.27
+    }
+  },
+  "players": [
+    {
+      "id": "northern_colorado_2025_01",
+      "first_name": "Tyler",
+      "last_name": "Mensah",
+      "jersey": 18,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 52.4,
+        "finishing": 59.9,
+        "ball_handling": 52.7,
+        "passing": 63.3,
+        "perimeter_defense": 70.9,
+        "interior_defense": 59.6,
+        "rebounding": 54.2,
+        "speed": 62.5,
+        "strength": 47.6,
+        "stamina": 53.3
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_02",
+      "first_name": "Darius",
+      "last_name": "Boyd",
+      "jersey": 25,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.5,
+        "finishing": 74.3,
+        "ball_handling": 65.5,
+        "passing": 70.2,
+        "perimeter_defense": 62.5,
+        "interior_defense": 76.8,
+        "rebounding": 76.1,
+        "speed": 58.7,
+        "strength": 76.5,
+        "stamina": 65.5
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_03",
+      "first_name": "Femi",
+      "last_name": "Bailey",
+      "jersey": 4,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 79.9,
+        "finishing": 70.8,
+        "ball_handling": 73.1,
+        "passing": 92.8,
+        "perimeter_defense": 73.0,
+        "interior_defense": 58.3,
+        "rebounding": 67.7,
+        "speed": 68.3,
+        "strength": 68.2,
+        "stamina": 80.6
+      },
+      "potential": 84.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_04",
+      "first_name": "Jalen",
+      "last_name": "Barnes",
+      "jersey": 1,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.4,
+        "finishing": 44.5,
+        "ball_handling": 72.0,
+        "passing": 64.4,
+        "perimeter_defense": 49.1,
+        "interior_defense": 53.0,
+        "rebounding": 54.4,
+        "speed": 53.2,
+        "strength": 47.3,
+        "stamina": 55.3
+      },
+      "potential": 58.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_05",
+      "first_name": "Mekhi",
+      "last_name": "Grant",
+      "jersey": 28,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 181
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 80.3,
+        "finishing": 67.6,
+        "ball_handling": 71.9,
+        "passing": 66.6,
+        "perimeter_defense": 68.3,
+        "interior_defense": 66.6,
+        "rebounding": 61.1,
+        "speed": 66.4,
+        "strength": 67.6,
+        "stamina": 68.9
+      },
+      "potential": 77.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_06",
+      "first_name": "Ethan",
+      "last_name": "Cruz",
+      "jersey": 16,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.4,
+        "finishing": 61.1,
+        "ball_handling": 63.0,
+        "passing": 65.9,
+        "perimeter_defense": 64.0,
+        "interior_defense": 68.0,
+        "rebounding": 63.6,
+        "speed": 69.2,
+        "strength": 62.4,
+        "stamina": 67.1
+      },
+      "potential": 73.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_07",
+      "first_name": "Rodney",
+      "last_name": "Hansen",
+      "jersey": 2,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 75.8,
+        "ball_handling": 59.3,
+        "passing": 62.9,
+        "perimeter_defense": 67.1,
+        "interior_defense": 57.9,
+        "rebounding": 57.6,
+        "speed": 68.4,
+        "strength": 63.8,
+        "stamina": 65.2
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_08",
+      "first_name": "Bronny",
+      "last_name": "Bamba",
+      "jersey": 33,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.0,
+        "finishing": 63.4,
+        "ball_handling": 71.0,
+        "passing": 74.1,
+        "perimeter_defense": 62.3,
+        "interior_defense": 67.8,
+        "rebounding": 58.6,
+        "speed": 61.9,
+        "strength": 54.7,
+        "stamina": 59.4
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_09",
+      "first_name": "Blake",
+      "last_name": "Peterson",
+      "jersey": 22,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 62.0,
+        "finishing": 75.3,
+        "ball_handling": 64.2,
+        "passing": 80.8,
+        "perimeter_defense": 60.3,
+        "interior_defense": 67.7,
+        "rebounding": 68.7,
+        "speed": 63.8,
+        "strength": 61.2,
+        "stamina": 82.6
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_10",
+      "first_name": "Lucas",
+      "last_name": "Lewis",
+      "jersey": 3,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 64.5,
+        "ball_handling": 67.1,
+        "passing": 70.5,
+        "perimeter_defense": 79.1,
+        "interior_defense": 66.2,
+        "rebounding": 65.7,
+        "speed": 61.3,
+        "strength": 63.7,
+        "stamina": 58.8
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_11",
+      "first_name": "Tariq",
+      "last_name": "Black",
+      "jersey": 23,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 188
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.3,
+        "finishing": 65.8,
+        "ball_handling": 60.8,
+        "passing": 63.5,
+        "perimeter_defense": 67.3,
+        "interior_defense": 53.5,
+        "rebounding": 49.5,
+        "speed": 77.1,
+        "strength": 53.5,
+        "stamina": 56.2
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_12",
+      "first_name": "Bronny",
+      "last_name": "Murray",
+      "jersey": 11,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 67.6,
+        "ball_handling": 75.1,
+        "passing": 70.8,
+        "perimeter_defense": 90.2,
+        "interior_defense": 77.2,
+        "rebounding": 84.2,
+        "speed": 74.4,
+        "strength": 74.5,
+        "stamina": 71.3
+      },
+      "potential": 89.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "northern_colorado_2025_13",
+      "first_name": "Reggie",
+      "last_name": "Ryan",
+      "jersey": 32,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 192
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 82.2,
+        "finishing": 59.0,
+        "ball_handling": 63.8,
+        "passing": 53.4,
+        "perimeter_defense": 60.8,
+        "interior_defense": 62.4,
+        "rebounding": 67.0,
+        "speed": 65.7,
+        "strength": 60.5,
+        "stamina": 64.8
+      },
+      "potential": 80.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

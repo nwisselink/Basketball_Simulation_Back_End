@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "dayton",
+  "season": "2025-26",
+  "program_talent": 62.5,
+  "coach": {
+    "id": "coach_dayton",
+    "name": "Dayton Head Coach",
+    "tendencies": {
+      "pace": 0.54,
+      "three_point_emphasis": 0.71
+    }
+  },
+  "players": [
+    {
+      "id": "dayton_2025_01",
+      "first_name": "Shawn",
+      "last_name": "Ortiz",
+      "jersey": 4,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 192
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.9,
+        "finishing": 59.7,
+        "ball_handling": 57.1,
+        "passing": 52.8,
+        "perimeter_defense": 47.4,
+        "interior_defense": 59.2,
+        "rebounding": 53.7,
+        "speed": 65.5,
+        "strength": 65.2,
+        "stamina": 54.8
+      },
+      "potential": 59.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_02",
+      "first_name": "Damian",
+      "last_name": "Campbell",
+      "jersey": 15,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.9,
+        "finishing": 54.7,
+        "ball_handling": 42.7,
+        "passing": 50.6,
+        "perimeter_defense": 69.1,
+        "interior_defense": 55.2,
+        "rebounding": 60.3,
+        "speed": 52.5,
+        "strength": 62.9,
+        "stamina": 49.0
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_03",
+      "first_name": "Cormac",
+      "last_name": "Nichols",
+      "jersey": 19,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 51.0,
+        "finishing": 52.1,
+        "ball_handling": 48.3,
+        "passing": 47.0,
+        "perimeter_defense": 54.3,
+        "interior_defense": 66.5,
+        "rebounding": 67.8,
+        "speed": 56.1,
+        "strength": 59.0,
+        "stamina": 49.9
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_04",
+      "first_name": "Ugo",
+      "last_name": "Hill",
+      "jersey": 25,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 50.0,
+        "finishing": 61.8,
+        "ball_handling": 55.9,
+        "passing": 58.4,
+        "perimeter_defense": 53.5,
+        "interior_defense": 59.3,
+        "rebounding": 63.4,
+        "speed": 73.6,
+        "strength": 57.0,
+        "stamina": 62.9
+      },
+      "potential": 62.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_05",
+      "first_name": "Blake",
+      "last_name": "Crawford",
+      "jersey": 5,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 53.3,
+        "ball_handling": 51.4,
+        "passing": 46.0,
+        "perimeter_defense": 53.8,
+        "interior_defense": 56.0,
+        "rebounding": 45.9,
+        "speed": 50.5,
+        "strength": 55.3,
+        "stamina": 51.9
+      },
+      "potential": 53.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_06",
+      "first_name": "Grant",
+      "last_name": "Patel",
+      "jersey": 26,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.5,
+        "finishing": 55.1,
+        "ball_handling": 60.0,
+        "passing": 47.0,
+        "perimeter_defense": 58.2,
+        "interior_defense": 62.7,
+        "rebounding": 51.7,
+        "speed": 67.4,
+        "strength": 55.9,
+        "stamina": 59.3
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_07",
+      "first_name": "Tanner",
+      "last_name": "Grant",
+      "jersey": 3,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 206
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.6,
+        "finishing": 60.7,
+        "ball_handling": 60.7,
+        "passing": 61.8,
+        "perimeter_defense": 74.9,
+        "interior_defense": 60.2,
+        "rebounding": 60.3,
+        "speed": 65.3,
+        "strength": 64.7,
+        "stamina": 64.7
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_08",
+      "first_name": "Drew",
+      "last_name": "Wagner",
+      "jersey": 33,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 203
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 64.1,
+        "ball_handling": 59.7,
+        "passing": 68.0,
+        "perimeter_defense": 57.1,
+        "interior_defense": 56.2,
+        "rebounding": 58.3,
+        "speed": 62.9,
+        "strength": 62.8,
+        "stamina": 58.4
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_09",
+      "first_name": "Tobias",
+      "last_name": "Vasquez",
+      "jersey": 18,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 58.6,
+        "ball_handling": 65.3,
+        "passing": 66.8,
+        "perimeter_defense": 75.4,
+        "interior_defense": 75.5,
+        "rebounding": 65.2,
+        "speed": 68.8,
+        "strength": 65.4,
+        "stamina": 69.0
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_10",
+      "first_name": "Bennett",
+      "last_name": "Williams",
+      "jersey": 23,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 183
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 84.4,
+        "finishing": 60.5,
+        "ball_handling": 69.4,
+        "passing": 55.6,
+        "perimeter_defense": 62.7,
+        "interior_defense": 60.0,
+        "rebounding": 64.8,
+        "speed": 65.4,
+        "strength": 66.7,
+        "stamina": 58.3
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_11",
+      "first_name": "Terrence",
+      "last_name": "Scott",
+      "jersey": 11,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.2,
+        "finishing": 69.8,
+        "ball_handling": 66.4,
+        "passing": 64.5,
+        "perimeter_defense": 60.2,
+        "interior_defense": 60.7,
+        "rebounding": 65.0,
+        "speed": 65.5,
+        "strength": 65.2,
+        "stamina": 61.6
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_12",
+      "first_name": "Jaylen",
+      "last_name": "Russell",
+      "jersey": 1,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 72.7,
+        "ball_handling": 73.1,
+        "passing": 66.8,
+        "perimeter_defense": 71.3,
+        "interior_defense": 56.7,
+        "rebounding": 60.7,
+        "speed": 70.2,
+        "strength": 64.5,
+        "stamina": 71.6
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "dayton_2025_13",
+      "first_name": "Darius",
+      "last_name": "Henry",
+      "jersey": 32,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 182
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 79.6,
+        "finishing": 62.1,
+        "ball_handling": 69.8,
+        "passing": 69.0,
+        "perimeter_defense": 59.9,
+        "interior_defense": 70.6,
+        "rebounding": 67.9,
+        "speed": 56.6,
+        "strength": 59.5,
+        "stamina": 65.5
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

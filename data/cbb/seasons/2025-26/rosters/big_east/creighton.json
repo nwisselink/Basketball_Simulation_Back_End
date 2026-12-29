@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "creighton",
+  "season": "2025-26",
+  "program_talent": 63.4,
+  "coach": {
+    "id": "coach_creighton",
+    "name": "Creighton Head Coach",
+    "tendencies": {
+      "pace": 0.33,
+      "three_point_emphasis": 0.48
+    }
+  },
+  "players": [
+    {
+      "id": "creighton_2025_01",
+      "first_name": "Grant",
+      "last_name": "Bennett",
+      "jersey": 0,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 73.6,
+        "ball_handling": 57.3,
+        "passing": 55.6,
+        "perimeter_defense": 60.2,
+        "interior_defense": 48.8,
+        "rebounding": 56.8,
+        "speed": 48.2,
+        "strength": 63.8,
+        "stamina": 56.7
+      },
+      "potential": 61.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_02",
+      "first_name": "Hassan",
+      "last_name": "Davis",
+      "jersey": 25,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.5,
+        "finishing": 71.9,
+        "ball_handling": 62.7,
+        "passing": 65.6,
+        "perimeter_defense": 57.7,
+        "interior_defense": 61.1,
+        "rebounding": 60.0,
+        "speed": 57.2,
+        "strength": 67.2,
+        "stamina": 63.1
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_03",
+      "first_name": "Darius",
+      "last_name": "Bryant",
+      "jersey": 4,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 55.9,
+        "finishing": 57.2,
+        "ball_handling": 60.5,
+        "passing": 58.9,
+        "perimeter_defense": 81.1,
+        "interior_defense": 61.7,
+        "rebounding": 52.1,
+        "speed": 70.5,
+        "strength": 56.8,
+        "stamina": 68.1
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_04",
+      "first_name": "Cormac",
+      "last_name": "Freeman",
+      "jersey": 15,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 67.2,
+        "finishing": 73.9,
+        "ball_handling": 65.9,
+        "passing": 64.6,
+        "perimeter_defense": 54.7,
+        "interior_defense": 62.4,
+        "rebounding": 68.5,
+        "speed": 71.2,
+        "strength": 58.5,
+        "stamina": 70.1
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_05",
+      "first_name": "Yves",
+      "last_name": "Taylor",
+      "jersey": 26,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 83.3,
+        "ball_handling": 62.0,
+        "passing": 61.5,
+        "perimeter_defense": 67.4,
+        "interior_defense": 68.4,
+        "rebounding": 63.3,
+        "speed": 74.6,
+        "strength": 72.2,
+        "stamina": 65.4
+      },
+      "potential": 79.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_06",
+      "first_name": "Wesley",
+      "last_name": "Vasquez",
+      "jersey": 16,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 182
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 65.3,
+        "ball_handling": 55.3,
+        "passing": 67.5,
+        "perimeter_defense": 62.3,
+        "interior_defense": 70.3,
+        "rebounding": 69.0,
+        "speed": 68.5,
+        "strength": 58.8,
+        "stamina": 70.7
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_07",
+      "first_name": "Hunter",
+      "last_name": "Ward",
+      "jersey": 24,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 57.9,
+        "ball_handling": 58.1,
+        "passing": 60.4,
+        "perimeter_defense": 57.5,
+        "interior_defense": 77.9,
+        "rebounding": 69.0,
+        "speed": 56.6,
+        "strength": 48.1,
+        "stamina": 53.1
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_08",
+      "first_name": "Blake",
+      "last_name": "Black",
+      "jersey": 34,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 73.2,
+        "ball_handling": 77.6,
+        "passing": 84.2,
+        "perimeter_defense": 72.9,
+        "interior_defense": 70.8,
+        "rebounding": 73.1,
+        "speed": 59.7,
+        "strength": 76.5,
+        "stamina": 69.7
+      },
+      "potential": 80.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_09",
+      "first_name": "Kobe",
+      "last_name": "Achiuwa",
+      "jersey": 14,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 189
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 65.9,
+        "finishing": 70.6,
+        "ball_handling": 58.0,
+        "passing": 69.5,
+        "perimeter_defense": 90.8,
+        "interior_defense": 72.0,
+        "rebounding": 73.9,
+        "speed": 68.6,
+        "strength": 76.5,
+        "stamina": 69.0
+      },
+      "potential": 82.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_10",
+      "first_name": "Xavier",
+      "last_name": "Peterson",
+      "jersey": 3,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 87.6,
+        "finishing": 60.9,
+        "ball_handling": 63.1,
+        "passing": 68.8,
+        "perimeter_defense": 74.7,
+        "interior_defense": 73.5,
+        "rebounding": 63.7,
+        "speed": 66.3,
+        "strength": 71.0,
+        "stamina": 71.0
+      },
+      "potential": 78.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_11",
+      "first_name": "Collin",
+      "last_name": "Stone",
+      "jersey": 10,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 86.6,
+        "finishing": 71.1,
+        "ball_handling": 67.4,
+        "passing": 69.0,
+        "perimeter_defense": 63.2,
+        "interior_defense": 73.0,
+        "rebounding": 79.9,
+        "speed": 72.6,
+        "strength": 67.2,
+        "stamina": 71.0
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_12",
+      "first_name": "Victor",
+      "last_name": "Payne",
+      "jersey": 18,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 71.5,
+        "finishing": 87.3,
+        "ball_handling": 66.4,
+        "passing": 73.9,
+        "perimeter_defense": 73.7,
+        "interior_defense": 75.4,
+        "rebounding": 70.6,
+        "speed": 89.7,
+        "strength": 77.9,
+        "stamina": 74.2
+      },
+      "potential": 88.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "creighton_2025_13",
+      "first_name": "Malik",
+      "last_name": "Wells",
+      "jersey": 2,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 76.5,
+        "finishing": 87.4,
+        "ball_handling": 81.5,
+        "passing": 83.5,
+        "perimeter_defense": 71.5,
+        "interior_defense": 76.4,
+        "rebounding": 66.2,
+        "speed": 82.9,
+        "strength": 72.8,
+        "stamina": 81.5
+      },
+      "potential": 81.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

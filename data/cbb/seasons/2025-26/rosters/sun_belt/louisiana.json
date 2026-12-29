@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "louisiana",
+  "season": "2025-26",
+  "program_talent": 59.9,
+  "coach": {
+    "id": "coach_louisiana",
+    "name": "Louisiana Head Coach",
+    "tendencies": {
+      "pace": 0.39,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "louisiana_2025_01",
+      "first_name": "Devin",
+      "last_name": "Sanders",
+      "jersey": 2,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 193
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.7,
+        "finishing": 52.4,
+        "ball_handling": 47.2,
+        "passing": 47.8,
+        "perimeter_defense": 42.4,
+        "interior_defense": 55.9,
+        "rebounding": 45.5,
+        "speed": 58.6,
+        "strength": 48.0,
+        "stamina": 51.9
+      },
+      "potential": 59.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_02",
+      "first_name": "Ryan",
+      "last_name": "Rose",
+      "jersey": 30,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 71.0,
+        "finishing": 65.4,
+        "ball_handling": 53.5,
+        "passing": 62.7,
+        "perimeter_defense": 57.6,
+        "interior_defense": 55.6,
+        "rebounding": 61.2,
+        "speed": 61.6,
+        "strength": 58.2,
+        "stamina": 47.7
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_03",
+      "first_name": "Preston",
+      "last_name": "Rice",
+      "jersey": 19,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 202
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 58.5,
+        "ball_handling": 51.8,
+        "passing": 54.4,
+        "perimeter_defense": 46.5,
+        "interior_defense": 52.6,
+        "rebounding": 44.4,
+        "speed": 55.6,
+        "strength": 55.6,
+        "stamina": 60.0
+      },
+      "potential": 61.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_04",
+      "first_name": "Parker",
+      "last_name": "Robertson",
+      "jersey": 20,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 56.1,
+        "finishing": 64.4,
+        "ball_handling": 62.6,
+        "passing": 62.0,
+        "perimeter_defense": 56.4,
+        "interior_defense": 58.4,
+        "rebounding": 64.8,
+        "speed": 77.3,
+        "strength": 58.3,
+        "stamina": 73.4
+      },
+      "potential": 76.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_05",
+      "first_name": "Ryan",
+      "last_name": "Moore",
+      "jersey": 23,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 51.6,
+        "finishing": 68.3,
+        "ball_handling": 57.7,
+        "passing": 64.2,
+        "perimeter_defense": 51.4,
+        "interior_defense": 52.1,
+        "rebounding": 58.2,
+        "speed": 71.6,
+        "strength": 51.0,
+        "stamina": 51.6
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_06",
+      "first_name": "Sam",
+      "last_name": "Moreno",
+      "jersey": 11,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 182
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 66.9,
+        "finishing": 60.1,
+        "ball_handling": 65.9,
+        "passing": 68.2,
+        "perimeter_defense": 60.0,
+        "interior_defense": 71.4,
+        "rebounding": 72.3,
+        "speed": 59.8,
+        "strength": 65.2,
+        "stamina": 76.6
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_07",
+      "first_name": "Victor",
+      "last_name": "Rose",
+      "jersey": 22,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 71.1,
+        "finishing": 82.8,
+        "ball_handling": 61.3,
+        "passing": 67.8,
+        "perimeter_defense": 60.7,
+        "interior_defense": 74.5,
+        "rebounding": 64.0,
+        "speed": 63.6,
+        "strength": 66.1,
+        "stamina": 71.6
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_08",
+      "first_name": "Cameron",
+      "last_name": "Richardson",
+      "jersey": 27,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 79.8,
+        "finishing": 58.8,
+        "ball_handling": 61.7,
+        "passing": 71.4,
+        "perimeter_defense": 61.2,
+        "interior_defense": 62.7,
+        "rebounding": 61.6,
+        "speed": 61.4,
+        "strength": 54.5,
+        "stamina": 58.6
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_09",
+      "first_name": "Gerald",
+      "last_name": "Fernandez",
+      "jersey": 21,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 74.7,
+        "ball_handling": 60.9,
+        "passing": 72.3,
+        "perimeter_defense": 66.8,
+        "interior_defense": 56.5,
+        "rebounding": 65.8,
+        "speed": 66.3,
+        "strength": 72.3,
+        "stamina": 61.5
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_10",
+      "first_name": "Trey",
+      "last_name": "Wells",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 85.6,
+        "finishing": 76.2,
+        "ball_handling": 68.0,
+        "passing": 75.5,
+        "perimeter_defense": 67.4,
+        "interior_defense": 73.1,
+        "rebounding": 62.0,
+        "speed": 66.4,
+        "strength": 78.2,
+        "stamina": 69.8
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_11",
+      "first_name": "Liam",
+      "last_name": "Simpson",
+      "jersey": 26,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 51.2,
+        "finishing": 78.7,
+        "ball_handling": 56.0,
+        "passing": 60.3,
+        "perimeter_defense": 59.3,
+        "interior_defense": 57.1,
+        "rebounding": 59.7,
+        "speed": 71.6,
+        "strength": 65.2,
+        "stamina": 55.4
+      },
+      "potential": 71.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_12",
+      "first_name": "Bilal",
+      "last_name": "Lewis",
+      "jersey": 14,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 183
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 82.7,
+        "finishing": 69.8,
+        "ball_handling": 57.0,
+        "passing": 73.0,
+        "perimeter_defense": 69.1,
+        "interior_defense": 74.2,
+        "rebounding": 70.4,
+        "speed": 64.5,
+        "strength": 78.8,
+        "stamina": 67.3
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisiana_2025_13",
+      "first_name": "Jaden",
+      "last_name": "Okoro",
+      "jersey": 32,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 182
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 75.0,
+        "ball_handling": 54.3,
+        "passing": 56.2,
+        "perimeter_defense": 56.7,
+        "interior_defense": 59.0,
+        "rebounding": 59.8,
+        "speed": 53.1,
+        "strength": 68.0,
+        "stamina": 52.6
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

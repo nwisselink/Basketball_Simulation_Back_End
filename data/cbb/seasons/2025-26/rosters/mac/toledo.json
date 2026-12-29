@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "toledo",
+  "season": "2025-26",
+  "program_talent": 59.6,
+  "coach": {
+    "id": "coach_toledo",
+    "name": "Toledo Head Coach",
+    "tendencies": {
+      "pace": 0.56,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "toledo_2025_01",
+      "first_name": "Mateo",
+      "last_name": "Woods",
+      "jersey": 1,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 208
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.8,
+        "finishing": 46.1,
+        "ball_handling": 48.8,
+        "passing": 52.1,
+        "perimeter_defense": 40.8,
+        "interior_defense": 52.7,
+        "rebounding": 44.0,
+        "speed": 45.7,
+        "strength": 48.9,
+        "stamina": 47.8
+      },
+      "potential": 52.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_02",
+      "first_name": "Zach",
+      "last_name": "Dixon",
+      "jersey": 17,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 57.7,
+        "finishing": 44.3,
+        "ball_handling": 48.4,
+        "passing": 47.9,
+        "perimeter_defense": 42.8,
+        "interior_defense": 42.7,
+        "rebounding": 44.6,
+        "speed": 49.6,
+        "strength": 39.6,
+        "stamina": 56.1
+      },
+      "potential": 51.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_03",
+      "first_name": "Kyrie",
+      "last_name": "Stevens",
+      "jersey": 19,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.2,
+        "finishing": 53.6,
+        "ball_handling": 52.6,
+        "passing": 52.8,
+        "perimeter_defense": 47.7,
+        "interior_defense": 58.9,
+        "rebounding": 63.2,
+        "speed": 50.0,
+        "strength": 59.0,
+        "stamina": 62.3
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_04",
+      "first_name": "Jaylen",
+      "last_name": "White",
+      "jersey": 20,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.5,
+        "finishing": 61.5,
+        "ball_handling": 58.9,
+        "passing": 62.5,
+        "perimeter_defense": 71.6,
+        "interior_defense": 63.3,
+        "rebounding": 51.6,
+        "speed": 63.4,
+        "strength": 67.1,
+        "stamina": 69.2
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_05",
+      "first_name": "Tanner",
+      "last_name": "Castillo",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.2,
+        "finishing": 75.6,
+        "ball_handling": 59.6,
+        "passing": 55.5,
+        "perimeter_defense": 56.4,
+        "interior_defense": 66.6,
+        "rebounding": 58.0,
+        "speed": 66.8,
+        "strength": 69.6,
+        "stamina": 57.0
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_06",
+      "first_name": "Ian",
+      "last_name": "Roberts",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.2,
+        "finishing": 52.7,
+        "ball_handling": 57.5,
+        "passing": 56.9,
+        "perimeter_defense": 65.4,
+        "interior_defense": 47.7,
+        "rebounding": 54.8,
+        "speed": 64.5,
+        "strength": 65.1,
+        "stamina": 57.7
+      },
+      "potential": 64.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_07",
+      "first_name": "Kobe",
+      "last_name": "Kone",
+      "jersey": 15,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.0,
+        "finishing": 64.2,
+        "ball_handling": 62.6,
+        "passing": 53.1,
+        "perimeter_defense": 59.7,
+        "interior_defense": 58.9,
+        "rebounding": 49.0,
+        "speed": 74.2,
+        "strength": 54.6,
+        "stamina": 64.8
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_08",
+      "first_name": "Preston",
+      "last_name": "Mbaye",
+      "jersey": 0,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 78.0,
+        "finishing": 68.8,
+        "ball_handling": 65.2,
+        "passing": 67.1,
+        "perimeter_defense": 64.8,
+        "interior_defense": 65.0,
+        "rebounding": 67.6,
+        "speed": 63.9,
+        "strength": 65.9,
+        "stamina": 58.7
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_09",
+      "first_name": "Ivan",
+      "last_name": "Arnold",
+      "jersey": 11,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 42.5,
+        "finishing": 50.3,
+        "ball_handling": 38.9,
+        "passing": 62.2,
+        "perimeter_defense": 42.8,
+        "interior_defense": 47.2,
+        "rebounding": 50.7,
+        "speed": 51.5,
+        "strength": 48.0,
+        "stamina": 60.7
+      },
+      "potential": 53.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_10",
+      "first_name": "Aiden",
+      "last_name": "Davis",
+      "jersey": 2,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 49.8,
+        "finishing": 69.9,
+        "ball_handling": 57.8,
+        "passing": 54.8,
+        "perimeter_defense": 50.4,
+        "interior_defense": 61.0,
+        "rebounding": 58.0,
+        "speed": 61.1,
+        "strength": 48.0,
+        "stamina": 60.8
+      },
+      "potential": 65.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_11",
+      "first_name": "Garrett",
+      "last_name": "Olson",
+      "jersey": 31,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 49.8,
+        "ball_handling": 66.5,
+        "passing": 65.2,
+        "perimeter_defense": 56.1,
+        "interior_defense": 59.8,
+        "rebounding": 49.3,
+        "speed": 55.0,
+        "strength": 51.1,
+        "stamina": 56.7
+      },
+      "potential": 65.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_12",
+      "first_name": "Omari",
+      "last_name": "Elliott",
+      "jersey": 4,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 50.3,
+        "finishing": 57.2,
+        "ball_handling": 56.9,
+        "passing": 62.3,
+        "perimeter_defense": 53.8,
+        "interior_defense": 61.9,
+        "rebounding": 68.3,
+        "speed": 53.3,
+        "strength": 58.9,
+        "stamina": 56.1
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "toledo_2025_13",
+      "first_name": "Cameron",
+      "last_name": "Myers",
+      "jersey": 16,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.8,
+        "finishing": 76.0,
+        "ball_handling": 58.5,
+        "passing": 62.3,
+        "perimeter_defense": 61.0,
+        "interior_defense": 60.4,
+        "rebounding": 69.6,
+        "speed": 66.6,
+        "strength": 60.1,
+        "stamina": 58.5
+      },
+      "potential": 73.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

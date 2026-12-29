@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cbb.teams/v1",
+  "type": "object",
+  "required": ["schema", "count", "teams"],
+  "properties": {
+    "schema": { "const": "cbb.teams/v1" },
+    "count": { "type": "integer" },
+    "teams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "mascot", "abbreviation", "full_name", "school", "location"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$", "description": "Permanent key used by every other file." },
+          "name": { "type": "string", "description": "Short display name, e.g. 'NC State'." },
+          "mascot": { "type": "string" },
+          "abbreviation": { "type": "string", "maxLength": 5, "description": "Unique scoreboard abbreviation." },
+          "full_name": { "type": "string", "description": "name + mascot." },
+          "school": { "type": "string", "description": "Official institution name." },
+          "location": {
+            "type": "object",
+            "required": ["city", "state"],
+            "properties": {
+              "city": { "type": "string" },
+              "state": { "type": "string", "pattern": "^[A-Z]{2}$" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

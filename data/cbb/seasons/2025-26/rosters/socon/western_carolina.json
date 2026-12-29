@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "western_carolina",
+  "season": "2025-26",
+  "program_talent": 61.4,
+  "coach": {
+    "id": "coach_western_carolina",
+    "name": "Western Carolina Head Coach",
+    "tendencies": {
+      "pace": 0.62,
+      "three_point_emphasis": 0.52
+    }
+  },
+  "players": [
+    {
+      "id": "western_carolina_2025_01",
+      "first_name": "Reid",
+      "last_name": "Perry",
+      "jersey": 28,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.3,
+        "finishing": 51.7,
+        "ball_handling": 58.2,
+        "passing": 64.2,
+        "perimeter_defense": 74.3,
+        "interior_defense": 60.5,
+        "rebounding": 67.0,
+        "speed": 63.5,
+        "strength": 56.4,
+        "stamina": 58.5
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_02",
+      "first_name": "Emeka",
+      "last_name": "Palmer",
+      "jersey": 2,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 196
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.0,
+        "finishing": 63.7,
+        "ball_handling": 72.9,
+        "passing": 63.6,
+        "perimeter_defense": 66.9,
+        "interior_defense": 69.1,
+        "rebounding": 68.3,
+        "speed": 65.2,
+        "strength": 67.5,
+        "stamina": 72.2
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_03",
+      "first_name": "Leon",
+      "last_name": "Cruz",
+      "jersey": 26,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 58.9,
+        "ball_handling": 74.4,
+        "passing": 68.5,
+        "perimeter_defense": 57.9,
+        "interior_defense": 57.7,
+        "rebounding": 48.7,
+        "speed": 58.8,
+        "strength": 55.9,
+        "stamina": 59.6
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_04",
+      "first_name": "Luke",
+      "last_name": "Ramos",
+      "jersey": 20,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 60.6,
+        "ball_handling": 66.9,
+        "passing": 62.4,
+        "perimeter_defense": 65.8,
+        "interior_defense": 75.8,
+        "rebounding": 59.5,
+        "speed": 68.2,
+        "strength": 74.5,
+        "stamina": 58.5
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_05",
+      "first_name": "Marcus",
+      "last_name": "Webb",
+      "jersey": 14,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 69.9,
+        "finishing": 88.5,
+        "ball_handling": 74.1,
+        "passing": 60.9,
+        "perimeter_defense": 66.4,
+        "interior_defense": 62.4,
+        "rebounding": 62.4,
+        "speed": 69.7,
+        "strength": 79.9,
+        "stamina": 68.3
+      },
+      "potential": 82.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_06",
+      "first_name": "Sam",
+      "last_name": "Ramos",
+      "jersey": 25,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.3,
+        "finishing": 46.3,
+        "ball_handling": 59.0,
+        "passing": 78.5,
+        "perimeter_defense": 60.5,
+        "interior_defense": 56.8,
+        "rebounding": 55.3,
+        "speed": 51.1,
+        "strength": 57.5,
+        "stamina": 66.7
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_07",
+      "first_name": "Quinn",
+      "last_name": "Ortiz",
+      "jersey": 13,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 187
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 56.7,
+        "ball_handling": 71.5,
+        "passing": 57.7,
+        "perimeter_defense": 78.6,
+        "interior_defense": 62.5,
+        "rebounding": 69.5,
+        "speed": 56.1,
+        "strength": 69.0,
+        "stamina": 61.0
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_08",
+      "first_name": "Sekou",
+      "last_name": "Russell",
+      "jersey": 22,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.5,
+        "finishing": 61.6,
+        "ball_handling": 56.4,
+        "passing": 62.4,
+        "perimeter_defense": 68.1,
+        "interior_defense": 66.3,
+        "rebounding": 68.0,
+        "speed": 53.2,
+        "strength": 56.3,
+        "stamina": 60.3
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_09",
+      "first_name": "Nolan",
+      "last_name": "Mendoza",
+      "jersey": 0,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.0,
+        "finishing": 61.2,
+        "ball_handling": 57.6,
+        "passing": 65.9,
+        "perimeter_defense": 62.2,
+        "interior_defense": 64.5,
+        "rebounding": 65.5,
+        "speed": 63.2,
+        "strength": 66.7,
+        "stamina": 64.7
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_10",
+      "first_name": "Owen",
+      "last_name": "Anderson",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 83.9,
+        "finishing": 59.2,
+        "ball_handling": 68.5,
+        "passing": 58.4,
+        "perimeter_defense": 78.0,
+        "interior_defense": 59.3,
+        "rebounding": 65.0,
+        "speed": 63.8,
+        "strength": 63.7,
+        "stamina": 71.2
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_11",
+      "first_name": "Chase",
+      "last_name": "Daniels",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.6,
+        "finishing": 79.1,
+        "ball_handling": 71.3,
+        "passing": 61.0,
+        "perimeter_defense": 67.3,
+        "interior_defense": 70.5,
+        "rebounding": 77.4,
+        "speed": 68.4,
+        "strength": 73.9,
+        "stamina": 70.0
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_12",
+      "first_name": "Anthony",
+      "last_name": "Crawford",
+      "jersey": 23,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 72.9,
+        "ball_handling": 73.3,
+        "passing": 87.0,
+        "perimeter_defense": 67.6,
+        "interior_defense": 67.0,
+        "rebounding": 67.9,
+        "speed": 73.4,
+        "strength": 72.3,
+        "stamina": 73.1
+      },
+      "potential": 84.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "western_carolina_2025_13",
+      "first_name": "Femi",
+      "last_name": "Cox",
+      "jersey": 18,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 191
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 68.4,
+        "finishing": 48.9,
+        "ball_handling": 57.2,
+        "passing": 62.6,
+        "perimeter_defense": 51.1,
+        "interior_defense": 53.0,
+        "rebounding": 59.4,
+        "speed": 55.3,
+        "strength": 56.9,
+        "stamina": 51.8
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

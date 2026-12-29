@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "north_dakota_state",
+  "season": "2025-26",
+  "program_talent": 58.7,
+  "coach": {
+    "id": "coach_north_dakota_state",
+    "name": "North Dakota State Head Coach",
+    "tendencies": {
+      "pace": 0.24,
+      "three_point_emphasis": 0.14
+    }
+  },
+  "players": [
+    {
+      "id": "north_dakota_state_2025_01",
+      "first_name": "Grant",
+      "last_name": "Ward",
+      "jersey": 12,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 45.1,
+        "finishing": 43.2,
+        "ball_handling": 58.8,
+        "passing": 38.5,
+        "perimeter_defense": 53.9,
+        "interior_defense": 44.6,
+        "rebounding": 40.4,
+        "speed": 48.2,
+        "strength": 46.4,
+        "stamina": 49.1
+      },
+      "potential": 51.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_02",
+      "first_name": "Malik",
+      "last_name": "Fernandez",
+      "jersey": 2,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 56.1,
+        "ball_handling": 56.0,
+        "passing": 62.5,
+        "perimeter_defense": 61.3,
+        "interior_defense": 61.0,
+        "rebounding": 47.8,
+        "speed": 58.9,
+        "strength": 63.0,
+        "stamina": 52.2
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_03",
+      "first_name": "Reid",
+      "last_name": "Boyd",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 55.6,
+        "ball_handling": 52.8,
+        "passing": 74.1,
+        "perimeter_defense": 58.6,
+        "interior_defense": 61.7,
+        "rebounding": 57.9,
+        "speed": 56.0,
+        "strength": 63.2,
+        "stamina": 56.3
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_04",
+      "first_name": "Wesley",
+      "last_name": "Simmons",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 201
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 47.0,
+        "finishing": 54.1,
+        "ball_handling": 60.5,
+        "passing": 73.5,
+        "perimeter_defense": 48.2,
+        "interior_defense": 42.1,
+        "rebounding": 46.5,
+        "speed": 47.1,
+        "strength": 43.6,
+        "stamina": 42.3
+      },
+      "potential": 59.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_05",
+      "first_name": "Owen",
+      "last_name": "Hayes",
+      "jersey": 14,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 49.8,
+        "ball_handling": 62.0,
+        "passing": 85.3,
+        "perimeter_defense": 69.6,
+        "interior_defense": 67.2,
+        "rebounding": 60.7,
+        "speed": 58.7,
+        "strength": 63.8,
+        "stamina": 71.5
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_06",
+      "first_name": "Eli",
+      "last_name": "Castillo",
+      "jersey": 4,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 181
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 79.1,
+        "finishing": 53.6,
+        "ball_handling": 65.4,
+        "passing": 59.3,
+        "perimeter_defense": 60.1,
+        "interior_defense": 59.7,
+        "rebounding": 67.6,
+        "speed": 71.9,
+        "strength": 63.1,
+        "stamina": 59.2
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_07",
+      "first_name": "Mateo",
+      "last_name": "Hicks",
+      "jersey": 0,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 85.8,
+        "finishing": 63.7,
+        "ball_handling": 65.2,
+        "passing": 62.9,
+        "perimeter_defense": 72.5,
+        "interior_defense": 77.9,
+        "rebounding": 77.2,
+        "speed": 75.4,
+        "strength": 70.2,
+        "stamina": 73.4
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_08",
+      "first_name": "Gavin",
+      "last_name": "Wagner",
+      "jersey": 34,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 72.6,
+        "ball_handling": 75.9,
+        "passing": 70.7,
+        "perimeter_defense": 76.0,
+        "interior_defense": 68.6,
+        "rebounding": 70.6,
+        "speed": 70.0,
+        "strength": 71.5,
+        "stamina": 76.1
+      },
+      "potential": 80.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_09",
+      "first_name": "Jamal",
+      "last_name": "Ferguson",
+      "jersey": 29,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 51.2,
+        "finishing": 51.1,
+        "ball_handling": 66.9,
+        "passing": 78.4,
+        "perimeter_defense": 48.4,
+        "interior_defense": 55.2,
+        "rebounding": 62.6,
+        "speed": 59.0,
+        "strength": 56.6,
+        "stamina": 57.9
+      },
+      "potential": 69.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_10",
+      "first_name": "Terrence",
+      "last_name": "Okoro",
+      "jersey": 13,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 182
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 65.2,
+        "ball_handling": 59.0,
+        "passing": 52.4,
+        "perimeter_defense": 61.9,
+        "interior_defense": 65.5,
+        "rebounding": 59.5,
+        "speed": 60.6,
+        "strength": 69.8,
+        "stamina": 66.8
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_11",
+      "first_name": "Miles",
+      "last_name": "Mitchell",
+      "jersey": 23,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 185
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 68.1,
+        "finishing": 84.3,
+        "ball_handling": 60.4,
+        "passing": 59.0,
+        "perimeter_defense": 69.2,
+        "interior_defense": 64.5,
+        "rebounding": 62.1,
+        "speed": 75.8,
+        "strength": 68.4,
+        "stamina": 60.2
+      },
+      "potential": 79.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_12",
+      "first_name": "Tanner",
+      "last_name": "Reyes",
+      "jersey": 19,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 71.2,
+        "ball_handling": 60.1,
+        "passing": 61.0,
+        "perimeter_defense": 52.0,
+        "interior_defense": 69.9,
+        "rebounding": 75.5,
+        "speed": 61.9,
+        "strength": 61.7,
+        "stamina": 52.5
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_dakota_state_2025_13",
+      "first_name": "Rodney",
+      "last_name": "Jordan",
+      "jersey": 28,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 186
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 80.3,
+        "finishing": 60.8,
+        "ball_handling": 65.7,
+        "passing": 55.0,
+        "perimeter_defense": 67.8,
+        "interior_defense": 63.8,
+        "rebounding": 65.1,
+        "speed": 66.2,
+        "strength": 64.1,
+        "stamina": 69.1
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

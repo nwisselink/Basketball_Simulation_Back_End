@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "north_carolina",
+  "season": "2025-26",
+  "program_talent": 68.7,
+  "coach": {
+    "id": "coach_north_carolina",
+    "name": "North Carolina Head Coach",
+    "tendencies": {
+      "pace": 0.49,
+      "three_point_emphasis": 0.69
+    }
+  },
+  "players": [
+    {
+      "id": "north_carolina_2025_01",
+      "first_name": "Garrett",
+      "last_name": "Reed",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.4,
+        "finishing": 68.5,
+        "ball_handling": 70.3,
+        "passing": 61.1,
+        "perimeter_defense": 63.4,
+        "interior_defense": 55.8,
+        "rebounding": 64.6,
+        "speed": 60.3,
+        "strength": 79.1,
+        "stamina": 59.0
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_02",
+      "first_name": "Lucas",
+      "last_name": "Rogers",
+      "jersey": 23,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 193
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 73.7,
+        "ball_handling": 75.0,
+        "passing": 65.0,
+        "perimeter_defense": 72.9,
+        "interior_defense": 69.4,
+        "rebounding": 62.7,
+        "speed": 51.5,
+        "strength": 72.0,
+        "stamina": 70.7
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_03",
+      "first_name": "Tyrese",
+      "last_name": "Castillo",
+      "jersey": 10,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 70.5,
+        "finishing": 65.5,
+        "ball_handling": 73.9,
+        "passing": 82.8,
+        "perimeter_defense": 68.3,
+        "interior_defense": 71.3,
+        "rebounding": 65.0,
+        "speed": 67.3,
+        "strength": 71.2,
+        "stamina": 71.6
+      },
+      "potential": 77.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_04",
+      "first_name": "Shawn",
+      "last_name": "Okoro",
+      "jersey": 20,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 67.0,
+        "ball_handling": 61.1,
+        "passing": 65.5,
+        "perimeter_defense": 48.6,
+        "interior_defense": 50.6,
+        "rebounding": 61.4,
+        "speed": 63.0,
+        "strength": 64.5,
+        "stamina": 63.3
+      },
+      "potential": 74.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_05",
+      "first_name": "Miles",
+      "last_name": "Holmes",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 79.0,
+        "finishing": 63.7,
+        "ball_handling": 69.9,
+        "passing": 71.7,
+        "perimeter_defense": 71.9,
+        "interior_defense": 66.6,
+        "rebounding": 70.1,
+        "speed": 68.9,
+        "strength": 60.7,
+        "stamina": 60.9
+      },
+      "potential": 78.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_06",
+      "first_name": "Tre",
+      "last_name": "Adams",
+      "jersey": 19,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 85.3,
+        "ball_handling": 70.8,
+        "passing": 70.9,
+        "perimeter_defense": 72.3,
+        "interior_defense": 76.5,
+        "rebounding": 75.6,
+        "speed": 88.0,
+        "strength": 75.5,
+        "stamina": 86.5
+      },
+      "potential": 93.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_07",
+      "first_name": "Ivan",
+      "last_name": "Sullivan",
+      "jersey": 34,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 62.5,
+        "ball_handling": 53.7,
+        "passing": 76.6,
+        "perimeter_defense": 59.9,
+        "interior_defense": 71.9,
+        "rebounding": 62.5,
+        "speed": 61.8,
+        "strength": 58.7,
+        "stamina": 76.7
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_08",
+      "first_name": "Vince",
+      "last_name": "Jimenez",
+      "jersey": 21,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 79.7,
+        "finishing": 87.4,
+        "ball_handling": 73.4,
+        "passing": 70.9,
+        "perimeter_defense": 63.7,
+        "interior_defense": 71.9,
+        "rebounding": 81.0,
+        "speed": 74.3,
+        "strength": 69.6,
+        "stamina": 69.1
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_09",
+      "first_name": "Felix",
+      "last_name": "Harrison",
+      "jersey": 13,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 70.4,
+        "ball_handling": 83.1,
+        "passing": 85.3,
+        "perimeter_defense": 75.6,
+        "interior_defense": 63.4,
+        "rebounding": 73.1,
+        "speed": 75.9,
+        "strength": 74.9,
+        "stamina": 68.6
+      },
+      "potential": 80.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_10",
+      "first_name": "Bronny",
+      "last_name": "Alexander",
+      "jersey": 15,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 80.2,
+        "finishing": 77.0,
+        "ball_handling": 78.4,
+        "passing": 87.7,
+        "perimeter_defense": 70.7,
+        "interior_defense": 69.7,
+        "rebounding": 68.2,
+        "speed": 76.8,
+        "strength": 71.7,
+        "stamina": 77.7
+      },
+      "potential": 89.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_11",
+      "first_name": "Ulysses",
+      "last_name": "Fox",
+      "jersey": 12,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 185
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 77.2,
+        "finishing": 76.1,
+        "ball_handling": 78.6,
+        "passing": 86.9,
+        "perimeter_defense": 92.4,
+        "interior_defense": 82.1,
+        "rebounding": 80.3,
+        "speed": 82.4,
+        "strength": 76.6,
+        "stamina": 79.7
+      },
+      "potential": 85.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_12",
+      "first_name": "Dylan",
+      "last_name": "Black",
+      "jersey": 18,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 84.7,
+        "finishing": 90.2,
+        "ball_handling": 62.7,
+        "passing": 67.4,
+        "perimeter_defense": 72.7,
+        "interior_defense": 74.8,
+        "rebounding": 74.5,
+        "speed": 76.7,
+        "strength": 74.6,
+        "stamina": 55.9
+      },
+      "potential": 79.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_carolina_2025_13",
+      "first_name": "Keegan",
+      "last_name": "Vasquez",
+      "jersey": 28,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.2,
+        "finishing": 64.8,
+        "ball_handling": 92.3,
+        "passing": 96.4,
+        "perimeter_defense": 72.0,
+        "interior_defense": 68.7,
+        "rebounding": 68.7,
+        "speed": 65.4,
+        "strength": 66.9,
+        "stamina": 69.1
+      },
+      "potential": 83.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

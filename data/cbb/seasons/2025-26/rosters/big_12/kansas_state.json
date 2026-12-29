@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "kansas_state",
+  "season": "2025-26",
+  "program_talent": 64.4,
+  "coach": {
+    "id": "coach_kansas_state",
+    "name": "Kansas State Head Coach",
+    "tendencies": {
+      "pace": 0.42,
+      "three_point_emphasis": 0.45
+    }
+  },
+  "players": [
+    {
+      "id": "kansas_state_2025_01",
+      "first_name": "Brandon",
+      "last_name": "Schmidt",
+      "jersey": 23,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 194
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.3,
+        "finishing": 64.7,
+        "ball_handling": 52.1,
+        "passing": 58.8,
+        "perimeter_defense": 61.2,
+        "interior_defense": 57.2,
+        "rebounding": 55.9,
+        "speed": 50.7,
+        "strength": 65.9,
+        "stamina": 43.5
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_02",
+      "first_name": "Zion",
+      "last_name": "Ruiz",
+      "jersey": 4,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 69.6,
+        "ball_handling": 57.4,
+        "passing": 62.2,
+        "perimeter_defense": 51.6,
+        "interior_defense": 57.1,
+        "rebounding": 58.2,
+        "speed": 67.8,
+        "strength": 52.2,
+        "stamina": 56.1
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_03",
+      "first_name": "Gerald",
+      "last_name": "Jordan",
+      "jersey": 22,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 72.0,
+        "finishing": 73.3,
+        "ball_handling": 69.0,
+        "passing": 73.0,
+        "perimeter_defense": 60.4,
+        "interior_defense": 69.0,
+        "rebounding": 69.0,
+        "speed": 67.4,
+        "strength": 52.9,
+        "stamina": 73.3
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_04",
+      "first_name": "Brady",
+      "last_name": "Hawkins",
+      "jersey": 3,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 71.2,
+        "finishing": 65.8,
+        "ball_handling": 67.7,
+        "passing": 62.1,
+        "perimeter_defense": 77.5,
+        "interior_defense": 66.0,
+        "rebounding": 67.0,
+        "speed": 57.7,
+        "strength": 55.7,
+        "stamina": 57.9
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_05",
+      "first_name": "Jordan",
+      "last_name": "Arnold",
+      "jersey": 14,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 65.7,
+        "finishing": 88.6,
+        "ball_handling": 76.2,
+        "passing": 75.7,
+        "perimeter_defense": 72.0,
+        "interior_defense": 69.0,
+        "rebounding": 61.8,
+        "speed": 63.7,
+        "strength": 84.1,
+        "stamina": 69.3
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_06",
+      "first_name": "Elijah",
+      "last_name": "Simpson",
+      "jersey": 11,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 68.6,
+        "ball_handling": 58.5,
+        "passing": 65.5,
+        "perimeter_defense": 92.0,
+        "interior_defense": 65.7,
+        "rebounding": 56.8,
+        "speed": 63.8,
+        "strength": 74.4,
+        "stamina": 57.8
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_07",
+      "first_name": "Mason",
+      "last_name": "Weaver",
+      "jersey": 24,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 182
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 53.1,
+        "ball_handling": 57.5,
+        "passing": 53.1,
+        "perimeter_defense": 66.6,
+        "interior_defense": 52.0,
+        "rebounding": 51.2,
+        "speed": 56.5,
+        "strength": 57.6,
+        "stamina": 63.0
+      },
+      "potential": 64.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_08",
+      "first_name": "Luke",
+      "last_name": "Gordon",
+      "jersey": 31,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 68.9,
+        "finishing": 73.4,
+        "ball_handling": 66.0,
+        "passing": 73.6,
+        "perimeter_defense": 64.1,
+        "interior_defense": 68.4,
+        "rebounding": 66.8,
+        "speed": 63.6,
+        "strength": 80.8,
+        "stamina": 75.5
+      },
+      "potential": 76.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_09",
+      "first_name": "Tariq",
+      "last_name": "Collins",
+      "jersey": 29,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 75.3,
+        "ball_handling": 73.1,
+        "passing": 71.5,
+        "perimeter_defense": 73.5,
+        "interior_defense": 86.4,
+        "rebounding": 79.4,
+        "speed": 84.0,
+        "strength": 72.9,
+        "stamina": 82.0
+      },
+      "potential": 89.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_10",
+      "first_name": "Eli",
+      "last_name": "Okafor",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 185
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 77.8,
+        "ball_handling": 58.8,
+        "passing": 66.5,
+        "perimeter_defense": 60.8,
+        "interior_defense": 52.3,
+        "rebounding": 66.8,
+        "speed": 74.1,
+        "strength": 60.5,
+        "stamina": 53.6
+      },
+      "potential": 82.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_11",
+      "first_name": "Sam",
+      "last_name": "Allen",
+      "jersey": 12,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 68.0,
+        "ball_handling": 65.0,
+        "passing": 66.6,
+        "perimeter_defense": 67.2,
+        "interior_defense": 80.9,
+        "rebounding": 84.8,
+        "speed": 71.8,
+        "strength": 68.3,
+        "stamina": 67.4
+      },
+      "potential": 80.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_12",
+      "first_name": "Pierre",
+      "last_name": "Roberts",
+      "jersey": 30,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 200
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 65.4,
+        "finishing": 67.2,
+        "ball_handling": 76.1,
+        "passing": 71.0,
+        "perimeter_defense": 73.2,
+        "interior_defense": 79.7,
+        "rebounding": 62.0,
+        "speed": 71.4,
+        "strength": 70.0,
+        "stamina": 66.6
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kansas_state_2025_13",
+      "first_name": "Noah",
+      "last_name": "Rice",
+      "jersey": 20,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.3,
+        "finishing": 63.9,
+        "ball_handling": 65.0,
+        "passing": 64.9,
+        "perimeter_defense": 78.8,
+        "interior_defense": 65.4,
+        "rebounding": 76.8,
+        "speed": 74.1,
+        "strength": 66.4,
+        "stamina": 64.5
+      },
+      "potential": 82.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

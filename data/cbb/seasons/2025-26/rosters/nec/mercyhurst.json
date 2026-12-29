@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "mercyhurst",
+  "season": "2025-26",
+  "program_talent": 57.8,
+  "coach": {
+    "id": "coach_mercyhurst",
+    "name": "Mercyhurst Head Coach",
+    "tendencies": {
+      "pace": 0.57,
+      "three_point_emphasis": 0.67
+    }
+  },
+  "players": [
+    {
+      "id": "mercyhurst_2025_01",
+      "first_name": "Devin",
+      "last_name": "Alexander",
+      "jersey": 10,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 52.7,
+        "ball_handling": 46.7,
+        "passing": 64.9,
+        "perimeter_defense": 54.9,
+        "interior_defense": 49.8,
+        "rebounding": 47.3,
+        "speed": 58.3,
+        "strength": 49.8,
+        "stamina": 62.8
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_02",
+      "first_name": "Bilal",
+      "last_name": "Okoro",
+      "jersey": 17,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 48.5,
+        "ball_handling": 56.3,
+        "passing": 83.9,
+        "perimeter_defense": 62.5,
+        "interior_defense": 47.9,
+        "rebounding": 55.9,
+        "speed": 70.6,
+        "strength": 43.4,
+        "stamina": 66.7
+      },
+      "potential": 67.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_03",
+      "first_name": "Jaden",
+      "last_name": "Murray",
+      "jersey": 29,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.4,
+        "finishing": 66.0,
+        "ball_handling": 52.6,
+        "passing": 54.5,
+        "perimeter_defense": 50.7,
+        "interior_defense": 48.8,
+        "rebounding": 50.7,
+        "speed": 58.5,
+        "strength": 58.9,
+        "stamina": 45.0
+      },
+      "potential": 60.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_04",
+      "first_name": "Pierre",
+      "last_name": "Palmer",
+      "jersey": 16,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 189
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 48.3,
+        "finishing": 56.7,
+        "ball_handling": 64.1,
+        "passing": 54.2,
+        "perimeter_defense": 66.2,
+        "interior_defense": 59.8,
+        "rebounding": 56.6,
+        "speed": 56.1,
+        "strength": 60.7,
+        "stamina": 45.4
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_05",
+      "first_name": "Pierre",
+      "last_name": "Peters",
+      "jersey": 22,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 59.1,
+        "finishing": 74.6,
+        "ball_handling": 58.1,
+        "passing": 55.8,
+        "perimeter_defense": 66.8,
+        "interior_defense": 64.8,
+        "rebounding": 67.5,
+        "speed": 62.5,
+        "strength": 79.8,
+        "stamina": 56.0
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_06",
+      "first_name": "Felix",
+      "last_name": "Vasquez",
+      "jersey": 33,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 58.1,
+        "finishing": 49.9,
+        "ball_handling": 52.2,
+        "passing": 52.1,
+        "perimeter_defense": 64.3,
+        "interior_defense": 48.8,
+        "rebounding": 53.3,
+        "speed": 51.9,
+        "strength": 56.1,
+        "stamina": 51.0
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_07",
+      "first_name": "Chase",
+      "last_name": "Torres",
+      "jersey": 30,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 75.8,
+        "ball_handling": 64.9,
+        "passing": 68.2,
+        "perimeter_defense": 72.8,
+        "interior_defense": 61.6,
+        "rebounding": 60.2,
+        "speed": 67.1,
+        "strength": 67.4,
+        "stamina": 69.1
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_08",
+      "first_name": "Nolan",
+      "last_name": "Morales",
+      "jersey": 25,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 71.0,
+        "finishing": 55.0,
+        "ball_handling": 62.3,
+        "passing": 54.4,
+        "perimeter_defense": 57.8,
+        "interior_defense": 60.0,
+        "rebounding": 62.8,
+        "speed": 60.0,
+        "strength": 59.0,
+        "stamina": 55.9
+      },
+      "potential": 62.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_09",
+      "first_name": "Nico",
+      "last_name": "Richardson",
+      "jersey": 15,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.0,
+        "finishing": 52.8,
+        "ball_handling": 58.4,
+        "passing": 51.5,
+        "perimeter_defense": 55.7,
+        "interior_defense": 68.4,
+        "rebounding": 54.6,
+        "speed": 65.9,
+        "strength": 61.5,
+        "stamina": 56.4
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_10",
+      "first_name": "James",
+      "last_name": "Kone",
+      "jersey": 21,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 52.4,
+        "ball_handling": 61.9,
+        "passing": 54.7,
+        "perimeter_defense": 62.8,
+        "interior_defense": 52.6,
+        "rebounding": 55.9,
+        "speed": 57.1,
+        "strength": 60.1,
+        "stamina": 46.3
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_11",
+      "first_name": "Chase",
+      "last_name": "Pierce",
+      "jersey": 28,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 43.1,
+        "finishing": 43.6,
+        "ball_handling": 55.0,
+        "passing": 62.5,
+        "perimeter_defense": 45.3,
+        "interior_defense": 54.9,
+        "rebounding": 45.6,
+        "speed": 43.6,
+        "strength": 53.8,
+        "stamina": 55.2
+      },
+      "potential": 62.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_12",
+      "first_name": "Cormac",
+      "last_name": "Martin",
+      "jersey": 4,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 196
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 71.3,
+        "ball_handling": 71.5,
+        "passing": 66.1,
+        "perimeter_defense": 65.0,
+        "interior_defense": 85.3,
+        "rebounding": 77.7,
+        "speed": 73.7,
+        "strength": 70.4,
+        "stamina": 68.1
+      },
+      "potential": 90.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mercyhurst_2025_13",
+      "first_name": "Wyatt",
+      "last_name": "Nelson",
+      "jersey": 5,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 183
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.2,
+        "finishing": 73.2,
+        "ball_handling": 65.4,
+        "passing": 64.0,
+        "perimeter_defense": 89.5,
+        "interior_defense": 65.5,
+        "rebounding": 68.9,
+        "speed": 65.0,
+        "strength": 70.3,
+        "stamina": 70.6
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

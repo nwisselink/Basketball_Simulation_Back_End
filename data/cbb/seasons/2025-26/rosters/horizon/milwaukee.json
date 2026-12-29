@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "milwaukee",
+  "season": "2025-26",
+  "program_talent": 58.6,
+  "coach": {
+    "id": "coach_milwaukee",
+    "name": "Milwaukee Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.42
+    }
+  },
+  "players": [
+    {
+      "id": "milwaukee_2025_01",
+      "first_name": "Oliver",
+      "last_name": "Diallo",
+      "jersey": 20,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 47.4,
+        "finishing": 63.2,
+        "ball_handling": 45.2,
+        "passing": 51.5,
+        "perimeter_defense": 43.7,
+        "interior_defense": 50.2,
+        "rebounding": 53.1,
+        "speed": 53.9,
+        "strength": 63.7,
+        "stamina": 51.1
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_02",
+      "first_name": "Jamal",
+      "last_name": "Jackson",
+      "jersey": 19,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 186
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 55.9,
+        "finishing": 58.2,
+        "ball_handling": 65.8,
+        "passing": 50.5,
+        "perimeter_defense": 53.4,
+        "interior_defense": 73.6,
+        "rebounding": 65.8,
+        "speed": 50.5,
+        "strength": 62.5,
+        "stamina": 53.0
+      },
+      "potential": 66.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_03",
+      "first_name": "Gavin",
+      "last_name": "White",
+      "jersey": 11,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.8,
+        "finishing": 55.2,
+        "ball_handling": 56.4,
+        "passing": 53.7,
+        "perimeter_defense": 55.7,
+        "interior_defense": 54.7,
+        "rebounding": 49.6,
+        "speed": 44.4,
+        "strength": 46.5,
+        "stamina": 47.2
+      },
+      "potential": 53.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_04",
+      "first_name": "Jalen",
+      "last_name": "Patterson",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 185
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 66.5,
+        "ball_handling": 53.3,
+        "passing": 53.7,
+        "perimeter_defense": 63.0,
+        "interior_defense": 55.4,
+        "rebounding": 63.0,
+        "speed": 66.0,
+        "strength": 66.7,
+        "stamina": 61.6
+      },
+      "potential": 62.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_05",
+      "first_name": "Rashad",
+      "last_name": "Long",
+      "jersey": 2,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 185
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 48.6,
+        "ball_handling": 58.5,
+        "passing": 70.6,
+        "perimeter_defense": 58.2,
+        "interior_defense": 61.0,
+        "rebounding": 61.3,
+        "speed": 63.2,
+        "strength": 54.6,
+        "stamina": 68.8
+      },
+      "potential": 69.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_06",
+      "first_name": "Ian",
+      "last_name": "West",
+      "jersey": 12,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 193
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 53.6,
+        "finishing": 71.5,
+        "ball_handling": 60.5,
+        "passing": 59.7,
+        "perimeter_defense": 61.9,
+        "interior_defense": 50.4,
+        "rebounding": 53.2,
+        "speed": 52.6,
+        "strength": 56.3,
+        "stamina": 58.2
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_07",
+      "first_name": "Miles",
+      "last_name": "Moore",
+      "jersey": 29,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 61.6,
+        "ball_handling": 62.3,
+        "passing": 63.8,
+        "perimeter_defense": 77.2,
+        "interior_defense": 55.3,
+        "rebounding": 60.9,
+        "speed": 57.9,
+        "strength": 59.3,
+        "stamina": 66.5
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_08",
+      "first_name": "Parker",
+      "last_name": "Owens",
+      "jersey": 27,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.6,
+        "finishing": 63.2,
+        "ball_handling": 63.4,
+        "passing": 64.4,
+        "perimeter_defense": 67.2,
+        "interior_defense": 57.8,
+        "rebounding": 53.3,
+        "speed": 59.7,
+        "strength": 64.4,
+        "stamina": 66.9
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_09",
+      "first_name": "Xavier",
+      "last_name": "Tucker",
+      "jersey": 33,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 57.0,
+        "ball_handling": 52.1,
+        "passing": 58.4,
+        "perimeter_defense": 76.2,
+        "interior_defense": 54.2,
+        "rebounding": 64.1,
+        "speed": 51.0,
+        "strength": 52.9,
+        "stamina": 66.4
+      },
+      "potential": 64.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_10",
+      "first_name": "Tanner",
+      "last_name": "Castro",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 60.4,
+        "finishing": 54.8,
+        "ball_handling": 51.1,
+        "passing": 51.2,
+        "perimeter_defense": 51.9,
+        "interior_defense": 67.2,
+        "rebounding": 50.9,
+        "speed": 53.6,
+        "strength": 65.9,
+        "stamina": 55.9
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_11",
+      "first_name": "Aiden",
+      "last_name": "Ellis",
+      "jersey": 0,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 69.3,
+        "ball_handling": 60.0,
+        "passing": 65.8,
+        "perimeter_defense": 73.5,
+        "interior_defense": 80.4,
+        "rebounding": 63.3,
+        "speed": 69.4,
+        "strength": 73.4,
+        "stamina": 79.3
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_12",
+      "first_name": "Riley",
+      "last_name": "Harris",
+      "jersey": 18,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 60.6,
+        "finishing": 74.1,
+        "ball_handling": 66.5,
+        "passing": 78.7,
+        "perimeter_defense": 60.6,
+        "interior_defense": 88.0,
+        "rebounding": 81.3,
+        "speed": 76.6,
+        "strength": 82.2,
+        "stamina": 63.7
+      },
+      "potential": 88.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "milwaukee_2025_13",
+      "first_name": "Kyle",
+      "last_name": "Sullivan",
+      "jersey": 34,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 192
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 47.3,
+        "finishing": 72.3,
+        "ball_handling": 62.7,
+        "passing": 62.3,
+        "perimeter_defense": 61.5,
+        "interior_defense": 60.9,
+        "rebounding": 59.4,
+        "speed": 57.8,
+        "strength": 69.9,
+        "stamina": 56.0
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

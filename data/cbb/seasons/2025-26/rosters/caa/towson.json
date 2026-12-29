@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "towson",
+  "season": "2025-26",
+  "program_talent": 59.7,
+  "coach": {
+    "id": "coach_towson",
+    "name": "Towson Head Coach",
+    "tendencies": {
+      "pace": 0.65,
+      "three_point_emphasis": 0.52
+    }
+  },
+  "players": [
+    {
+      "id": "towson_2025_01",
+      "first_name": "Victor",
+      "last_name": "Roberts",
+      "jersey": 24,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 66.9,
+        "finishing": 72.5,
+        "ball_handling": 69.6,
+        "passing": 65.4,
+        "perimeter_defense": 61.3,
+        "interior_defense": 64.8,
+        "rebounding": 69.7,
+        "speed": 68.7,
+        "strength": 78.1,
+        "stamina": 69.1
+      },
+      "potential": 81.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_02",
+      "first_name": "Trey",
+      "last_name": "Weaver",
+      "jersey": 10,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.1,
+        "finishing": 62.2,
+        "ball_handling": 61.9,
+        "passing": 62.5,
+        "perimeter_defense": 56.7,
+        "interior_defense": 81.7,
+        "rebounding": 68.4,
+        "speed": 54.0,
+        "strength": 55.3,
+        "stamina": 52.9
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_03",
+      "first_name": "Logan",
+      "last_name": "Rogers",
+      "jersey": 33,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.4,
+        "finishing": 51.2,
+        "ball_handling": 56.3,
+        "passing": 50.6,
+        "perimeter_defense": 54.6,
+        "interior_defense": 52.3,
+        "rebounding": 48.2,
+        "speed": 55.9,
+        "strength": 42.8,
+        "stamina": 62.8
+      },
+      "potential": 60.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_04",
+      "first_name": "Ryan",
+      "last_name": "Ndiaye",
+      "jersey": 5,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 76.8,
+        "finishing": 64.0,
+        "ball_handling": 60.1,
+        "passing": 61.8,
+        "perimeter_defense": 54.1,
+        "interior_defense": 65.1,
+        "rebounding": 51.7,
+        "speed": 63.8,
+        "strength": 60.6,
+        "stamina": 60.8
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_05",
+      "first_name": "Logan",
+      "last_name": "Pierce",
+      "jersey": 31,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 76.4,
+        "finishing": 43.9,
+        "ball_handling": 57.1,
+        "passing": 58.2,
+        "perimeter_defense": 54.0,
+        "interior_defense": 63.0,
+        "rebounding": 62.9,
+        "speed": 59.6,
+        "strength": 51.8,
+        "stamina": 61.0
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_06",
+      "first_name": "Trey",
+      "last_name": "Reynolds",
+      "jersey": 27,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 178
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 40.4,
+        "finishing": 45.4,
+        "ball_handling": 56.6,
+        "passing": 48.7,
+        "perimeter_defense": 53.0,
+        "interior_defense": 74.3,
+        "rebounding": 71.1,
+        "speed": 44.5,
+        "strength": 56.1,
+        "stamina": 52.9
+      },
+      "potential": 64.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_07",
+      "first_name": "Jaden",
+      "last_name": "Fisher",
+      "jersey": 17,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.0,
+        "finishing": 55.1,
+        "ball_handling": 66.6,
+        "passing": 75.7,
+        "perimeter_defense": 50.6,
+        "interior_defense": 65.9,
+        "rebounding": 68.5,
+        "speed": 61.1,
+        "strength": 60.3,
+        "stamina": 52.3
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_08",
+      "first_name": "Rodney",
+      "last_name": "Gutierrez",
+      "jersey": 2,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 177
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 51.1,
+        "ball_handling": 48.1,
+        "passing": 46.4,
+        "perimeter_defense": 51.0,
+        "interior_defense": 65.7,
+        "rebounding": 69.2,
+        "speed": 53.8,
+        "strength": 50.1,
+        "stamina": 49.9
+      },
+      "potential": 60.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_09",
+      "first_name": "Darius",
+      "last_name": "Wright",
+      "jersey": 0,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.1,
+        "finishing": 55.5,
+        "ball_handling": 73.2,
+        "passing": 75.3,
+        "perimeter_defense": 64.5,
+        "interior_defense": 63.6,
+        "rebounding": 59.8,
+        "speed": 64.2,
+        "strength": 64.1,
+        "stamina": 65.1
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_10",
+      "first_name": "Eli",
+      "last_name": "Kelly",
+      "jersey": 30,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.3,
+        "finishing": 80.9,
+        "ball_handling": 74.6,
+        "passing": 64.2,
+        "perimeter_defense": 66.9,
+        "interior_defense": 63.0,
+        "rebounding": 67.5,
+        "speed": 77.4,
+        "strength": 69.7,
+        "stamina": 59.3
+      },
+      "potential": 72.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_11",
+      "first_name": "Terrence",
+      "last_name": "Meyer",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 56.3,
+        "ball_handling": 52.8,
+        "passing": 61.0,
+        "perimeter_defense": 68.4,
+        "interior_defense": 55.1,
+        "rebounding": 56.1,
+        "speed": 62.0,
+        "strength": 58.7,
+        "stamina": 61.4
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_12",
+      "first_name": "Jabari",
+      "last_name": "Mitchell",
+      "jersey": 23,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 202
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.1,
+        "finishing": 67.7,
+        "ball_handling": 62.9,
+        "passing": 72.5,
+        "perimeter_defense": 68.2,
+        "interior_defense": 63.3,
+        "rebounding": 61.8,
+        "speed": 59.4,
+        "strength": 62.8,
+        "stamina": 74.8
+      },
+      "potential": 73.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "towson_2025_13",
+      "first_name": "Evan",
+      "last_name": "Russell",
+      "jersey": 4,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 64.3,
+        "finishing": 83.4,
+        "ball_handling": 64.8,
+        "passing": 61.1,
+        "perimeter_defense": 57.5,
+        "interior_defense": 59.9,
+        "rebounding": 67.5,
+        "speed": 57.3,
+        "strength": 60.3,
+        "stamina": 64.7
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

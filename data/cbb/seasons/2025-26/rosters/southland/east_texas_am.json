@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "east_texas_am",
+  "season": "2025-26",
+  "program_talent": 57.2,
+  "coach": {
+    "id": "coach_east_texas_am",
+    "name": "East Texas A&M Head Coach",
+    "tendencies": {
+      "pace": 0.29,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "east_texas_am_2025_01",
+      "first_name": "Bennett",
+      "last_name": "Foster",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.9,
+        "finishing": 54.3,
+        "ball_handling": 56.4,
+        "passing": 58.1,
+        "perimeter_defense": 55.1,
+        "interior_defense": 56.8,
+        "rebounding": 62.2,
+        "speed": 51.0,
+        "strength": 60.7,
+        "stamina": 64.4
+      },
+      "potential": 66.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_02",
+      "first_name": "Tyrese",
+      "last_name": "Hicks",
+      "jersey": 2,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 65.2,
+        "ball_handling": 58.6,
+        "passing": 56.0,
+        "perimeter_defense": 53.9,
+        "interior_defense": 47.6,
+        "rebounding": 51.6,
+        "speed": 66.6,
+        "strength": 53.3,
+        "stamina": 50.1
+      },
+      "potential": 65.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_03",
+      "first_name": "Zion",
+      "last_name": "Thompson",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 46.8,
+        "ball_handling": 51.1,
+        "passing": 46.3,
+        "perimeter_defense": 40.3,
+        "interior_defense": 70.0,
+        "rebounding": 56.6,
+        "speed": 42.9,
+        "strength": 49.3,
+        "stamina": 52.1
+      },
+      "potential": 60.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_04",
+      "first_name": "Yves",
+      "last_name": "Butler",
+      "jersey": 17,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 51.3,
+        "ball_handling": 61.0,
+        "passing": 59.5,
+        "perimeter_defense": 52.5,
+        "interior_defense": 61.8,
+        "rebounding": 55.8,
+        "speed": 56.3,
+        "strength": 62.5,
+        "stamina": 53.1
+      },
+      "potential": 65.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_05",
+      "first_name": "Hakeem",
+      "last_name": "Simmons",
+      "jersey": 31,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.2,
+        "finishing": 62.2,
+        "ball_handling": 46.7,
+        "passing": 61.9,
+        "perimeter_defense": 62.9,
+        "interior_defense": 64.1,
+        "rebounding": 51.4,
+        "speed": 56.2,
+        "strength": 42.2,
+        "stamina": 57.4
+      },
+      "potential": 62.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_06",
+      "first_name": "Ulysses",
+      "last_name": "Myers",
+      "jersey": 4,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 65.5,
+        "finishing": 66.7,
+        "ball_handling": 51.6,
+        "passing": 57.3,
+        "perimeter_defense": 55.7,
+        "interior_defense": 57.8,
+        "rebounding": 50.3,
+        "speed": 50.8,
+        "strength": 72.7,
+        "stamina": 58.6
+      },
+      "potential": 63.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_07",
+      "first_name": "Collin",
+      "last_name": "Okoro",
+      "jersey": 16,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 68.1,
+        "finishing": 85.3,
+        "ball_handling": 57.7,
+        "passing": 67.7,
+        "perimeter_defense": 62.5,
+        "interior_defense": 73.4,
+        "rebounding": 66.8,
+        "speed": 65.3,
+        "strength": 87.1,
+        "stamina": 59.9
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_08",
+      "first_name": "Caleb",
+      "last_name": "Hart",
+      "jersey": 21,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 57.3,
+        "ball_handling": 49.8,
+        "passing": 54.9,
+        "perimeter_defense": 68.0,
+        "interior_defense": 67.2,
+        "rebounding": 58.8,
+        "speed": 51.2,
+        "strength": 52.2,
+        "stamina": 54.8
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_09",
+      "first_name": "Bryce",
+      "last_name": "Morris",
+      "jersey": 23,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 203
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.5,
+        "finishing": 72.1,
+        "ball_handling": 56.0,
+        "passing": 72.1,
+        "perimeter_defense": 64.4,
+        "interior_defense": 59.0,
+        "rebounding": 55.7,
+        "speed": 68.2,
+        "strength": 62.7,
+        "stamina": 59.0
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_10",
+      "first_name": "Tobias",
+      "last_name": "Moore",
+      "jersey": 20,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 84.8,
+        "finishing": 76.6,
+        "ball_handling": 69.5,
+        "passing": 75.0,
+        "perimeter_defense": 70.3,
+        "interior_defense": 75.7,
+        "rebounding": 69.6,
+        "speed": 60.6,
+        "strength": 74.6,
+        "stamina": 73.6
+      },
+      "potential": 85.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_11",
+      "first_name": "Leon",
+      "last_name": "Lewis",
+      "jersey": 24,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 83.2,
+        "finishing": 81.2,
+        "ball_handling": 77.6,
+        "passing": 72.2,
+        "perimeter_defense": 77.2,
+        "interior_defense": 73.0,
+        "rebounding": 71.7,
+        "speed": 78.5,
+        "strength": 82.3,
+        "stamina": 73.9
+      },
+      "potential": 83.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_12",
+      "first_name": "Jamal",
+      "last_name": "Owens",
+      "jersey": 13,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 184
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 47.6,
+        "finishing": 45.9,
+        "ball_handling": 50.8,
+        "passing": 50.0,
+        "perimeter_defense": 67.5,
+        "interior_defense": 58.1,
+        "rebounding": 58.8,
+        "speed": 62.3,
+        "strength": 51.0,
+        "stamina": 52.4
+      },
+      "potential": 61.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_texas_am_2025_13",
+      "first_name": "Reggie",
+      "last_name": "Ford",
+      "jersey": 3,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 78.4,
+        "ball_handling": 61.3,
+        "passing": 79.9,
+        "perimeter_defense": 60.2,
+        "interior_defense": 64.8,
+        "rebounding": 61.1,
+        "speed": 68.7,
+        "strength": 58.6,
+        "stamina": 76.2
+      },
+      "potential": 78.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

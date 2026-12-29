@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "norfolk_state",
+  "season": "2025-26",
+  "program_talent": 57.0,
+  "coach": {
+    "id": "coach_norfolk_state",
+    "name": "Norfolk State Head Coach",
+    "tendencies": {
+      "pace": 0.3,
+      "three_point_emphasis": 0.45
+    }
+  },
+  "players": [
+    {
+      "id": "norfolk_state_2025_01",
+      "first_name": "Tyrese",
+      "last_name": "James",
+      "jersey": 18,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 54.9,
+        "finishing": 48.7,
+        "ball_handling": 56.6,
+        "passing": 58.8,
+        "perimeter_defense": 49.7,
+        "interior_defense": 67.1,
+        "rebounding": 73.1,
+        "speed": 61.3,
+        "strength": 55.1,
+        "stamina": 61.5
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_02",
+      "first_name": "Nnamdi",
+      "last_name": "Torres",
+      "jersey": 3,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 189
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.2,
+        "finishing": 65.6,
+        "ball_handling": 84.4,
+        "passing": 78.3,
+        "perimeter_defense": 69.5,
+        "interior_defense": 64.1,
+        "rebounding": 66.1,
+        "speed": 62.0,
+        "strength": 68.2,
+        "stamina": 62.5
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_03",
+      "first_name": "Bryce",
+      "last_name": "Arnold",
+      "jersey": 25,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 65.4,
+        "finishing": 66.0,
+        "ball_handling": 53.3,
+        "passing": 52.2,
+        "perimeter_defense": 52.8,
+        "interior_defense": 60.7,
+        "rebounding": 48.3,
+        "speed": 72.5,
+        "strength": 48.9,
+        "stamina": 55.7
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_04",
+      "first_name": "James",
+      "last_name": "Barnes",
+      "jersey": 23,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 191
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 42.0,
+        "finishing": 44.4,
+        "ball_handling": 55.8,
+        "passing": 67.1,
+        "perimeter_defense": 47.0,
+        "interior_defense": 49.5,
+        "rebounding": 50.9,
+        "speed": 48.2,
+        "strength": 48.6,
+        "stamina": 61.5
+      },
+      "potential": 59.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_05",
+      "first_name": "Aiden",
+      "last_name": "Dunn",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 52.7,
+        "finishing": 65.6,
+        "ball_handling": 55.2,
+        "passing": 52.6,
+        "perimeter_defense": 52.9,
+        "interior_defense": 50.3,
+        "rebounding": 37.2,
+        "speed": 41.9,
+        "strength": 55.9,
+        "stamina": 50.2
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_06",
+      "first_name": "Luke",
+      "last_name": "Harrison",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.6,
+        "finishing": 63.8,
+        "ball_handling": 58.2,
+        "passing": 52.2,
+        "perimeter_defense": 71.7,
+        "interior_defense": 55.3,
+        "rebounding": 54.7,
+        "speed": 56.2,
+        "strength": 51.3,
+        "stamina": 49.7
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_07",
+      "first_name": "Cedric",
+      "last_name": "Warren",
+      "jersey": 1,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.0,
+        "finishing": 54.1,
+        "ball_handling": 56.9,
+        "passing": 50.3,
+        "perimeter_defense": 73.8,
+        "interior_defense": 63.5,
+        "rebounding": 51.7,
+        "speed": 54.0,
+        "strength": 51.6,
+        "stamina": 57.0
+      },
+      "potential": 60.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_08",
+      "first_name": "Chase",
+      "last_name": "Myers",
+      "jersey": 4,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 50.7,
+        "finishing": 54.5,
+        "ball_handling": 53.4,
+        "passing": 59.7,
+        "perimeter_defense": 55.4,
+        "interior_defense": 52.3,
+        "rebounding": 52.8,
+        "speed": 47.1,
+        "strength": 47.9,
+        "stamina": 64.4
+      },
+      "potential": 62.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_09",
+      "first_name": "Nico",
+      "last_name": "Ndiaye",
+      "jersey": 5,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 78.8,
+        "finishing": 58.8,
+        "ball_handling": 57.6,
+        "passing": 56.0,
+        "perimeter_defense": 60.0,
+        "interior_defense": 71.2,
+        "rebounding": 64.5,
+        "speed": 59.0,
+        "strength": 56.9,
+        "stamina": 66.8
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_10",
+      "first_name": "Tanner",
+      "last_name": "Robinson",
+      "jersey": 30,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 195
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 71.4,
+        "ball_handling": 50.2,
+        "passing": 53.5,
+        "perimeter_defense": 56.2,
+        "interior_defense": 57.5,
+        "rebounding": 56.4,
+        "speed": 60.8,
+        "strength": 70.4,
+        "stamina": 51.6
+      },
+      "potential": 68.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_11",
+      "first_name": "Oliver",
+      "last_name": "Cole",
+      "jersey": 32,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 68.0,
+        "ball_handling": 56.3,
+        "passing": 54.3,
+        "perimeter_defense": 70.4,
+        "interior_defense": 55.6,
+        "rebounding": 46.5,
+        "speed": 60.8,
+        "strength": 49.7,
+        "stamina": 52.8
+      },
+      "potential": 66.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_12",
+      "first_name": "Caleb",
+      "last_name": "Gomez",
+      "jersey": 16,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.1,
+        "finishing": 64.5,
+        "ball_handling": 60.8,
+        "passing": 62.4,
+        "perimeter_defense": 63.3,
+        "interior_defense": 68.9,
+        "rebounding": 58.8,
+        "speed": 64.9,
+        "strength": 66.9,
+        "stamina": 69.9
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norfolk_state_2025_13",
+      "first_name": "Pierre",
+      "last_name": "Stone",
+      "jersey": 14,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 82.0,
+        "finishing": 69.3,
+        "ball_handling": 57.6,
+        "passing": 56.7,
+        "perimeter_defense": 62.8,
+        "interior_defense": 77.4,
+        "rebounding": 64.5,
+        "speed": 62.7,
+        "strength": 59.2,
+        "stamina": 58.1
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

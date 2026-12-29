@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "providence",
+  "season": "2025-26",
+  "program_talent": 63.1,
+  "coach": {
+    "id": "coach_providence",
+    "name": "Providence Head Coach",
+    "tendencies": {
+      "pace": 0.52,
+      "three_point_emphasis": 0.79
+    }
+  },
+  "players": [
+    {
+      "id": "providence_2025_01",
+      "first_name": "Elijah",
+      "last_name": "Allen",
+      "jersey": 31,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 185
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 61.4,
+        "ball_handling": 65.1,
+        "passing": 59.8,
+        "perimeter_defense": 66.2,
+        "interior_defense": 79.4,
+        "rebounding": 79.0,
+        "speed": 73.7,
+        "strength": 70.4,
+        "stamina": 61.7
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_02",
+      "first_name": "Cole",
+      "last_name": "Spencer",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 191
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.1,
+        "finishing": 47.0,
+        "ball_handling": 48.3,
+        "passing": 54.9,
+        "perimeter_defense": 46.8,
+        "interior_defense": 53.8,
+        "rebounding": 57.3,
+        "speed": 59.1,
+        "strength": 54.5,
+        "stamina": 54.9
+      },
+      "potential": 60.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_03",
+      "first_name": "Reggie",
+      "last_name": "Hughes",
+      "jersey": 12,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 80.0,
+        "ball_handling": 64.3,
+        "passing": 64.1,
+        "perimeter_defense": 60.2,
+        "interior_defense": 66.6,
+        "rebounding": 71.8,
+        "speed": 68.3,
+        "strength": 81.3,
+        "stamina": 73.3
+      },
+      "potential": 73.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_04",
+      "first_name": "Keegan",
+      "last_name": "Okoro",
+      "jersey": 13,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 194
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 57.4,
+        "finishing": 54.3,
+        "ball_handling": 58.8,
+        "passing": 59.6,
+        "perimeter_defense": 53.7,
+        "interior_defense": 74.8,
+        "rebounding": 56.7,
+        "speed": 51.5,
+        "strength": 53.2,
+        "stamina": 67.6
+      },
+      "potential": 65.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_05",
+      "first_name": "Terrence",
+      "last_name": "Smith",
+      "jersey": 19,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 186
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 64.5,
+        "ball_handling": 72.7,
+        "passing": 80.5,
+        "perimeter_defense": 64.6,
+        "interior_defense": 61.5,
+        "rebounding": 58.3,
+        "speed": 50.1,
+        "strength": 63.7,
+        "stamina": 71.2
+      },
+      "potential": 80.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_06",
+      "first_name": "Brandon",
+      "last_name": "Mason",
+      "jersey": 5,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 72.2,
+        "ball_handling": 66.5,
+        "passing": 84.3,
+        "perimeter_defense": 65.4,
+        "interior_defense": 73.1,
+        "rebounding": 64.3,
+        "speed": 68.4,
+        "strength": 73.8,
+        "stamina": 72.7
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_07",
+      "first_name": "Mason",
+      "last_name": "McDonald",
+      "jersey": 18,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.0,
+        "finishing": 58.2,
+        "ball_handling": 53.5,
+        "passing": 75.6,
+        "perimeter_defense": 62.4,
+        "interior_defense": 60.5,
+        "rebounding": 68.1,
+        "speed": 70.4,
+        "strength": 62.1,
+        "stamina": 71.8
+      },
+      "potential": 72.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_08",
+      "first_name": "Stephon",
+      "last_name": "Marshall",
+      "jersey": 24,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.3,
+        "finishing": 64.3,
+        "ball_handling": 58.1,
+        "passing": 72.1,
+        "perimeter_defense": 57.4,
+        "interior_defense": 67.7,
+        "rebounding": 71.2,
+        "speed": 68.8,
+        "strength": 65.2,
+        "stamina": 59.0
+      },
+      "potential": 71.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_09",
+      "first_name": "Kyle",
+      "last_name": "Graham",
+      "jersey": 21,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 65.6,
+        "ball_handling": 71.9,
+        "passing": 72.7,
+        "perimeter_defense": 56.7,
+        "interior_defense": 56.0,
+        "rebounding": 59.6,
+        "speed": 52.3,
+        "strength": 59.1,
+        "stamina": 63.3
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_10",
+      "first_name": "Malik",
+      "last_name": "Murphy",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 55.1,
+        "finishing": 64.4,
+        "ball_handling": 60.2,
+        "passing": 71.9,
+        "perimeter_defense": 63.2,
+        "interior_defense": 72.2,
+        "rebounding": 74.1,
+        "speed": 67.9,
+        "strength": 54.7,
+        "stamina": 73.1
+      },
+      "potential": 80.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_11",
+      "first_name": "Parker",
+      "last_name": "Gomez",
+      "jersey": 25,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 192
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 74.8,
+        "ball_handling": 60.7,
+        "passing": 82.9,
+        "perimeter_defense": 71.0,
+        "interior_defense": 60.9,
+        "rebounding": 66.2,
+        "speed": 79.1,
+        "strength": 61.2,
+        "stamina": 78.2
+      },
+      "potential": 79.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_12",
+      "first_name": "Jamal",
+      "last_name": "Miller",
+      "jersey": 17,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 78.1,
+        "ball_handling": 64.9,
+        "passing": 94.8,
+        "perimeter_defense": 76.2,
+        "interior_defense": 79.0,
+        "rebounding": 70.1,
+        "speed": 69.2,
+        "strength": 69.5,
+        "stamina": 81.5
+      },
+      "potential": 79.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "providence_2025_13",
+      "first_name": "Preston",
+      "last_name": "Fox",
+      "jersey": 22,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 93.5,
+        "finishing": 66.7,
+        "ball_handling": 65.0,
+        "passing": 74.8,
+        "perimeter_defense": 83.7,
+        "interior_defense": 72.3,
+        "rebounding": 73.6,
+        "speed": 66.2,
+        "strength": 70.8,
+        "stamina": 67.7
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

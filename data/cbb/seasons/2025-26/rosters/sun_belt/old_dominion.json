@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "old_dominion",
+  "season": "2025-26",
+  "program_talent": 59.5,
+  "coach": {
+    "id": "coach_old_dominion",
+    "name": "Old Dominion Head Coach",
+    "tendencies": {
+      "pace": 0.58,
+      "three_point_emphasis": 0.61
+    }
+  },
+  "players": [
+    {
+      "id": "old_dominion_2025_01",
+      "first_name": "Jaylen",
+      "last_name": "White",
+      "jersey": 32,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 70.6,
+        "ball_handling": 59.5,
+        "passing": 73.9,
+        "perimeter_defense": 64.4,
+        "interior_defense": 62.5,
+        "rebounding": 59.0,
+        "speed": 61.8,
+        "strength": 60.8,
+        "stamina": 60.9
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_02",
+      "first_name": "Cameron",
+      "last_name": "Palmer",
+      "jersey": 28,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 192
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 59.8,
+        "ball_handling": 63.0,
+        "passing": 75.7,
+        "perimeter_defense": 64.9,
+        "interior_defense": 54.2,
+        "rebounding": 58.8,
+        "speed": 56.2,
+        "strength": 62.2,
+        "stamina": 66.6
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_03",
+      "first_name": "Gabe",
+      "last_name": "Wells",
+      "jersey": 24,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 183
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 76.0,
+        "ball_handling": 53.1,
+        "passing": 51.6,
+        "perimeter_defense": 68.8,
+        "interior_defense": 56.8,
+        "rebounding": 56.1,
+        "speed": 52.8,
+        "strength": 72.3,
+        "stamina": 50.4
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_04",
+      "first_name": "Omari",
+      "last_name": "Marshall",
+      "jersey": 10,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 180
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.6,
+        "finishing": 75.9,
+        "ball_handling": 69.8,
+        "passing": 52.4,
+        "perimeter_defense": 54.3,
+        "interior_defense": 59.8,
+        "rebounding": 60.0,
+        "speed": 61.8,
+        "strength": 53.8,
+        "stamina": 51.7
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_05",
+      "first_name": "Tyrese",
+      "last_name": "Wallace",
+      "jersey": 11,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 47.9,
+        "finishing": 56.0,
+        "ball_handling": 65.2,
+        "passing": 58.2,
+        "perimeter_defense": 43.2,
+        "interior_defense": 45.5,
+        "rebounding": 50.5,
+        "speed": 51.7,
+        "strength": 46.9,
+        "stamina": 54.4
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_06",
+      "first_name": "Yves",
+      "last_name": "Reynolds",
+      "jersey": 29,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 53.4,
+        "ball_handling": 55.2,
+        "passing": 50.9,
+        "perimeter_defense": 62.6,
+        "interior_defense": 61.3,
+        "rebounding": 55.6,
+        "speed": 60.0,
+        "strength": 40.6,
+        "stamina": 49.0
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_07",
+      "first_name": "Tre",
+      "last_name": "Boyd",
+      "jersey": 1,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 185
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 57.9,
+        "finishing": 69.6,
+        "ball_handling": 66.3,
+        "passing": 58.1,
+        "perimeter_defense": 59.0,
+        "interior_defense": 74.9,
+        "rebounding": 80.4,
+        "speed": 62.2,
+        "strength": 70.4,
+        "stamina": 56.3
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_08",
+      "first_name": "Rodney",
+      "last_name": "Allen",
+      "jersey": 3,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 64.9,
+        "ball_handling": 57.5,
+        "passing": 59.8,
+        "perimeter_defense": 63.9,
+        "interior_defense": 62.2,
+        "rebounding": 53.5,
+        "speed": 59.4,
+        "strength": 59.1,
+        "stamina": 56.5
+      },
+      "potential": 61.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_09",
+      "first_name": "Cedric",
+      "last_name": "Howard",
+      "jersey": 21,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 186
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 49.6,
+        "finishing": 71.7,
+        "ball_handling": 52.6,
+        "passing": 53.2,
+        "perimeter_defense": 67.7,
+        "interior_defense": 55.6,
+        "rebounding": 55.2,
+        "speed": 79.5,
+        "strength": 53.5,
+        "stamina": 50.1
+      },
+      "potential": 67.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_10",
+      "first_name": "Cedric",
+      "last_name": "Green",
+      "jersey": 14,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 184
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 83.0,
+        "finishing": 71.6,
+        "ball_handling": 65.7,
+        "passing": 68.2,
+        "perimeter_defense": 67.4,
+        "interior_defense": 68.8,
+        "rebounding": 68.6,
+        "speed": 70.5,
+        "strength": 56.0,
+        "stamina": 54.2
+      },
+      "potential": 79.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_11",
+      "first_name": "Gavin",
+      "last_name": "King",
+      "jersey": 31,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 71.2,
+        "ball_handling": 59.1,
+        "passing": 53.8,
+        "perimeter_defense": 71.1,
+        "interior_defense": 59.3,
+        "rebounding": 53.9,
+        "speed": 69.7,
+        "strength": 54.4,
+        "stamina": 66.1
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_12",
+      "first_name": "Gabe",
+      "last_name": "West",
+      "jersey": 30,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 57.9,
+        "ball_handling": 69.3,
+        "passing": 59.0,
+        "perimeter_defense": 79.9,
+        "interior_defense": 58.5,
+        "rebounding": 69.6,
+        "speed": 65.8,
+        "strength": 65.9,
+        "stamina": 66.3
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "old_dominion_2025_13",
+      "first_name": "Zaire",
+      "last_name": "Holmes",
+      "jersey": 27,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 48.3,
+        "ball_handling": 65.8,
+        "passing": 71.3,
+        "perimeter_defense": 63.8,
+        "interior_defense": 55.9,
+        "rebounding": 53.7,
+        "speed": 58.1,
+        "strength": 60.3,
+        "stamina": 50.7
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

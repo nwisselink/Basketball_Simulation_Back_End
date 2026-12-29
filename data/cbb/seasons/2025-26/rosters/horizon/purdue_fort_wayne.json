@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "purdue_fort_wayne",
+  "season": "2025-26",
+  "program_talent": 57.4,
+  "coach": {
+    "id": "coach_purdue_fort_wayne",
+    "name": "Purdue Fort Wayne Head Coach",
+    "tendencies": {
+      "pace": 0.63,
+      "three_point_emphasis": 0.41
+    }
+  },
+  "players": [
+    {
+      "id": "purdue_fort_wayne_2025_01",
+      "first_name": "Ulysses",
+      "last_name": "Price",
+      "jersey": 27,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 182
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.2,
+        "finishing": 56.9,
+        "ball_handling": 55.0,
+        "passing": 52.4,
+        "perimeter_defense": 71.6,
+        "interior_defense": 50.7,
+        "rebounding": 51.5,
+        "speed": 55.1,
+        "strength": 63.1,
+        "stamina": 58.4
+      },
+      "potential": 61.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_02",
+      "first_name": "Nico",
+      "last_name": "King",
+      "jersey": 24,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 183
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 47.6,
+        "finishing": 50.0,
+        "ball_handling": 56.6,
+        "passing": 67.0,
+        "perimeter_defense": 51.2,
+        "interior_defense": 52.0,
+        "rebounding": 51.6,
+        "speed": 49.3,
+        "strength": 50.5,
+        "stamina": 46.1
+      },
+      "potential": 67.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_03",
+      "first_name": "Preston",
+      "last_name": "Robertson",
+      "jersey": 33,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 54.7,
+        "finishing": 66.0,
+        "ball_handling": 43.7,
+        "passing": 56.0,
+        "perimeter_defense": 46.6,
+        "interior_defense": 50.2,
+        "rebounding": 46.0,
+        "speed": 63.0,
+        "strength": 49.8,
+        "stamina": 49.5
+      },
+      "potential": 60.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_04",
+      "first_name": "Andre",
+      "last_name": "Dixon",
+      "jersey": 10,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 54.2,
+        "finishing": 53.0,
+        "ball_handling": 59.5,
+        "passing": 56.5,
+        "perimeter_defense": 52.4,
+        "interior_defense": 60.3,
+        "rebounding": 66.8,
+        "speed": 56.3,
+        "strength": 53.3,
+        "stamina": 63.7
+      },
+      "potential": 61.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_05",
+      "first_name": "Ugo",
+      "last_name": "Howard",
+      "jersey": 19,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 198
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 65.1,
+        "finishing": 60.4,
+        "ball_handling": 53.9,
+        "passing": 57.8,
+        "perimeter_defense": 69.7,
+        "interior_defense": 61.5,
+        "rebounding": 57.9,
+        "speed": 62.1,
+        "strength": 60.2,
+        "stamina": 61.2
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_06",
+      "first_name": "Cole",
+      "last_name": "Brown",
+      "jersey": 21,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 198
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.2,
+        "finishing": 69.2,
+        "ball_handling": 53.9,
+        "passing": 61.5,
+        "perimeter_defense": 54.2,
+        "interior_defense": 51.5,
+        "rebounding": 62.0,
+        "speed": 67.3,
+        "strength": 65.6,
+        "stamina": 58.5
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_07",
+      "first_name": "Leon",
+      "last_name": "Schmidt",
+      "jersey": 17,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 177
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 58.6,
+        "finishing": 74.3,
+        "ball_handling": 65.0,
+        "passing": 52.2,
+        "perimeter_defense": 68.0,
+        "interior_defense": 73.2,
+        "rebounding": 61.3,
+        "speed": 74.2,
+        "strength": 75.6,
+        "stamina": 61.0
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_08",
+      "first_name": "Nolan",
+      "last_name": "Bell",
+      "jersey": 20,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 58.0,
+        "ball_handling": 73.1,
+        "passing": 69.9,
+        "perimeter_defense": 50.7,
+        "interior_defense": 56.7,
+        "rebounding": 62.1,
+        "speed": 53.2,
+        "strength": 47.4,
+        "stamina": 63.0
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_09",
+      "first_name": "James",
+      "last_name": "Medina",
+      "jersey": 13,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.7,
+        "finishing": 72.0,
+        "ball_handling": 52.4,
+        "passing": 63.3,
+        "perimeter_defense": 55.5,
+        "interior_defense": 54.8,
+        "rebounding": 57.6,
+        "speed": 61.1,
+        "strength": 62.4,
+        "stamina": 59.4
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_10",
+      "first_name": "Nico",
+      "last_name": "Kelley",
+      "jersey": 11,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 184
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 79.5,
+        "ball_handling": 52.7,
+        "passing": 56.7,
+        "perimeter_defense": 54.9,
+        "interior_defense": 56.2,
+        "rebounding": 62.5,
+        "speed": 66.1,
+        "strength": 69.5,
+        "stamina": 59.6
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_11",
+      "first_name": "Hayden",
+      "last_name": "Ortiz",
+      "jersey": 3,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 70.9,
+        "ball_handling": 62.0,
+        "passing": 59.7,
+        "perimeter_defense": 56.3,
+        "interior_defense": 66.0,
+        "rebounding": 58.0,
+        "speed": 68.4,
+        "strength": 65.6,
+        "stamina": 59.7
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_12",
+      "first_name": "Wendell",
+      "last_name": "Graham",
+      "jersey": 23,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 58.9,
+        "ball_handling": 54.2,
+        "passing": 46.0,
+        "perimeter_defense": 48.2,
+        "interior_defense": 54.1,
+        "rebounding": 56.0,
+        "speed": 45.0,
+        "strength": 44.1,
+        "stamina": 54.9
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "purdue_fort_wayne_2025_13",
+      "first_name": "Reid",
+      "last_name": "Jimenez",
+      "jersey": 29,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 65.4,
+        "ball_handling": 56.0,
+        "passing": 59.2,
+        "perimeter_defense": 60.5,
+        "interior_defense": 59.1,
+        "rebounding": 57.9,
+        "speed": 63.9,
+        "strength": 54.1,
+        "stamina": 52.4
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

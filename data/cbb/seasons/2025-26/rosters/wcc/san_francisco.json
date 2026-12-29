@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "san_francisco",
+  "season": "2025-26",
+  "program_talent": 60.9,
+  "coach": {
+    "id": "coach_san_francisco",
+    "name": "San Francisco Head Coach",
+    "tendencies": {
+      "pace": 0.27,
+      "three_point_emphasis": 0.54
+    }
+  },
+  "players": [
+    {
+      "id": "san_francisco_2025_01",
+      "first_name": "Shawn",
+      "last_name": "Foster",
+      "jersey": 4,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 59.6,
+        "ball_handling": 62.5,
+        "passing": 49.7,
+        "perimeter_defense": 80.6,
+        "interior_defense": 63.1,
+        "rebounding": 63.3,
+        "speed": 58.7,
+        "strength": 62.3,
+        "stamina": 58.4
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_02",
+      "first_name": "Stephon",
+      "last_name": "Stephens",
+      "jersey": 26,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 199
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 66.9,
+        "finishing": 64.0,
+        "ball_handling": 65.0,
+        "passing": 61.0,
+        "perimeter_defense": 61.6,
+        "interior_defense": 70.4,
+        "rebounding": 62.6,
+        "speed": 75.8,
+        "strength": 66.1,
+        "stamina": 60.7
+      },
+      "potential": 73.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_03",
+      "first_name": "Jaden",
+      "last_name": "Crawford",
+      "jersey": 14,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 68.3,
+        "ball_handling": 51.7,
+        "passing": 56.0,
+        "perimeter_defense": 59.1,
+        "interior_defense": 58.1,
+        "rebounding": 53.4,
+        "speed": 73.9,
+        "strength": 64.9,
+        "stamina": 55.9
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_04",
+      "first_name": "Lucas",
+      "last_name": "Okoro",
+      "jersey": 28,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 50.4,
+        "ball_handling": 55.4,
+        "passing": 53.8,
+        "perimeter_defense": 66.0,
+        "interior_defense": 42.0,
+        "rebounding": 58.5,
+        "speed": 59.5,
+        "strength": 45.7,
+        "stamina": 49.0
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_05",
+      "first_name": "Jordan",
+      "last_name": "Ross",
+      "jersey": 17,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 69.0,
+        "ball_handling": 65.3,
+        "passing": 62.1,
+        "perimeter_defense": 73.2,
+        "interior_defense": 63.9,
+        "rebounding": 62.6,
+        "speed": 55.9,
+        "strength": 60.7,
+        "stamina": 58.6
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_06",
+      "first_name": "Kendall",
+      "last_name": "Bennett",
+      "jersey": 22,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 77.1,
+        "finishing": 62.9,
+        "ball_handling": 57.6,
+        "passing": 62.7,
+        "perimeter_defense": 66.6,
+        "interior_defense": 46.5,
+        "rebounding": 59.1,
+        "speed": 51.5,
+        "strength": 60.5,
+        "stamina": 58.5
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_07",
+      "first_name": "Jake",
+      "last_name": "Hart",
+      "jersey": 27,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 189
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 63.8,
+        "ball_handling": 60.0,
+        "passing": 68.2,
+        "perimeter_defense": 63.8,
+        "interior_defense": 83.7,
+        "rebounding": 75.2,
+        "speed": 72.7,
+        "strength": 66.9,
+        "stamina": 54.2
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_08",
+      "first_name": "Vince",
+      "last_name": "Robertson",
+      "jersey": 15,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 180
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.1,
+        "finishing": 75.8,
+        "ball_handling": 54.2,
+        "passing": 55.7,
+        "perimeter_defense": 64.6,
+        "interior_defense": 53.6,
+        "rebounding": 57.6,
+        "speed": 76.4,
+        "strength": 53.3,
+        "stamina": 58.5
+      },
+      "potential": 74.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_09",
+      "first_name": "Hunter",
+      "last_name": "Mills",
+      "jersey": 30,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.3,
+        "finishing": 54.0,
+        "ball_handling": 58.7,
+        "passing": 68.1,
+        "perimeter_defense": 60.5,
+        "interior_defense": 60.1,
+        "rebounding": 65.5,
+        "speed": 60.4,
+        "strength": 62.3,
+        "stamina": 56.0
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_10",
+      "first_name": "Elijah",
+      "last_name": "West",
+      "jersey": 20,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 79.2,
+        "ball_handling": 61.9,
+        "passing": 70.5,
+        "perimeter_defense": 71.9,
+        "interior_defense": 74.6,
+        "rebounding": 61.3,
+        "speed": 86.6,
+        "strength": 62.7,
+        "stamina": 63.1
+      },
+      "potential": 84.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_11",
+      "first_name": "Hayden",
+      "last_name": "Smith",
+      "jersey": 24,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 182
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.7,
+        "finishing": 62.0,
+        "ball_handling": 68.8,
+        "passing": 58.6,
+        "perimeter_defense": 69.9,
+        "interior_defense": 68.3,
+        "rebounding": 64.6,
+        "speed": 59.8,
+        "strength": 63.7,
+        "stamina": 68.8
+      },
+      "potential": 81.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_12",
+      "first_name": "Bennett",
+      "last_name": "Parker",
+      "jersey": 16,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.6,
+        "finishing": 58.6,
+        "ball_handling": 60.6,
+        "passing": 74.6,
+        "perimeter_defense": 59.6,
+        "interior_defense": 53.6,
+        "rebounding": 57.7,
+        "speed": 53.5,
+        "strength": 51.2,
+        "stamina": 69.2
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "san_francisco_2025_13",
+      "first_name": "Mason",
+      "last_name": "Ortiz",
+      "jersey": 23,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 192
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 80.6,
+        "finishing": 68.6,
+        "ball_handling": 68.7,
+        "passing": 69.1,
+        "perimeter_defense": 67.3,
+        "interior_defense": 86.5,
+        "rebounding": 59.0,
+        "speed": 62.7,
+        "strength": 59.6,
+        "stamina": 68.3
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "north_texas",
+  "season": "2025-26",
+  "program_talent": 60.0,
+  "coach": {
+    "id": "coach_north_texas",
+    "name": "North Texas Head Coach",
+    "tendencies": {
+      "pace": 0.39,
+      "three_point_emphasis": 0.64
+    }
+  },
+  "players": [
+    {
+      "id": "north_texas_2025_01",
+      "first_name": "Jack",
+      "last_name": "Pierce",
+      "jersey": 2,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 197
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.4,
+        "finishing": 56.4,
+        "ball_handling": 54.7,
+        "passing": 51.0,
+        "perimeter_defense": 64.5,
+        "interior_defense": 58.7,
+        "rebounding": 52.4,
+        "speed": 58.6,
+        "strength": 68.7,
+        "stamina": 57.2
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_02",
+      "first_name": "Vince",
+      "last_name": "Johnson",
+      "jersey": 26,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 65.2,
+        "ball_handling": 53.1,
+        "passing": 59.7,
+        "perimeter_defense": 58.6,
+        "interior_defense": 63.9,
+        "rebounding": 65.6,
+        "speed": 55.9,
+        "strength": 58.1,
+        "stamina": 51.4
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_03",
+      "first_name": "Grant",
+      "last_name": "Alexander",
+      "jersey": 14,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 53.8,
+        "finishing": 56.2,
+        "ball_handling": 69.9,
+        "passing": 68.6,
+        "perimeter_defense": 54.1,
+        "interior_defense": 57.2,
+        "rebounding": 53.1,
+        "speed": 58.6,
+        "strength": 57.2,
+        "stamina": 55.0
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_04",
+      "first_name": "Victor",
+      "last_name": "Hunt",
+      "jersey": 19,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 58.3,
+        "finishing": 50.4,
+        "ball_handling": 52.7,
+        "passing": 66.4,
+        "perimeter_defense": 62.0,
+        "interior_defense": 43.0,
+        "rebounding": 50.1,
+        "speed": 62.8,
+        "strength": 59.8,
+        "stamina": 48.5
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_05",
+      "first_name": "Nnamdi",
+      "last_name": "White",
+      "jersey": 16,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 177
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 47.8,
+        "finishing": 44.7,
+        "ball_handling": 55.2,
+        "passing": 63.4,
+        "perimeter_defense": 59.1,
+        "interior_defense": 77.2,
+        "rebounding": 68.4,
+        "speed": 57.1,
+        "strength": 45.8,
+        "stamina": 56.4
+      },
+      "potential": 61.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_06",
+      "first_name": "Jaden",
+      "last_name": "Kelley",
+      "jersey": 15,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 59.9,
+        "ball_handling": 65.6,
+        "passing": 72.1,
+        "perimeter_defense": 85.0,
+        "interior_defense": 62.0,
+        "rebounding": 65.0,
+        "speed": 62.9,
+        "strength": 57.9,
+        "stamina": 63.1
+      },
+      "potential": 76.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_07",
+      "first_name": "Tyrese",
+      "last_name": "Patterson",
+      "jersey": 33,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 63.8,
+        "finishing": 71.6,
+        "ball_handling": 60.3,
+        "passing": 74.6,
+        "perimeter_defense": 64.9,
+        "interior_defense": 64.5,
+        "rebounding": 51.0,
+        "speed": 70.6,
+        "strength": 62.3,
+        "stamina": 58.0
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_08",
+      "first_name": "Tariq",
+      "last_name": "Gibson",
+      "jersey": 0,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.2,
+        "finishing": 55.2,
+        "ball_handling": 78.1,
+        "passing": 69.1,
+        "perimeter_defense": 64.4,
+        "interior_defense": 50.1,
+        "rebounding": 63.0,
+        "speed": 54.0,
+        "strength": 54.5,
+        "stamina": 55.1
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_09",
+      "first_name": "Gabe",
+      "last_name": "Hughes",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.6,
+        "finishing": 61.5,
+        "ball_handling": 60.2,
+        "passing": 65.9,
+        "perimeter_defense": 52.9,
+        "interior_defense": 84.6,
+        "rebounding": 68.0,
+        "speed": 60.8,
+        "strength": 63.0,
+        "stamina": 60.0
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_10",
+      "first_name": "Brady",
+      "last_name": "Jordan",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 65.8,
+        "ball_handling": 69.0,
+        "passing": 61.0,
+        "perimeter_defense": 79.7,
+        "interior_defense": 57.7,
+        "rebounding": 67.8,
+        "speed": 65.8,
+        "strength": 61.8,
+        "stamina": 80.3
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_11",
+      "first_name": "Oliver",
+      "last_name": "Cox",
+      "jersey": 21,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.0,
+        "finishing": 66.5,
+        "ball_handling": 66.6,
+        "passing": 68.4,
+        "perimeter_defense": 67.2,
+        "interior_defense": 67.1,
+        "rebounding": 70.0,
+        "speed": 66.1,
+        "strength": 64.8,
+        "stamina": 67.1
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_12",
+      "first_name": "Jack",
+      "last_name": "Vasquez",
+      "jersey": 13,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 61.4,
+        "finishing": 76.6,
+        "ball_handling": 53.1,
+        "passing": 56.6,
+        "perimeter_defense": 52.4,
+        "interior_defense": 57.0,
+        "rebounding": 63.6,
+        "speed": 56.6,
+        "strength": 73.8,
+        "stamina": 58.1
+      },
+      "potential": 62.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_texas_2025_13",
+      "first_name": "Miles",
+      "last_name": "Patel",
+      "jersey": 12,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 69.3,
+        "finishing": 65.3,
+        "ball_handling": 53.6,
+        "passing": 69.3,
+        "perimeter_defense": 61.0,
+        "interior_defense": 59.9,
+        "rebounding": 67.9,
+        "speed": 65.0,
+        "strength": 68.5,
+        "stamina": 59.6
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

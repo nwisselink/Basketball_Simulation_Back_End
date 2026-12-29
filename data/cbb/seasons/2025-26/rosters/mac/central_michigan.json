@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "central_michigan",
+  "season": "2025-26",
+  "program_talent": 59.9,
+  "coach": {
+    "id": "coach_central_michigan",
+    "name": "Central Michigan Head Coach",
+    "tendencies": {
+      "pace": 0.51,
+      "three_point_emphasis": 0.54
+    }
+  },
+  "players": [
+    {
+      "id": "central_michigan_2025_01",
+      "first_name": "Jordan",
+      "last_name": "Morales",
+      "jersey": 12,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 186
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 50.3,
+        "finishing": 50.9,
+        "ball_handling": 73.2,
+        "passing": 73.9,
+        "perimeter_defense": 56.5,
+        "interior_defense": 58.0,
+        "rebounding": 60.5,
+        "speed": 53.5,
+        "strength": 57.8,
+        "stamina": 61.1
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_02",
+      "first_name": "Hunter",
+      "last_name": "Harris",
+      "jersey": 10,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 188
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 78.7,
+        "finishing": 59.3,
+        "ball_handling": 67.4,
+        "passing": 74.4,
+        "perimeter_defense": 83.8,
+        "interior_defense": 61.2,
+        "rebounding": 64.6,
+        "speed": 57.6,
+        "strength": 64.5,
+        "stamina": 56.1
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_03",
+      "first_name": "Parker",
+      "last_name": "Washington",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 74.1,
+        "finishing": 62.5,
+        "ball_handling": 58.0,
+        "passing": 62.0,
+        "perimeter_defense": 67.1,
+        "interior_defense": 79.2,
+        "rebounding": 64.9,
+        "speed": 54.8,
+        "strength": 64.6,
+        "stamina": 65.5
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_04",
+      "first_name": "Xavier",
+      "last_name": "Sullivan",
+      "jersey": 1,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 52.8,
+        "finishing": 69.9,
+        "ball_handling": 54.8,
+        "passing": 57.2,
+        "perimeter_defense": 49.6,
+        "interior_defense": 70.5,
+        "rebounding": 59.5,
+        "speed": 58.7,
+        "strength": 63.9,
+        "stamina": 68.0
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_05",
+      "first_name": "Evan",
+      "last_name": "Kelly",
+      "jersey": 19,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 75.9,
+        "ball_handling": 51.2,
+        "passing": 58.3,
+        "perimeter_defense": 56.5,
+        "interior_defense": 54.6,
+        "rebounding": 51.0,
+        "speed": 66.0,
+        "strength": 60.5,
+        "stamina": 61.5
+      },
+      "potential": 62.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_06",
+      "first_name": "Dante",
+      "last_name": "Collins",
+      "jersey": 16,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.0,
+        "finishing": 55.9,
+        "ball_handling": 47.3,
+        "passing": 64.8,
+        "perimeter_defense": 53.4,
+        "interior_defense": 50.9,
+        "rebounding": 54.7,
+        "speed": 56.0,
+        "strength": 57.0,
+        "stamina": 63.6
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_07",
+      "first_name": "Bilal",
+      "last_name": "Wood",
+      "jersey": 18,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.8,
+        "finishing": 64.0,
+        "ball_handling": 64.6,
+        "passing": 50.9,
+        "perimeter_defense": 66.3,
+        "interior_defense": 55.8,
+        "rebounding": 53.8,
+        "speed": 53.9,
+        "strength": 52.1,
+        "stamina": 57.7
+      },
+      "potential": 72.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_08",
+      "first_name": "Kyrie",
+      "last_name": "Anderson",
+      "jersey": 0,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 195
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.3,
+        "finishing": 53.6,
+        "ball_handling": 61.7,
+        "passing": 79.9,
+        "perimeter_defense": 49.2,
+        "interior_defense": 55.8,
+        "rebounding": 58.6,
+        "speed": 57.9,
+        "strength": 62.2,
+        "stamina": 63.6
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_09",
+      "first_name": "Jalen",
+      "last_name": "Porter",
+      "jersey": 22,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.1,
+        "finishing": 78.7,
+        "ball_handling": 56.8,
+        "passing": 55.3,
+        "perimeter_defense": 49.0,
+        "interior_defense": 60.0,
+        "rebounding": 58.2,
+        "speed": 64.3,
+        "strength": 67.6,
+        "stamina": 64.6
+      },
+      "potential": 62.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_10",
+      "first_name": "Nico",
+      "last_name": "Ward",
+      "jersey": 15,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 74.6,
+        "finishing": 70.6,
+        "ball_handling": 71.7,
+        "passing": 73.1,
+        "perimeter_defense": 59.7,
+        "interior_defense": 81.4,
+        "rebounding": 76.8,
+        "speed": 72.4,
+        "strength": 71.5,
+        "stamina": 61.5
+      },
+      "potential": 83.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_11",
+      "first_name": "Xavier",
+      "last_name": "Schmidt",
+      "jersey": 26,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 185
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 69.9,
+        "finishing": 65.8,
+        "ball_handling": 69.2,
+        "passing": 64.9,
+        "perimeter_defense": 69.8,
+        "interior_defense": 77.2,
+        "rebounding": 80.6,
+        "speed": 62.2,
+        "strength": 65.7,
+        "stamina": 65.2
+      },
+      "potential": 80.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_12",
+      "first_name": "Shawn",
+      "last_name": "Walker",
+      "jersey": 25,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 76.7,
+        "finishing": 61.5,
+        "ball_handling": 69.8,
+        "passing": 73.0,
+        "perimeter_defense": 76.4,
+        "interior_defense": 63.9,
+        "rebounding": 62.6,
+        "speed": 65.9,
+        "strength": 71.6,
+        "stamina": 64.8
+      },
+      "potential": 76.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "central_michigan_2025_13",
+      "first_name": "Wendell",
+      "last_name": "Robertson",
+      "jersey": 29,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 65.3,
+        "ball_handling": 67.9,
+        "passing": 60.1,
+        "perimeter_defense": 68.6,
+        "interior_defense": 66.8,
+        "rebounding": 67.8,
+        "speed": 64.7,
+        "strength": 53.4,
+        "stamina": 71.9
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

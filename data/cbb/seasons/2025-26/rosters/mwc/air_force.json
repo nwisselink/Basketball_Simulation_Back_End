@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "air_force",
+  "season": "2025-26",
+  "program_talent": 64.2,
+  "coach": {
+    "id": "coach_air_force",
+    "name": "Air Force Head Coach",
+    "tendencies": {
+      "pace": 0.41,
+      "three_point_emphasis": 0.23
+    }
+  },
+  "players": [
+    {
+      "id": "air_force_2025_01",
+      "first_name": "Vince",
+      "last_name": "Rogers",
+      "jersey": 4,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.6,
+        "finishing": 55.9,
+        "ball_handling": 58.9,
+        "passing": 64.1,
+        "perimeter_defense": 60.8,
+        "interior_defense": 55.3,
+        "rebounding": 53.4,
+        "speed": 53.6,
+        "strength": 55.1,
+        "stamina": 51.7
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_02",
+      "first_name": "Sekou",
+      "last_name": "Cooper",
+      "jersey": 28,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 68.0,
+        "ball_handling": 56.4,
+        "passing": 60.2,
+        "perimeter_defense": 59.7,
+        "interior_defense": 54.5,
+        "rebounding": 52.0,
+        "speed": 61.4,
+        "strength": 50.8,
+        "stamina": 61.2
+      },
+      "potential": 61.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_03",
+      "first_name": "Sekou",
+      "last_name": "Weaver",
+      "jersey": 26,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 71.0,
+        "finishing": 59.8,
+        "ball_handling": 53.0,
+        "passing": 64.2,
+        "perimeter_defense": 60.7,
+        "interior_defense": 60.6,
+        "rebounding": 58.6,
+        "speed": 58.8,
+        "strength": 54.8,
+        "stamina": 43.2
+      },
+      "potential": 62.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_04",
+      "first_name": "Paolo",
+      "last_name": "Campbell",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 185
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 74.8,
+        "finishing": 81.0,
+        "ball_handling": 71.1,
+        "passing": 74.3,
+        "perimeter_defense": 74.1,
+        "interior_defense": 65.7,
+        "rebounding": 75.3,
+        "speed": 73.2,
+        "strength": 83.4,
+        "stamina": 71.8
+      },
+      "potential": 88.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_05",
+      "first_name": "Zaire",
+      "last_name": "Hayes",
+      "jersey": 2,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 50.3,
+        "finishing": 61.4,
+        "ball_handling": 54.9,
+        "passing": 56.3,
+        "perimeter_defense": 54.0,
+        "interior_defense": 64.0,
+        "rebounding": 67.0,
+        "speed": 52.6,
+        "strength": 49.0,
+        "stamina": 54.4
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_06",
+      "first_name": "Kyle",
+      "last_name": "Gutierrez",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.2,
+        "finishing": 58.6,
+        "ball_handling": 70.9,
+        "passing": 77.3,
+        "perimeter_defense": 62.1,
+        "interior_defense": 50.0,
+        "rebounding": 61.1,
+        "speed": 70.1,
+        "strength": 62.5,
+        "stamina": 53.8
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_07",
+      "first_name": "Quinn",
+      "last_name": "Wells",
+      "jersey": 21,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 78.8,
+        "finishing": 88.5,
+        "ball_handling": 73.6,
+        "passing": 75.3,
+        "perimeter_defense": 75.2,
+        "interior_defense": 82.7,
+        "rebounding": 77.3,
+        "speed": 79.6,
+        "strength": 78.4,
+        "stamina": 73.9
+      },
+      "potential": 85.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_08",
+      "first_name": "Trey",
+      "last_name": "Pierce",
+      "jersey": 0,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.1,
+        "finishing": 58.4,
+        "ball_handling": 57.2,
+        "passing": 68.3,
+        "perimeter_defense": 50.6,
+        "interior_defense": 61.0,
+        "rebounding": 54.6,
+        "speed": 57.5,
+        "strength": 57.1,
+        "stamina": 56.7
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_09",
+      "first_name": "Brandon",
+      "last_name": "Kelly",
+      "jersey": 29,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.0,
+        "finishing": 69.6,
+        "ball_handling": 65.4,
+        "passing": 70.8,
+        "perimeter_defense": 59.8,
+        "interior_defense": 62.1,
+        "rebounding": 68.1,
+        "speed": 69.4,
+        "strength": 73.3,
+        "stamina": 67.4
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_10",
+      "first_name": "Ivan",
+      "last_name": "Bennett",
+      "jersey": 24,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 64.0,
+        "ball_handling": 64.6,
+        "passing": 76.5,
+        "perimeter_defense": 62.9,
+        "interior_defense": 58.7,
+        "rebounding": 52.2,
+        "speed": 58.2,
+        "strength": 57.5,
+        "stamina": 73.2
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_11",
+      "first_name": "Mason",
+      "last_name": "West",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 59.7,
+        "finishing": 83.9,
+        "ball_handling": 62.7,
+        "passing": 72.8,
+        "perimeter_defense": 58.1,
+        "interior_defense": 69.6,
+        "rebounding": 70.2,
+        "speed": 56.8,
+        "strength": 68.8,
+        "stamina": 65.9
+      },
+      "potential": 78.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_12",
+      "first_name": "Tariq",
+      "last_name": "Bell",
+      "jersey": 18,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 64.4,
+        "ball_handling": 77.7,
+        "passing": 78.8,
+        "perimeter_defense": 66.8,
+        "interior_defense": 61.6,
+        "rebounding": 68.5,
+        "speed": 67.8,
+        "strength": 61.0,
+        "stamina": 72.0
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "air_force_2025_13",
+      "first_name": "Gavin",
+      "last_name": "Kelley",
+      "jersey": 14,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 71.7,
+        "finishing": 85.6,
+        "ball_handling": 75.2,
+        "passing": 74.8,
+        "perimeter_defense": 72.9,
+        "interior_defense": 72.6,
+        "rebounding": 71.8,
+        "speed": 84.6,
+        "strength": 67.5,
+        "stamina": 74.6
+      },
+      "potential": 76.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

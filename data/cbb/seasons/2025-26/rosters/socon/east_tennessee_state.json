@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "east_tennessee_state",
+  "season": "2025-26",
+  "program_talent": 59.3,
+  "coach": {
+    "id": "coach_east_tennessee_state",
+    "name": "East Tennessee State Head Coach",
+    "tendencies": {
+      "pace": 0.25,
+      "three_point_emphasis": 0.48
+    }
+  },
+  "players": [
+    {
+      "id": "east_tennessee_state_2025_01",
+      "first_name": "Hakeem",
+      "last_name": "Fernandez",
+      "jersey": 30,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 192
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.1,
+        "finishing": 69.4,
+        "ball_handling": 53.6,
+        "passing": 53.3,
+        "perimeter_defense": 66.5,
+        "interior_defense": 69.2,
+        "rebounding": 59.6,
+        "speed": 56.2,
+        "strength": 47.2,
+        "stamina": 62.6
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_02",
+      "first_name": "Yves",
+      "last_name": "Carter",
+      "jersey": 1,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 57.6,
+        "finishing": 54.3,
+        "ball_handling": 54.7,
+        "passing": 53.5,
+        "perimeter_defense": 53.2,
+        "interior_defense": 68.6,
+        "rebounding": 64.2,
+        "speed": 57.2,
+        "strength": 57.6,
+        "stamina": 54.8
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_03",
+      "first_name": "Hakeem",
+      "last_name": "Payne",
+      "jersey": 5,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 63.0,
+        "ball_handling": 60.8,
+        "passing": 73.2,
+        "perimeter_defense": 60.3,
+        "interior_defense": 60.1,
+        "rebounding": 52.5,
+        "speed": 61.5,
+        "strength": 54.4,
+        "stamina": 71.6
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_04",
+      "first_name": "Blake",
+      "last_name": "Chavez",
+      "jersey": 29,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 189
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 85.3,
+        "ball_handling": 67.7,
+        "passing": 70.3,
+        "perimeter_defense": 67.3,
+        "interior_defense": 78.7,
+        "rebounding": 65.2,
+        "speed": 72.1,
+        "strength": 69.7,
+        "stamina": 70.1
+      },
+      "potential": 85.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_05",
+      "first_name": "Liam",
+      "last_name": "Williams",
+      "jersey": 13,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 53.1,
+        "finishing": 74.5,
+        "ball_handling": 44.7,
+        "passing": 56.3,
+        "perimeter_defense": 59.5,
+        "interior_defense": 47.8,
+        "rebounding": 55.0,
+        "speed": 60.3,
+        "strength": 51.0,
+        "stamina": 51.3
+      },
+      "potential": 60.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_06",
+      "first_name": "DeShawn",
+      "last_name": "Wagner",
+      "jersey": 2,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 65.5,
+        "ball_handling": 62.2,
+        "passing": 65.6,
+        "perimeter_defense": 77.2,
+        "interior_defense": 70.7,
+        "rebounding": 65.5,
+        "speed": 62.5,
+        "strength": 69.9,
+        "stamina": 62.9
+      },
+      "potential": 73.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_07",
+      "first_name": "Lamar",
+      "last_name": "Wagner",
+      "jersey": 3,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 187
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 71.0,
+        "ball_handling": 61.4,
+        "passing": 58.7,
+        "perimeter_defense": 74.5,
+        "interior_defense": 62.4,
+        "rebounding": 64.3,
+        "speed": 55.1,
+        "strength": 53.0,
+        "stamina": 55.4
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_08",
+      "first_name": "Isaiah",
+      "last_name": "Howard",
+      "jersey": 24,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 193
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.6,
+        "finishing": 49.3,
+        "ball_handling": 50.0,
+        "passing": 66.5,
+        "perimeter_defense": 52.8,
+        "interior_defense": 59.9,
+        "rebounding": 47.8,
+        "speed": 55.0,
+        "strength": 42.5,
+        "stamina": 61.1
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_09",
+      "first_name": "Oscar",
+      "last_name": "Perry",
+      "jersey": 14,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.8,
+        "finishing": 54.6,
+        "ball_handling": 61.5,
+        "passing": 48.1,
+        "perimeter_defense": 63.4,
+        "interior_defense": 51.0,
+        "rebounding": 56.2,
+        "speed": 56.5,
+        "strength": 51.4,
+        "stamina": 46.3
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_10",
+      "first_name": "Ian",
+      "last_name": "Russell",
+      "jersey": 27,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 198
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 51.1,
+        "ball_handling": 61.1,
+        "passing": 51.7,
+        "perimeter_defense": 79.1,
+        "interior_defense": 49.3,
+        "rebounding": 59.8,
+        "speed": 60.6,
+        "strength": 55.9,
+        "stamina": 53.0
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_11",
+      "first_name": "Bronny",
+      "last_name": "Wright",
+      "jersey": 15,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.5,
+        "finishing": 69.8,
+        "ball_handling": 79.1,
+        "passing": 84.6,
+        "perimeter_defense": 72.9,
+        "interior_defense": 65.0,
+        "rebounding": 68.1,
+        "speed": 62.2,
+        "strength": 65.5,
+        "stamina": 69.2
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_12",
+      "first_name": "Zach",
+      "last_name": "Mbaye",
+      "jersey": 23,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 78.2,
+        "finishing": 61.9,
+        "ball_handling": 57.3,
+        "passing": 65.0,
+        "perimeter_defense": 68.4,
+        "interior_defense": 61.8,
+        "rebounding": 63.4,
+        "speed": 62.1,
+        "strength": 62.6,
+        "stamina": 73.7
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "east_tennessee_state_2025_13",
+      "first_name": "Yves",
+      "last_name": "Rice",
+      "jersey": 22,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 189
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 74.7,
+        "ball_handling": 64.1,
+        "passing": 66.1,
+        "perimeter_defense": 62.8,
+        "interior_defense": 59.6,
+        "rebounding": 63.7,
+        "speed": 72.7,
+        "strength": 56.8,
+        "stamina": 62.0
+      },
+      "potential": 77.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

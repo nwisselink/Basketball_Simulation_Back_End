@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "fairfield",
+  "season": "2025-26",
+  "program_talent": 59.9,
+  "coach": {
+    "id": "coach_fairfield",
+    "name": "Fairfield Head Coach",
+    "tendencies": {
+      "pace": 0.52,
+      "three_point_emphasis": 0.68
+    }
+  },
+  "players": [
+    {
+      "id": "fairfield_2025_01",
+      "first_name": "Tobias",
+      "last_name": "Gutierrez",
+      "jersey": 10,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 53.5,
+        "finishing": 45.2,
+        "ball_handling": 57.7,
+        "passing": 74.5,
+        "perimeter_defense": 55.2,
+        "interior_defense": 42.4,
+        "rebounding": 55.4,
+        "speed": 46.8,
+        "strength": 44.7,
+        "stamina": 58.5
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_02",
+      "first_name": "Gabe",
+      "last_name": "Porter",
+      "jersey": 12,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 52.7,
+        "ball_handling": 59.8,
+        "passing": 51.1,
+        "perimeter_defense": 55.1,
+        "interior_defense": 52.7,
+        "rebounding": 48.1,
+        "speed": 52.4,
+        "strength": 50.3,
+        "stamina": 50.8
+      },
+      "potential": 60.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_03",
+      "first_name": "Lucas",
+      "last_name": "Sanders",
+      "jersey": 21,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 45.2,
+        "finishing": 57.3,
+        "ball_handling": 66.1,
+        "passing": 62.1,
+        "perimeter_defense": 46.9,
+        "interior_defense": 50.0,
+        "rebounding": 37.4,
+        "speed": 51.5,
+        "strength": 49.9,
+        "stamina": 43.7
+      },
+      "potential": 51.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_04",
+      "first_name": "Wesley",
+      "last_name": "Griffin",
+      "jersey": 16,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 184
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 74.3,
+        "ball_handling": 61.7,
+        "passing": 61.5,
+        "perimeter_defense": 63.4,
+        "interior_defense": 60.1,
+        "rebounding": 57.9,
+        "speed": 67.3,
+        "strength": 62.1,
+        "stamina": 59.2
+      },
+      "potential": 64.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_05",
+      "first_name": "Jaden",
+      "last_name": "Kelly",
+      "jersey": 24,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 187
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.9,
+        "finishing": 56.9,
+        "ball_handling": 58.1,
+        "passing": 64.2,
+        "perimeter_defense": 73.6,
+        "interior_defense": 55.4,
+        "rebounding": 55.3,
+        "speed": 61.9,
+        "strength": 61.3,
+        "stamina": 60.3
+      },
+      "potential": 83.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_06",
+      "first_name": "Emeka",
+      "last_name": "Diallo",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 68.4,
+        "finishing": 71.3,
+        "ball_handling": 60.8,
+        "passing": 61.2,
+        "perimeter_defense": 59.0,
+        "interior_defense": 59.5,
+        "rebounding": 65.1,
+        "speed": 53.2,
+        "strength": 77.1,
+        "stamina": 60.8
+      },
+      "potential": 76.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_07",
+      "first_name": "Devin",
+      "last_name": "Russell",
+      "jersey": 30,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 59.7,
+        "ball_handling": 54.6,
+        "passing": 54.0,
+        "perimeter_defense": 64.1,
+        "interior_defense": 62.6,
+        "rebounding": 65.4,
+        "speed": 64.0,
+        "strength": 67.2,
+        "stamina": 58.1
+      },
+      "potential": 78.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_08",
+      "first_name": "Josiah",
+      "last_name": "Carter",
+      "jersey": 33,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 189
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 56.9,
+        "ball_handling": 44.5,
+        "passing": 49.8,
+        "perimeter_defense": 48.2,
+        "interior_defense": 49.5,
+        "rebounding": 53.6,
+        "speed": 69.8,
+        "strength": 62.1,
+        "stamina": 44.0
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_09",
+      "first_name": "Isaiah",
+      "last_name": "Castillo",
+      "jersey": 2,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 195
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 63.8,
+        "ball_handling": 56.6,
+        "passing": 55.9,
+        "perimeter_defense": 67.7,
+        "interior_defense": 63.6,
+        "rebounding": 59.4,
+        "speed": 70.3,
+        "strength": 59.5,
+        "stamina": 63.8
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_10",
+      "first_name": "Grant",
+      "last_name": "Warren",
+      "jersey": 26,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 70.5,
+        "finishing": 80.8,
+        "ball_handling": 68.8,
+        "passing": 75.9,
+        "perimeter_defense": 74.9,
+        "interior_defense": 64.1,
+        "rebounding": 68.8,
+        "speed": 85.1,
+        "strength": 62.0,
+        "stamina": 75.2
+      },
+      "potential": 80.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_11",
+      "first_name": "Tyrese",
+      "last_name": "Hughes",
+      "jersey": 19,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 194
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.1,
+        "finishing": 55.7,
+        "ball_handling": 57.1,
+        "passing": 56.6,
+        "perimeter_defense": 65.1,
+        "interior_defense": 50.7,
+        "rebounding": 68.3,
+        "speed": 63.3,
+        "strength": 71.9,
+        "stamina": 65.2
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_12",
+      "first_name": "Xavier",
+      "last_name": "Howard",
+      "jersey": 23,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 178
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 76.1,
+        "finishing": 62.2,
+        "ball_handling": 69.9,
+        "passing": 65.7,
+        "perimeter_defense": 67.8,
+        "interior_defense": 64.5,
+        "rebounding": 60.5,
+        "speed": 69.8,
+        "strength": 64.5,
+        "stamina": 64.7
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fairfield_2025_13",
+      "first_name": "Anthony",
+      "last_name": "Pierce",
+      "jersey": 29,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.1,
+        "finishing": 70.8,
+        "ball_handling": 61.0,
+        "passing": 64.3,
+        "perimeter_defense": 64.0,
+        "interior_defense": 66.9,
+        "rebounding": 76.7,
+        "speed": 70.6,
+        "strength": 64.5,
+        "stamina": 59.2
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

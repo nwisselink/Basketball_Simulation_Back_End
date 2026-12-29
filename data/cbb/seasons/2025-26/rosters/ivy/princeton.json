@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "princeton",
+  "season": "2025-26",
+  "program_talent": 58.3,
+  "coach": {
+    "id": "coach_princeton",
+    "name": "Princeton Head Coach",
+    "tendencies": {
+      "pace": 0.51,
+      "three_point_emphasis": 0.59
+    }
+  },
+  "players": [
+    {
+      "id": "princeton_2025_01",
+      "first_name": "Ethan",
+      "last_name": "Brown",
+      "jersey": 31,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.7,
+        "finishing": 68.2,
+        "ball_handling": 48.1,
+        "passing": 56.6,
+        "perimeter_defense": 52.1,
+        "interior_defense": 46.4,
+        "rebounding": 49.2,
+        "speed": 57.4,
+        "strength": 54.4,
+        "stamina": 54.3
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_02",
+      "first_name": "Nolan",
+      "last_name": "Morales",
+      "jersey": 15,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.7,
+        "finishing": 66.9,
+        "ball_handling": 68.3,
+        "passing": 74.3,
+        "perimeter_defense": 63.2,
+        "interior_defense": 76.7,
+        "rebounding": 66.4,
+        "speed": 60.7,
+        "strength": 49.7,
+        "stamina": 60.5
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_03",
+      "first_name": "Tre",
+      "last_name": "Hayes",
+      "jersey": 25,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.9,
+        "finishing": 73.5,
+        "ball_handling": 52.0,
+        "passing": 42.1,
+        "perimeter_defense": 57.2,
+        "interior_defense": 54.5,
+        "rebounding": 53.0,
+        "speed": 48.4,
+        "strength": 68.2,
+        "stamina": 50.7
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_04",
+      "first_name": "Kyle",
+      "last_name": "Parker",
+      "jersey": 0,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 190
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 39.6,
+        "ball_handling": 45.2,
+        "passing": 46.4,
+        "perimeter_defense": 47.5,
+        "interior_defense": 58.9,
+        "rebounding": 48.8,
+        "speed": 50.6,
+        "strength": 57.3,
+        "stamina": 48.6
+      },
+      "potential": 53.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_05",
+      "first_name": "Chase",
+      "last_name": "Castillo",
+      "jersey": 29,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.3,
+        "finishing": 69.4,
+        "ball_handling": 59.9,
+        "passing": 61.8,
+        "perimeter_defense": 70.0,
+        "interior_defense": 60.0,
+        "rebounding": 67.0,
+        "speed": 61.5,
+        "strength": 71.7,
+        "stamina": 65.7
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_06",
+      "first_name": "Nate",
+      "last_name": "Miller",
+      "jersey": 1,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.5,
+        "finishing": 65.1,
+        "ball_handling": 57.5,
+        "passing": 59.8,
+        "perimeter_defense": 52.9,
+        "interior_defense": 56.1,
+        "rebounding": 57.8,
+        "speed": 66.8,
+        "strength": 57.4,
+        "stamina": 59.9
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_07",
+      "first_name": "Bronny",
+      "last_name": "Ruiz",
+      "jersey": 32,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 49.0,
+        "finishing": 52.8,
+        "ball_handling": 50.5,
+        "passing": 58.5,
+        "perimeter_defense": 57.7,
+        "interior_defense": 70.0,
+        "rebounding": 69.1,
+        "speed": 54.5,
+        "strength": 53.8,
+        "stamina": 61.1
+      },
+      "potential": 64.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_08",
+      "first_name": "Femi",
+      "last_name": "Howard",
+      "jersey": 20,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 54.4,
+        "finishing": 68.0,
+        "ball_handling": 43.9,
+        "passing": 44.0,
+        "perimeter_defense": 47.8,
+        "interior_defense": 49.7,
+        "rebounding": 50.5,
+        "speed": 50.6,
+        "strength": 48.5,
+        "stamina": 51.9
+      },
+      "potential": 57.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_09",
+      "first_name": "Leon",
+      "last_name": "Allen",
+      "jersey": 4,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.9,
+        "finishing": 51.0,
+        "ball_handling": 62.5,
+        "passing": 63.5,
+        "perimeter_defense": 66.9,
+        "interior_defense": 69.1,
+        "rebounding": 64.9,
+        "speed": 58.8,
+        "strength": 65.7,
+        "stamina": 53.2
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_10",
+      "first_name": "Tyler",
+      "last_name": "Gibson",
+      "jersey": 10,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 182
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 55.8,
+        "ball_handling": 55.8,
+        "passing": 64.4,
+        "perimeter_defense": 61.1,
+        "interior_defense": 61.9,
+        "rebounding": 59.2,
+        "speed": 64.7,
+        "strength": 50.8,
+        "stamina": 63.0
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_11",
+      "first_name": "Gavin",
+      "last_name": "Meyer",
+      "jersey": 30,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 69.8,
+        "finishing": 70.3,
+        "ball_handling": 59.4,
+        "passing": 64.8,
+        "perimeter_defense": 81.6,
+        "interior_defense": 67.3,
+        "rebounding": 75.2,
+        "speed": 70.1,
+        "strength": 77.2,
+        "stamina": 69.1
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_12",
+      "first_name": "Luke",
+      "last_name": "Cruz",
+      "jersey": 19,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 190
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 69.9,
+        "ball_handling": 67.9,
+        "passing": 53.7,
+        "perimeter_defense": 61.2,
+        "interior_defense": 60.0,
+        "rebounding": 59.1,
+        "speed": 67.3,
+        "strength": 49.8,
+        "stamina": 60.0
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "princeton_2025_13",
+      "first_name": "Wesley",
+      "last_name": "Reed",
+      "jersey": 2,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 173
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 67.9,
+        "ball_handling": 52.3,
+        "passing": 52.5,
+        "perimeter_defense": 49.5,
+        "interior_defense": 49.8,
+        "rebounding": 54.4,
+        "speed": 68.5,
+        "strength": 56.7,
+        "stamina": 52.9
+      },
+      "potential": 58.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

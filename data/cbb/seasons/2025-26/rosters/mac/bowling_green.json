@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "bowling_green",
+  "season": "2025-26",
+  "program_talent": 60.1,
+  "coach": {
+    "id": "coach_bowling_green",
+    "name": "Bowling Green Head Coach",
+    "tendencies": {
+      "pace": 0.61,
+      "three_point_emphasis": 0.48
+    }
+  },
+  "players": [
+    {
+      "id": "bowling_green_2025_01",
+      "first_name": "Cole",
+      "last_name": "Evans",
+      "jersey": 14,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.1,
+        "finishing": 55.6,
+        "ball_handling": 55.1,
+        "passing": 58.3,
+        "perimeter_defense": 76.6,
+        "interior_defense": 53.3,
+        "rebounding": 54.3,
+        "speed": 60.8,
+        "strength": 48.5,
+        "stamina": 50.3
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_02",
+      "first_name": "Sam",
+      "last_name": "Lewis",
+      "jersey": 4,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.6,
+        "finishing": 48.3,
+        "ball_handling": 52.5,
+        "passing": 50.6,
+        "perimeter_defense": 69.6,
+        "interior_defense": 62.4,
+        "rebounding": 49.6,
+        "speed": 50.0,
+        "strength": 55.1,
+        "stamina": 37.4
+      },
+      "potential": 57.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_03",
+      "first_name": "Sekou",
+      "last_name": "Dunn",
+      "jersey": 1,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 85.5,
+        "finishing": 69.6,
+        "ball_handling": 67.8,
+        "passing": 79.7,
+        "perimeter_defense": 69.8,
+        "interior_defense": 79.4,
+        "rebounding": 72.6,
+        "speed": 73.8,
+        "strength": 72.2,
+        "stamina": 68.6
+      },
+      "potential": 77.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_04",
+      "first_name": "Jake",
+      "last_name": "Stone",
+      "jersey": 19,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.1,
+        "finishing": 63.5,
+        "ball_handling": 67.5,
+        "passing": 71.1,
+        "perimeter_defense": 64.7,
+        "interior_defense": 55.7,
+        "rebounding": 59.0,
+        "speed": 55.2,
+        "strength": 70.7,
+        "stamina": 58.2
+      },
+      "potential": 66.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_05",
+      "first_name": "Tyrese",
+      "last_name": "Peterson",
+      "jersey": 34,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 51.2,
+        "finishing": 53.3,
+        "ball_handling": 56.5,
+        "passing": 70.9,
+        "perimeter_defense": 44.2,
+        "interior_defense": 44.3,
+        "rebounding": 40.3,
+        "speed": 58.8,
+        "strength": 50.6,
+        "stamina": 54.6
+      },
+      "potential": 57.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_06",
+      "first_name": "Trey",
+      "last_name": "Morris",
+      "jersey": 12,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 183
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 57.8,
+        "finishing": 42.7,
+        "ball_handling": 44.1,
+        "passing": 49.7,
+        "perimeter_defense": 51.2,
+        "interior_defense": 46.6,
+        "rebounding": 45.9,
+        "speed": 47.1,
+        "strength": 55.9,
+        "stamina": 48.4
+      },
+      "potential": 57.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_07",
+      "first_name": "Leon",
+      "last_name": "Carter",
+      "jersey": 3,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 60.2,
+        "ball_handling": 49.2,
+        "passing": 63.6,
+        "perimeter_defense": 71.6,
+        "interior_defense": 59.8,
+        "rebounding": 63.0,
+        "speed": 63.7,
+        "strength": 53.8,
+        "stamina": 54.7
+      },
+      "potential": 60.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_08",
+      "first_name": "Miles",
+      "last_name": "Fisher",
+      "jersey": 27,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 64.3,
+        "finishing": 82.4,
+        "ball_handling": 76.1,
+        "passing": 69.1,
+        "perimeter_defense": 75.4,
+        "interior_defense": 91.0,
+        "rebounding": 77.4,
+        "speed": 74.7,
+        "strength": 74.8,
+        "stamina": 72.1
+      },
+      "potential": 83.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_09",
+      "first_name": "Dante",
+      "last_name": "Cox",
+      "jersey": 21,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 56.7,
+        "finishing": 54.3,
+        "ball_handling": 57.9,
+        "passing": 56.7,
+        "perimeter_defense": 63.5,
+        "interior_defense": 81.7,
+        "rebounding": 66.6,
+        "speed": 50.3,
+        "strength": 54.5,
+        "stamina": 58.8
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_10",
+      "first_name": "Josiah",
+      "last_name": "James",
+      "jersey": 0,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.5,
+        "finishing": 54.9,
+        "ball_handling": 51.1,
+        "passing": 58.8,
+        "perimeter_defense": 62.4,
+        "interior_defense": 67.8,
+        "rebounding": 68.5,
+        "speed": 53.2,
+        "strength": 49.6,
+        "stamina": 52.3
+      },
+      "potential": 65.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_11",
+      "first_name": "Mateo",
+      "last_name": "Simmons",
+      "jersey": 5,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 67.8,
+        "finishing": 74.8,
+        "ball_handling": 76.0,
+        "passing": 67.8,
+        "perimeter_defense": 90.5,
+        "interior_defense": 78.6,
+        "rebounding": 83.4,
+        "speed": 73.8,
+        "strength": 67.0,
+        "stamina": 75.4
+      },
+      "potential": 86.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_12",
+      "first_name": "Reid",
+      "last_name": "Diallo",
+      "jersey": 22,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.7,
+        "finishing": 64.7,
+        "ball_handling": 60.5,
+        "passing": 84.0,
+        "perimeter_defense": 67.6,
+        "interior_defense": 53.9,
+        "rebounding": 53.5,
+        "speed": 56.5,
+        "strength": 63.4,
+        "stamina": 83.4
+      },
+      "potential": 77.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "bowling_green_2025_13",
+      "first_name": "Gavin",
+      "last_name": "Reynolds",
+      "jersey": 31,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 63.0,
+        "ball_handling": 67.5,
+        "passing": 71.6,
+        "perimeter_defense": 67.6,
+        "interior_defense": 69.5,
+        "rebounding": 64.7,
+        "speed": 76.1,
+        "strength": 65.0,
+        "stamina": 57.9
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿favorite,underdog,site,games,upsets,upset_pct,upsets_per_season,average_margin
+great,good,all,951,261,27.4,87.0,9.8
+great,good,favorite at home,444,98,22.1,32.7,12.7
+great,good,neutral floor,40,6,15.0,2.0,11.7
+great,good,underdog at home,467,157,33.6,52.3,6.9
+great,mediocre,all,234,6,2.6,2.0,27.6
+great,mediocre,favorite at home,189,2,1.1,0.7,27.6
+great,mediocre,neutral floor,18,1,5.6,0.3,27.4
+great,mediocre,underdog at home,27,3,11.1,1.0,27.4
+great,bad,all,271,6,2.2,2.0,35.4
+great,bad,favorite at home,235,3,1.3,1.0,36.4
+great,bad,neutral floor,16,0,0.0,0.0,30.4
+great,bad,underdog at home,20,3,15.0,1.0,27.1
+good,mediocre,all,925,157,17.0,52.3,15.0
+good,mediocre,favorite at home,675,97,14.4,32.3,16.5
+good,mediocre,neutral floor,47,7,14.9,2.3,16.7
+good,mediocre,underdog at home,203,53,26.1,17.7,9.5
+good,bad,all,773,33,4.3,11.0,25.4
+good,bad,favorite at home,646,25,3.9,8.3,26.7
+good,bad,neutral floor,24,1,4.2,0.3,23.2
+good,bad,underdog at home,103,7,6.8,2.3,18.0
+mediocre,bad,all,2379,680,28.6,226.7,8.4
+mediocre,bad,favorite at home,1396,291,20.8,97.0,11.3
+mediocre,bad,neutral floor,92,29,31.5,9.7,8.2
+mediocre,bad,underdog at home,891,360,40.4,120.0,3.9

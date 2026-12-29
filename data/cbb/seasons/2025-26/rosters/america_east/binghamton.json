@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "binghamton",
+  "season": "2025-26",
+  "program_talent": 58.4,
+  "coach": {
+    "id": "coach_binghamton",
+    "name": "Binghamton Head Coach",
+    "tendencies": {
+      "pace": 0.35,
+      "three_point_emphasis": 0.46
+    }
+  },
+  "players": [
+    {
+      "id": "binghamton_2025_01",
+      "first_name": "Jordan",
+      "last_name": "Diallo",
+      "jersey": 23,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.5,
+        "finishing": 55.1,
+        "ball_handling": 47.9,
+        "passing": 51.0,
+        "perimeter_defense": 47.9,
+        "interior_defense": 56.4,
+        "rebounding": 49.0,
+        "speed": 54.8,
+        "strength": 60.9,
+        "stamina": 49.1
+      },
+      "potential": 57.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_02",
+      "first_name": "Jordan",
+      "last_name": "Knight",
+      "jersey": 32,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 52.6,
+        "finishing": 48.3,
+        "ball_handling": 54.7,
+        "passing": 55.6,
+        "perimeter_defense": 67.2,
+        "interior_defense": 52.1,
+        "rebounding": 50.8,
+        "speed": 48.2,
+        "strength": 52.7,
+        "stamina": 55.7
+      },
+      "potential": 60.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_03",
+      "first_name": "Tobias",
+      "last_name": "Wells",
+      "jersey": 16,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 189
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 52.3,
+        "finishing": 61.2,
+        "ball_handling": 48.0,
+        "passing": 53.5,
+        "perimeter_defense": 57.3,
+        "interior_defense": 66.1,
+        "rebounding": 67.5,
+        "speed": 57.0,
+        "strength": 57.1,
+        "stamina": 52.2
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_04",
+      "first_name": "Lucas",
+      "last_name": "Tucker",
+      "jersey": 18,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 184
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.2,
+        "finishing": 64.1,
+        "ball_handling": 72.8,
+        "passing": 78.4,
+        "perimeter_defense": 80.5,
+        "interior_defense": 65.0,
+        "rebounding": 57.2,
+        "speed": 70.6,
+        "strength": 56.3,
+        "stamina": 55.0
+      },
+      "potential": 81.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_05",
+      "first_name": "Pierre",
+      "last_name": "Thompson",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 65.8,
+        "ball_handling": 70.2,
+        "passing": 81.3,
+        "perimeter_defense": 61.1,
+        "interior_defense": 57.1,
+        "rebounding": 61.2,
+        "speed": 60.5,
+        "strength": 73.0,
+        "stamina": 61.1
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_06",
+      "first_name": "Oliver",
+      "last_name": "Hawkins",
+      "jersey": 3,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 181
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.3,
+        "finishing": 75.9,
+        "ball_handling": 73.1,
+        "passing": 61.9,
+        "perimeter_defense": 61.4,
+        "interior_defense": 60.0,
+        "rebounding": 65.0,
+        "speed": 63.9,
+        "strength": 55.7,
+        "stamina": 67.5
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_07",
+      "first_name": "Drew",
+      "last_name": "Marshall",
+      "jersey": 26,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 98.8,
+        "finishing": 75.0,
+        "ball_handling": 79.7,
+        "passing": 64.4,
+        "perimeter_defense": 79.6,
+        "interior_defense": 76.4,
+        "rebounding": 67.7,
+        "speed": 70.2,
+        "strength": 70.6,
+        "stamina": 81.4
+      },
+      "potential": 83.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_08",
+      "first_name": "Wendell",
+      "last_name": "Diallo",
+      "jersey": 25,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 69.5,
+        "finishing": 64.1,
+        "ball_handling": 65.1,
+        "passing": 61.3,
+        "perimeter_defense": 70.4,
+        "interior_defense": 75.6,
+        "rebounding": 86.7,
+        "speed": 65.1,
+        "strength": 63.6,
+        "stamina": 65.6
+      },
+      "potential": 77.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_09",
+      "first_name": "Preston",
+      "last_name": "Gardner",
+      "jersey": 14,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 68.9,
+        "finishing": 49.0,
+        "ball_handling": 61.9,
+        "passing": 50.2,
+        "perimeter_defense": 55.7,
+        "interior_defense": 52.3,
+        "rebounding": 50.2,
+        "speed": 50.0,
+        "strength": 57.4,
+        "stamina": 55.8
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_10",
+      "first_name": "Vince",
+      "last_name": "Marshall",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 76.4,
+        "finishing": 63.1,
+        "ball_handling": 67.0,
+        "passing": 66.7,
+        "perimeter_defense": 54.2,
+        "interior_defense": 54.1,
+        "rebounding": 66.0,
+        "speed": 57.0,
+        "strength": 69.0,
+        "stamina": 63.2
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_11",
+      "first_name": "Jamal",
+      "last_name": "Mason",
+      "jersey": 2,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.5,
+        "finishing": 57.8,
+        "ball_handling": 70.6,
+        "passing": 86.6,
+        "perimeter_defense": 58.5,
+        "interior_defense": 69.0,
+        "rebounding": 66.7,
+        "speed": 67.6,
+        "strength": 60.5,
+        "stamina": 72.4
+      },
+      "potential": 69.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_12",
+      "first_name": "Owen",
+      "last_name": "Ramos",
+      "jersey": 12,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 65.9,
+        "finishing": 63.8,
+        "ball_handling": 62.9,
+        "passing": 56.2,
+        "perimeter_defense": 64.2,
+        "interior_defense": 77.8,
+        "rebounding": 77.9,
+        "speed": 55.8,
+        "strength": 66.6,
+        "stamina": 66.5
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "binghamton_2025_13",
+      "first_name": "Caleb",
+      "last_name": "Burns",
+      "jersey": 19,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 78.1,
+        "ball_handling": 67.6,
+        "passing": 62.4,
+        "perimeter_defense": 62.7,
+        "interior_defense": 61.7,
+        "rebounding": 70.5,
+        "speed": 65.8,
+        "strength": 62.2,
+        "stamina": 66.6
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

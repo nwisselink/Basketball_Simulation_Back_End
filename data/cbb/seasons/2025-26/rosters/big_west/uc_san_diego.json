@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "uc_san_diego",
+  "season": "2025-26",
+  "program_talent": 58.0,
+  "coach": {
+    "id": "coach_uc_san_diego",
+    "name": "UC San Diego Head Coach",
+    "tendencies": {
+      "pace": 0.75,
+      "three_point_emphasis": 0.42
+    }
+  },
+  "players": [
+    {
+      "id": "uc_san_diego_2025_01",
+      "first_name": "Sam",
+      "last_name": "Mensah",
+      "jersey": 23,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 54.6,
+        "finishing": 62.2,
+        "ball_handling": 46.3,
+        "passing": 59.5,
+        "perimeter_defense": 52.3,
+        "interior_defense": 52.4,
+        "rebounding": 58.2,
+        "speed": 57.9,
+        "strength": 65.5,
+        "stamina": 60.8
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_02",
+      "first_name": "Ian",
+      "last_name": "Barnes",
+      "jersey": 12,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 65.2,
+        "finishing": 52.3,
+        "ball_handling": 55.1,
+        "passing": 51.9,
+        "perimeter_defense": 56.9,
+        "interior_defense": 70.7,
+        "rebounding": 57.5,
+        "speed": 54.4,
+        "strength": 61.3,
+        "stamina": 56.3
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_03",
+      "first_name": "Cole",
+      "last_name": "Ford",
+      "jersey": 25,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.8,
+        "finishing": 54.9,
+        "ball_handling": 64.5,
+        "passing": 69.2,
+        "perimeter_defense": 53.9,
+        "interior_defense": 56.0,
+        "rebounding": 51.5,
+        "speed": 61.8,
+        "strength": 58.5,
+        "stamina": 71.6
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_04",
+      "first_name": "Devin",
+      "last_name": "Peterson",
+      "jersey": 22,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.6,
+        "finishing": 51.5,
+        "ball_handling": 55.1,
+        "passing": 59.2,
+        "perimeter_defense": 53.3,
+        "interior_defense": 60.9,
+        "rebounding": 61.0,
+        "speed": 65.6,
+        "strength": 57.1,
+        "stamina": 59.2
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_05",
+      "first_name": "Quinn",
+      "last_name": "Scott",
+      "jersey": 30,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.5,
+        "finishing": 57.9,
+        "ball_handling": 48.4,
+        "passing": 51.7,
+        "perimeter_defense": 59.0,
+        "interior_defense": 50.2,
+        "rebounding": 49.4,
+        "speed": 56.9,
+        "strength": 53.0,
+        "stamina": 62.3
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_06",
+      "first_name": "Josiah",
+      "last_name": "Palmer",
+      "jersey": 18,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 180
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 69.3,
+        "ball_handling": 62.9,
+        "passing": 58.5,
+        "perimeter_defense": 57.5,
+        "interior_defense": 54.6,
+        "rebounding": 56.5,
+        "speed": 63.0,
+        "strength": 54.1,
+        "stamina": 54.8
+      },
+      "potential": 63.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_07",
+      "first_name": "Victor",
+      "last_name": "Torres",
+      "jersey": 20,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 69.3,
+        "ball_handling": 49.9,
+        "passing": 54.0,
+        "perimeter_defense": 55.0,
+        "interior_defense": 47.3,
+        "rebounding": 63.4,
+        "speed": 72.1,
+        "strength": 58.6,
+        "stamina": 61.0
+      },
+      "potential": 62.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_08",
+      "first_name": "Isaiah",
+      "last_name": "Medina",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 62.1,
+        "ball_handling": 64.7,
+        "passing": 57.1,
+        "perimeter_defense": 72.4,
+        "interior_defense": 78.8,
+        "rebounding": 67.0,
+        "speed": 63.1,
+        "strength": 62.4,
+        "stamina": 61.4
+      },
+      "potential": 71.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_09",
+      "first_name": "Jaden",
+      "last_name": "Ford",
+      "jersey": 19,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 53.9,
+        "ball_handling": 55.5,
+        "passing": 52.8,
+        "perimeter_defense": 54.8,
+        "interior_defense": 60.5,
+        "rebounding": 55.5,
+        "speed": 49.1,
+        "strength": 51.7,
+        "stamina": 53.3
+      },
+      "potential": 62.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_10",
+      "first_name": "Ian",
+      "last_name": "Barnes",
+      "jersey": 14,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.6,
+        "finishing": 52.3,
+        "ball_handling": 53.4,
+        "passing": 56.6,
+        "perimeter_defense": 62.1,
+        "interior_defense": 50.8,
+        "rebounding": 67.0,
+        "speed": 53.3,
+        "strength": 53.6,
+        "stamina": 51.3
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_11",
+      "first_name": "Tyler",
+      "last_name": "Hart",
+      "jersey": 5,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 50.9,
+        "ball_handling": 53.7,
+        "passing": 58.9,
+        "perimeter_defense": 58.7,
+        "interior_defense": 63.9,
+        "rebounding": 47.3,
+        "speed": 69.4,
+        "strength": 56.3,
+        "stamina": 66.0
+      },
+      "potential": 71.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_12",
+      "first_name": "Caleb",
+      "last_name": "Shaw",
+      "jersey": 21,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 183
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 60.6,
+        "finishing": 64.4,
+        "ball_handling": 61.3,
+        "passing": 63.7,
+        "perimeter_defense": 66.6,
+        "interior_defense": 71.7,
+        "rebounding": 63.1,
+        "speed": 63.4,
+        "strength": 59.8,
+        "stamina": 58.3
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "uc_san_diego_2025_13",
+      "first_name": "Xavier",
+      "last_name": "Schmidt",
+      "jersey": 24,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.7,
+        "finishing": 72.5,
+        "ball_handling": 71.5,
+        "passing": 66.0,
+        "perimeter_defense": 66.3,
+        "interior_defense": 83.1,
+        "rebounding": 67.4,
+        "speed": 61.6,
+        "strength": 71.0,
+        "stamina": 68.1
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

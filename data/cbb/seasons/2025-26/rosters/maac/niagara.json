@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "niagara",
+  "season": "2025-26",
+  "program_talent": 58.2,
+  "coach": {
+    "id": "coach_niagara",
+    "name": "Niagara Head Coach",
+    "tendencies": {
+      "pace": 0.47,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "niagara_2025_01",
+      "first_name": "Brady",
+      "last_name": "Knight",
+      "jersey": 32,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 204
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 45.8,
+        "finishing": 53.1,
+        "ball_handling": 52.5,
+        "passing": 67.1,
+        "perimeter_defense": 57.1,
+        "interior_defense": 64.2,
+        "rebounding": 62.1,
+        "speed": 49.6,
+        "strength": 56.6,
+        "stamina": 60.7
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_02",
+      "first_name": "Tariq",
+      "last_name": "Hicks",
+      "jersey": 23,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 185
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 51.8,
+        "ball_handling": 52.3,
+        "passing": 56.9,
+        "perimeter_defense": 59.7,
+        "interior_defense": 74.7,
+        "rebounding": 73.1,
+        "speed": 66.0,
+        "strength": 56.7,
+        "stamina": 56.1
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_03",
+      "first_name": "Evan",
+      "last_name": "Sow",
+      "jersey": 17,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 55.8,
+        "ball_handling": 59.1,
+        "passing": 57.9,
+        "perimeter_defense": 63.7,
+        "interior_defense": 64.6,
+        "rebounding": 56.6,
+        "speed": 54.9,
+        "strength": 58.9,
+        "stamina": 52.3
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_04",
+      "first_name": "Felix",
+      "last_name": "Patterson",
+      "jersey": 0,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 70.5,
+        "finishing": 61.8,
+        "ball_handling": 67.4,
+        "passing": 62.6,
+        "perimeter_defense": 53.7,
+        "interior_defense": 68.8,
+        "rebounding": 64.1,
+        "speed": 65.4,
+        "strength": 65.3,
+        "stamina": 60.6
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_05",
+      "first_name": "Darius",
+      "last_name": "Barnes",
+      "jersey": 16,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 177
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 69.5,
+        "ball_handling": 53.1,
+        "passing": 59.7,
+        "perimeter_defense": 64.6,
+        "interior_defense": 66.8,
+        "rebounding": 54.0,
+        "speed": 61.4,
+        "strength": 71.1,
+        "stamina": 69.1
+      },
+      "potential": 70.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_06",
+      "first_name": "Zion",
+      "last_name": "Butler",
+      "jersey": 1,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 186
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 48.0,
+        "finishing": 71.5,
+        "ball_handling": 60.7,
+        "passing": 56.4,
+        "perimeter_defense": 53.5,
+        "interior_defense": 63.6,
+        "rebounding": 61.8,
+        "speed": 64.3,
+        "strength": 62.8,
+        "stamina": 62.3
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_07",
+      "first_name": "Pierre",
+      "last_name": "Miller",
+      "jersey": 20,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 74.8,
+        "finishing": 58.4,
+        "ball_handling": 55.2,
+        "passing": 58.1,
+        "perimeter_defense": 60.6,
+        "interior_defense": 59.9,
+        "rebounding": 56.7,
+        "speed": 58.6,
+        "strength": 59.3,
+        "stamina": 62.8
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_08",
+      "first_name": "Zaire",
+      "last_name": "Wallace",
+      "jersey": 12,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.9,
+        "finishing": 51.1,
+        "ball_handling": 53.1,
+        "passing": 55.7,
+        "perimeter_defense": 79.3,
+        "interior_defense": 63.8,
+        "rebounding": 58.6,
+        "speed": 46.2,
+        "strength": 53.9,
+        "stamina": 54.0
+      },
+      "potential": 62.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_09",
+      "first_name": "Reggie",
+      "last_name": "Hill",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 66.1,
+        "ball_handling": 62.1,
+        "passing": 80.5,
+        "perimeter_defense": 55.0,
+        "interior_defense": 62.7,
+        "rebounding": 60.8,
+        "speed": 66.0,
+        "strength": 60.7,
+        "stamina": 77.6
+      },
+      "potential": 75.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_10",
+      "first_name": "Anthony",
+      "last_name": "Washington",
+      "jersey": 34,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 177
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 59.1,
+        "ball_handling": 71.3,
+        "passing": 80.3,
+        "perimeter_defense": 62.9,
+        "interior_defense": 64.8,
+        "rebounding": 56.7,
+        "speed": 65.0,
+        "strength": 60.9,
+        "stamina": 59.2
+      },
+      "potential": 77.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_11",
+      "first_name": "Hayden",
+      "last_name": "Cox",
+      "jersey": 31,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 193
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 57.6,
+        "ball_handling": 58.3,
+        "passing": 68.4,
+        "perimeter_defense": 61.8,
+        "interior_defense": 62.6,
+        "rebounding": 61.9,
+        "speed": 56.4,
+        "strength": 50.5,
+        "stamina": 76.8
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_12",
+      "first_name": "Logan",
+      "last_name": "Hicks",
+      "jersey": 13,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 67.2,
+        "finishing": 61.6,
+        "ball_handling": 49.4,
+        "passing": 61.9,
+        "perimeter_defense": 54.8,
+        "interior_defense": 57.8,
+        "rebounding": 53.0,
+        "speed": 67.5,
+        "strength": 62.3,
+        "stamina": 57.0
+      },
+      "potential": 60.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "niagara_2025_13",
+      "first_name": "Lamar",
+      "last_name": "Stone",
+      "jersey": 19,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.0,
+        "finishing": 52.3,
+        "ball_handling": 63.1,
+        "passing": 76.1,
+        "perimeter_defense": 45.1,
+        "interior_defense": 53.8,
+        "rebounding": 60.3,
+        "speed": 55.8,
+        "strength": 61.8,
+        "stamina": 72.9
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

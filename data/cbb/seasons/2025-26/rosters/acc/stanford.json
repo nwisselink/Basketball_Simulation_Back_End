@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "stanford",
+  "season": "2025-26",
+  "program_talent": 62.5,
+  "coach": {
+    "id": "coach_stanford",
+    "name": "Stanford Head Coach",
+    "tendencies": {
+      "pace": 0.48,
+      "three_point_emphasis": 0.38
+    }
+  },
+  "players": [
+    {
+      "id": "stanford_2025_01",
+      "first_name": "Gabe",
+      "last_name": "Morales",
+      "jersey": 31,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.0,
+        "finishing": 74.1,
+        "ball_handling": 68.0,
+        "passing": 60.3,
+        "perimeter_defense": 76.0,
+        "interior_defense": 68.8,
+        "rebounding": 55.3,
+        "speed": 66.4,
+        "strength": 76.8,
+        "stamina": 65.0
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_02",
+      "first_name": "Reggie",
+      "last_name": "Myers",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 76.9,
+        "finishing": 75.6,
+        "ball_handling": 67.7,
+        "passing": 69.1,
+        "perimeter_defense": 67.5,
+        "interior_defense": 74.1,
+        "rebounding": 70.5,
+        "speed": 79.7,
+        "strength": 77.1,
+        "stamina": 54.7
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_03",
+      "first_name": "Rashad",
+      "last_name": "Collins",
+      "jersey": 24,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 50.0,
+        "finishing": 57.8,
+        "ball_handling": 62.5,
+        "passing": 62.8,
+        "perimeter_defense": 76.7,
+        "interior_defense": 60.8,
+        "rebounding": 61.0,
+        "speed": 52.9,
+        "strength": 60.7,
+        "stamina": 60.0
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_04",
+      "first_name": "Lamar",
+      "last_name": "Johnson",
+      "jersey": 30,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 82.4,
+        "ball_handling": 66.4,
+        "passing": 64.7,
+        "perimeter_defense": 59.9,
+        "interior_defense": 67.3,
+        "rebounding": 68.2,
+        "speed": 65.7,
+        "strength": 67.4,
+        "stamina": 69.3
+      },
+      "potential": 79.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_05",
+      "first_name": "Omari",
+      "last_name": "Davis",
+      "jersey": 28,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.3,
+        "finishing": 45.9,
+        "ball_handling": 56.3,
+        "passing": 52.1,
+        "perimeter_defense": 52.3,
+        "interior_defense": 60.7,
+        "rebounding": 59.7,
+        "speed": 48.5,
+        "strength": 60.9,
+        "stamina": 45.3
+      },
+      "potential": 63.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_06",
+      "first_name": "Xavier",
+      "last_name": "Simpson",
+      "jersey": 4,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 78.5,
+        "finishing": 62.0,
+        "ball_handling": 61.5,
+        "passing": 64.2,
+        "perimeter_defense": 86.5,
+        "interior_defense": 74.2,
+        "rebounding": 66.4,
+        "speed": 75.1,
+        "strength": 66.9,
+        "stamina": 65.8
+      },
+      "potential": 79.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_07",
+      "first_name": "Tariq",
+      "last_name": "Gray",
+      "jersey": 19,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 73.8,
+        "finishing": 83.3,
+        "ball_handling": 72.7,
+        "passing": 71.7,
+        "perimeter_defense": 76.2,
+        "interior_defense": 73.2,
+        "rebounding": 75.1,
+        "speed": 54.7,
+        "strength": 82.7,
+        "stamina": 72.8
+      },
+      "potential": 80.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_08",
+      "first_name": "Andre",
+      "last_name": "Smith",
+      "jersey": 34,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.3,
+        "finishing": 53.8,
+        "ball_handling": 58.4,
+        "passing": 70.5,
+        "perimeter_defense": 48.1,
+        "interior_defense": 51.5,
+        "rebounding": 58.8,
+        "speed": 54.1,
+        "strength": 49.4,
+        "stamina": 55.6
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_09",
+      "first_name": "Tyrese",
+      "last_name": "Morales",
+      "jersey": 20,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 50.2,
+        "finishing": 53.6,
+        "ball_handling": 62.8,
+        "passing": 64.7,
+        "perimeter_defense": 48.8,
+        "interior_defense": 50.3,
+        "rebounding": 51.3,
+        "speed": 53.6,
+        "strength": 58.1,
+        "stamina": 64.8
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_10",
+      "first_name": "Lamar",
+      "last_name": "Moreno",
+      "jersey": 16,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 187
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 85.4,
+        "ball_handling": 60.2,
+        "passing": 67.4,
+        "perimeter_defense": 69.4,
+        "interior_defense": 77.5,
+        "rebounding": 58.9,
+        "speed": 69.8,
+        "strength": 75.8,
+        "stamina": 65.2
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_11",
+      "first_name": "Kyle",
+      "last_name": "Brooks",
+      "jersey": 29,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 184
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.5,
+        "finishing": 75.1,
+        "ball_handling": 81.7,
+        "passing": 80.7,
+        "perimeter_defense": 76.8,
+        "interior_defense": 73.6,
+        "rebounding": 64.6,
+        "speed": 64.8,
+        "strength": 63.7,
+        "stamina": 54.9
+      },
+      "potential": 78.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_12",
+      "first_name": "Rashad",
+      "last_name": "Ford",
+      "jersey": 32,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 74.6,
+        "ball_handling": 59.3,
+        "passing": 63.3,
+        "perimeter_defense": 71.4,
+        "interior_defense": 58.9,
+        "rebounding": 60.0,
+        "speed": 68.9,
+        "strength": 69.7,
+        "stamina": 57.3
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stanford_2025_13",
+      "first_name": "Reggie",
+      "last_name": "Elliott",
+      "jersey": 2,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 179
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 66.6,
+        "finishing": 67.0,
+        "ball_handling": 65.6,
+        "passing": 76.3,
+        "perimeter_defense": 62.6,
+        "interior_defense": 64.0,
+        "rebounding": 64.2,
+        "speed": 66.9,
+        "strength": 67.0,
+        "stamina": 66.0
+      },
+      "potential": 78.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

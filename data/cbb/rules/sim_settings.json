@@ -1,0 +1,414 @@
+{
+  "schema": "cbb.sim_settings/v7",
+  "description": "Tuning knobs for the simulation engine. Change these to calibrate, not the rules file.",
+  "random_seed": null,
+  "engine": {
+    "model": "simple",
+    "possessions_per_team": 68,
+    "pace_std": 3.0,
+    "base_turnover": 0.45,
+    "def_reb_weight": 2.4,
+    "home_court_make_prob_bonus": 0.03,
+    "shooting_foul_on_miss_rate": 0.14,
+    "non_shooting_foul_rate": 0.1,
+    "assist_rate_on_makes": 0.52,
+    "steal_share_of_live_turnovers": 0.8,
+    "ft_base": 0.45,
+    "ft_per_rating": 0.0045,
+    "fatigue_per_possession": 0.01,
+    "bench_recovery_per_possession": 0.02,
+    "max_offensive_rebound_chain": 4,
+    "block_rates": {
+      "rim": 0.12,
+      "short": 0.06,
+      "mid": 0.025,
+      "three": 0.01
+    },
+    "flagrant_share_of_fouls": 0.009,
+    "flagrant_2_share": 0.08
+  },
+  "roster_generation": {
+    "roster_size": 13,
+    "class_mix": {
+      "FR": 3,
+      "SO": 3,
+      "JR": 3,
+      "SR": 2,
+      "GR": 2
+    },
+    "team_talent_std": 1.5,
+    "current_success": {
+      "_doc": "Starting rosters follow how good each program really is right now (teams/current_success.json). weight: 0 = only conference and luck, 1 = only real results. season_weights: newest season first. margin_per_rating: real points per 100 possessions that one rating point on the roster is worth.",
+      "weight": 0.85,
+      "season_weights": [
+        0.75,
+        0.25
+      ],
+      "margin_per_rating": 3.8
+    },
+    "player_talent_std": 5.0,
+    "rotation_minutes": [
+      34,
+      32,
+      31,
+      29,
+      27,
+      18,
+      13,
+      10,
+      6,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ratings": {
+    "srs_iterations": 200
+  },
+  "league_averages_target": {
+    "possessions_per_40": 68.0,
+    "points_per_100_possessions": 105.0,
+    "three_point_attempt_rate": 0.39,
+    "free_throw_rate": 0.31,
+    "turnover_rate": 0.17,
+    "offensive_rebound_rate": 0.29,
+    "home_win_pct": 0.62
+  },
+  "offseason": {
+    "early_entry_min_ovr": 72,
+    "early_entry_full_ovr": 80,
+    "early_entry_max_prob": 0.85,
+    "early_entry_classes": [
+      "SO",
+      "JR"
+    ],
+    "development_potential_scale": 8.0,
+    "development_noise": 0.75,
+    "class_progression": {
+      "FR": 4.0,
+      "SO": 3.0,
+      "JR": 2.0,
+      "SR": 1.0,
+      "GR": 0.5
+    }
+  },
+  "development": {
+    "_doc": "Coach mode: how well programs develop players, and the optional detailed training. See simulation/recruiting/development.py. program_effect: growth added at a rating of 100 (and lost at 0). growth: detailed training compared with the simple version, to make up for smaller steps. most: the most overall points a player can gain at the pace of his summer, per year. season_share: of a year's growth, the rest is over the summer.",
+    "spread": 15,
+    "tier_edge": {
+      "power": 5,
+      "high_major": 2,
+      "mid_major": 0,
+      "low_major": -3
+    },
+    "program_effect": 0.6,
+    "program_potential": 1.0,
+    "potential_noise": 1.5,
+    "growth": 1.13,
+    "most": 8.0,
+    "season_share": 0.4,
+    "priority_bonus": 0.4,
+    "fade": 0.08,
+    "drift": 4.0,
+    "draft_credit": {
+      "1": 1.5,
+      "2": 0.6
+    },
+    "draft_credit_max": 3.0
+  },
+  "draft": {
+    "_doc": "Coach mode: the NBA Draft. leave: [last projected pick, chance that an underclassman leaves]. See simulation/recruiting/draft.py.",
+    "leave": [
+      [5, 0.95],
+      [14, 0.85],
+      [30, 0.6],
+      [45, 0.3],
+      [60, 0.15],
+      [90, 0.04]
+    ],
+    "class_pull": {
+      "FR": 0.85,
+      "SO": 1.0,
+      "JR": 1.1,
+      "SR": 1.1
+    },
+    "youth": {
+      "FR": 3.0,
+      "SO": 1.5,
+      "JR": 0.0,
+      "SR": -1.5,
+      "GR": -2.5
+    },
+    "size": 0.1,
+    "points": 0.08,
+    "honors": 1.0,
+    "scout_noise": 1.0,
+    "night_noise": 0.8
+  },
+  "recruiting": {
+    "pool_surplus": 0.15,
+    "talent_mean": 59.0,
+    "talent_std": 3.0,
+    "star_cutoffs": {
+      "5": 25,
+      "4": 150,
+      "3": 700
+    },
+    "class_points": {
+      "5": 100,
+      "4": 50,
+      "3": 20,
+      "2": 5,
+      "walk_on": 0
+    },
+    "interest": {
+      "_doc": "What recruits look for (recruiting/interest.py). history: prestige. program_size: times the recruiting_bonus of the tier. taste: liking a school for no reason. priority_spread: how different recruits' priorities are. list_size: fewest and most schools a recruit considers. list_noise: how surprising the list is.",
+      "history": 2.8,
+      "location": 1.6,
+      "playing_time": 0.9,
+      "position_need": 0.6,
+      "coach_recruiting": 0.8,
+      "program_size": 0.7,
+      "taste": 0.6,
+      "priority_spread": 0.6,
+      "list_size": [
+        10,
+        20
+      ],
+      "list_noise": 0.6
+    },
+    "decision_randomness": 0.6,
+    "position_targets": {
+      "G": 5,
+      "F": 5,
+      "C": 3
+    },
+    "position_minimums": {
+      "_doc": "Fewest players a program carries at each position. The last open scholarships are held for positions below it. Keep the sum below roster_size.",
+      "PG": 2,
+      "SG": 2,
+      "SF": 2,
+      "PF": 2,
+      "C": 2
+    },
+    "position_mix": {
+      "PG": 0.19,
+      "SG": 0.2,
+      "SF": 0.21,
+      "PF": 0.2,
+      "C": 0.2
+    },
+    "assistant_need": {
+      "_doc": "How much more (or less) the assistants want a recruit: at a position below its minimum, in a thin group (position_targets), or at a position already two past its minimum.",
+      "minimum": 2.5,
+      "thin": 1.2,
+      "crowded": 0.6
+    },
+    "walk_on_talent": 52.0,
+    "shortlist_size": 6,
+    "offer_bonus": 0.6,
+    "extra_offers": 4,
+    "in_season": {
+      "_doc": "Coach mode: recruiting during the season (season_recruiting.py). Raise ai_weekly_hours or lower weekly_hours to make it harder. user_reach: how far below its level recruits still consider the user's program.",
+      "weekly_hours": 50,
+      "max_hours_per_recruit": 20,
+      "max_targets": 12,
+      "auto_targets": 4,
+      "effort_max_bonus": 1.5,
+      "effort_scale_hours": 60,
+      "ai_weekly_hours": 4,
+      "rivals_per_recruit": 6,
+      "momentum_weight": 0.6,
+      "first_decision_week": 2,
+      "decision_week_spread": 3,
+      "undecided_rate": 0.2,
+      "attrition_per_team": 2.2,
+      "reach_base": 100,
+      "reach_factor": 1.6,
+      "ranking_noise": 2.0,
+      "user_reach": 3.0,
+      "scouting": {
+        "_doc": "Points to uncover a recruit's overall or potential, by program tier. You start a season with start_weeks of them and get offseason_weeks more in the spring.",
+        "weekly_points": {
+          "power": 20,
+          "high_major": 15,
+          "mid_major": 11,
+          "low_major": 8
+        },
+        "start_weeks": 4,
+        "offseason_weeks": 4,
+        "ovr_cost": 2,
+        "potential_cost": 3
+      },
+      "future": {
+        "_doc": "Recruiting classes 2 and 3 years out (optional). early_commit_rate: share of a class that commits this season, by years beyond next year's class.",
+        "tracked": 600,
+        "max_targets": 8,
+        "early_commit_rate": {
+          "1": 0.12,
+          "2": 0.04
+        },
+        "ai_hours_factor": 0.35,
+        "hours_carried": 0.7,
+        "growth_std": 1.8,
+        "decommit_rate": 0.15,
+        "push_hours": 60,
+        "push_weekly_chance": 0.05
+      }
+    }
+  },
+  "nil": {
+    "_doc": "Coach mode, optional. Amounts in thousands of dollars. See simulation/nil.py.",
+    "budget": {
+      "power": 1700,
+      "high_major": 850,
+      "mid_major": 550,
+      "low_major": 300
+    },
+    "market_base": 60,
+    "market_rating": 60,
+    "market_growth": 0.16,
+    "market_min": 5,
+    "market_max": 5000,
+    "recruit_premium": 1,
+    "honors_bump": 1.0,
+    "all_america_bump": 3.0,
+    "weight": 1.2,
+    "cap": 1.25,
+    "rival_share": 0.13,
+    "keep_share": 0.5,
+    "staff_retention_share": 0.55,
+    "leave_without_deal": 1.4,
+    "leave_with_full_deal": 0.35
+  },
+  "prestige": {
+    "initial_from_talent": {
+      "center": 60.0,
+      "per_point": 10.0
+    },
+    "carryover": 0.8,
+    "ncaa_round_bonus": {
+      "first_four": 2,
+      "r64": 4,
+      "r32": 7,
+      "s16": 10,
+      "e8": 13,
+      "f4": 16,
+      "final": 18,
+      "champion": 20
+    },
+    "min": 1,
+    "max": 99
+  },
+  "transfer_portal": {
+    "enabled": true,
+    "base_rate": 0.05,
+    "low_minutes_mpg": 12.0,
+    "low_minutes_rate": 0.3,
+    "move_up_margin": 4.0,
+    "move_up_max_prestige": 60.0,
+    "move_up_rate": 0.25,
+    "max_rate": 0.6,
+    "eligible_classes": [
+      "FR",
+      "SO",
+      "JR"
+    ],
+    "playing_time_weight_multiplier": 1.75
+  },
+  "program_tiers": {
+    "_doc": "Tiers by conference. Bigger programs get more roster talent, recruiting pull, prestige and buy games.",
+    "conferences": {
+      "power": [
+        "acc",
+        "big_ten",
+        "big_12",
+        "sec",
+        "big_east"
+      ],
+      "high_major": [
+        "wcc",
+        "mwc",
+        "aac",
+        "a10"
+      ],
+      "mid_major": [
+        "mvc",
+        "cusa",
+        "sun_belt",
+        "mac",
+        "wac",
+        "horizon",
+        "big_west",
+        "caa",
+        "socon",
+        "ivy",
+        "summit"
+      ]
+    },
+    "default": "low_major",
+    "roster_talent_bonus": {
+      "power": 0.75,
+      "high_major": 0.25,
+      "mid_major": 0.0,
+      "low_major": -0.25
+    },
+    "recruiting_bonus": {
+      "power": 1.2,
+      "high_major": 0.5,
+      "mid_major": 0.0,
+      "low_major": -0.3
+    },
+    "prestige_bonus": {
+      "power": 5,
+      "high_major": 2,
+      "mid_major": 0,
+      "low_major": -2
+    },
+    "prestige_floor": {
+      "power": 45,
+      "high_major": 25,
+      "mid_major": 10,
+      "low_major": 1
+    }
+  },
+  "nonconference_scheduling": {
+    "_doc": "Non-conference scheduling. Power / high-major programs first play marquee_games[tier] games against each other (marquee_neutral_rate of them on neutral courts). The rest are picked with opponent_weights[my tier][their tier]; the higher tier hosts with probability higher_tier_hosts (buy games).",
+    "opponent_weights": {
+      "power": {
+        "power": 1.0,
+        "high_major": 1.0,
+        "mid_major": 2.5,
+        "low_major": 3.5
+      },
+      "high_major": {
+        "power": 1.0,
+        "high_major": 1.0,
+        "mid_major": 1.5,
+        "low_major": 2.0
+      },
+      "mid_major": {
+        "power": 2.5,
+        "high_major": 1.5,
+        "mid_major": 1.0,
+        "low_major": 1.0
+      },
+      "low_major": {
+        "power": 3.5,
+        "high_major": 2.0,
+        "mid_major": 1.0,
+        "low_major": 0.6
+      }
+    },
+    "higher_tier_hosts": 0.92,
+    "same_tier_stronger_hosts": 0.6,
+    "neutral_rate": 0.05,
+    "neutral_rate_same_tier": 0.15,
+    "marquee_games": {
+      "power": 3,
+      "high_major": 2
+    },
+    "marquee_neutral_rate": 0.4
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "cbb.ratings/v1",
+  "season": "2025-26",
+  "as_of": "2025-11-01",
+  "source": "preseason",
+  "description": "Team-level efficiency ratings, used for quick sims and seeding without full rosters. Copy to seasons/<season>/ratings.json and add one entry per team id.",
+  "ratings": {
+    "duke": { "adj_offense": 120.0, "adj_defense": 92.0, "adj_tempo": 67.0, "three_point_rate": 0.40, "home_court_bonus": 0.0 },
+    "norfolk_state": { "adj_offense": 103.0, "adj_defense": 104.0, "adj_tempo": 66.5, "three_point_rate": 0.36, "home_court_bonus": 0.0 }
+  }
+}

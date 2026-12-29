@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "louisville",
+  "season": "2025-26",
+  "program_talent": 65.3,
+  "coach": {
+    "id": "coach_louisville",
+    "name": "Louisville Head Coach",
+    "tendencies": {
+      "pace": 0.53,
+      "three_point_emphasis": 0.53
+    }
+  },
+  "players": [
+    {
+      "id": "louisville_2025_01",
+      "first_name": "Oscar",
+      "last_name": "Payne",
+      "jersey": 20,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 64.6,
+        "ball_handling": 65.0,
+        "passing": 79.8,
+        "perimeter_defense": 58.9,
+        "interior_defense": 60.1,
+        "rebounding": 61.9,
+        "speed": 72.8,
+        "strength": 65.8,
+        "stamina": 77.3
+      },
+      "potential": 77.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_02",
+      "first_name": "Miles",
+      "last_name": "Ellis",
+      "jersey": 11,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 68.0,
+        "finishing": 82.6,
+        "ball_handling": 62.5,
+        "passing": 65.0,
+        "perimeter_defense": 70.3,
+        "interior_defense": 64.0,
+        "rebounding": 58.8,
+        "speed": 70.7,
+        "strength": 64.4,
+        "stamina": 64.7
+      },
+      "potential": 78.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_03",
+      "first_name": "Eli",
+      "last_name": "Olson",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 178
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 53.3,
+        "finishing": 55.6,
+        "ball_handling": 61.1,
+        "passing": 52.8,
+        "perimeter_defense": 69.9,
+        "interior_defense": 73.3,
+        "rebounding": 72.6,
+        "speed": 56.0,
+        "strength": 58.6,
+        "stamina": 62.6
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_04",
+      "first_name": "Sam",
+      "last_name": "Robinson",
+      "jersey": 18,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 82.5,
+        "finishing": 82.7,
+        "ball_handling": 67.2,
+        "passing": 68.6,
+        "perimeter_defense": 69.5,
+        "interior_defense": 69.9,
+        "rebounding": 75.6,
+        "speed": 60.6,
+        "strength": 71.4,
+        "stamina": 70.9
+      },
+      "potential": 77.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_05",
+      "first_name": "Terrence",
+      "last_name": "Knight",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 70.5,
+        "ball_handling": 62.5,
+        "passing": 56.5,
+        "perimeter_defense": 63.8,
+        "interior_defense": 77.7,
+        "rebounding": 66.6,
+        "speed": 62.8,
+        "strength": 56.9,
+        "stamina": 71.4
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_06",
+      "first_name": "Nolan",
+      "last_name": "Olson",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 60.2,
+        "ball_handling": 63.3,
+        "passing": 75.0,
+        "perimeter_defense": 59.3,
+        "interior_defense": 63.5,
+        "rebounding": 58.4,
+        "speed": 57.6,
+        "strength": 63.9,
+        "stamina": 69.3
+      },
+      "potential": 80.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_07",
+      "first_name": "Brandon",
+      "last_name": "Turner",
+      "jersey": 33,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 215
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 71.0,
+        "ball_handling": 69.2,
+        "passing": 65.8,
+        "perimeter_defense": 59.9,
+        "interior_defense": 70.0,
+        "rebounding": 70.1,
+        "speed": 60.7,
+        "strength": 66.5,
+        "stamina": 55.6
+      },
+      "potential": 70.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_08",
+      "first_name": "Sam",
+      "last_name": "James",
+      "jersey": 0,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 190
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 48.3,
+        "finishing": 60.0,
+        "ball_handling": 48.1,
+        "passing": 45.1,
+        "perimeter_defense": 57.4,
+        "interior_defense": 52.0,
+        "rebounding": 50.3,
+        "speed": 66.5,
+        "strength": 58.4,
+        "stamina": 46.1
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_09",
+      "first_name": "Cameron",
+      "last_name": "Cooper",
+      "jersey": 16,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 76.7,
+        "finishing": 73.2,
+        "ball_handling": 70.5,
+        "passing": 79.1,
+        "perimeter_defense": 85.8,
+        "interior_defense": 74.5,
+        "rebounding": 67.9,
+        "speed": 66.6,
+        "strength": 74.9,
+        "stamina": 66.3
+      },
+      "potential": 83.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_10",
+      "first_name": "Cole",
+      "last_name": "Campbell",
+      "jersey": 1,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 183
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 72.9,
+        "finishing": 68.6,
+        "ball_handling": 69.6,
+        "passing": 80.4,
+        "perimeter_defense": 66.0,
+        "interior_defense": 82.8,
+        "rebounding": 76.9,
+        "speed": 75.0,
+        "strength": 74.9,
+        "stamina": 68.0
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_11",
+      "first_name": "Nolan",
+      "last_name": "Murphy",
+      "jersey": 12,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 64.0,
+        "ball_handling": 72.8,
+        "passing": 61.3,
+        "perimeter_defense": 56.9,
+        "interior_defense": 70.9,
+        "rebounding": 69.8,
+        "speed": 74.2,
+        "strength": 58.5,
+        "stamina": 65.1
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_12",
+      "first_name": "Garrett",
+      "last_name": "Marshall",
+      "jersey": 31,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 82.7,
+        "finishing": 90.0,
+        "ball_handling": 72.0,
+        "passing": 63.4,
+        "perimeter_defense": 71.9,
+        "interior_defense": 63.3,
+        "rebounding": 85.0,
+        "speed": 89.4,
+        "strength": 76.6,
+        "stamina": 72.4
+      },
+      "potential": 85.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "louisville_2025_13",
+      "first_name": "Felix",
+      "last_name": "Ferguson",
+      "jersey": 30,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 81.9,
+        "finishing": 75.4,
+        "ball_handling": 63.7,
+        "passing": 64.3,
+        "perimeter_defense": 69.1,
+        "interior_defense": 69.2,
+        "rebounding": 70.6,
+        "speed": 69.7,
+        "strength": 66.8,
+        "stamina": 71.9
+      },
+      "potential": 82.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

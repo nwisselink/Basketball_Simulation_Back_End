@@ -1,0 +1,32 @@
+{
+  "schema": "cbb.season/v1",
+  "season": "2025-26",
+  "start_date": "2025-11-03",
+  "conference_play_start": "2025-12-01",
+  "regular_season_end": "2026-03-08",
+  "conference_tournaments_end": "2026-03-15",
+  "selection_sunday": "2026-03-15",
+  "championship_game": "2026-04-06",
+  "schedule": {
+    "games_per_team": 31,
+    "max_games_per_team": 32,
+    "conference_games": {
+      "default": 18,
+      "overrides": {
+        "acc": 20,
+        "big_ten": 20,
+        "big_12": 20,
+        "big_east": 20,
+        "ivy": 14,
+        "wac": 12
+      }
+    }
+  },
+  "files": {
+    "conferences": "conferences.json",
+    "ratings": "ratings.json",
+    "schedule": "schedule.json",
+    "rosters_dir": "rosters/",
+    "results_dir": "results/"
+  }
+}

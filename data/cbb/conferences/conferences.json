@@ -1,0 +1,409 @@
+{
+  "schema": "cbb.conferences/v1",
+  "description": "Conference definitions. Members are not listed here; see seasons/<season>/conferences.json.",
+  "conferences": [
+    {
+      "id": "acc",
+      "name": "Atlantic Coast Conference",
+      "short_name": "ACC",
+      "power_conference": true,
+      "talent_mean": 63.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 15,
+        "reseed": false
+      }
+    },
+    {
+      "id": "big_ten",
+      "name": "Big Ten Conference",
+      "short_name": "Big Ten",
+      "power_conference": true,
+      "talent_mean": 64,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 15,
+        "reseed": false
+      }
+    },
+    {
+      "id": "big_12",
+      "name": "Big 12 Conference",
+      "short_name": "Big 12",
+      "power_conference": true,
+      "talent_mean": 64.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "sec",
+      "name": "Southeastern Conference",
+      "short_name": "SEC",
+      "power_conference": true,
+      "talent_mean": 64.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "big_east",
+      "name": "Big East Conference",
+      "short_name": "Big East",
+      "power_conference": true,
+      "talent_mean": 63.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "wcc",
+      "name": "West Coast Conference",
+      "short_name": "WCC",
+      "power_conference": false,
+      "talent_mean": 61.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "mwc",
+      "name": "Mountain West Conference",
+      "short_name": "Mountain West",
+      "power_conference": false,
+      "talent_mean": 61.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "wac",
+      "name": "Western Athletic Conference",
+      "short_name": "WAC",
+      "power_conference": false,
+      "talent_mean": 59,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "aac",
+      "name": "American Athletic Conference",
+      "short_name": "American",
+      "power_conference": false,
+      "talent_mean": 61,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "a10",
+      "name": "Atlantic 10 Conference",
+      "short_name": "A-10",
+      "power_conference": false,
+      "talent_mean": 61,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "cusa",
+      "name": "Conference USA",
+      "short_name": "C-USA",
+      "power_conference": false,
+      "talent_mean": 60,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 10,
+        "reseed": false
+      }
+    },
+    {
+      "id": "sun_belt",
+      "name": "Sun Belt Conference",
+      "short_name": "Sun Belt",
+      "power_conference": false,
+      "talent_mean": 59.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "mac",
+      "name": "Mid-American Conference",
+      "short_name": "MAC",
+      "power_conference": false,
+      "talent_mean": 59.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 8,
+        "reseed": false
+      }
+    },
+    {
+      "id": "mvc",
+      "name": "Missouri Valley Conference",
+      "short_name": "MVC",
+      "power_conference": false,
+      "talent_mean": 60,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon League",
+      "short_name": "Horizon",
+      "power_conference": false,
+      "talent_mean": 58.75,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "summit",
+      "name": "Summit League",
+      "short_name": "Summit",
+      "power_conference": false,
+      "talent_mean": 58.75,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 8,
+        "reseed": false
+      }
+    },
+    {
+      "id": "big_sky",
+      "name": "Big Sky Conference",
+      "short_name": "Big Sky",
+      "power_conference": false,
+      "talent_mean": 58.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "big_west",
+      "name": "Big West Conference",
+      "short_name": "Big West",
+      "power_conference": false,
+      "talent_mean": 58.75,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 8,
+        "reseed": false
+      }
+    },
+    {
+      "id": "southland",
+      "name": "Southland Conference",
+      "short_name": "Southland",
+      "power_conference": false,
+      "talent_mean": 58,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 8,
+        "reseed": false
+      }
+    },
+    {
+      "id": "swac",
+      "name": "Southwestern Athletic Conference",
+      "short_name": "SWAC",
+      "power_conference": false,
+      "talent_mean": 56,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 10,
+        "reseed": false
+      }
+    },
+    {
+      "id": "meac",
+      "name": "Mid-Eastern Athletic Conference",
+      "short_name": "MEAC",
+      "power_conference": false,
+      "talent_mean": 56.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "ovc",
+      "name": "Ohio Valley Conference",
+      "short_name": "OVC",
+      "power_conference": false,
+      "talent_mean": 58,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 8,
+        "reseed": false
+      }
+    },
+    {
+      "id": "asun",
+      "name": "ASUN Conference",
+      "short_name": "ASUN",
+      "power_conference": false,
+      "talent_mean": 58.5,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "big_south",
+      "name": "Big South Conference",
+      "short_name": "Big South",
+      "power_conference": false,
+      "talent_mean": 58,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "socon",
+      "name": "Southern Conference",
+      "short_name": "SoCon",
+      "power_conference": false,
+      "talent_mean": 58.75,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "caa",
+      "name": "Coastal Athletic Association",
+      "short_name": "CAA",
+      "power_conference": false,
+      "talent_mean": 58.75,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "america_east",
+      "name": "America East Conference",
+      "short_name": "America East",
+      "power_conference": false,
+      "talent_mean": 58,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 8,
+        "reseed": false
+      }
+    },
+    {
+      "id": "nec",
+      "name": "Northeast Conference",
+      "short_name": "NEC",
+      "power_conference": false,
+      "talent_mean": 57,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 8,
+        "reseed": false
+      }
+    },
+    {
+      "id": "maac",
+      "name": "Metro Atlantic Athletic Conference",
+      "short_name": "MAAC",
+      "power_conference": false,
+      "talent_mean": 58,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "patriot",
+      "name": "Patriot League",
+      "short_name": "Patriot",
+      "power_conference": false,
+      "talent_mean": 58,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": "all",
+        "reseed": false
+      }
+    },
+    {
+      "id": "ivy",
+      "name": "Ivy League",
+      "short_name": "Ivy",
+      "power_conference": false,
+      "talent_mean": 58.75,
+      "auto_bid": true,
+      "tournament": {
+        "format": "single_elimination",
+        "teams": 4,
+        "reseed": false
+      }
+    }
+  ]
+}
