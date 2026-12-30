@@ -5,6 +5,8 @@ import time
 from collections import defaultdict
 from datetime import date, timedelta
 
+import numpy as np
+
 from basketball_sim import storage
 from basketball_sim.analytics import game_format
 from basketball_sim.engine.advanced import AdvancedGame
@@ -61,6 +63,7 @@ class CBBSeason:
     keep_logs = False  # log every game for the Analytics Lab (careers), into day_logs until the career saves
     day_logs = None  # [(place in games, home, away, *game_format.pack())]
     league_name = "NCAA"  # for saves from before it could be changed, see names.py
+    _srs_games = None  # how many games self.srs knows about, counted once for each team
     engine_mode = None  # one of ENGINES, or None for the settings file ("engine": {"model": ...})
 
     def __init__(self, season="2025-26", seed=None, regenerate_rosters=False, log=print, store=None, current_success=None,
@@ -311,16 +314,23 @@ class CBBSeason:
     # Ratings
     # -----------------------
     def compute_srs(self):
-        """Simple Rating System: average margin + average opponent rating."""
+        """Simple Rating System: average margin + average opponent rating. Does nothing if no game was played since the last time."""
         recs = self.records
-        avg_margin = {t: sum(m for _, m, _ in r.games) / max(1, len(r.games)) for t, r in recs.items()}
-        srs = dict(avg_margin)
+        played = sum(len(r.games) for r in recs.values())
+        if self.srs and played == self._srs_games:
+            return
+        place = {t: i for i, t in enumerate(recs)}
+        margin, schedule = np.zeros(len(recs)), np.zeros((len(recs), len(recs)))  # schedule: the share of a team's games against each other team
+        for i, r in enumerate(recs.values()):
+            if r.games:
+                margin[i] = sum(m for _, m, _ in r.games) / len(r.games)
+                for opponent, _, _ in r.games:
+                    schedule[i, place[opponent]] += 1 / len(r.games)
+        srs = margin
         for _ in range(self.settings["ratings"]["srs_iterations"]):
-            new = {t: avg_margin[t] + sum(srs[o] for o, _, _ in r.games) / max(1, len(r.games))
-                   for t, r in recs.items()}
-            mean = sum(new.values()) / len(new)
-            srs = {t: v - mean for t, v in new.items()}
-        self.srs = srs
+            srs = margin + schedule @ srs
+            srs -= srs.mean()
+        self.srs, self._srs_games = dict(zip(recs, srs.tolist())), played
 
     def computer_ratings(self):
         """The three computer rating systems (ratings.py), up to date with the games played."""

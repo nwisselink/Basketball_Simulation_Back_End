@@ -107,7 +107,7 @@ class IntermediateGame(Game):
     _quick = None
 
     def __getstate__(self):
-        return {k: v for k, v in self.__dict__.items() if k != "_quick"}
+        return {k: v for k, v in super().__getstate__().items() if k != "_quick"}
 
     @property
     def quick(self):

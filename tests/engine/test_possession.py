@@ -95,3 +95,11 @@ def test_three_point_share_follows_shooting(player_factory):
         c = Counter("3pt" in r["type"] or r.get("value") == 3 for r in shots)
         return c[True] / len(shots)
     assert three_share(90) > three_share(30)
+
+
+def test_remembered_lineups_change_nothing(lineups):
+    known = {}
+    assert run_many(*lineups, n=500) == run_many(*lineups, n=500, units=known)
+    assert len(known) == 2
+    star = lineups[0][0].id
+    assert run_many(*lineups, n=500, go_to=star, go_to_weight=2.0) == run_many(*lineups, n=500, go_to=star, go_to_weight=2.0, units=known)

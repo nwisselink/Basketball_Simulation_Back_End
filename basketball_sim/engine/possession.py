@@ -1,4 +1,37 @@
 import random
+from bisect import bisect
+from itertools import accumulate
+
+
+class Unit:
+    """Five players on the floor, with the totals and weights every possession asks for."""
+
+    def __init__(self, players):
+        self.players = list(players)
+        self.others = {p: [q for q in self.players if q is not p] for p in self.players}
+
+        def total(key):
+            return sum(p.ratings[key] for p in self.players)
+
+        self.perimeter, self.interior = total("perimeter_defense") / 5, total("interior_defense") / 5
+        self.rebounding = total("rebounding")
+        self.shots = [p.ratings["shooting"] + p.ratings["finishing"] for p in self.players]
+        self.by_handling = list(accumulate(p.ratings["ball_handling"] for p in self.players))
+        self.by_shots = list(accumulate(self.shots))
+        self.by_rebounding = list(accumulate(max(1, p.ratings["rebounding"]) for p in self.players))
+
+    def pick(self, rng, sums):
+        """One of them. sums: running totals of their weights. The same as rng.choices, with the same random number."""
+        return self.players[bisect(sums, rng.random() * (sums[-1] + 0.0), 0, len(sums) - 1)]
+
+
+def unit(lineup, known):
+    """known: {players: Unit}, the ones that were made before. Only good as long as nobody's ratings change."""
+    key = tuple(getattr(lineup, "players", lineup))
+    found = known.get(key)
+    if found is None:
+        found = known[key] = Unit(key)
+    return found
 
 
 class Possession:
@@ -6,7 +39,7 @@ class Possession:
     def __init__(self, offense_lineup, defense_lineup, seed=None, rng=None,
                  shot_clock=30, base_turnover=0.08, def_reb_weight=1.0,
                  shot_bonus=0.0, three_point_mult=1.0, two_bonus=0.0, three_bonus=0.0,
-                 go_to=None, go_to_weight=1.0, go_to_bonus=0.0):
+                 go_to=None, go_to_weight=1.0, go_to_bonus=0.0, units=None):
         """
         offense_lineup / defense_lineup: a Lineup or a plain list of players.
         rng: share one random.Random across possessions (much faster than seeding each).
@@ -16,10 +49,11 @@ class Possession:
         three_point_mult: scales how often the offense shoots threes (coach strategy).
         two_bonus / three_bonus: added to make probability for that kind of shot (tactics).
         go_to: player id who shoots go_to_weight times as often, at go_to_bonus make probability.
+        units: a dict to remember lineups in, to share across the possessions of a game (see unit).
         The game engine passes the tuned values from sim_settings.json.
         """
-        self.offense = list(getattr(offense_lineup, "players", offense_lineup))
-        self.defense = list(getattr(defense_lineup, "players", defense_lineup))
+        units = {} if units is None else units
+        self.offense, self.defense = unit(offense_lineup, units), unit(defense_lineup, units)
         self.rng = rng or random.Random(seed)
 
         self.shot_clock = shot_clock
@@ -31,7 +65,6 @@ class Possession:
         self.go_to = go_to
         self.go_to_weight = go_to_weight
         self.go_to_bonus = go_to_bonus
-        self.passes = []
 
     # =====================================================
     # MAIN ENTRY
@@ -67,8 +100,7 @@ class Possession:
     # =====================================================
 
     def _choose_ball_handler(self):
-        weights = [p.ratings["ball_handling"] for p in self.offense]
-        return self.rng.choices(self.offense, weights=weights)[0]
+        return self.offense.pick(self.rng, self.offense.by_handling)
 
     def _simulate_passing(self, current_handler):
 
@@ -76,16 +108,10 @@ class Possession:
 
         for _ in range(num_passes):
 
-            if self.shot_clock <= 5 or len(self.offense) < 2:
+            if self.shot_clock <= 5 or len(self.offense.players) < 2:
                 break
 
-            teammate = self.rng.choice(
-                [p for p in self.offense if p != current_handler]
-            )
-
-            self.passes.append((current_handler.name, teammate.name))
-            current_handler = teammate
-
+            current_handler = self.rng.choice(self.offense.others[current_handler])
             self.shot_clock -= self.rng.randint(2, 5)
 
         return current_handler
@@ -107,7 +133,6 @@ class Possession:
             return {
                 "type": "turnover_live" if live_ball else "turnover_dead",
                 "player": ball_handler,
-                "passes": self.passes,
                 "shot_clock_remaining": self.shot_clock
             }
 
@@ -118,13 +143,11 @@ class Possession:
     # =====================================================
 
     def _choose_shooter(self):
-        weights = [
-            p.ratings["shooting"] + p.ratings["finishing"]
-            for p in self.offense
-        ]
-        if self.go_to is not None:
-            weights = [w * self.go_to_weight if p.id == self.go_to else w for w, p in zip(weights, self.offense)]
-        return self.rng.choices(self.offense, weights=weights)[0]
+        five = self.offense
+        if self.go_to is None:
+            return five.pick(self.rng, five.by_shots)
+        return five.pick(self.rng, list(accumulate(
+            w * self.go_to_weight if p.id == self.go_to else w for w, p in zip(five.shots, five.players))))
 
     def _choose_shot_type(self, shooter):
 
@@ -164,15 +187,11 @@ class Possession:
 
         if shot_type == 3:
             offense_skill = shooter.ratings["shooting"]
-            defense_skill = sum(
-                p.ratings["perimeter_defense"] for p in self.defense
-            ) / 5
+            defense_skill = self.defense.perimeter
             base = 0.35
         else:
             offense_skill = shooter.ratings["finishing"]
-            defense_skill = sum(
-                p.ratings["interior_defense"] for p in self.defense
-            ) / 5
+            defense_skill = self.defense.interior
             base = 0.50 if distance <= 4 else 0.42
 
         distance_penalty = (distance / 30) * 0.08
@@ -203,7 +222,6 @@ class Possession:
                 "shots": ft_shots,
                 "value": shot_type,
                 "distance": distance,
-                "passes": self.passes,
                 "shot_clock_remaining": self.shot_clock
             }
 
@@ -212,7 +230,6 @@ class Possession:
             "shooter": shooter,
             "points": shot_type,
             "distance": distance,
-            "passes": self.passes,
             "shot_clock_remaining": self.shot_clock
         }
 
@@ -222,8 +239,8 @@ class Possession:
 
     def _missed_shot_result(self, shooter, shot_type, distance):
 
-        offense_reb = sum(p.ratings["rebounding"] for p in self.offense)
-        defense_reb = sum(p.ratings["rebounding"] for p in self.defense) * self.def_reb_weight
+        offense_reb = self.offense.rebounding
+        defense_reb = self.defense.rebounding * self.def_reb_weight
 
         rebound_prob = offense_reb / (offense_reb + defense_reb)
 
@@ -234,9 +251,7 @@ class Possession:
             rebound_type = "def_rebound"
             group = self.defense
 
-        rebounder = self.rng.choices(
-            group, weights=[max(1, p.ratings["rebounding"]) for p in group]
-        )[0]
+        rebounder = group.pick(self.rng, group.by_rebounding)
 
         return {
             "type": f"{shot_type}pt_miss_{rebound_type}",
@@ -244,6 +259,5 @@ class Possession:
             "shot_type": shot_type,
             "rebounder": rebounder,
             "distance": distance,
-            "passes": self.passes,
             "shot_clock_remaining": self.shot_clock
         }

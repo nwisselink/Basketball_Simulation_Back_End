@@ -93,6 +93,7 @@ class Team:
             if len(self.active_lineup) >= 5:
                 return
 
+        bench_empty = False  # once nobody can come in, nobody can for the others either
         for player in self.active_lineup[:]:
             fouled_out = self.is_out(player)
             if (
@@ -100,7 +101,8 @@ class Team:
                 or player.fatigue > 0.8
                 or player.minutes_played >= player.minutes
             ):
-                replacement = self._best_available_player()
+                replacement = None if bench_empty else self._best_available_player()
+                bench_empty = replacement is None
 
                 if replacement is None and fouled_out:
                     replacement = self._emergency_player()

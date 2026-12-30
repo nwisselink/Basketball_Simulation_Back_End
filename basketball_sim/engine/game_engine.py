@@ -17,6 +17,7 @@ class Game:
     defenses = DEFENSE
     zone_call, press_call = "Zone", "Press"  # what the other bench goes to
     team_fatigue = LIVE["fatigue_make_prob"]
+    _units = None  # {lineup: possession.Unit}, see units
     _flagrant = 0  # the last foul: 1 or 2 if it was a flagrant
     edge = 0.0  # points the home team is better by than its players, see simulation/coaching/difficulty.py
 
@@ -57,6 +58,16 @@ class Game:
         if possessions_per_team is None:
             possessions_per_team = self._pace()
         self.possessions_per_team = possessions_per_team
+
+    def __getstate__(self):
+        return {k: v for k, v in self.__dict__.items() if k != "_units"}
+
+    @property
+    def units(self):
+        """The lineups that have played, with their totals. Never saved, because it is quick to make again."""
+        if self._units is None:
+            self._units = {}
+        return self._units
 
     # -------------------
     # Setup helpers
@@ -353,7 +364,7 @@ class Game:
         "fouls" on a miss, and say "how" it happened for the play-by-play."""
         cfg = self.cfg
         return Possession(
-            off_lineup, def_lineup, rng=self.rng,
+            off_lineup, def_lineup, rng=self.rng, units=self.units,
             shot_clock=shot_clock,
             base_turnover=cfg["base_turnover"] * mods["turnover"],
             def_reb_weight=cfg["def_reb_weight"] * mods["def_reb"],
@@ -531,17 +542,19 @@ class Game:
     def _blocker(self, result, defenders):
         """Who blocked this miss, if anybody. Blocks are misses that would have been misses anyway, so
         they don't change shooting: good rim protection is already in the chance to score."""
+        if not defenders:
+            return None
+        roll = self.rng.random()
+        if roll >= BLOCKS["most"]:  # no block, whoever defended it
+            return None
         shooter, distance = result["shooter"], result["distance"]
         zone = "three" if result["shot_type"] == 3 else "rim" if distance <= 4 else "short" if distance <= 14 else "mid"
         guard, helping, rate = result.get("defender"), BLOCKS["help"][zone], self._setting("block_rates")[zone]
-        if not defenders:
-            return None
         anyone = (1 + helping * (len(defenders) - 1)) / len(defenders)  # nobody in particular guarded it
         chances = [rate * (anyone if guard is None else 1.0 if p is guard else helping) * math.exp(
             (p.measurables["height"] - BLOCKS["average_height"]) / BLOCKS["height"]
             + (p.ratings["interior_defense"] - shooter.ratings["finishing"]) / BLOCKS["skill"]) for p in defenders]
-        total = sum(chances)
-        if self.rng.random() >= min(BLOCKS["most"], total):
+        if roll >= sum(chances):
             return None
         return self.rng.choices(defenders, weights=chances)[0]
 
