@@ -19,15 +19,16 @@ SCHEMA = "cbb.league_names/v1"
 DEFAULT, REAL = "default", "real"
 TEAM_KEYS = ("name", "mascot", "abbreviation", "school")
 MAX_LENGTH = 80
+MOST_UPLOADS = 20
 
 
 def folder():
     return dl.CBB_DIR / "league_names"
 
 
-def packs():
+def packs(owner=storage.EVERYBODY):
     """{key: title} of the names to choose from, the default first. The real ones aren't offered."""
-    found = {**storage.names().titles(), **NamesFiles(folder()).titles()}
+    found = {**storage.names(owner).titles(), **NamesFiles(folder()).titles()}
     return {k: found[k] for k in sorted(found, key=lambda k: (k != DEFAULT, found[k])) if k != REAL}
 
 
@@ -43,10 +44,10 @@ def base():
     }
 
 
-def load(key=DEFAULT):
+def load(key=DEFAULT, owner=storage.EVERYBODY):
     """A complete set of names. key: a file in the folder."""
     built_in = NamesFiles(folder())
-    data = built_in.read(key) if key in (DEFAULT, REAL) else storage.names().read(key) or built_in.read(key)
+    data = built_in.read(key) if key in (DEFAULT, REAL) else storage.names(owner).read(key) or built_in.read(key)
     if data is None:
         if key in (DEFAULT, REAL):
             return base()
@@ -105,7 +106,7 @@ def check(data, fallback=None):
     return out
 
 
-def save_upload(raw):
+def save_upload(raw, owner=storage.EVERYBODY):
     """Check an uploaded file (bytes) and keep it. Returns its key. The same title replaces an older upload."""
     try:
         data = json.loads(raw.decode("utf-8-sig"))
@@ -117,7 +118,11 @@ def save_upload(raw):
     key = re.sub(r"[^a-z0-9]+", "_", names["title"].lower()).strip("_") or "uploaded"
     if key in (DEFAULT, REAL):
         key += "_names"
-    storage.names().write(key, names)
+    mine = storage.names(owner)
+    have = mine.titles()
+    if key not in have and len(have) >= MOST_UPLOADS:
+        raise ValueError(f"You can keep up to {MOST_UPLOADS} files with names. Upload one with a title you already have, to replace it.")
+    mine.write(key, names)
     return key
 
 

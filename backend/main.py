@@ -3,7 +3,8 @@
     python -m uvicorn backend.main:app          # http://127.0.0.1:8000, the API's own docs at /docs
 
 Set FRONTEND_ORIGINS when the app is hosted somewhere else (Vercel): the addresses of the sites that may use this API, separated by
-commas, such as https://my-app.vercel.app. Nobody has to log in, so whoever knows the address of a public backend can use it.
+commas, such as https://my-app.vercel.app. Set SUPABASE_URL to make everybody log in (auth.py). Without it, whoever knows the address of a
+public backend can use it.
 
 It also serves the built app (frontend/dist) when there is one. Careers are in
 career_routes.py. Run one worker: single live games, open careers and jobs
@@ -15,12 +16,13 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 import psycopg
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import APIRouter, Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from backend import career_routes, games, league
+from backend import auth, career_routes, games, league
+from backend.auth import Owner
 from backend.common import NotFound
 from backend.schemas import Advance, Lineup, NewLiveGame, SimGame, SimSeries, Substitutions, Tactics
 from basketball_sim import storage
@@ -31,6 +33,7 @@ DIST = Path(__file__).resolve().parents[1] / "frontend" / "dist"
 
 @asynccontextmanager
 async def running(app):
+    auth.warn()
     storage.prepare()  # a server that can't reach its database doesn't start, so a bad deploy never replaces a good one
     yield
     career_routes.careers.close()
@@ -52,7 +55,8 @@ async def only_from_here(request: Request, call_next):
 
 
 # Added last, so it comes first: a refusal needs these headers too, or the app can't read why
-app.add_middleware(CORSMiddleware, allow_origins=sorted(ORIGINS), allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"], allow_headers=["Content-Type"], max_age=600)
+app.add_middleware(CORSMiddleware, allow_origins=sorted(ORIGINS), allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"], allow_headers=["Content-Type", "Authorization"],
+                   expose_headers=["Content-Disposition"], max_age=600)
 
 
 # The engine and the careers say no with these errors, and why
@@ -83,17 +87,20 @@ def health():
     return {"status": "ok"}
 
 
-@app.get("/api/options")
+api = APIRouter(prefix="/api", dependencies=[Depends(auth.owner)])  # needs a login, if there is one
+
+
+@api.get("/options")
 def options():
     return games.options()
 
 
-@app.get("/api/teams")
+@api.get("/teams")
 def teams():
     return league.overview()
 
 
-@app.get("/api/teams/{team_id}")
+@api.get("/teams/{team_id}")
 def team(team_id: str):
     return league.roster(team_id)
 
@@ -102,12 +109,12 @@ def team(team_id: str):
 # Simulated games
 # ---------------------------
 
-@app.post("/api/games")
+@api.post("/games")
 def simulate_game(matchup: SimGame):
     return games.simulate(matchup)
 
 
-@app.post("/api/series")
+@api.post("/series")
 def simulate_series(matchup: SimSeries):
     return games.series(matchup)
 
@@ -116,44 +123,47 @@ def simulate_series(matchup: SimSeries):
 # Live games
 # ---------------------------
 
-@app.post("/api/live", status_code=201)
-def start_live_game(matchup: NewLiveGame):
-    return live_games.create(matchup)
+@api.post("/live", status_code=201)
+def start_live_game(owner: Owner, matchup: NewLiveGame):
+    return live_games.create(owner, matchup)
 
 
-@app.get("/api/live/{game_id}")
-def live_game(game_id: str):
-    return live_games.view(game_id)
+@api.get("/live/{game_id}")
+def live_game(owner: Owner, game_id: str):
+    return live_games.view(owner, game_id)
 
 
-@app.delete("/api/live/{game_id}", status_code=204)
-def drop_live_game(game_id: str):
-    live_games.remove(game_id)
+@api.delete("/live/{game_id}", status_code=204)
+def drop_live_game(owner: Owner, game_id: str):
+    live_games.remove(owner, game_id)
 
 
-@app.post("/api/live/{game_id}/advance")
-def advance(game_id: str, body: Advance):
-    return live_games.change(game_id, lambda live: live.advance(body.until))
+@api.post("/live/{game_id}/advance")
+def advance(owner: Owner, game_id: str, body: Advance):
+    return live_games.change(owner, game_id, lambda live: live.advance(body.until))
 
 
-@app.post("/api/live/{game_id}/timeout")
-def timeout(game_id: str):
-    return live_games.change(game_id, lambda live: live.call_timeout())
+@api.post("/live/{game_id}/timeout")
+def timeout(owner: Owner, game_id: str):
+    return live_games.change(owner, game_id, lambda live: live.call_timeout())
 
 
-@app.patch("/api/live/{game_id}/tactics")
-def tactics(game_id: str, body: Tactics):
-    return live_games.change(game_id, lambda live: live.set_tactics(**body.model_dump(exclude_unset=True)))
+@api.patch("/live/{game_id}/tactics")
+def tactics(owner: Owner, game_id: str, body: Tactics):
+    return live_games.change(owner, game_id, lambda live: live.set_tactics(**body.model_dump(exclude_unset=True)))
 
 
-@app.put("/api/live/{game_id}/lineup")
-def lineup(game_id: str, body: Lineup):
-    return live_games.change(game_id, lambda live: live.set_lineup(body.players))
+@api.put("/live/{game_id}/lineup")
+def lineup(owner: Owner, game_id: str, body: Lineup):
+    return live_games.change(owner, game_id, lambda live: live.set_lineup(body.players))
 
 
-@app.put("/api/live/{game_id}/substitutions")
-def substitutions(game_id: str, body: Substitutions):
-    return live_games.change(game_id, lambda live: live.auto_subs(body.automatic))
+@api.put("/live/{game_id}/substitutions")
+def substitutions(owner: Owner, game_id: str, body: Substitutions):
+    return live_games.change(owner, game_id, lambda live: live.auto_subs(body.automatic))
+
+
+app.include_router(api)
 
 
 # ---------------------------

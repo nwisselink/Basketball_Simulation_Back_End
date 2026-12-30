@@ -3,6 +3,7 @@ from collections import OrderedDict
 from threading import RLock
 
 from backend.common import NotFound
+from basketball_sim import storage
 from basketball_sim.analytics import dynasty, lab
 from basketball_sim.analytics.uploads import formats, store
 from basketball_sim.engine.schemes import ACTION_NAMES
@@ -43,42 +44,49 @@ def of_career(entry):
 
 
 class Datasets:
-    """Uploaded data (basketball_sim/analytics/uploads), apart from any career. The last ones that were looked at stay in memory."""
+    """Uploaded data (basketball_sim/analytics/uploads), apart from any career. The last ones that were looked at stay in memory.
+    key: an auth.Key, whose dataset it is and its name."""
 
     def __init__(self):
         self._open, self.lock = OrderedDict(), RLock()
 
-    def do(self, work, *args):
+    def do(self, owner, work, *args):
         """One of store's functions."""
         with self.lock:
             try:
-                return work(*args)
+                return work(*args, owner=owner)
             except LookupError as e:
                 raise NotFound(str(e)) from e
 
-    def look(self, slug, view):
+    def add(self, key, raw, name, most):
+        """A file. most: bytes somebody can have, all datasets together; 0: any number. The last file may go over it."""
+        if most and storage.lab(key.owner).size() >= most:
+            raise ValueError("Your uploads are full. Remove files or datasets you don't need any more first.")
+        return self.do(key.owner, store.add, key.slug, raw, name)
+
+    def look(self, key, view):
         """view(Lab) of a dataset."""
         with self.lock:
-            key = self.do(store.stamp, slug)
-            if slug not in self._open or self._open[slug].key != key:
-                self._open.pop(slug, None)
-                self._open[slug] = Lab(key, store.open_data(slug))
+            now = self.do(key.owner, store.stamp, key.slug)
+            if key not in self._open or self._open[key].key != now:
+                self._open.pop(key, None)
+                self._open[key] = Lab(now, store.open_data(key.slug, owner=key.owner))
                 while len(self._open) > MOST_DATASETS:
                     self._open.popitem(last=False)
-            self._open.move_to_end(slug)
-            return view(self._open[slug])
+            self._open.move_to_end(key)
+            return view(self._open[key])
 
-    def saved(self):
+    def saved(self, owner):
         return [{"slug": slug, "name": d["name"], "made": d["made"], "files": len(d["files"]), "rows": sum(f["rows"] for f in d["files"])}
-                for slug, d in self.do(store.every)]
+                for slug, d in self.do(owner, store.every)]
 
-    def page(self, slug):
+    def page(self, key):
         """A dataset with its files, and what came out of them."""
-        data = self.do(store.info, slug)
-        out = {"slug": slug, "name": data["name"], "files": [{**f, "needs": store.needs(f)} for f in data["files"]], "facts": None, "notes": [], "problem": None}
+        data = self.do(key.owner, store.info, key.slug)
+        out = {"slug": key.slug, "name": data["name"], "files": [{**f, "needs": store.needs(f)} for f in data["files"]], "facts": None, "notes": [], "problem": None}
         if data["files"]:
             try:
-                out.update(self.look(slug, lambda x: {"facts": x.source.facts, "notes": x.source.notes}))
+                out.update(self.look(key, lambda x: {"facts": x.source.facts, "notes": x.source.notes}))
             except ValueError as e:
                 out["problem"] = str(e)
         return out

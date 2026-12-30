@@ -1,4 +1,4 @@
-"""Uploaded datasets, kept by storage.lab(). Nothing here touches a career. Each has files, and info about them:
+"""Uploaded datasets, kept by storage.lab(). owner: whose they are. Nothing here touches a career. Each has files, and info about them:
 
     info        {"name", "made", "files": [{"id", "name", "kind", "columns" {field: heading}, "options", "headings", "numeric", "rows", "sample"}]}
     <id>        a table (CSV) the way reading.py understood it, or a dynasty (JSON) exported from a career
@@ -19,12 +19,12 @@ SAMPLE = 5
 MOST_FILES = 40
 
 
-def info(slug):
-    return storage.lab().info(slug)
+def info(slug, owner=storage.EVERYBODY):
+    return storage.lab(owner).info(slug)
 
 
-def _save(slug, data):
-    storage.lab().write(slug, data)
+def _save(slug, data, owner=storage.EVERYBODY):
+    storage.lab(owner).write(slug, data)
     return data
 
 
@@ -35,28 +35,28 @@ def _name(text):
     return name
 
 
-def every():
+def every(owner=storage.EVERYBODY):
     """[(slug, info)], newest first."""
-    return sorted(storage.lab().every(), key=lambda x: -x[1]["made"])
+    return sorted(storage.lab(owner).every(), key=lambda x: -x[1]["made"])
 
 
-def create(name):
+def create(name, owner=storage.EVERYBODY):
     name = _name(name)
     base = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "data"
     slug, n = base, 1
-    while storage.lab().exists(slug):
+    while storage.lab(owner).exists(slug):
         n += 1
         slug = f"{base}_{n}"
-    _save(slug, {"name": name, "made": time.time(), "files": []})
+    _save(slug, {"name": name, "made": time.time(), "files": []}, owner)
     return slug
 
 
-def rename(slug, name):
-    return _save(slug, {**info(slug), "name": _name(name)})
+def rename(slug, name, owner=storage.EVERYBODY):
+    return _save(slug, {**info(slug, owner), "name": _name(name)}, owner)
 
 
-def delete(slug):
-    storage.lab().delete(slug)
+def delete(slug, owner=storage.EVERYBODY):
+    storage.lab(owner).delete(slug)
 
 
 # ---------------------------
@@ -82,9 +82,9 @@ def needs(f):
     return out
 
 
-def add(slug, raw, name=""):
+def add(slug, raw, name="", owner=storage.EVERYBODY):
     """Put a file in a dataset and guess what it is."""
-    data = info(slug)
+    data = info(slug, owner)
     if len(data["files"]) >= MOST_FILES:
         raise ValueError(f"A dataset holds up to {MOST_FILES} files.")
     name = Path(name.replace("\\", "/")).name[:120] or "file"
@@ -102,9 +102,9 @@ def add(slug, raw, name=""):
                  columns=formats.match(kind, table.columns, numbers) if kind else {},
                  sample=table.head(SAMPLE).fillna("").to_dict("records"))
         raw = table.to_csv(index=False).encode("utf-8")
-    storage.lab().write_file(slug, f["id"], raw)
+    storage.lab(owner).write_file(slug, f["id"], raw)
     data["files"].append(f)
-    _save(slug, data)
+    _save(slug, data, owner)
     return f
 
 
@@ -115,9 +115,9 @@ def _file(data, file_id):
     return found
 
 
-def change(slug, file_id, kind=None, columns=None, options=None):
+def change(slug, file_id, kind=None, columns=None, options=None, owner=storage.EVERYBODY):
     """kind: another kind of file, which guesses the columns again unless they are given too."""
-    data = info(slug)
+    data = info(slug, owner)
     f = _file(data, file_id)
     if f["kind"] == "dynasty":
         raise ValueError("There is nothing to choose for a dynasty file.")
@@ -135,33 +135,33 @@ def change(slug, file_id, kind=None, columns=None, options=None):
         if options.get("court", "auto") not in formats.COURTS:
             raise ValueError("Pick how shot locations are measured from the list.")
         f["options"] = {k: str(v).strip()[:80] for k, v in options.items() if k in ("team", "season", "court") and str(v or "").strip()}
-    _save(slug, data)
+    _save(slug, data, owner)
     return f
 
 
-def remove(slug, file_id):
-    data = info(slug)
+def remove(slug, file_id, owner=storage.EVERYBODY):
+    data = info(slug, owner)
     f = _file(data, file_id)
     data["files"].remove(f)
-    _save(slug, data)
-    storage.lab().remove_file(slug, f["id"])
+    _save(slug, data, owner)
+    storage.lab(owner).remove_file(slug, f["id"])
     return data
 
 
-def stamp(slug):
+def stamp(slug, owner=storage.EVERYBODY):
     """Changes when the dataset does."""
-    return slug, storage.lab().version(slug)
+    return slug, storage.lab(owner).version(slug)
 
 
-def open_data(slug):
+def open_data(slug, owner=storage.EVERYBODY):
     """dynasty.Source of a dataset, see convert.source."""
-    data = info(slug)
+    data = info(slug, owner)
     ready = [f for f in data["files"] if not needs(f)]
     if not ready:
         raise ValueError("Add a file with games first." if not data["files"] else "Choose what is still missing for the files below first.")
     files = []
     for f in ready:
-        raw = storage.lab().read_file(slug, f["id"])
+        raw = storage.lab(owner).read_file(slug, f["id"])
         if f["kind"] == "dynasty":
             files.append({"kind": "dynasty", "dynasty": dynasty.parse(raw)})
             continue

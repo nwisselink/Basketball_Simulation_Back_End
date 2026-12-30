@@ -11,9 +11,13 @@ services:
     envVars:
       - key: DATABASE_URL # Render asks for it: Supabase's session pooler, with the password in it
         sync: false
+      - key: SUPABASE_URL # Render asks for it: the project's address, for the login
+        sync: false
+      - key: UPLOADS_PER_USER_MB
+        value: "50"
       - key: BIGGEST_UPLOAD_MB # lab data goes into the database, and Supabase's free plan has 500 MB
         value: "25"
-      - key: CAREERS_PER_HOUR # that one visitor can start
+      - key: CAREERS_PER_HOUR # that one user can start
         value: "3"
       - key: VISITOR_HEADER # where the visitor's address is, because every request comes from Render's proxy
         value: CF-Connecting-IP

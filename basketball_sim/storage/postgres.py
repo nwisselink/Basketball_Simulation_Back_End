@@ -188,6 +188,11 @@ class PostgresCareer:
             db.execute("delete from sim.careers where id = %s", [career])
         self._id, self._revision, self._tables = None, None, {}
 
+    def delete(self):
+        """clear, at once."""
+        self.clear()
+        self._end(lambda db: db.commit())
+
     def read_save(self):
         with self._reading() as db:
             found = db.execute("select id, revision, data from sim.careers join sim.career_saves on career_id = id "
@@ -339,6 +344,12 @@ class PostgresLab:
     def every(self):
         with pool().connection() as db:
             return db.execute("select slug, info from sim.lab_datasets where owner_id = %s", [self.owner]).fetchall()
+
+    def size(self):
+        """Bytes, of all datasets together."""
+        with pool().connection() as db:
+            return db.execute("select coalesce(sum(length(data)), 0)::bigint from sim.lab_files join sim.lab_datasets on dataset_id = id "
+                              "where owner_id = %s", [self.owner]).fetchone()[0]
 
     def exists(self, slug):
         try:

@@ -1,12 +1,14 @@
 """Careers that are open in the API, and the long things they do in the background.
 
-A career is kept in its store (basketball_sim/storage). It is read again whenever it was saved by something
-else since the last time, so the API never plays on from an older state than the one there. Each career does one thing at a time.
+A career is known by its auth.Key: whose it is, and its name. It is kept in its store (basketball_sim/storage). It is read again
+whenever it was saved by something else since the last time, so the API never plays on from an older state than the one there. Each
+career does one thing at a time.
 
 Everything saves right away, except playing on in a live game, where every possession would save the whole career again: that waits
 for the next stop in the game, for what the coach does next, or SAVE_AFTER seconds.
 """
 import logging
+import os
 import uuid
 from collections import OrderedDict
 from threading import Event, Lock, RLock, Thread, Timer
@@ -15,7 +17,8 @@ from backend.common import NotFound
 from basketball_sim import storage
 from basketball_sim.simulation.career import Career
 
-MOST_OPEN, MOST_JOBS = 2, 50
+MOST_OPEN = int(os.environ.get("MOST_OPEN_CAREERS", 2))  # in memory. The others are read from their store again at every request
+MOST_JOBS = 50
 MOST_RUNNING = 2  # jobs at the same time, of all careers together: they share one small processor
 SAVE_AFTER = 15
 log = logging.getLogger("uvicorn.error")
@@ -91,9 +94,10 @@ class Careers:
         self._open, self._jobs, self._lock = OrderedDict(), OrderedDict(), Lock()
 
     def _entry(self, slug):
-        if slug not in dict(storage.list_careers()):  # so the address can't lead anywhere else
-            raise UnknownCareer(f"There is no career called {slug!r}.")
-        store = storage.career(slug)
+        owner, name = slug
+        if name not in dict(storage.list_careers(owner)):  # so the address can't lead anywhere else
+            raise UnknownCareer(f"There is no career called {name!r}.")
+        store = storage.career(name, owner)
         with self._lock:
             entry = self._open.get(slug)
             if entry is None or entry.store != store:
@@ -190,8 +194,10 @@ class Careers:
     # -----------------------
     # Slow things
     # -----------------------
-    def _start(self, label, slug, work):
+    def _start(self, label, slug, work, check=None):
         with self._lock:
+            if check:
+                check()
             if slug in self._working():
                 raise Busy("This career is busy. Wait until it's done.")
             if len(self._working()) >= MOST_RUNNING:
@@ -218,15 +224,29 @@ class Careers:
                 return out
         return self._start(label, slug, work)
 
-    def create(self, slug, label, build):
-        """build() makes a new career."""
+    def create(self, slug, label, build, most=0):
+        """build() makes a new career. most: how many somebody can have, 0: any number."""
+        def check():
+            owner, name = slug
+            have = set(dict(storage.list_careers(owner))) | {k.slug for k in self._working() if k.owner == owner}
+            if most and name not in have and len(have) >= most:
+                raise Busy(f"You can have {most} career{'s' if most > 1 else ''}. Delete one before you start another.")
+
         def work(job):
             self.forget(slug)
             return build()
-        return self._start(label, slug, work)
+        return self._start(label, slug, work, check)
 
-    def job(self, job_id):
+    def delete(self, slug):
+        """Everything about it, for good."""
+        self._free(slug)
+        entry = self._entry(slug)
+        with entry.lock:
+            self.forget(slug)
+            entry.store.delete()
+
+    def job(self, job_id, owner):
         with self._lock:
-            if job_id not in self._jobs:
+            if job_id not in self._jobs or self._jobs[job_id].slug.owner != owner:
                 raise UnknownJob("That job is unknown. The server may have been restarted.")
             return self._jobs[job_id]

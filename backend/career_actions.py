@@ -7,6 +7,7 @@ from backend import career_views
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career import Career, list_careers, slugify
 from basketball_sim.simulation.league import names as league_names
+from basketball_sim.storage import EVERYBODY
 from basketball_sim.simulation.league.success import margins
 from basketball_sim.simulation.recruiting.nil import money
 
@@ -22,19 +23,19 @@ def say(text, kind="success", **extra):
 # New careers
 # ---------------------------
 
-def new_career_choices(season=None, names=None):
+def new_career_choices(season=None, names=None, owner=EVERYBODY):
     folder = dl.CBB_DIR / "seasons"
     seasons = sorted(p.name for p in folder.iterdir() if (p / "season.json").exists() and (p / "conferences.json").exists())
     season = season or seasons[0]
     if season not in seasons:
         raise ValueError(f"There is no season {season!r} to start with.")
-    names, membership = league_names.load(names or league_names.DEFAULT), dl.load_cbb_season_conferences(season)
+    names, membership = league_names.load(names or league_names.DEFAULT, owner), dl.load_cbb_season_conferences(season)
     conferences, teams = dl.load_cbb_conferences(), {t["id"]: t for t in dl.load_cbb_teams()}
     real, tuning = dl.load_current_success(), dl.load_cbb_settings()["roster_generation"]["current_success"]
     level = margins(real, tuning["season_weights"]) if real else {}
     rank = {t: i for i, t in enumerate(sorted(level, key=lambda t: -level[t]), start=1)}
     return {
-        **career_views.choices(), "season": season, "seasons": seasons, "names": league_names.packs(),
+        **career_views.choices(), "season": season, "seasons": seasons, "names": league_names.packs(owner),
         "success": {"season": real["season"], "weight": tuning["weight"], "teams": len(rank)} if real else None,
         "conferences": [{"id": i, **names["conferences"][i], "talent": conferences[i]["talent_mean"]} for i in sorted(
             membership, key=lambda i: (not conferences[i]["power_conference"], names["conferences"][i]["short_name"]))],
@@ -43,19 +44,19 @@ def new_career_choices(season=None, names=None):
                          for conf, members in membership.items() for t in members), key=lambda t: t["name"])}
 
 
-def create(body):
+def create(body, owner=EVERYBODY):
     """body: schemas.NewCareer. Returns what the page needs to open it."""
-    names = league_names.load(body.names)
+    names = league_names.load(body.names, owner)
     c = Career(body.name, body.team, start_season=body.season, seed=body.seed or None, regenerate_rosters=body.new_rosters,
                overwrite=body.overwrite, level=body.level, power=body.power, planning=body.planning, cpu_recruiting=body.cpu_recruiting,
-               current_success=body.success, hide_ratings=body.hide_ratings, names=names, volatility=body.volatility, **body.options.model_dump())
+               current_success=body.success, hide_ratings=body.hide_ratings, names=names, volatility=body.volatility, owner=owner, **body.options.model_dump())
     return say(f"Welcome to {c.team_meta['name']}, coach.", slug=c.slug)
 
 
-def check_new(body):
+def check_new(body, owner=EVERYBODY):
     """Say what is wrong before the slow part starts. Returns the career's folder name."""
     slug = slugify(body.name)
-    if slug in dict(list_careers()) and not body.overwrite:
+    if slug in dict(list_careers(owner)) and not body.overwrite:
         raise FileExistsError(f"There already is a career called {slug!r}.")
     teams = {t for members in dl.load_cbb_season_conferences(body.season).values() for t in members} if body.season in \
         new_career_choices()["seasons"] else set()
@@ -356,7 +357,7 @@ def options(c, changes):
 
 
 def names(c, key):
-    chosen = league_names.load(key)
+    chosen = league_names.load(key, c.store.owner)
     c.set_names(chosen)
     return say(f"The league now uses: {chosen['title']}.")
 
