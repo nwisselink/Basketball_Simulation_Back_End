@@ -170,7 +170,7 @@ def test_rerecording_a_season_replaces_its_rows(mini_league, stats, tmp_path):
     folder = tmp_path / "stats"
     shutil.copytree(mini_league["root"] / "stats", folder)
     before = len(se.read_csv(folder / "player_seasons.csv"))
-    se.record_season(mini_league["seasons"][0], folder)
+    se.record(folder, S1, se.season_tables(mini_league["seasons"][0]))
     assert len(se.read_csv(folder / "player_seasons.csv")) == before
 
 

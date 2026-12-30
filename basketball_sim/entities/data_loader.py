@@ -65,17 +65,16 @@ def load_ncaa_tournament():
     return _read(CBB_DIR / "postseason" / "ncaa_tournament.json")
 
 
-def cbb_season_dir(season, root=None):
-    """root: a folder holding its own seasons/ (e.g. a career save). Default data/cbb."""
-    return Path(root or CBB_DIR) / "seasons" / season
+def cbb_season_dir(season):
+    return CBB_DIR / "seasons" / season
 
 
-def load_cbb_season(season, root=None):
-    return _read(cbb_season_dir(season, root) / "season.json")
+def load_cbb_season(season):
+    return _read(cbb_season_dir(season) / "season.json")
 
 
-def load_cbb_season_conferences(season, root=None):
-    return _read(cbb_season_dir(season, root) / "conferences.json")["conferences"]
+def load_cbb_season_conferences(season):
+    return _read(cbb_season_dir(season) / "conferences.json")["conferences"]
 
 
 def write_json(path, obj):

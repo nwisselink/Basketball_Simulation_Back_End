@@ -1,17 +1,24 @@
 """Careers that are open in the API, and the long things they do in the background.
 
-A career lives in its file (data/cbb/careers/<slug>/career.pkl), shared with the Streamlit dashboard.
-It is read again whenever that file changed since the last time, so the API never plays on from an
-older state than the one on disk. Each career does one thing at a time.
+A career is kept in its store (basketball_sim/storage). It is read again whenever it was saved by something
+else since the last time, so the API never plays on from an older state than the one there. Each career does one thing at a time.
+
+Everything saves right away, except playing on in a live game, where every possession would save the whole career again: that waits
+for the next stop in the game, for what the coach does next, or SAVE_AFTER seconds.
 """
+import logging
 import uuid
 from collections import OrderedDict
-from threading import Event, Lock, RLock, Thread
+from threading import Event, Lock, RLock, Thread, Timer
 
 from backend.common import NotFound
-from basketball_sim.simulation.career import Career, list_careers
+from basketball_sim import storage
+from basketball_sim.simulation.career import Career
 
 MOST_OPEN, MOST_JOBS = 2, 50
+MOST_RUNNING = 2  # jobs at the same time, of all careers together: they share one small processor
+SAVE_AFTER = 15
+log = logging.getLogger("uvicorn.error")
 
 
 class UnknownCareer(NotFound):
@@ -39,7 +46,7 @@ class Job:
     def _run(self, work):
         try:
             self.result = work(self)
-        except (ValueError, RuntimeError, FileExistsError, NotFound) as e:
+        except (ValueError, RuntimeError, FileExistsError, NotFound, storage.Stale) as e:
             self.error = str(e)
         except Exception:
             self.error = "Something went wrong in the simulation. The career is as it was when it was last saved."
@@ -56,19 +63,27 @@ class Job:
 
 
 class _Open:
-    def __init__(self, path):
-        self.path, self.lock, self.lab = path, RLock(), None
-        self.career = self.stamp = None
-
-    def disk(self):
-        s = self.path.stat()
-        return s.st_mtime_ns, s.st_size
+    def __init__(self, store):
+        self.store, self.lock, self.lab = store, RLock(), None
+        self.career = self.version = None
+        self.unsaved = False  # a live game went on since the last save
 
     def fresh(self):
-        stamp = self.disk()
-        if self.career is None or stamp != self.stamp:
-            self.career, self.stamp, self.lab = Career.load(self.path), stamp, None
+        version = self.store.version()
+        if self.career is None or version != self.version:
+            self.career, self.version, self.lab, self.unsaved = Career.load(self.store), version, None, False
         return self.career
+
+    def settle(self):
+        """After the career did something: leave nothing half written, and see whether it saved."""
+        self.store.rollback()
+        version = self.store.version()
+        if version != self.version:
+            self.version, self.unsaved = version, False
+
+    def save(self):
+        self.career.save()
+        self.settle()
 
 
 class Careers:
@@ -76,16 +91,16 @@ class Careers:
         self._open, self._jobs, self._lock = OrderedDict(), OrderedDict(), Lock()
 
     def _entry(self, slug):
-        path = dict(list_careers()).get(slug)  # only careers that exist, never a path from the address
-        if not path:
+        if slug not in dict(storage.list_careers()):  # so the address can't lead anywhere else
             raise UnknownCareer(f"There is no career called {slug!r}.")
+        store = storage.career(slug)
         with self._lock:
             entry = self._open.get(slug)
-            if entry is None or entry.path != path:
-                entry = self._open[slug] = _Open(path)
+            if entry is None or entry.store != store:
+                entry = self._open[slug] = _Open(store)
             self._open.move_to_end(slug)
             for old in list(self._open)[:-MOST_OPEN]:
-                if old not in self._working():
+                if old not in self._working() and not self._open[old].unsaved:
                     del self._open[old]
             return entry
 
@@ -94,7 +109,9 @@ class Careers:
 
     def forget(self, slug):
         with self._lock:
-            self._open.pop(slug, None)
+            entry = self._open.pop(slug, None)
+        if entry:
+            entry.unsaved = False
 
     # -----------------------
     # Quick things
@@ -121,22 +138,54 @@ class Careers:
         """look(career). It may only read."""
         return self.entry(slug, lambda e: look(e.career))
 
-    def change(self, slug, action, save=False):
-        """action(career), which saves by itself unless save is set."""
+    def change(self, slug, action):
+        """action(career), which saves by itself."""
         def act(entry):
             try:
-                out = action(entry.career)
-                if save:
-                    entry.career.save()
-                return out
+                return action(entry.career)
             except (ValueError, RuntimeError, NotFound):
                 raise  # refused, nothing changed
             except Exception:
                 self.forget(slug)  # back to what is on disk
                 raise
             finally:
-                entry.stamp = entry.disk()
+                entry.settle()
         return self.entry(slug, act)
+
+    def step(self, slug, action, wait=False):
+        """action(career) in a live game, which doesn't save by itself. With wait, saving can wait while the game goes on."""
+        def act(entry):
+            try:
+                out = action(entry.career)
+                live = entry.career.live
+                if not wait or not live or live.finished or live.stop_reason:
+                    entry.save()
+                elif not entry.unsaved:
+                    entry.unsaved = True
+                    timer = Timer(SAVE_AFTER, self._save, [slug, entry])
+                    timer.daemon = True
+                    timer.start()
+                return out
+            except (ValueError, RuntimeError, NotFound):
+                raise
+            except Exception:
+                self.forget(slug)
+                raise
+        return self.entry(slug, act)
+
+    def _save(self, slug, entry):
+        with entry.lock:
+            if entry.unsaved:
+                try:
+                    entry.save()
+                except Exception:
+                    self.forget(slug)
+                    log.exception("Could not save the live game of %s", slug)
+
+    def close(self):
+        """The server stops: save what is still waiting."""
+        for slug, entry in list(self._open.items()):
+            self._save(slug, entry)
 
     # -----------------------
     # Slow things
@@ -145,6 +194,8 @@ class Careers:
         with self._lock:
             if slug in self._working():
                 raise Busy("This career is busy. Wait until it's done.")
+            if len(self._working()) >= MOST_RUNNING:
+                raise Busy("The server is busy with other careers. Try again in a minute.")
             job = Job(label, slug, work)
             self._jobs[job.id] = job
             for old in [i for i, j in self._jobs.items() if j.finished.is_set()][:-MOST_JOBS]:
@@ -161,8 +212,9 @@ class Careers:
                     out = action(entry.fresh(), job)
                 except BaseException:
                     self.forget(slug)  # it may have stopped halfway
+                    entry.store.rollback()
                     raise
-                entry.stamp = entry.disk()
+                entry.settle()
                 return out
         return self._start(label, slug, work)
 

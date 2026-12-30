@@ -5,7 +5,10 @@ import time
 from collections import defaultdict
 from datetime import date, timedelta
 
-from basketball_sim.analytics import league_log
+import numpy as np
+
+from basketball_sim import storage
+from basketball_sim.analytics import game_format
 from basketball_sim.engine.advanced import AdvancedGame
 from basketball_sim.engine.game_engine import Game
 from basketball_sim.engine.intermediate import IntermediateGame
@@ -58,23 +61,24 @@ class CBBSeason:
     practice = None  # {team: points per game} from hard or light practice in a career
     day_lines = None  # the best stat line of every team in the latest day's games, for the media
     keep_logs = False  # log every game for the Analytics Lab (careers), into day_logs until the career saves
-    day_logs = None  # [league_log.row]
+    day_logs = None  # [(place in games, home, away, *game_format.pack())]
     league_name = "NCAA"  # for saves from before it could be changed, see names.py
+    _srs_games = None  # how many games self.srs knows about, counted once for each team
     engine_mode = None  # one of ENGINES, or None for the settings file ("engine": {"model": ...})
 
-    def __init__(self, season="2025-26", seed=None, regenerate_rosters=False, log=print, root=None, current_success=None,
+    def __init__(self, season="2025-26", seed=None, regenerate_rosters=False, log=print, store=None, current_success=None,
                  names=None):
         """names: what everybody is called, from names.load() (None: the default names).
         current_success: 0 to 1, how much new rosters follow real results (None: settings file).
-        root: folder with its own seasons/ (a career save). Default data/cbb."""
+        store: a career's, see basketball_sim/storage. Default data/cbb."""
         self.season = season
-        self.root = root
+        self.store = store = store or storage.base()
         self.seed = seed
         self.rng = random.Random(seed)
         self.log = log or (lambda *a, **k: None)
 
         self.conferences = dl.load_cbb_conferences()
-        self.membership = dl.load_cbb_season_conferences(season, root)
+        self.membership = store.membership(season)
         in_season = {t for m in self.membership.values() for t in m}
         all_teams = {t["id"]: t for t in dl.load_cbb_teams()}
         unknown = in_season - set(all_teams)
@@ -82,12 +86,11 @@ class CBBSeason:
             raise ValueError(f"{season}/conferences.json has team ids missing from teams.json: {sorted(unknown)}")
         self.teams_meta = {t: all_teams[t] for t in all_teams if t in in_season}
         league_names.apply(self, names or league_names.load())
-        self.season_cfg = dl.load_cbb_season(season, root)
+        self.season_cfg = store.read(season, "season")
         self.rules = dl.load_cbb_rules()
         self.settings = dl.load_cbb_settings()
         self.ncaa_cfg = dl.load_ncaa_tournament()
         self.team_conf = {t: c for c, m in self.membership.items() for t in m}
-        self.season_dir = dl.cbb_season_dir(season, root)
 
         self.rosters = self._rosters(regenerate_rosters, current_success)
         cfg = self.settings["roster_generation"]
@@ -115,10 +118,10 @@ class CBBSeason:
         self.tracked_teams = set()
         self.box_scores = {}  # index into self.games -> full game result
 
-    # Pickling (career saves): the log callable may be a lambda
+    # Pickling (career saves): the log callable may be a lambda, and Career.load knows the store
     def __getstate__(self):
         state = self.__dict__.copy()
-        state["log"] = None
+        state["log"] = state["store"] = None
         return state
 
     def __setstate__(self, state):
@@ -133,12 +136,11 @@ class CBBSeason:
     # Setup
     # -----------------------
     def _rosters(self, regenerate, current_success=None):
-        roster_dir = self.season_dir / "rosters"
         ids = list(self.teams_meta)
-        rosters = {} if regenerate else cbb_rosters.load_existing(roster_dir, ids)
+        rosters = {} if regenerate else self._saved_rosters(ids)
         missing = [t for t in ids if t not in rosters]
         if rosters:
-            self.log(f"Loaded {len(rosters)} rosters from {roster_dir}")
+            self.log(f"Loaded {len(rosters)} rosters from {self.store}")
         if missing:
             self.log(f"Generating rosters for {len(missing)} teams...")
             new = cbb_rosters.generate_all(
@@ -149,8 +151,12 @@ class CBBSeason:
             rosters.update(new)
             apply_current_success(rosters, dl.load_current_success(), self.settings["roster_generation"],
                                   current_success, only=new)
-            cbb_rosters.save_rosters(new, roster_dir, self.membership)
+            self.store.write_rosters(self.season, new)
         return rosters
+
+    def _saved_rosters(self, ids):
+        saved = self.store.rosters(self.season)
+        return {t: saved[t] for t in ids if t in saved}
 
     # -----------------------
     # Playing games
@@ -244,7 +250,7 @@ class CBBSeason:
         if self.keep_logs:
             if self.day_logs is None:
                 self.day_logs = []
-            self.day_logs.append(league_log.row(len(self.games) - 1, home, away, res))
+            self.day_logs.append((len(self.games) - 1, home, away, *game_format.pack(res)))
         return res["winner"]
 
     def run(self):
@@ -258,7 +264,7 @@ class CBBSeason:
     # Regular season, round by round
     # -----------------------
     def build_schedule(self):
-        """Builds and saves the schedule (once)."""
+        """Builds the schedule (once)."""
         if self.schedule is None:
             talent = {t: r.get("program_talent", 0) for t, r in self.rosters.items()}
             self.schedule = build_schedule(self.season_cfg, self.membership, talent, self.rng,
@@ -266,8 +272,6 @@ class CBBSeason:
                                            nc_cfg=self.settings.get("nonconference_scheduling"))
             self.round_ids = sorted({g["round"] for g in self.schedule})
             self.next_round = 0
-            dl.write_json(self.season_dir / "schedule.json",
-                          {"schema": "cbb.schedule/v1", "season": self.season, "games": self.schedule})
             self.log(f"Regular season: {len(self.schedule)} games")
         return self.schedule
 
@@ -310,16 +314,23 @@ class CBBSeason:
     # Ratings
     # -----------------------
     def compute_srs(self):
-        """Simple Rating System: average margin + average opponent rating."""
+        """Simple Rating System: average margin + average opponent rating. Does nothing if no game was played since the last time."""
         recs = self.records
-        avg_margin = {t: sum(m for _, m, _ in r.games) / max(1, len(r.games)) for t, r in recs.items()}
-        srs = dict(avg_margin)
+        played = sum(len(r.games) for r in recs.values())
+        if self.srs and played == self._srs_games:
+            return
+        place = {t: i for i, t in enumerate(recs)}
+        margin, schedule = np.zeros(len(recs)), np.zeros((len(recs), len(recs)))  # schedule: the share of a team's games against each other team
+        for i, r in enumerate(recs.values()):
+            if r.games:
+                margin[i] = sum(m for _, m, _ in r.games) / len(r.games)
+                for opponent, _, _ in r.games:
+                    schedule[i, place[opponent]] += 1 / len(r.games)
+        srs = margin
         for _ in range(self.settings["ratings"]["srs_iterations"]):
-            new = {t: avg_margin[t] + sum(srs[o] for o, _, _ in r.games) / max(1, len(r.games))
-                   for t, r in recs.items()}
-            mean = sum(new.values()) / len(new)
-            srs = {t: v - mean for t, v in new.items()}
-        self.srs = srs
+            srs = margin + schedule @ srs
+            srs -= srs.mean()
+        self.srs, self._srs_games = dict(zip(recs, srs.tolist())), played
 
     def computer_ratings(self):
         """The three computer rating systems (ratings.py), up to date with the games played."""
@@ -578,16 +589,19 @@ class CBBSeason:
         }
 
     def save(self):
-        out = self.season_dir / "results"
-        dl.write_json(out / "season_summary.json", self.summary())
-        dl.write_json(out / "awards.json", {"schema": "cbb.awards/v1", "season": self.season, **self.awards})
+        """The schedule and the results, for whoever wants to read them. The simulation never does, so careers don't have them."""
+        def write(name, data):
+            self.store.write(self.season, name, data)
+
+        write("schedule", {"schema": "cbb.schedule/v1", "season": self.season, "games": self.schedule})
+        write("results/season_summary", self.summary())
+        write("results/awards", {"schema": "cbb.awards/v1", "season": self.season, **self.awards})
         games = [{k: v for k, v in g.items() if k != "team_stats"} for g in self.games]
-        dl.write_json(out / "games.json", {"schema": "cbb.games/v1", "season": self.season, "games": games})
+        write("results/games", {"schema": "cbb.games/v1", "season": self.season, "games": games})
         stats = []
         for pid, s in self.player_totals.items():
             name, tid = self.player_info[pid]
             stats.append({"player_id": pid, "name": name, "team": tid,
                           **{k: (round(v, 1) if k == "MIN" else int(v)) for k, v in s.items()}})
-        dl.write_json(out / "player_stats.json", {"schema": "cbb.player_stats/v1", "season": self.season,
-                                                   "players": sorted(stats, key=lambda r: r["player_id"])})
-        return out
+        write("results/player_stats", {"schema": "cbb.player_stats/v1", "season": self.season,
+                                       "players": sorted(stats, key=lambda r: r["player_id"])})

@@ -1,7 +1,7 @@
 """What the schools, the conferences and the league are called, and team colors.
 
 Names come from one swappable file, data/cbb/league_names/<key>.json. "default" is made up,
-uploads are saved next to it (or in SAVES_DIR/league_names, see data_loader.saves_dir). "real" has the real ones: careers from before
+uploads are kept by storage.names(). "real" has the real ones: careers from before
 names could be changed use it, but it isn't offered as a choice. Teams and conferences keep the
 same ids whatever they are called, and ratings, prestige, rosters and schedules are stored under
 the ids, so changing names never changes how good anybody is.
@@ -11,7 +11,9 @@ A file may name only some teams or conferences; the default file has the rest.
 import json
 import re
 
+from basketball_sim import storage
 from basketball_sim.entities import data_loader as dl
+from basketball_sim.storage.files import NamesFiles
 
 SCHEMA = "cbb.league_names/v1"
 DEFAULT, REAL = "default", "real"
@@ -23,22 +25,10 @@ def folder():
     return dl.CBB_DIR / "league_names"
 
 
-def uploads():
-    """Where the names somebody uploaded are. The same folder, unless saves are kept somewhere else."""
-    return dl.saves_dir() / "league_names"
-
-
 def packs():
     """{key: title} of the names to choose from, the default first. The real ones aren't offered."""
-    found = {}
-    for path in sorted({*uploads().glob("*.json"), *folder().glob("*.json")}, key=lambda p: (p.parent == folder(), p)):
-        if path.stem == REAL:
-            continue
-        try:
-            found[path.stem] = str(dl._read(path).get("title") or path.stem)
-        except (ValueError, AttributeError):
-            continue  # not a names file
-    return {k: found[k] for k in sorted(found, key=lambda k: (k != DEFAULT, found[k]))}
+    found = {**storage.names().titles(), **NamesFiles(folder()).titles()}
+    return {k: found[k] for k in sorted(found, key=lambda k: (k != DEFAULT, found[k])) if k != REAL}
 
 
 def base():
@@ -55,14 +45,13 @@ def base():
 
 def load(key=DEFAULT):
     """A complete set of names. key: a file in the folder."""
-    path = folder() / f"{key}.json"
-    if key not in (DEFAULT, REAL) and (uploads() / path.name).exists():
-        path = uploads() / path.name
-    if not path.exists():
+    built_in = NamesFiles(folder())
+    data = built_in.read(key) if key in (DEFAULT, REAL) else storage.names().read(key) or built_in.read(key)
+    if data is None:
         if key in (DEFAULT, REAL):
             return base()
         raise ValueError(f"There is no names file called {key!r}.")
-    return check(dl._read(path), None if key == DEFAULT else load(DEFAULT))
+    return check(data, None if key == DEFAULT else load(DEFAULT))
 
 
 def _text(value, where):
@@ -128,7 +117,7 @@ def save_upload(raw):
     key = re.sub(r"[^a-z0-9]+", "_", names["title"].lower()).strip("_") or "uploaded"
     if key in (DEFAULT, REAL):
         key += "_names"
-    dl.write_json(uploads() / f"{key}.json", names)
+    storage.names().write(key, names)
     return key
 
 

@@ -5,13 +5,16 @@
 Set FRONTEND_ORIGINS when the app is hosted somewhere else (Vercel): the addresses of the sites that may use this API, separated by
 commas, such as https://my-app.vercel.app. Nobody has to log in, so whoever knows the address of a public backend can use it.
 
-It also serves the built app (frontend/dist) when there is one. Careers (career_routes.py) are the
-same files the Streamlit dashboard plays. Run one worker: single live games, open careers and jobs
+It also serves the built app (frontend/dist) when there is one. Careers are in
+career_routes.py. Run one worker: single live games, open careers and jobs
 are kept in its memory.
 """
+import logging
 import os
+from contextlib import asynccontextmanager
 from pathlib import Path
 
+import psycopg
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
@@ -20,10 +23,21 @@ from fastapi.staticfiles import StaticFiles
 from backend import career_routes, games, league
 from backend.common import NotFound
 from backend.schemas import Advance, Lineup, NewLiveGame, SimGame, SimSeries, Substitutions, Tactics
+from basketball_sim import storage
 
+log = logging.getLogger("uvicorn.error")
 DIST = Path(__file__).resolve().parents[1] / "frontend" / "dist"
 
-app = FastAPI(title="Basketball Simulation")
+
+@asynccontextmanager
+async def running(app):
+    storage.prepare()  # a server that can't reach its database doesn't start, so a bad deploy never replaces a good one
+    yield
+    career_routes.careers.close()
+    storage.close()
+
+
+app = FastAPI(title="Basketball Simulation", lifespan=running)
 ORIGINS = frozenset(o.strip().rstrip("/") for o in os.environ.get("FRONTEND_ORIGINS", "").split(",") if o.strip())
 live_games = games.LiveGames()
 
@@ -50,7 +64,14 @@ app.add_exception_handler(NotFound, _refuse(404))
 app.add_exception_handler(ValueError, _refuse(422))
 app.add_exception_handler(RuntimeError, _refuse(409))
 app.add_exception_handler(FileExistsError, _refuse(409))
+app.add_exception_handler(storage.Stale, _refuse(409))
 app.include_router(career_routes.router)
+
+
+@app.exception_handler(psycopg.OperationalError)
+def no_database(request, error):
+    log.error("The database: %s", error)
+    return JSONResponse({"detail": "The database can't be reached. Try again in a moment."}, 503)
 
 
 # ---------------------------

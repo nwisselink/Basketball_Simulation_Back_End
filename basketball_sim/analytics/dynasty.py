@@ -4,19 +4,16 @@ A dynasty holds, for every season with games: each game the program played, ever
 in it (who was on the floor and how it ended) and a stat line for every team in the country.
 
     from_career(career)     a career in memory, including the season in progress. team: any other
-                            team in the country instead of the program (league_log.py has its games)
-    load_folder(folder)     a saved career's folder (reads career.pkl, never writes)
-    open_career, open_folder, open_file
-                            the same as a Source, which can switch teams
+                            team in the country instead of the program
+    open_career, open_file  the same as a Source, which can switch teams
     export(d) / parse(raw)  a .json file to keep or share
 
-Finished seasons are written to <career>/analytics/<season>.json by Career. Seasons played
-before that existed are rebuilt from the stats CSVs: games and opponents, but no possessions.
+The career's store keeps finished seasons: all of the program's, and the last few of every other team.
+What it no longer has is rebuilt from the stats tables: games and opponents, but no possessions.
 """
 import json
-from pathlib import Path
 
-from basketball_sim.analytics import league_log
+from basketball_sim.analytics import game_format
 from basketball_sim.simulation.league import stats_export
 
 SCHEMA = "cbb.dynasty/v1"
@@ -122,76 +119,56 @@ def _season_teams(season, prestige):
     return _team_lines(stats_export.team_season_rows(season, prestige))
 
 
-def season_entry(season, team, prestige=None, root=None):
-    """One season of a dynasty from a CBBSeason (finished or not). root: the career's folder, needed
+def season_entry(season, team, prestige=None, store=None):
+    """One season of a dynasty from a CBBSeason (finished or not). store: the career's, needed
     for teams other than the program."""
     results = season.box_scores
     if team not in season.tracked_teams:
-        results = {**results, **(league_log.team_games(root, season.season, team) if root else {})}
-        results.update({i: league_log.unpack(blob) for i, home, away, blob in season.day_logs or [] if team in (home, away)})
+        results = {**results, **(store.team_games(season.season, team) if store else {})}
+        results.update({i: game_format.unpack(*blobs) for i, home, away, *blobs in season.day_logs or [] if team in (home, away)})
     return _entry(season.season, season.games, results, _season_teams(season, prestige), _players(season.rosters[team]), team)
 
 
-def write_season(season, team, root, prestige=None):
-    """Keep a finished season: the program's in a file of its own, the league's in league.db."""
-    folder = Path(root) / "analytics"
-    folder.mkdir(parents=True, exist_ok=True)
+def write_season(season, team, store, prestige=None):
+    """Keep a finished season, the program's and the league's."""
     entry = season_entry(season, team, prestige)
-    (folder / f"{season.season}.json").write_text(json.dumps(entry, separators=(",", ":")), encoding="utf-8")
-    league_log.write(root, season.season, summary={
+    store.write_own_season(season.season, entry)
+    store.finish_games(season.season, own=team, summary={
         "teams": entry["teams"], "players": {t: _players(r) for t, r in season.rosters.items()},
         "games": [{k: v for k, v in g.items() if k != "team_stats"} for g in season.games]})
 
 
-def _from_csvs(root, team, skip):
-    """Seasons only the stats CSVs remember."""
-    stats = Path(root) / "stats"
+def _from_tables(store, team, skip):
+    """Seasons only the stats tables remember."""
     games, teams = {}, {}
-    for r in stats_export.read_csv(stats / "games.csv"):
+    for r in store.table("games"):
         if r["season"] not in skip and team in (r["home"], r["away"]):
             games.setdefault(r["season"], []).append(_game(r, team))
-    for r in stats_export.read_csv(stats / "team_seasons.csv"):
+    for r in store.table("team_seasons"):
         if r["season"] in games:
             teams.setdefault(r["season"], []).append(r)
     return [{"season": s, "games": g, "teams": _team_lines(teams.get(s, [])), "players": {}}
             for s, g in games.items() if s in teams]
 
 
-def from_career(career, root=None, team=None):
-    """root: the career's folder, if it isn't where the career thinks it is. team: any team of the
-    league, the program unless given."""
-    root, team = Path(root or career.root), team or career.team_id
+def from_career(career, team=None):
+    """team: any team of the league, the program unless given."""
+    store, team = career.store, team or career.team_id
     seasons = {}
     if career.season.games:
-        entry = season_entry(career.season, team, career.prestige, root)
+        entry = season_entry(career.season, team, career.prestige, store)
         seasons[entry["season"]] = entry
     if team == career.team_id:
-        for path in sorted((root / "analytics").glob("*.json")):
-            if path.stem not in seasons:
-                seasons[path.stem] = json.loads(path.read_text(encoding="utf-8"))
+        seasons = {**store.own_seasons(), **seasons}
     else:
-        for s, kept in league_log.summaries(root).items():
+        for s, kept in store.finished_seasons().items():
             if s not in seasons and team in kept["players"]:
-                seasons[s] = _entry(s, kept["games"], league_log.team_games(root, s, team), kept["teams"],
+                seasons[s] = _entry(s, kept["games"], store.team_games(s, team), kept["teams"],
                                     kept["players"][team], team)
-    for entry in _from_csvs(root, team, set(seasons)):
+    for entry in _from_tables(store, team, set(seasons)):
         seasons[entry["season"]] = entry
     return {"schema": SCHEMA, "name": career.name, "team": team, "team_name": career.team_name(team),
             "seasons": [seasons[s] for s in sorted(seasons)]}
-
-
-def _load(folder):
-    from basketball_sim.simulation.career import Career
-
-    path = Path(folder) / "career.pkl"
-    if not path.exists():
-        raise ValueError(f"There is no career.pkl in {folder}.")
-    return Career.load(path)
-
-
-def load_folder(folder):
-    """A saved career. Loading a pickle can run code, so only open careers you made yourself."""
-    return from_career(_load(folder), folder)
 
 
 class Source:
@@ -210,28 +187,14 @@ class Source:
         return self._kept[team]
 
 
-def open_career(career, root=None):
+def open_career(career):
     names = {t: career.team_name(t) for t in career.season.teams}
-    return Source(career.team_id, dict(sorted(names.items(), key=lambda x: x[1])), lambda t: from_career(career, root, t))
-
-
-def open_folder(folder):
-    return open_career(_load(folder), folder)
+    return Source(career.team_id, dict(sorted(names.items(), key=lambda x: x[1])), lambda t: from_career(career, t))
 
 
 def open_file(raw):
     d = parse(raw)
     return Source(d["team"], {d["team"]: d["team_name"]}, lambda t: d)
-
-
-def find_careers(folder):
-    """Career folders inside `folder` (or `folder` itself), newest first."""
-    folder = Path(folder)
-    if (folder / "career.pkl").exists():
-        return [folder]
-    if not folder.is_dir():
-        return []
-    return [p.parent for p in sorted(folder.glob("*/career.pkl"), key=lambda p: -p.stat().st_mtime)]
 
 
 def export(dynasty):

@@ -93,7 +93,7 @@ def test_switching_in_a_career(isolated_data):
     c = start()
     c.set_names(league_names.load("real"))
     assert c.league_name == "NCAA" and c.team_name(c.team_id) == league_names.base()["teams"][c.team_id]["name"]
-    again = Career.load(c.save_path)
+    again = Career.load(c.store)
     assert again.names["title"] == "Real teams" and again.team_name("duke") == "Duke"
 
 
@@ -103,56 +103,9 @@ def test_older_saves_keep_the_real_names(isolated_data):
     for meta in c.season.teams_meta.values():
         del meta["colors"]
     c.save()
-    c = Career.load(c.save_path)
+    c = Career.load(c.store)
     assert c.league_name == "NCAA" and c.names["title"] == "Real teams"
     c.sim_rest_of_season()
     c.begin_offseason()
     c.finish_offseason()
     assert c.team_name("duke") == "Duke"
-
-
-def test_dashboard_shows_only_the_chosen_names(isolated_data):
-    from pathlib import Path
-
-    from streamlit.testing.v1 import AppTest
-    path = str(Path(__file__).resolve().parents[2] / "app" / "dashboard.py")
-    at = AppTest.from_file(path, default_timeout=120).run()
-    assert not at.exception
-    pick = next(b for b in at.selectbox if b.label == "Team names")
-    assert pick.options == ["Fictional teams"] and pick.value == "default"  # the real ones aren't offered
-    program = lambda: next(b for b in at.selectbox if b.label == "Program").options  # noqa: E731
-    assert any(o.startswith("Durham Blue Fiends") for o in program())
-    mine = league_names.save_upload(as_file(teams={"duke": {"name": "Dookies"}}))
-    at.run()
-    next(b for b in at.selectbox if b.label == "Team names").set_value(mine).run()
-    assert any(o.startswith("Dookies Blue Fiends") for o in program())
-
-    c = start(nil="auto")
-    c.sim_rest_of_season()
-    c.begin_offseason()
-    real = league_names.base()
-    words = {t["name"] for t in real["teams"].values()} | {x["short_name"] for x in real["conferences"].values()} \
-        | set(real["teams"]) | {"NCAA"}
-    at = AppTest.from_file(path, default_timeout=120)
-    at.session_state["career"] = c
-    at.run()
-    found = []
-    for page in list(at.sidebar.radio[0].options):
-        at.sidebar.radio[0].set_value(page).run()
-        assert not at.exception, page
-        for table in at.dataframe:
-            df = table.value
-            for col in df.columns:
-                if col not in ("id", "player_id", "game_id", "hometown", "name", "recruit"):
-                    found += [(page, col, x) for x in df[col].astype(str).unique() if x in words]
-        for box in at.selectbox:
-            if box.label != "Team names":
-                found += [(page, box.label, o) for o in box.options if o in words]
-        found += [(page, "text", x.value) for kind in (at.markdown, at.caption, at.info, at.success)
-                  for x in kind if "NCAA" in x.value]
-        found += [(page, "tab", x.label) for x in at.tabs if "NCAA" in x.label]
-    assert not found, found[:20]
-    at.sidebar.radio[0].set_value("Settings").run()
-    next(b for b in at.selectbox if b.label == "Team names").set_value(mine).run()
-    next(b for b in at.button if b.label == "Use these names").click().run()
-    assert not at.exception and at.session_state["career"].team_name("duke") == "Dookies"

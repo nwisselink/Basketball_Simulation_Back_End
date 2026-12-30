@@ -228,17 +228,22 @@ def drop_seasons_from(folder, first_season):
     rebuild_summaries(folder)
 
 
-def record_season(season, folder, prestige=None):
+def season_tables(season, prestige=None):
+    """{table: rows} of a finished season."""
+    return {"player_seasons": player_season_rows(season), "team_seasons": team_season_rows(season, prestige),
+            "games": game_rows(season), "awards": award_rows(season)}
+
+
+def record(folder, season_id, tables):
     folder = Path(folder)
-    _replace_season(folder / "player_seasons.csv", season.season, player_season_rows(season),
+    _replace_season(folder / "player_seasons.csv", season_id, tables["player_seasons"],
                     PLAYER_SEASON_COLS, lambda r: (r["season"], r["team"], r["player_id"]))
-    _replace_season(folder / "team_seasons.csv", season.season, team_season_rows(season, prestige),
+    _replace_season(folder / "team_seasons.csv", season_id, tables["team_seasons"],
                     TEAM_SEASON_COLS, lambda r: (r["season"], int(r["SRS_RANK"])))
-    _replace_season(folder / "games.csv", season.season, game_rows(season),
+    _replace_season(folder / "games.csv", season_id, tables["games"],
                     GAME_COLS, lambda r: (r["season"], r["date"] or "9999", r["game_id"]))
-    _replace_season(folder / "awards.csv", season.season, award_rows(season), AWARD_COLS, lambda r: r["season"])
+    _replace_season(folder / "awards.csv", season_id, tables["awards"], AWARD_COLS, lambda r: r["season"])
     rebuild_summaries(folder)
-    return folder
 
 
 # ---------------------------
@@ -247,14 +252,28 @@ def record_season(season, folder, prestige=None):
 
 def rebuild_summaries(folder):
     folder = Path(folder)
-    player_rows = [{k: _num(v) if k not in ("season", "player_id", "name", "team", "class", "conference",
-                                           "position", "archetype", "transfer_from") else v
-                    for k, v in r.items()} for r in read_csv(folder / "player_seasons.csv")]
-    team_rows = [{k: _num(v) if k not in ("season", "team", "name", "conference", "NCAA_REGION",
-                                         "NCAA_RESULT") else v
-                  for k, v in r.items()} for r in read_csv(folder / "team_seasons.csv")]
-    write_csv(folder / "player_careers.csv", careers(player_rows), CAREER_COLS)
-    write_csv(folder / "team_all_time.csv", team_all_time(team_rows), TEAM_ALL_TIME_COLS)
+    write_csv(folder / "player_careers.csv", player_careers(read_csv(folder / "player_seasons.csv")), CAREER_COLS)
+    write_csv(folder / "team_all_time.csv", team_history(read_csv(folder / "team_seasons.csv")), TEAM_ALL_TIME_COLS)
+
+
+def _numbers(rows, text):
+    return [{k: v if k in text else _num(v) for k, v in r.items()} for r in rows]
+
+
+def player_careers(rows):
+    """The table player_careers from the rows of player_seasons, as they are read."""
+    return as_text(careers(_numbers(rows, ("season", "player_id", "name", "team", "class", "conference", "position", "archetype",
+                                           "transfer_from"))), CAREER_COLS)
+
+
+def team_history(rows):
+    """The table team_all_time from the rows of team_seasons, as they are read."""
+    return as_text(team_all_time(_numbers(rows, ("season", "team", "name", "conference", "NCAA_REGION", "NCAA_RESULT"))), TEAM_ALL_TIME_COLS)
+
+
+def as_text(rows, columns):
+    """Rows the way read_csv gives them."""
+    return [{k: "" if r.get(k) is None else str(r[k]) for k in columns} for r in rows]
 
 
 def careers(player_rows):

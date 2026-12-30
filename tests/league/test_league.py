@@ -240,3 +240,35 @@ def test_rosters_are_read_and_kept_in_both_layouts(tmp_path):
     save_rosters({"duke": {"players": [1]}, "clemson": {"players": [2]}}, tmp_path, membership)
     assert sorted(p.relative_to(tmp_path).as_posix() for p in tmp_path.rglob("*.json")) == ["acc/clemson.json", "duke.json"]
     assert load_existing(tmp_path, ["duke", "clemson", "elon"]) == {"duke": {"players": [1]}, "clemson": {"players": [2]}}
+
+
+def test_srs_is_margin_plus_schedule(mini_league):
+    season = mini_league["seasons"][0]
+    season._srs_games = None
+    season.compute_srs()
+    margin = {t: sum(m for _, m, _ in r.games) / len(r.games) for t, r in season.records.items()}
+    want = dict(margin)
+    for _ in range(season.settings["ratings"]["srs_iterations"]):
+        new = {t: margin[t] + sum(want[o] for o, _, _ in r.games) / len(r.games) for t, r in season.records.items()}
+        mean = sum(new.values()) / len(new)
+        want = {t: v - mean for t, v in new.items()}
+    assert season.srs == pytest.approx(want, abs=1e-9)
+    assert all(type(v) is float for v in season.srs.values())
+
+
+def test_srs_is_only_calculated_after_new_games(mini_league):
+    season = mini_league["seasons"][0]
+    season.compute_srs()
+    before = season.srs
+    season.compute_srs()
+    assert season.srs is before
+    a, b = list(season.records)[:2]
+    try:
+        season.records[a].games.append((b, 30, "nonconference"))
+        season.records[b].games.append((a, -30, "nonconference"))
+        season.compute_srs()
+        assert season.srs is not before and season.srs[a] > before[a]
+    finally:
+        season.records[a].games.pop()
+        season.records[b].games.pop()
+        season.compute_srs()

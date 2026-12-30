@@ -130,6 +130,6 @@ def test_old_saves_are_upgraded(career):
     career.play_next_round()
     del career.recruits, career.media, career.auto_recruiting, career.week
     career.save()
-    loaded = Career.load(career.save_path)
+    loaded = Career.load(career.store)
     assert loaded.recruits and loaded.media.polls and loaded.auto_recruiting is False
     loaded.play_next_round()

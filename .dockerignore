@@ -1,0 +1,15 @@
+# Secrets and saved careers never go into an image
+.env
+.env.*
+data/cbb/careers/
+data/cbb/lab/
+data/cbb/stats/
+data/cbb/history.json
+data/cbb/seasons/*/results/
+
+.git/
+.venv/
+venv/
+**/__pycache__/
+**/*.pyc
+tests/

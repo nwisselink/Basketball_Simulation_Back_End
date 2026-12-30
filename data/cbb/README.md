@@ -142,7 +142,7 @@ Every conference falls in a tier (`program_tiers.conferences`):
 
 Bigger tiers get:
 
-- `roster_talent_bonus`: rating points added when rosters are generated. This only affects newly generated rosters (`--regenerate-rosters`, or the dashboard's "Generate brand-new rosters").
+- `roster_talent_bonus`: rating points added when rosters are generated. This only affects newly generated rosters (`--regenerate-rosters`, or brand-new rosters for a new career).
 - `recruiting_bonus`: added to every recruit's and transfer's interest in the school, standing in for facilities, NIL and TV exposure.
 - `current_success` (in `roster_generation`): moves each team's starting players toward how good the program really is now, from the final adjusted margins in `teams/current_success.json` (75% 2025-26, 25% 2024-25, source: barttorvik.com). `weight` runs from 0 (only conference and luck) to 1 (only real results). It applies to newly generated rosters and to new careers starting in 2025-26, where the start screen has a slider for it. It doesn't change prestige, except that brand-new rosters set prestige from their talent.
 - `prestige_bonus` and `prestige_floor`: prestige drifts toward a higher target, and power programs never drop below 45.
@@ -152,14 +152,10 @@ Bigger tiers get:
   - The higher tier hosts those games `higher_tier_hosts` (92%) of the time: these are buy games.
 
 
-## Coach mode dashboard
+## Coach mode
 
-```
-pip install -r requirements.txt
-python -m streamlit run app/dashboard.py
-```
-
-Choose a program, a career name and how much you want to manage:
+Played in the React app, through the API in `backend/`. Choose a program, a career name and how much you want to manage. The options come
+in presets (`PRESETS` in `career/options.py`):
 
 | Preset | Recruiting | NIL | Classes | Player development |
 |---|---|---|---|---|
@@ -167,12 +163,12 @@ Choose a program, a career name and how much you want to manage:
 | Standard | you | staff spends it | next year's | detailed, staff runs training |
 | Advanced | you | you | next year's and the two after it | detailed, you run training |
 
-The React app has four modes instead (`MODES` in `career/options.py`), from Casual (coach the games, assistants do the rest) over Standard and Advanced to
+The app has four modes instead (`MODES` in `career/options.py`), from Casual (coach the games, assistants do the rest) over Standard and Advanced to
 Full coach (three classes, every NIL deal, training, and only plays from your playbook). They can be switched at any time. All of them use the
 intermediate or advanced engine for your games, because the simple one has no gameplans. In Casual the pages you don't need are under More.
 A walkthrough (`src/career/tour.js` in the app's repository) shows new users around; the analytics lab is part of it in every mode but Casual.
 
-**Custom** mixes them, and **Settings** changes any of it mid-career. The dashboard then lets you:
+**Custom** mixes them, and **Settings** changes any of it mid-career. A career has:
 
 - **Home** shows your record, conference place, poll rank, SRS rank and prestige. Play your next game, one date for every team, or sim ahead. The postseason works the same way: next day, your next game, to Selection Sunday, or all of it.
 - **Live Game**: press **Coach next game** on Home to coach it yourself. Auto-play it, or step by possession, stoppage or half. Between plays you can change tempo, offense, defense and go-to player, make substitutions, call timeouts or foul on purpose. Tired players shoot and defend worse, an 8-0 run gives a team momentum until someone calls timeout, and the other coach adjusts too. You can close the career mid-game and come back. Tactics are tuned in the tables in `basketball_sim/engine/tactics.py`. Simmed games don't use any of this, so their results are unchanged.
@@ -191,13 +187,13 @@ A walkthrough (`src/career/tour.js` in the app's repository) shows new users aro
   - Difficulty knobs are in `recruiting.in_season` in `rules/sim_settings.json`: `weekly_hours` and `effort_max_bonus` for you, `ai_weekly_hours` and `rivals_per_recruit` for the competition, `scouting` for the points. A career keeps the settings it started with.
   - *Scouting*: overall and potential are hidden. Your scouts get points every week, more at bigger programs, and you spend them on the ratings you want to see. Transfers' overall is public. The code is `simulation/recruiting/scouts.py`.
   - *Later classes* (optional) are the ones arriving two and three years out. They share your weekly hours. Few recruits commit that early and verbals can back out, but most of the interest you build carries over. Players get new ratings and rankings every offseason, so an early find can bust or blow up. Tuned in `recruiting.in_season.future`.
-- **Hide ratings on every team** (start screen and Settings): height, weight, class and stats replace overall, potential and every other rating on every page, for your own players too, and in CSV downloads. Scouting a recruit only tells whether his overall or potential is above or below the average of the recruits in his class with as many stars. Transfers have to be scouted too and are compared with the other transfers. NIL asking prices, draft projections and the automatic rotation still hint at who is good. It only changes what you see (`show_columns` in `app/common.py`).
+- **Hide ratings on every team** (start screen and Settings): height, weight, class and stats replace overall, potential and every other rating on every page, for your own players too, and in CSV downloads. Scouting a recruit only tells whether his overall or potential is above or below the average of the recruits in his class with as many stars. Transfers have to be scouted too and are compared with the other transfers. NIL asking prices, draft projections and the automatic rotation still hint at who is good. It only changes what you see (`HIDDEN` in `backend/career_views.py`).
 - **NIL** (optional): one budget a season, set by tier and prestige, pays for recruits, transfers and deals that keep your players from leaving. Rival programs pay too. When your staff spends the money you can still set any recruit's offer yourself, and they work around it. Tuned in the `nil` section; the code is `basketball_sim/simulation/recruiting/nil.py`. Batch sims don't use it.
 - **Awards**: this season's winners, the national races so far, preseason awards, and your program's awards over the years.
 - **Analytics Lab** studies your possessions, lineups and matchups (next section).
 - **History** shows every finished season plus your program's all-time and year-by-year record.
 
-A career lives in `careers/<name>/`, with its own `seasons/`, `stats/` and `history.json`, so it never touches the batch-sim data above. The whole career is saved to `career.pkl` after every action, and **Load career** picks it back up. AI programs play as in `run_season.py`, but they also recruit during the season (`season_recruiting.py`); batch sims still do all recruiting in the offseason. The code is `basketball_sim/simulation/career/`.
+A career lives in `careers/<name>/`, with its own `seasons/` and `stats/`, so it never touches the batch-sim data above. The whole career is saved to `career.pkl` after every action, and **Load career** picks it back up. AI programs play as in `run_season.py`, but they also recruit during the season (`season_recruiting.py`); batch sims still do all recruiting in the offseason. The code is `basketball_sim/simulation/career/`.
 
 ### Player development
 
@@ -255,7 +251,7 @@ The **call sheet** says how often each play is called, drawn or standard, and ho
 
 In the advanced engine, 100 set plays are worth about 103 points with a standard playbook, 105 with six drawn plays in rotation, 101 with two and 98 with one play all game. Mixing defenses allows two to three points fewer than man all game. The assistants' sheet in advanced play calling, which mixes both, is worth two to three points per 100 possessions more than a base offense and defense without a call sheet. Copies of a play or a defense count as the same one, and a new zone is half known to a team that has seen others. The numbers are in `engine/designs.py` (`KNOWN_PLAY`, `KNOWN_LOOK`, `KNOWN_COVER`, `FADE`).
 
-The Streamlit dashboard has the play calling slider but can't draw plays or edit call sheets. Saved ones count in games played there. Single games outside a career use standard plays only.
+Single games outside a career use standard plays only.
 
 ### Gameplans
 
@@ -270,11 +266,7 @@ The **Gameplan** page (not for the simple engine) sets up one opponent: your own
 
 ## Analytics Lab
 
-```
-python -m streamlit run app/analytics_lab.py
-```
-
-It runs on its own or as a page of the dashboard, on three kinds of dynasty: the career you have open, another saved career (any careers folder, including one from another copy of the game; it is only read), or a dynasty file exported from the lab.
+It studies the career you have open, or a dynasty file exported from one (see *Your own data*).
 
 - **Possessions**: how possessions end, points per attempt for every kind of shot (misses the team rebounded included), shooting by distance, second chances and who finishes.
 - **Floor maps** (advanced engine only): heat maps of the ball, the players and the defenders, a map of who passes to whom, where passes are caught and who throws them away. Filter by lineup, offensive set and defense, on both sides of the ball.
@@ -283,7 +275,7 @@ It runs on its own or as a page of the dashboard, on three kinds of dynasty: the
 - **Lineups**: five-man groups, trios, pairs and single players, compared with the team without them, adjusted for opponents and home court, with a margin of error.
 - **Matchups**: results against styles of team compared with expectations, and win chances against any opponent.
 
-**Team** at the top switches the whole lab to any other program. Its games are in `careers/<name>/analytics/league.db`, for the season in progress and the last three finished ones, starting when this was added. Other teams only have a Playbook if the intermediate or advanced engine runs every game, and Floor maps only with the advanced one; a season of that takes about 70 MB. Exported files hold one team.
+**Team** at the top switches the whole lab to any other program. Its games are in `careers/<name>/analytics/league.db`, for the season in progress and the last three finished ones, starting when this was added. Other teams only have a Playbook if the intermediate or advanced engine runs every game, and Floor maps only with the advanced one; a season of that takes about 25 MB, and 15 MB once it is finished, because then only your own games keep the ball's paths. So Floor maps of other teams only cover the season in progress. Exported files hold one team.
 
 The engine logs every possession of a career's games (`Game.track`), which changes nothing about the results. The log has the ball's path; `engine/floor.py` works out where the other nine stand from the play's formation and the defense's rules. Your finished seasons are kept in `careers/<name>/analytics/`. Games played before this existed have no possessions and only count under Matchups. The math is in `basketball_sim/analytics/lab/`, the import in `analytics/dynasty.py`. In the simple engine, matchups barely matter beyond how good the teams are (about a third of a point per game), so expect most styles to read "too close to call".
 
@@ -297,7 +289,7 @@ The engine logs every possession of a career's games (`Game.track`), which chang
 - Look quality of uploaded shots is what everybody in the data scores from the same kind of spot. It knows nothing about the defense.
 - Season totals or averages alone don't work, and there are no floor maps or playbook, which need the engine's own log.
 
-Datasets are in `data/cbb/lab/<name>/` and never touch a career. The code is in `basketball_sim/analytics/uploads/`. The Streamlit lab doesn't have this.
+Datasets are in `data/cbb/lab/<name>/` and never touch a career. The code is in `basketball_sim/analytics/uploads/`.
 
 ## CPU difficulty (coach mode)
 
@@ -308,8 +300,7 @@ Datasets are in `data/cbb/lab/<name>/` and never touch a career. The code is in 
   It only counts in games against you. Games between other programs use what the level says.
 - **Rival recruiting**, as below.
 
-One conference or team can get more or less of both under Advanced settings. Team power, below, is only in the Streamlit dashboard. A career that
-has it keeps it until you apply a difficulty in the React app.
+One conference or team can get more or less of both under Advanced settings. The app has no slider for team power, below, but the API takes it.
 
 `simulation/coaching/difficulty.py`. Set when a career starts and any time in Settings. Older saves start on Easy with both sliders at 0,
 which is how the game played before.
@@ -347,15 +338,16 @@ latest is on Home and all of the season's are on the League News page. It uses i
 
 What an opponent runs and what stands out about it, past meetings, how your plays and defenses did against the same system, the
 gameplan editor, and a test that plays the matchup 200 times with each plan. Shots count for their real chance of going in there,
-which removes much of the luck. Editing and testing need the career open in the dashboard with the intermediate or advanced engine on.
+which removes much of the luck. Editing and testing need the career open with the intermediate or advanced engine on.
 
 ## Tests
 
 ```
 pip install -r requirements-dev.txt
-python -m pytest                 # everything, about 1 minute
-python -m pytest tests/engine      # one part: engine, career, league, media, recruiting or analytics
-python -m pytest -m "not slow"   # skip the 2-season mini league and dashboard test
+python -m pytest -n auto         # everything, 5 to 10 minutes
+python -m pytest --postgres      # the same with careers in Postgres, see backend/README.md
+python -m pytest tests/engine      # one part: engine, career, league, media, recruiting, analytics, storage or backend
+python -m pytest -m "not slow"   # skip the 2-season mini league
 ```
 
 The league tests run a 72-team, 2-season league in a temporary copy of this folder, so your real seasons are never touched. Conference strength is the `TALENT` table in `scripts/build_cbb_data.py`, which writes it into `conferences.json`.

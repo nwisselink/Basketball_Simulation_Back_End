@@ -17,7 +17,6 @@ Thumbs.db
 
 # Secrets
 .env
-.streamlit/secrets.toml
 
 # Your saved careers
 data/cbb/careers/

@@ -1,9 +1,8 @@
 """Coach mode: one user-controlled program across seasons.
 
-A career lives in its own folder, data/cbb/careers/<slug>/, with its own seasons/,
-stats/ and history.json, so playing a career never touches the batch-sim data in
-data/cbb/seasons/. The whole career (season in progress included) is pickled to
-career.pkl after every action, so it can be closed and resumed.
+A career has a store of its own (basketball_sim/storage), so playing it never touches the
+batch-sim data in data/cbb/seasons/. The whole career (season in progress included) is
+pickled into it after every action, so it can be closed and resumed.
 
 Phases
     regular_season   play rounds one date at a time (or sim to the end)
@@ -32,9 +31,8 @@ Career is put together from one class per topic (the Mixin files next to this on
 """
 import pickle
 import random
-import shutil
 
-from basketball_sim.analytics import league_log
+from basketball_sim import storage
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career.draft import DraftMixin
 from basketball_sim.simulation.career.money import NilMixin
@@ -43,7 +41,7 @@ from basketball_sim.simulation.career.options import OptionsMixin
 from basketball_sim.simulation.career.play import PlayMixin
 from basketball_sim.simulation.career.recruiting import RecruitingMixin
 from basketball_sim.simulation.career.saves import (
-    _add_missing, _retry, careers_dir, clear_folder, read_pickle, slugify,
+    _add_missing, read_pickle, slugify,
 )
 from basketball_sim.simulation.career.team import CALLING, TeamMixin
 from basketball_sim.simulation.career.training import TrainingMixin
@@ -64,6 +62,7 @@ from basketball_sim.simulation.recruiting.season_recruiting import SeasonRecruit
 
 class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin, NilMixin, OffseasonMixin, DraftMixin,
              ViewsMixin):
+    store = None  # where it is kept. Not part of the save
     # Defaults for saves from before these existed
     live = None  # LiveGame in progress
     opponents = None  # difficulty.Opponents
@@ -107,49 +106,47 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
         self.seed = seed
         self.rng = random.Random(seed)
         self.settings = dl.load_cbb_settings()
-        self.root = careers_dir() / self.slug
-        if (self.root / "career.pkl").exists() and not overwrite:
+        self.store = storage.career(self.slug)
+        if self.store.exists() and not overwrite:
             raise FileExistsError(f"A career named {self.slug!r} already exists.")
-        clear_folder(self.root)
-        self._copy_base_season(start_season, regenerate_rosters, current_success)
-        self.history = []
-        self.last_reports = None
-        self.auto_recruiting = auto_recruiting
-        self.hide_ratings = bool(hide_ratings)
-        self.names = names or league_names.load()
-        self.nil_mode = nil
-        self.engine_mode = engine
-        self.development = development
-        self.future_classes = future_classes
-        self._start_season(start_season, reset_prestige=regenerate_rosters, current_success=current_success)
-        self.set_play_calling(play_calling)
+        try:
+            self.store.clear()
+            self._copy_base_season(start_season, regenerate_rosters, current_success)
+            self.history = []
+            self.last_reports = None
+            self.auto_recruiting = auto_recruiting
+            self.hide_ratings = bool(hide_ratings)
+            self.names = names or league_names.load()
+            self.nil_mode = nil
+            self.engine_mode = engine
+            self.development = development
+            self.future_classes = future_classes
+            self._start_season(start_season, reset_prestige=regenerate_rosters, current_success=current_success)
+            self.set_play_calling(play_calling)
+        except BaseException:
+            self.store.rollback()
+            raise
 
     # -----------------------
     # Setup
     # -----------------------
     def _copy_base_season(self, season_id, regenerate, current_success=None):
-        base = dl.cbb_season_dir(season_id)
-        dest = dl.cbb_season_dir(season_id, self.root)
-        dest.mkdir(parents=True, exist_ok=True)
-        for name in ("season.json", "conferences.json"):
-            shutil.copy(base / name, dest / name)
+        base = storage.base()
+        for name in ("season", "conferences"):
+            self.store.write(season_id, name, base.read(season_id, name))
         if not regenerate:
-            if (base / "rosters").exists():
-                shutil.copytree(base / "rosters", dest / "rosters", dirs_exist_ok=True)
-                files = cbb_rosters.roster_files(dest / "rosters")
-                rosters = {t: dl._read(path) for t, path in files.items()}
-                for roster in rosters.values():
-                    cbb_rosters.fill_positions(roster, self.settings["recruiting"]["position_minimums"])
-                success = dl.load_current_success()
-                if success.get("season") == season_id:  # later seasons have a history of their own
-                    apply_current_success(rosters, success, self.settings["roster_generation"], current_success)
-                for t, roster in rosters.items():
-                    dl.write_json(files[t], roster)
-            if (base / "programs.json").exists():
-                shutil.copy(base / "programs.json", dest / "programs.json")
+            rosters = base.rosters(season_id)
+            for roster in rosters.values():
+                cbb_rosters.fill_positions(roster, self.settings["recruiting"]["position_minimums"])
+            success = dl.load_current_success()
+            if rosters and success.get("season") == season_id:  # later seasons have a history of their own
+                apply_current_success(rosters, success, self.settings["roster_generation"], current_success)
+            self.store.write_rosters(season_id, rosters)
+            if base.has(season_id, "programs"):
+                self.store.write(season_id, "programs", base.read(season_id, "programs"))
 
     def _start_season(self, season_id, reset_prestige=False, current_success=None):
-        self.season = CBBSeason(season_id, seed=self.rng.randrange(2**31), log=None, root=self.root,
+        self.season = CBBSeason(season_id, seed=self.rng.randrange(2**31), log=None, store=self.store,
                                 current_success=current_success, names=self.names)
         if self.team_id not in self.season.teams:
             raise ValueError(f"{self.team_id} is not a Division I team in {season_id}.")
@@ -226,25 +223,29 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
     # -----------------------
     # Save / load
     # -----------------------
-    @property
-    def save_path(self):
-        return self.root / "career.pkl"
+    def __getstate__(self):
+        return {k: v for k, v in self.__dict__.items() if k != "store"}
 
     def save(self):
-        """Atomic write. Retries the final rename because OneDrive / antivirus can hold
-        career.pkl open for a moment on Windows."""
-        self.root.mkdir(parents=True, exist_ok=True)
-        if self.season.day_logs and league_log.write(self.root, self.season.season, self.season.day_logs):
-            self.season.day_logs = []
-        tmp = self.save_path.with_suffix(".tmp")
-        with open(tmp, "wb") as f:
-            pickle.dump(self, f)
-        _retry(tmp.replace, self.save_path)
-        return self.save_path
+        waiting = self.season.day_logs
+        self.keep_games()
+        try:
+            self.store.write_save(pickle.dumps(self))
+        except BaseException:
+            self.season.day_logs = waiting
+            raise
+
+    def keep_games(self):
+        """Hand the games since the last save to the store. If it can't take them now, they wait for the next one."""
+        season = self.season
+        if season.day_logs and self.store.add_games(season.season, season.day_logs):
+            season.day_logs = []
 
     @staticmethod
-    def load(path):
-        career = read_pickle(path)
+    def load(store):
+        """store: from storage.career(). Loading a pickle can run code, so never load one that somebody else made."""
+        career = read_pickle(store.read_save())
+        career.store = career.season.store = store
         if career.opponents is None:
             career.opponents = Opponents(career.team_id)
             career._link_opponents()

@@ -11,7 +11,7 @@ from tests.conftest import MINI_SEASON
 
 def start(isolated_data, seed=5, **options):
     _, membership = isolated_data
-    return Career("Training", membership["acc"][0], start_season=MINI_SEASON, seed=seed, auto_recruiting=True, **options)
+    return Career("Training", membership["acc"][0], start_season=MINI_SEASON, seed=seed, auto_recruiting=True, overwrite=True, **options)
 
 
 def everybody(c):
@@ -44,7 +44,7 @@ def test_a_year_with_your_own_plan(isolated_data):
 
     before = everybody(c)
     c.sim_regular_season()
-    c = Career.load(c.save_path)
+    c = Career.load(c.store)
     now = everybody(c)
     assert statistics.fmean(now[i] - before[i] for i in now) > .2
     for t, team in c.season.teams.items():  # the players on the floor are the ones who improved
@@ -76,7 +76,6 @@ def test_good_programs_grow_better_players(isolated_data):
         for t, r in c.offseason_state["rosters_next"].items():
             gains[t in good] += [mean_rating(p["ratings"]) - before[p["id"]] for p in r["players"] if p["id"] in before]
         assert statistics.fmean(gains[True]) > 1.6 * statistics.fmean(gains[False]) > 0
-        c.root.joinpath("career.pkl").unlink()
 
 
 def test_players_leave_for_the_draft(isolated_data):
@@ -99,10 +98,10 @@ def test_players_leave_for_the_draft(isolated_data):
     assert sum(r["picks"] for r in c.draft_table()) == 60
     ratings = dict(c.program_development)
     report = c.finish_offseason()
-    saved = dl._read(dl.cbb_season_dir(report["season"], c.root) / "draft.json")
+    saved = c.store.read(report["season"], "draft")
     assert saved["picks"] == entry["picks"]
     assert c.program_development != ratings and set(c.program_development) == set(c.season.teams)
-    assert Career.load(c.save_path).drafts == c.drafts
+    assert Career.load(c.store).drafts == c.drafts
 
 
 def test_saves_from_before_training_and_the_draft(isolated_data):
@@ -112,7 +111,7 @@ def test_saves_from_before_training_and_the_draft(isolated_data):
         c.__dict__.pop(k, None)
     del c.settings["development"], c.settings["draft"]
     c.save()
-    c = Career.load(c.save_path)
+    c = Career.load(c.store)
     assert c.options["development"] == "simple" and c.draft_board(5) and c.training_rows()
     c.sim_regular_season()
     c.set_options(development="auto")  # half a season late

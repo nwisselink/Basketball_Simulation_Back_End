@@ -75,7 +75,7 @@ def shell(c):
         "conferences": sorted(({"id": i, "name": season.conferences[i]["name"], "short_name": season.conferences[i]["short_name"]}
                                for i in season.membership), key=lambda x: x["short_name"]),
         "teams": sorted(({**label(c, t), "conference": season.team_conf[t]} for t in season.teams), key=lambda t: t["name"]),
-        "file": str(c.save_path),
+        "file": str(c.store),
     }
 
 

@@ -1,4 +1,4 @@
-"""Read-only tables about the season for the dashboard."""
+"""Read-only tables about the season for the app."""
 from basketball_sim.simulation.helpers import mean_rating
 from basketball_sim.simulation.league import stats_export
 from basketball_sim.simulation.media import awards, ratings
@@ -38,7 +38,7 @@ class ViewsMixin:
         return [r for r in self.stats_table("awards") if r["team"] == self.team_id]
 
     # -----------------------
-    # Views for the dashboard
+    # Views for the app
     # -----------------------
     def roster_rows(self, team=None):
         """team: any Division I team (default: the user's)."""
@@ -210,9 +210,9 @@ class ViewsMixin:
         return rows
 
     def stats_table(self, name):
-        """A stats CSV of this career (player_seasons, team_seasons, games, player_careers, team_all_time).
+        """A stats table of this career (player_seasons, team_seasons, games, player_careers, team_all_time).
         Teams and conferences are ids; "name" is what a team is called now."""
-        rows = stats_export.read_csv(self.root / "stats" / f"{name}.csv")
+        rows = self.store.table(name)
         if name in ("team_seasons", "team_all_time"):
             for r in rows:
                 r["name"] = self.team_name_or_id(r["team"])

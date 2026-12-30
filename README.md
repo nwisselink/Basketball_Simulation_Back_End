@@ -6,11 +6,9 @@ Basketball Simulation with ultimate goal of creating AI agents that own franchis
 ```
 pip install -r requirements.txt
 python scripts/run_season.py --seasons 3      # batch-sim seasons, stats to data/cbb/stats/
-python -m streamlit run app/dashboard.py         # coach one program yourself
 ```
 
-There is also a React app with the whole game: careers, single games and the analytics lab. It opens the same careers as
-the dashboard, but don't play one in both at the same time. The app has its own repository, [Basketball_Simulation_Front_End](https://github.com/nwisselink/Basketball_Simulation_Front_End).
+The game itself is a React app: careers, single games and the analytics lab. It has its own repository, [Basketball_Simulation_Front_End](https://github.com/nwisselink/Basketball_Simulation_Front_End).
 This one has the API it calls:
 
 ```
@@ -27,11 +25,6 @@ See [data/cbb/README.md](data/cbb/README.md) for the data layout, the stats CSVs
 ## Where things are
 
 ```
-app/                     the dashboard (dashboard.py) and the standalone lab (analytics_lab.py)
-├── coach/               start, settings, home, live game, roster, player development, gameplan
-├── league/              news, teams, polls, postseason, stats, awards, NBA Draft, history
-├── recruiting/          in season, offseason, NIL
-└── lab/                 Analytics Lab pages
 basketball_sim/
 ├── entities/            players, teams, lineups, data loading
 ├── engine/              simple, intermediate and advanced game engines, plays (also drawn ones), floor positions, box scores
@@ -42,7 +35,8 @@ basketball_sim/
 │   ├── media/           polls, ratings, awards, daily column
 │   ├── coaching/        live games, scouting, CPU difficulty
 │   └── career/          coach mode, one file per topic
-└── analytics/           Analytics Lab math; uploads/ reads real or simulated data from files
+├── analytics/           Analytics Lab math; uploads/ reads real or simulated data from files
+└── storage/             where careers and leagues are kept: the only code that reads or writes them
 backend/                 FastAPI endpoints over the game engines and careers, for the React app
 scripts/                 batch sims, building the data files
 tests/                   one folder per part
