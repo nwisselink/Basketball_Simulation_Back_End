@@ -11,7 +11,7 @@ from tests.conftest import MINI_SEASON
 
 def start(isolated_data, seed=5, **options):
     _, membership = isolated_data
-    return Career("Training", membership["acc"][0], start_season=MINI_SEASON, seed=seed, auto_recruiting=True, **options)
+    return Career("Training", membership["acc"][0], start_season=MINI_SEASON, seed=seed, auto_recruiting=True, overwrite=True, **options)
 
 
 def everybody(c):
@@ -76,7 +76,6 @@ def test_good_programs_grow_better_players(isolated_data):
         for t, r in c.offseason_state["rosters_next"].items():
             gains[t in good] += [mean_rating(p["ratings"]) - before[p["id"]] for p in r["players"] if p["id"] in before]
         assert statistics.fmean(gains[True]) > 1.6 * statistics.fmean(gains[False]) > 0
-        c.store.clear()
 
 
 def test_players_leave_for_the_draft(isolated_data):

@@ -9,29 +9,94 @@ python -m uvicorn backend.main:app        # from the project folder: http://127.
 
 | Environment variable | |
 |---|---|
-| `SAVES_DIR` | Where careers, lab data and uploaded names are kept. Without it: `data/cbb` |
+| `DATABASE_URL` | A Postgres to keep careers, lab data and uploaded names in. Without it they are files |
+| `SAVES_DIR` | Where those files are. Without it: `data/cbb` |
 | `FRONTEND_ORIGINS` | Addresses of apps hosted somewhere else that may use the API, separated by commas |
+| `BIGGEST_UPLOAD_MB` | The biggest file somebody can upload. Without it: 200 |
+| `CAREERS_PER_HOUR` | How many careers one visitor can start in an hour. Without it: no limit |
+| `VISITOR_HEADER` | Behind a proxy: the header with the visitor's address. Only set it there, because anybody can send headers |
 
 Always run one worker (uvicorn's default). Open careers, single live games and jobs are in its memory.
 
-## Put it on Render
+The server makes and updates its own tables when it starts, from [../basketball_sim/storage/migrations](../basketball_sim/storage/migrations). To change
+them, add a file with the next number. Never edit one that has been used.
 
-[../render.yaml](../render.yaml) has everything Render needs to know.
+## Try it with a database on your own computer
 
-1. In Render: *New*, *Blueprint*, pick this repository.
-2. Render asks for `FRONTEND_ORIGINS`. Give it the app's address without a path, such as `https://my-app.vercel.app`. If there is none yet, put in
-   something like `https://example.com` and change it later under *Environment*.
-3. When it is live, `https://<your service>.onrender.com/api/health` answers `{"status":"ok"}`.
-4. Use that address, without `/api/health`, as `VITE_API_URL` on Vercel ([how](https://github.com/nwisselink/Basketball_Simulation_Front_End#put-it-on-vercel)), and deploy the app.
-5. Set `FRONTEND_ORIGINS` to the address Vercel gave you.
+With Docker running:
+
+```
+pip install -r requirements-dev.txt
+docker compose up -d
+python -m pytest --postgres
+```
+
+To use the server with it, put this in a file called `.env` in the project folder (git ignores it):
+
+```
+DATABASE_URL=postgresql://postgres:postgres@127.0.0.1:54329/postgres
+```
+
+and start it with `python -m uvicorn backend.main:app --env-file .env`. Each test process uses a database of its own (`sim_test_...`), so the tests leave these careers alone.
+
+## Put it online
+
+The database is on Supabase, the app on Vercel, and this server on Railway. [Render](#render-instead) works too.
+
+### 1. Supabase
+
+Make a project in the region nearest to the server's. Under *Connect*, copy the **session pooler** string (port 5432), which works without IPv6. Put the database password in it. If the
+password has characters like `@`, `/` or `#`, they have to be percent-encoded, so one with only letters and digits is easier.
+
+### 2. Railway
+
+[../railway.json](../railway.json) and the [../Dockerfile](../Dockerfile) have the build, the health check and the 30 seconds a server gets to save live games when it is replaced.
+
+1. *New Project*, *Deploy from GitHub repo*, pick this repository. In the service's settings, pick the region near the Supabase project and leave it at one replica.
+2. Under *Variables*, *Raw Editor*, paste this with your own first two lines:
+
+   ```
+   DATABASE_URL=<the string from Supabase>
+   FRONTEND_ORIGINS=https://my-app.vercel.app
+   VISITOR_HEADER=X-Real-IP
+   CAREERS_PER_HOUR=3
+   BIGGEST_UPLOAD_MB=25
+   ```
+
+   `DATABASE_URL` is a password: only the server and your own `.env` should have it, never Vercel or git. `FRONTEND_ORIGINS` is the app's address without a path. Vercel's preview
+   deployments have other addresses, which don't work unless you add them, separated by commas.
+3. Under *Settings*, *Networking*, generate a domain. `https://<that domain>/api/health` answers `{"status":"ok"}`. If the deploy fails, look in its log: a server that can't reach its database doesn't start.
+4. In the workspace's *Usage* page, set an email alert and a hard limit. At the hard limit Railway stops the server until you raise it or the month ends.
+
+### 3. Vercel
+
+Set `VITE_API_URL` to the server's address, without `/api/health` ([how](https://github.com/nwisselink/Basketball_Simulation_Front_End#put-it-on-vercel)), and deploy the app again, because it is built in.
+
+### Render instead
+
+In Render: *New*, *Blueprint*, pick this repository. [../render.yaml](../render.yaml) has the rest, and Render asks for `DATABASE_URL` and `FRONTEND_ORIGINS`. Then do step 3 with the service's address.
+Don't run both servers on the same database for long: a career played on both is refused by the one that is behind.
+
+### Try the container on your own computer
+
+```
+docker build -t basketball-api .
+docker run --rm -p 8000:8000 basketball-api      # careers are gone when it stops, unless it has a DATABASE_URL
+```
 
 What to know:
 
-- **It costs money.** The disk that keeps the careers needs a paid plan. On the free plan every restart deletes them.
-- **There is no login.** Everybody who opens the app shares the same careers and can overwrite them, and so can anybody who finds the API's
-  address. `FRONTEND_ORIGINS` only stops other websites. Add a login before you share it widely.
-- **Deploys restart it.** It is away for a moment. Careers go on from their last save, but a season being simulated has to be started again and single
-  live games are gone.
-- **Size.** Two open careers take about 250 MB of memory early in a season. A career takes about 15 MB of disk to start with, and about 10 MB (simple engine) to 30 MB (advanced engine
-  for every game) more a season. Make the disk bigger in Render when it fills up.
+- **There is no login yet.** Everybody who opens the app shares the same careers and can overwrite them, and so can anybody who finds the API's
+  address. `FRONTEND_ORIGINS` only stops other websites. Add the login before you share it.
+- **Limits.** One visitor can start 3 careers an hour (`CAREERS_PER_HOUR`), and the server works on 2 careers at the same time (`MOST_RUNNING` in `careers.py`). Others are asked
+  to try again. Without a login a visitor is an address, so people on one network share it. After the first deploy, start 3 careers from
+  one network and check that another, such as a phone on mobile data, can still start one. That matters most on Render, which doesn't document the header `render.yaml` uses.
+- **Deploys restart it.** Careers and their live games go on where they were. A season being simulated has to be started again from its last save, and single live
+  games (not in a career) are gone. After a crash a live game can be up to 15 seconds back.
+- **Supabase's free plan** has 500 MB and pauses a project after a week without use. Then the API answers that the database can't be reached, until you
+  wake it in Supabase's dashboard.
+- **Size and speed:** on one full processor, as on Railway, a season with the simple engine took a bit over a minute in a container on a laptop. The rest here was measured before the engine got faster, in a container as big as Render's Starter plan (half a processor, 512 MB). A new career takes about 25 seconds and a full season with the
+  simple engine about 6 minutes; with the advanced engine for every game it is about 15 (estimated from 533 games). Memory stayed under 200 MB with one career open. A career takes about
+  10 MB of database, and each season about 10 MB more (simple) or 18 MB (advanced, estimated). Seasons older than three shrink to about 4 MB. See
+  [the plan](../docs/supabase_migration.md#measured-in-postgres).
 - **Careers on your own computer** stay there. The server starts with none.

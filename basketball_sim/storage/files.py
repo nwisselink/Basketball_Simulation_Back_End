@@ -1,11 +1,20 @@
 """Stores in a folder: seasons/<season>/, stats/, and for a career also analytics/ and career.pkl. See __init__.py."""
 import json
+import re
+import shutil
 import time
 from pathlib import Path
 
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.league import cbb_rosters, stats_export
 from basketball_sim.storage import game_log
+
+
+class Stale(Exception):
+    """Somebody else saved the career since it was read. What was going to be saved is gone."""
+
+    def __init__(self):
+        super().__init__("This career was changed somewhere else at the same time. Try again.")
 
 
 class Files:
@@ -106,6 +115,9 @@ class CareerFiles(Files):
     def clear(self):
         clear_folder(self.root)
 
+    def rollback(self):
+        """Files are written at once. The next try writes them again."""
+
     def version(self):
         s = self._save.stat()
         return s.st_mtime_ns, s.st_size
@@ -119,6 +131,71 @@ class CareerFiles(Files):
         new = self._save.with_suffix(".tmp")
         new.write_bytes(data)
         _retry(new.replace, self._save)
+
+
+class LabFiles:
+    """One folder for each dataset: info.json and its files."""
+
+    def __init__(self, root):
+        self.root = Path(root)
+
+    def _folder(self, slug):
+        found = self.root / slug
+        if not re.fullmatch(r"[a-z0-9_]+", slug) or not (found / "info.json").exists():
+            raise LookupError("There is no such dataset.")
+        return found
+
+    def every(self):
+        return [(p.parent.name, json.loads(p.read_text(encoding="utf-8"))) for p in self.root.glob("*/info.json")]
+
+    def exists(self, slug):
+        return (self.root / slug).exists()
+
+    def info(self, slug):
+        return json.loads((self._folder(slug) / "info.json").read_text(encoding="utf-8"))
+
+    def version(self, slug):
+        return (self._folder(slug) / "info.json").stat().st_mtime_ns
+
+    def write(self, slug, info):
+        path = self.root / slug / "info.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        new = path.with_suffix(".new")
+        new.write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
+        new.replace(path)
+
+    def delete(self, slug):
+        shutil.rmtree(self._folder(slug))
+
+    def read_file(self, slug, file_id):
+        return (self._folder(slug) / file_id).read_bytes()
+
+    def write_file(self, slug, file_id, data):
+        (self._folder(slug) / file_id).write_bytes(data)
+
+    def remove_file(self, slug, file_id):
+        (self._folder(slug) / file_id).unlink(missing_ok=True)
+
+
+class NamesFiles:
+    def __init__(self, root):
+        self.root = Path(root)
+
+    def titles(self):
+        found = {}
+        for path in self.root.glob("*.json"):
+            try:
+                found[path.stem] = str(dl._read(path).get("title") or path.stem)
+            except (ValueError, AttributeError):
+                continue  # not a names file
+        return found
+
+    def read(self, key):
+        path = self.root / f"{key}.json"
+        return dl._read(path) if path.exists() else None
+
+    def write(self, key, data):
+        dl.write_json(self.root / f"{key}.json", data)
 
 
 def _retry(fn, *args, attempts=20):

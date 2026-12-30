@@ -1,45 +1,30 @@
-"""Datasets on disk, one folder each in data/cbb/lab: info.json and the uploaded tables. Nothing here touches a career.
+"""Uploaded datasets, kept by storage.lab(). Nothing here touches a career. Each has files, and info about them:
 
-    info.json   {"name", "made", "files": [{"id", "name", "kind", "columns" {field: heading}, "options", "headings", "numeric", "rows", "sample"}]}
-    <id>.csv    a table the way reading.py understood it, or <id>.json, a dynasty exported from a career
+    info        {"name", "made", "files": [{"id", "name", "kind", "columns" {field: heading}, "options", "headings", "numeric", "rows", "sample"}]}
+    <id>        a table (CSV) the way reading.py understood it, or a dynasty (JSON) exported from a career
 """
-import json
+import io
 import re
-import shutil
 import time
 import uuid
 from pathlib import Path
 
 import pandas as pd
 
+from basketball_sim import storage
 from basketball_sim.analytics import dynasty
 from basketball_sim.analytics.uploads import convert, formats, reading
-from basketball_sim.entities import data_loader as dl
 
 SAMPLE = 5
 MOST_FILES = 40
 
 
-def root():
-    return dl.saves_dir() / "lab"
-
-
-def folder(slug):
-    found = root() / slug
-    if not re.fullmatch(r"[a-z0-9_]+", slug) or not (found / "info.json").exists():
-        raise LookupError("There is no such dataset.")
-    return found
-
-
 def info(slug):
-    return json.loads((folder(slug) / "info.json").read_text(encoding="utf-8"))
+    return storage.lab().info(slug)
 
 
 def _save(slug, data):
-    path = root() / slug / "info.json"
-    new = path.with_suffix(".new")
-    new.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    new.replace(path)
+    storage.lab().write(slug, data)
     return data
 
 
@@ -52,18 +37,16 @@ def _name(text):
 
 def every():
     """[(slug, info)], newest first."""
-    found = [(p.parent.name, json.loads(p.read_text(encoding="utf-8"))) for p in root().glob("*/info.json")]
-    return sorted(found, key=lambda x: -x[1]["made"])
+    return sorted(storage.lab().every(), key=lambda x: -x[1]["made"])
 
 
 def create(name):
     name = _name(name)
     base = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "data"
     slug, n = base, 1
-    while (root() / slug).exists():
+    while storage.lab().exists(slug):
         n += 1
         slug = f"{base}_{n}"
-    (root() / slug).mkdir(parents=True)
     _save(slug, {"name": name, "made": time.time(), "files": []})
     return slug
 
@@ -73,7 +56,7 @@ def rename(slug, name):
 
 
 def delete(slug):
-    shutil.rmtree(folder(slug))
+    storage.lab().delete(slug)
 
 
 # ---------------------------
@@ -111,14 +94,15 @@ def add(slug, raw, name=""):
     f = {"id": uuid.uuid4().hex[:12], "name": name, "options": {}, "columns": {}}
     if whole:
         f.update(kind="dynasty", rows=sum(len(s["games"]) for s in whole["seasons"]), headings=[], numeric=[], sample=[])
-        (root() / slug / f"{f['id']}.json").write_bytes(dynasty.export(whole))
+        raw = dynasty.export(whole)
     else:
         numbers = sorted(reading.numeric(table))
         kind = formats.guess(list(table.columns), numbers)
         f.update(kind=kind, rows=len(table), headings=list(table.columns), numeric=numbers,
                  columns=formats.match(kind, table.columns, numbers) if kind else {},
                  sample=table.head(SAMPLE).fillna("").to_dict("records"))
-        table.to_csv(root() / slug / f"{f['id']}.csv", index=False, encoding="utf-8")
+        raw = table.to_csv(index=False).encode("utf-8")
+    storage.lab().write_file(slug, f["id"], raw)
     data["files"].append(f)
     _save(slug, data)
     return f
@@ -160,28 +144,28 @@ def remove(slug, file_id):
     f = _file(data, file_id)
     data["files"].remove(f)
     _save(slug, data)
-    for path in (root() / slug).glob(f"{f['id']}.*"):
-        path.unlink()
+    storage.lab().remove_file(slug, f["id"])
     return data
 
 
 def stamp(slug):
     """Changes when the dataset does."""
-    return slug, (folder(slug) / "info.json").stat().st_mtime_ns
+    return slug, storage.lab().version(slug)
 
 
 def open_data(slug):
     """dynasty.Source of a dataset, see convert.source."""
-    data, where = info(slug), folder(slug)
+    data = info(slug)
     ready = [f for f in data["files"] if not needs(f)]
     if not ready:
         raise ValueError("Add a file with games first." if not data["files"] else "Choose what is still missing for the files below first.")
     files = []
     for f in ready:
+        raw = storage.lab().read_file(slug, f["id"])
         if f["kind"] == "dynasty":
-            files.append({"kind": "dynasty", "dynasty": dynasty.parse((where / f"{f['id']}.json").read_bytes())})
+            files.append({"kind": "dynasty", "dynasty": dynasty.parse(raw)})
             continue
-        table = pd.read_csv(where / f"{f['id']}.csv", dtype=str, usecols=lambda h, f=f: h in _used(f), low_memory=False)
+        table = pd.read_csv(io.BytesIO(raw), dtype=str, usecols=lambda h, f=f: h in _used(f), low_memory=False)
         files.append({**f, "table": table})
     if all(f["kind"] == "teams" for f in files):
         raise ValueError("Add a file with games too. This one only has team names.")

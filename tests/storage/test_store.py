@@ -11,7 +11,9 @@ RESULT = {"box_score": {}, "team_stats": {}, "possession_log": []}
 
 @pytest.fixture
 def store(isolated_data):
-    return storage.career("one")
+    store = storage.career("one")
+    yield store
+    store.rollback()
 
 
 def test_a_career_that_does_not_exist(store):
@@ -31,7 +33,9 @@ def test_saves_and_versions(store):
     assert {slug for slug, _ in storage.list_careers()} == {"one", "two"}
     assert store == storage.career("one") != storage.career("two")
     store.clear()
-    assert not store.exists() and [slug for slug, _ in storage.list_careers()] == ["two"]
+    assert not store.exists()
+    store.write_save(b"started over")
+    assert storage.career("one").read_save() == b"started over"
 
 
 def test_documents_and_rosters(store):

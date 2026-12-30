@@ -109,19 +109,23 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
         self.store = storage.career(self.slug)
         if self.store.exists() and not overwrite:
             raise FileExistsError(f"A career named {self.slug!r} already exists.")
-        self.store.clear()
-        self._copy_base_season(start_season, regenerate_rosters, current_success)
-        self.history = []
-        self.last_reports = None
-        self.auto_recruiting = auto_recruiting
-        self.hide_ratings = bool(hide_ratings)
-        self.names = names or league_names.load()
-        self.nil_mode = nil
-        self.engine_mode = engine
-        self.development = development
-        self.future_classes = future_classes
-        self._start_season(start_season, reset_prestige=regenerate_rosters, current_success=current_success)
-        self.set_play_calling(play_calling)
+        try:
+            self.store.clear()
+            self._copy_base_season(start_season, regenerate_rosters, current_success)
+            self.history = []
+            self.last_reports = None
+            self.auto_recruiting = auto_recruiting
+            self.hide_ratings = bool(hide_ratings)
+            self.names = names or league_names.load()
+            self.nil_mode = nil
+            self.engine_mode = engine
+            self.development = development
+            self.future_classes = future_classes
+            self._start_season(start_season, reset_prestige=regenerate_rosters, current_success=current_success)
+            self.set_play_calling(play_calling)
+        except BaseException:
+            self.store.rollback()
+            raise
 
     # -----------------------
     # Setup
@@ -223,8 +227,13 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
         return {k: v for k, v in self.__dict__.items() if k != "store"}
 
     def save(self):
+        waiting = self.season.day_logs
         self.keep_games()
-        self.store.write_save(pickle.dumps(self))
+        try:
+            self.store.write_save(pickle.dumps(self))
+        except BaseException:
+            self.season.day_logs = waiting
+            raise
 
     def keep_games(self):
         """Hand the games since the last save to the store. If it can't take them now, they wait for the next one."""

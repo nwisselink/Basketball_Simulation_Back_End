@@ -5,6 +5,7 @@ Slow things answer with a job (careers.Job): ask /api/jobs/<id> until it is done
 import csv
 import io
 import json
+import os
 from typing import Annotated, Literal
 
 from fastapi import APIRouter, HTTPException, Query, Request, Response
@@ -15,6 +16,7 @@ from backend import career_views as show
 from backend import games, lab_views, schemas
 from backend.careers import Careers
 from backend.common import reply
+from backend.limits import Limit, visitor
 from basketball_sim.analytics import dynasty
 from basketball_sim.analytics.uploads import formats, store
 from basketball_sim.engine import designs, looks
@@ -22,10 +24,12 @@ from basketball_sim.simulation.career import list_careers
 from basketball_sim.simulation.league import names as league_names
 
 QUICK = 1.0   # seconds to wait before a job is reported as still running
-BIGGEST_UPLOAD = 200 * 2**20
+BIGGEST_UPLOAD = int(os.environ.get("BIGGEST_UPLOAD_MB", 200)) * 2**20
+CAREERS_PER_HOUR = int(os.environ.get("CAREERS_PER_HOUR", 0))  # 0: no limit
 
 router = APIRouter(prefix="/api")
 careers = Careers()
+new_careers = Limit(CAREERS_PER_HOUR, 3600, "You have started a lot of careers in the last hour.")
 datasets = lab_views.Datasets()
 Several = Annotated[list[str], Query()]
 YearsOut = Annotated[int, Query(ge=0, le=2)]
@@ -64,9 +68,11 @@ def new_career(season: str = "", names: str = ""):
 
 
 @router.post("/careers")
-def start_career(body: schemas.NewCareer):
+def start_career(body: schemas.NewCareer, request: Request):
     slug = act.check_new(body)
-    return started(careers.create(slug, "Setting up the league", lambda: act.create(body)))
+    with new_careers.turn(visitor(request)):
+        job = careers.create(slug, "Setting up the league", lambda: act.create(body))
+    return started(job)
 
 
 @router.get("/jobs/{job_id}")
@@ -215,7 +221,7 @@ def finish_live(slug: str):
 
 
 def live(slug, method, *args, **kwargs):
-    return reply(careers.change(slug, lambda c: act.live(c, method, *args, **kwargs), save=True))
+    return reply(careers.step(slug, lambda c: act.live(c, method, *args, **kwargs), wait=method == "advance"))
 
 
 @router.post("/careers/{slug}/live/advance")

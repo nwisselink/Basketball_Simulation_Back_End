@@ -344,8 +344,9 @@ which removes much of the luck. Editing and testing need the career open with th
 
 ```
 pip install -r requirements-dev.txt
-python -m pytest                 # everything, about 1 minute
-python -m pytest tests/engine      # one part: engine, career, league, media, recruiting or analytics
+python -m pytest -n auto         # everything, 5 to 10 minutes
+python -m pytest --postgres      # the same with careers in Postgres, see backend/README.md
+python -m pytest tests/engine      # one part: engine, career, league, media, recruiting, analytics, storage or backend
 python -m pytest -m "not slow"   # skip the 2-season mini league
 ```
 

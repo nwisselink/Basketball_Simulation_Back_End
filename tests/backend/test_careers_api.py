@@ -418,7 +418,64 @@ def test_advanced_play_calling(fresh, monkeypatch):
     assert api.get("/plays")["sheet"] == simple and api.get("/plays")["plays"]  # everything is where it was
 
 
-def test_saves_can_be_kept_somewhere_else(fresh, isolated_data, tmp_path, monkeypatch):
+def test_playing_on_live_saves_at_the_next_stop_or_later(fresh, monkeypatch):
+    api, careers = new(fresh), career_routes.careers
+    api.job("/live")
+    store, writes = storage.career(api.slug), []
+    monkeypatch.setattr(type(store), "write_save", lambda self, data, write=type(store).write_save: (writes.append(1), write(self, data))[1])
+
+    def possession(stopped):
+        """Play until a possession that ended with a stop, or without one."""
+        for _ in range(200):
+            del writes[:]
+            game = api("POST", "/live/advance", {"until": "possession"})
+            assert not game["finished"]
+            if bool(careers._open[api.slug].career.live.stop_reason) == stopped:
+                return game
+        raise AssertionError("never happened")
+
+    possession(True)
+    assert writes and not careers._open[api.slug].unsaved
+    game = possession(False)
+    assert not writes and careers._open[api.slug].unsaved
+    assert api.get("/live")["margins"] == game["margins"]  # the page sees it anyway
+    assert len(Career.load(store).live.margins) < len(game["margins"])
+    careers.close()  # the server stops
+    assert writes and len(Career.load(store).live.margins) == len(game["margins"])
+
+    monkeypatch.setattr("backend.careers.SAVE_AFTER", .05)
+    game = possession(False)
+    end = time.time() + 20
+    while careers._open[api.slug].unsaved and time.time() < end:
+        time.sleep(.05)
+    assert len(Career.load(store).live.margins) == len(game["margins"])
+
+
+def test_a_career_saved_by_another_server_is_read_again(fresh):
+    """Two servers run for a moment during a deploy."""
+    api = new(fresh)
+    api.get("")
+    other = Career.load(storage.career(api.slug))
+    other.play_next_round()
+    assert career_routes.careers.view(api.slug, lambda c: len(c.season.games)) == len(other.season.games) > 0
+
+
+def test_a_database_that_does_not_answer(postgres, fresh):
+    if not postgres:
+        pytest.skip("needs --postgres")
+    import psycopg
+
+    def broken(*args):
+        raise psycopg.OperationalError("no connection to secret-host")
+
+    with pytest.MonkeyPatch.context() as mp:
+        mp.setattr("basketball_sim.storage.postgres.pool", broken)
+        r = fresh.get("/api/careers")
+    assert r.status_code == 503 and "secret-host" not in r.text
+    assert fresh.get("/api/careers").status_code == 200
+
+
+def test_saves_can_be_kept_somewhere_else(only_files, fresh, isolated_data, tmp_path, monkeypatch):
     """On a server the project's own folder is new after every deploy (SAVES_DIR)."""
     root, disk = isolated_data[0], tmp_path / "disk"
     before = sorted(p for p in root.rglob("*") if p.is_file())

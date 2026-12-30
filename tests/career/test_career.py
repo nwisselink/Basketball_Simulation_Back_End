@@ -23,7 +23,7 @@ def test_slugify():
 
 def test_new_career_is_isolated_and_saved(career, isolated_data):
     root, _ = isolated_data
-    assert career.store == storage.career("test_career") and career.store.root == root / "careers" / "test_career"
+    assert career.store == storage.career("test_career")
     assert career.store.exists() and career.store.has(MINI_SEASON, "season")
     assert [s for s, _ in list_careers()] == ["test_career"]
     assert career.phase == "regular_season"
@@ -169,7 +169,7 @@ def test_live_stats_midseason(career):
         career.live_stats("nope")
 
 
-def test_save_retries_when_file_locked(career, monkeypatch):
+def test_save_retries_when_file_locked(only_files, career, monkeypatch):
     from pathlib import Path
     real = Path.replace
     calls = {"n": 0}
@@ -187,7 +187,7 @@ def test_save_retries_when_file_locked(career, monkeypatch):
     assert calls["n"] == 3 and career.store.version() != before
 
 
-def test_overwrite_survives_locked_folders(career, isolated_data, monkeypatch):
+def test_overwrite_survives_locked_folders(only_files, career, isolated_data, monkeypatch):
     """OneDrive can refuse to remove folders; overwriting a career must still work."""
     from pathlib import Path
     from basketball_sim.storage import files

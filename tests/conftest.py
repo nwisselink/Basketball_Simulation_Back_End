@@ -1,5 +1,6 @@
 import copy
 import json
+import os
 import random
 import shutil
 
@@ -84,6 +85,45 @@ def generator():
 
 
 # ---------------------------
+# Careers in Postgres instead of files: pytest --postgres
+# ---------------------------
+
+LOCAL_POSTGRES = "postgresql://postgres:postgres@127.0.0.1:54329/postgres"  # compose.yaml
+
+
+def pytest_addoption(parser):
+    parser.addoption("--postgres", action="store_true", help="keep careers in the Postgres of compose.yaml")
+
+
+@pytest.fixture(scope="session")
+def postgres(request):
+    """The address of an empty database for this process, or None without --postgres. Never anything but the local server:
+    the tests delete everything in it."""
+    if not request.config.getoption("--postgres"):
+        yield None
+        return
+    import psycopg
+
+    from basketball_sim.storage import postgres as store
+    name = f"sim_test_{os.environ.get('PYTEST_XDIST_WORKER', 'main')}"
+    with psycopg.connect(LOCAL_POSTGRES, autocommit=True) as db:
+        db.execute(f"drop database if exists {name} with (force)")
+        db.execute(f"create database {name}")
+    url = LOCAL_POSTGRES.rsplit("/", 1)[0] + "/" + name
+    with pytest.MonkeyPatch.context() as mp:
+        mp.setenv("DATABASE_URL", url)
+        store.migrate()
+    yield url
+    store.close()
+
+
+@pytest.fixture
+def only_files(postgres):
+    if postgres:
+        pytest.skip("about files")
+
+
+# ---------------------------
 # Isolated data directory
 # ---------------------------
 
@@ -117,12 +157,21 @@ def _build_data_dir(root):
 
 
 @pytest.fixture
-def isolated_data(tmp_path, monkeypatch):
+def isolated_data(tmp_path, monkeypatch, postgres):
     """Function-scoped copy of the data dir with the mini season. Yields (root, membership)."""
     root = tmp_path / "cbb"
     root.mkdir()
     membership = _build_data_dir(root)
     monkeypatch.setattr(dl, "CBB_DIR", root)
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    if postgres:
+        import psycopg
+        monkeypatch.setenv("DATABASE_URL", postgres)
+        with psycopg.connect(postgres) as db:
+            db.execute("select pg_terminate_backend(pid) from pg_stat_activity where datname = current_database() and pid <> pg_backend_pid() "
+                       "and state like 'idle in transaction%'")  # left by a test that failed or never saved
+            db.execute("set lock_timeout = '20s'")
+            db.execute("truncate sim.careers, sim.lab_datasets, sim.league_names cascade")
     yield root, membership
 
 
