@@ -3,6 +3,7 @@
 .env.*
 data/cbb/careers/
 data/cbb/lab/
+data/cbb/users/
 data/cbb/stats/
 data/cbb/history.json
 data/cbb/seasons/*/results/

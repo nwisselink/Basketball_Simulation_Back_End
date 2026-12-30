@@ -110,40 +110,40 @@ class _Live:
 
 
 class LiveGames:
-    """Live games by id, in memory: they are gone when the server stops."""
+    """Live games by owner and id, in memory: they are gone when the server stops."""
 
     def __init__(self, most=MAX_LIVE_GAMES):
         self._games, self._lock, self.most = OrderedDict(), Lock(), most
 
-    def create(self, matchup):
+    def create(self, owner, matchup):
         entry, game_id = _Live(matchup), uuid.uuid4().hex
         with self._lock:
-            self._games[game_id] = entry
+            self._games[owner, game_id] = entry
             while len(self._games) > self.most:
                 self._games.popitem(last=False)
         return view(game_id, entry)
 
-    def _get(self, game_id):
+    def _get(self, owner, game_id):
         with self._lock:
-            if game_id not in self._games:
+            if (owner, game_id) not in self._games:
                 raise UnknownGame("That game is over and gone, or the server was restarted. Start a new one.")
-            self._games.move_to_end(game_id)
-            return self._games[game_id]
+            self._games.move_to_end((owner, game_id))
+            return self._games[owner, game_id]
 
-    def view(self, game_id):
-        return self.change(game_id, lambda live: None)
+    def view(self, owner, game_id):
+        return self.change(owner, game_id, lambda live: None)
 
-    def change(self, game_id, action):
+    def change(self, owner, game_id, action):
         """Run action(live) and return the game after it."""
-        entry = self._get(game_id)
+        entry = self._get(owner, game_id)
         with entry.lock:
             action(entry.live)
             return view(game_id, entry)
 
-    def remove(self, game_id):
-        self._get(game_id)
+    def remove(self, owner, game_id):
+        self._get(owner, game_id)
         with self._lock:
-            self._games.pop(game_id, None)
+            self._games.pop((owner, game_id), None)
 
 
 def view(game_id, entry):

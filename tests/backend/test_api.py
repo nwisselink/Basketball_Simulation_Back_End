@@ -130,12 +130,12 @@ def test_the_simple_engine_has_no_plays(client):
 
 def test_old_live_games_are_dropped():
     store = games.LiveGames(most=2)
-    ids = [store.create(NewLiveGame(**MATCHUP, engine="simple"))["id"] for _ in range(2)]
-    store.view(ids[0])  # used last, so the other one goes
-    store.create(NewLiveGame(**MATCHUP, engine="simple"))
-    store.view(ids[0])
+    ids = [store.create("me", NewLiveGame(**MATCHUP, engine="simple"))["id"] for _ in range(2)]
+    store.view("me", ids[0])  # used last, so the other one goes
+    store.create("me", NewLiveGame(**MATCHUP, engine="simple"))
+    store.view("me", ids[0])
     with pytest.raises(games.UnknownGame):
-        store.view(ids[1])
+        store.view("me", ids[1])
 
 
 def test_pages_come_from_the_build(client, tmp_path, monkeypatch):

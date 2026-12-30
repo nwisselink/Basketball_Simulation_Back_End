@@ -76,7 +76,7 @@ def test_who_the_visitor_is(monkeypatch):
 def test_starting_careers_is_limited(isolated_data, monkeypatch):
     monkeypatch.setattr(career_routes, "careers", Careers())
     monkeypatch.setattr(career_routes, "new_careers", Limit(2, 3600, "A lot of careers."))
-    monkeypatch.setattr(career_actions, "create", lambda body: {"slug": body.name})
+    monkeypatch.setattr(career_actions, "create", lambda body, owner: {"slug": body.name})
     client = TestClient(main.app)
 
     def start(name, team="duke"):

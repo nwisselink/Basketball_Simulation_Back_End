@@ -9,6 +9,8 @@ from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.league import cbb_rosters, stats_export
 from basketball_sim.storage import game_log
 
+EVERYBODY = "00000000-0000-0000-0000-000000000000"  # the owner without a login
+
 
 class Stale(Exception):
     """Somebody else saved the career since it was read. What was going to be saved is gone."""
@@ -102,6 +104,10 @@ class Files:
 
 
 class CareerFiles(Files):
+    def __init__(self, root, owner=EVERYBODY):
+        super().__init__(root)
+        self.owner = owner
+
     @property
     def _save(self):
         return self.root / "career.pkl"
@@ -114,6 +120,9 @@ class CareerFiles(Files):
 
     def clear(self):
         clear_folder(self.root)
+
+    def delete(self):
+        self.clear()
 
     def rollback(self):
         """Files are written at once. The next try writes them again."""
@@ -147,6 +156,10 @@ class LabFiles:
 
     def every(self):
         return [(p.parent.name, json.loads(p.read_text(encoding="utf-8"))) for p in self.root.glob("*/info.json")]
+
+    def size(self):
+        """Bytes, of all datasets together."""
+        return sum(p.stat().st_size for p in self.root.glob("*/*") if p.is_file() and p.stem != "info")
 
     def exists(self, slug):
         return (self.root / slug).exists()
@@ -192,7 +205,7 @@ class NamesFiles:
 
     def read(self, key):
         path = self.root / f"{key}.json"
-        return dl._read(path) if path.exists() else None
+        return dl._read(path) if re.fullmatch(r"[a-z0-9_]+", key) and path.exists() else None
 
     def write(self, key, data):
         dl.write_json(self.root / f"{key}.json", data)

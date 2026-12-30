@@ -90,8 +90,9 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
                  regenerate_rosters=False, overwrite=False, auto_recruiting=False, nil="off", future_classes=0,
                  engine="simple", level="Easy", power=None, cpu_recruiting=None, development="simple",
                  current_success=None, hide_ratings=False, names=None, play_calling="simple", volatility=0,
-                 planning=None):
-        """names: what every school is called, from names.load() (None: the default names).
+                 planning=None, owner=storage.EVERYBODY):
+        """owner: the user it belongs to.
+        names: what every school is called, from names.load() (None: the default names).
         hide_ratings: show measurables instead of ratings, see set_hide_ratings.
         current_success: 0 to 1, how much the starting rosters follow each program's real results
         (None: settings file). level, power, cpu_recruiting, planning: the other programs, see set_opponents."""
@@ -106,7 +107,7 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
         self.seed = seed
         self.rng = random.Random(seed)
         self.settings = dl.load_cbb_settings()
-        self.store = storage.career(self.slug)
+        self.store = storage.career(self.slug, owner)
         if self.store.exists() and not overwrite:
             raise FileExistsError(f"A career named {self.slug!r} already exists.")
         try:

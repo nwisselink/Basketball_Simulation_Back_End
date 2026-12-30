@@ -6,6 +6,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from backend import career_actions, career_routes, career_views, main
+from backend.auth import Key
 from basketball_sim import storage
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career import RATING_KEYS, Career
@@ -24,7 +25,7 @@ class Api:
     """The client, for one career. Fails on anything the server refuses, unless told what to expect."""
 
     def __init__(self, client, slug):
-        self.client, self.slug = client, slug
+        self.client, self.slug, self.key = client, slug, Key(storage.EVERYBODY, slug)
 
     def __call__(self, method, path, body=None, status=200):
         r = self.client.request(method, f"/api/careers/{self.slug}{path}", json=body)
@@ -54,6 +55,7 @@ def finish(client, job, seconds=120):
 @pytest.fixture
 def fresh(isolated_data, monkeypatch):
     monkeypatch.setattr(career_routes, "careers", career_routes.Careers())
+    monkeypatch.setattr("backend.auth.login", None)
     return TestClient(main.app)
 
 
@@ -172,7 +174,7 @@ def test_a_whole_year(fresh, monkeypatch):
     assert len(api("POST", "/live/advance", {"until": "possession"})["margins"]) == 2
     api("PATCH", "/live/tactics", {"defense": "Matchup zone"})
     api("PATCH", "/live/tactics", {"defense": "Nope"}, 422)
-    career_routes.careers.forget(api.slug)  # as if the server had been restarted
+    career_routes.careers.forget(api.key)  # as if the server had been restarted
     assert api.get("/live")["tactics"]["defense"] == "Matchup zone"
     assert api("POST", "/live/advance", {"until": "end"})["finished"]
     api.job("/live/finish")
@@ -232,7 +234,7 @@ def finish_error(client, job):
 
 def test_hidden_ratings_never_leave_the_server(fresh):
     api = new(fresh, options={"nil": "auto", "engine": "all", "development": "auto"}, hide_ratings=True)
-    career_routes.careers.view(api.slug, lambda c: c.scouts.add_weeks(50))
+    career_routes.careers.view(api.key, lambda c: c.scouts.add_weeks(50))
     shown = api.get("/recruiting")["rows"][:6]
     api("POST", "/recruiting/scout", {"ovr": [r["id"] for r in shown], "potential": [r["id"] for r in shown]})
     api.job("/play", {"what": "next_game"})
@@ -430,14 +432,14 @@ def test_playing_on_live_saves_at_the_next_stop_or_later(fresh, monkeypatch):
             del writes[:]
             game = api("POST", "/live/advance", {"until": "possession"})
             assert not game["finished"]
-            if bool(careers._open[api.slug].career.live.stop_reason) == stopped:
+            if bool(careers._open[api.key].career.live.stop_reason) == stopped:
                 return game
         raise AssertionError("never happened")
 
     possession(True)
-    assert writes and not careers._open[api.slug].unsaved
+    assert writes and not careers._open[api.key].unsaved
     game = possession(False)
-    assert not writes and careers._open[api.slug].unsaved
+    assert not writes and careers._open[api.key].unsaved
     assert api.get("/live")["margins"] == game["margins"]  # the page sees it anyway
     assert len(Career.load(store).live.margins) < len(game["margins"])
     careers.close()  # the server stops
@@ -446,7 +448,7 @@ def test_playing_on_live_saves_at_the_next_stop_or_later(fresh, monkeypatch):
     monkeypatch.setattr("backend.careers.SAVE_AFTER", .05)
     game = possession(False)
     end = time.time() + 20
-    while careers._open[api.slug].unsaved and time.time() < end:
+    while careers._open[api.key].unsaved and time.time() < end:
         time.sleep(.05)
     assert len(Career.load(store).live.margins) == len(game["margins"])
 
@@ -457,7 +459,7 @@ def test_a_career_saved_by_another_server_is_read_again(fresh):
     api.get("")
     other = Career.load(storage.career(api.slug))
     other.play_next_round()
-    assert career_routes.careers.view(api.slug, lambda c: len(c.season.games)) == len(other.season.games) > 0
+    assert career_routes.careers.view(api.key, lambda c: len(c.season.games)) == len(other.season.games) > 0
 
 
 def test_a_database_that_does_not_answer(postgres, fresh):

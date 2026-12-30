@@ -1,9 +1,9 @@
 # Moving saved data to Supabase Postgres
 
-Status: 2026-12-29. Everything but the login (phase 4) is built and tested against a local Postgres 17. It hasn't run against the real
+Status: 2026-12-29. Everything up to the login (phase 4) is built and tested against a local Postgres 17. It hasn't run against the real
 Supabase project yet. "Today" and "now" below mean before the move.
 
-Settled: reference data stays in git, the old dashboard is gone, a login is coming, no existing careers have to be kept,
+Settled: reference data stays in git, the old dashboard is gone, everybody logs in with Supabase Auth, no existing careers have to be kept,
 other teams' ball paths are dropped when a season ends, and each user gets one career to start with.
 
 ## What is stored today
@@ -35,7 +35,7 @@ times about 5,800 games. Longer runs may differ; `backend/README.md` says up to 
    a database. The API uses Postgres.
 5. **Schema changes are SQL files in `basketball_sim/storage/migrations/`**, applied by the server when it starts, all or none. Not the
    Supabase CLI: this way a deploy can't run ahead of its tables, and tests and Supabase get exactly the same ones.
-6. **Every career, dataset and names file has an owner** from the first migration (`owner_id`, required). Until the login it is
+6. **Every career, dataset and names file has an owner** from the first migration (`owner_id`, required). Without a login it is
    `storage.EVERYBODY`, so everybody shares all careers.
 7. **One career per user** to start with. The limit is a setting that the API checks when a career is created, not a rule in the
    database, so it can be raised later. It starts with the login: before that it would be one career for
@@ -164,7 +164,7 @@ database store can put everything since the previous save into one transaction.
 *Done when:* both pass, including a refused stale save and a rollback halfway through a season's end, and a full season's real
 size in Postgres is known.
 
-**4. Login.** Supabase Auth in the React app. FastAPI checks the token on every request and takes the owner from it. Open careers, jobs
+**4. Login.** Done (`backend/auth.py`). Supabase Auth in the React app. FastAPI checks the token on every request and takes the owner from it. Open careers, jobs
 and single live games in memory are kept per owner too, not by slug alone, or two people's careers called "duke" would mix.
 *Done when:* tests show that one user can't list, open, change or delete anything of another, jobs and exports included.
 
@@ -172,8 +172,8 @@ and single live games in memory are kept per owner too, not by slug alone, or tw
 *Done when:* the career and API tests pass on both backends, the same seed gives the same season on both, and save time is
 measured against the real project for a full season and a full live game.
 
-**6. Lab datasets and league names.** Done. One upload can be 25 MB on Render (`BIGGEST_UPLOAD_MB`). A limit on everything a user
-uploads together comes with the login, or a few big files fill the free plan.
+**6. Lab datasets and league names.** Done. One upload can be 25 MB on Render (`BIGGEST_UPLOAD_MB`). With a login,
+`UPLOADS_PER_USER_MB` limits everything a user uploads together, or a few big files would fill the free plan.
 
 **7. Switch over.** `railway.json` with the `Dockerfile`, and `render.yaml` as the other choice, are ready. The steps are in `backend/README.md`. There is nothing to import.
 
