@@ -46,6 +46,7 @@ class ViewsMixin:
         totals = self.season.player_totals
         squad = self.season.teams[team]
         team_players = {p.id: p for p in squad.roster}
+        starters = {p.id for p in squad.starting_five()}  # not active_lineup: after a game that is who finished it
         rows = []
         for p in self.season.rosters[team]["players"]:
             t = totals.get(p["id"], {})
@@ -60,7 +61,7 @@ class ViewsMixin:
                 "height_in": p["measurables"]["height_in"], "weight_lb": p["measurables"]["weight_lb"],
                 "transfer_from": self.team_name_or_id(rec.get("transfer_from")),
                 "minutes_target": live.minutes if live else 0.0,
-                "starter": bool(live and live in squad.active_lineup),
+                "starter": p["id"] in starters,
                 "honors": "; ".join(f"{h['award']} ({h['season']})" for h in p.get("honors", [])[::-1]),
                 **({"nil": (self.payroll or {}).get(p["id"], 0.0)} if self.nil and team == self.team_id else {}),
                 "GP": gp, "MPG": per("MIN"), "PPG": per("PTS"), "RPG": per("REB"), "APG": per("AST"),
