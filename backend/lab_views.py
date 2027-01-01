@@ -1,6 +1,8 @@
 """The Analytics Lab: what each of its tabs shows. The math is in basketball_sim/analytics."""
-from collections import OrderedDict
+from collections import Counter, OrderedDict
 from threading import RLock
+
+import numpy as np
 
 from backend.common import NotFound
 from basketball_sim import storage
@@ -158,6 +160,24 @@ def floor(source, d, seasons, q):
         "areas": lab.pass_areas(m, mask) if n else []}
 
 
+def gravity(source, d, seasons, q):
+    """Where a player (q.player, or everybody) attacks, and where the other teams attack him."""
+    sides = {"offense": lab.attacks(seasons), "defense": lab.attacks(seasons, False)}
+    if not any(sides.values()):
+        return None
+    names = {pid: p["name"] for s in seasons for pid, p in s["players"].items()}
+    count = {side: Counter(r[0] for r in rows) for side, rows in sides.items()}
+    players = [{"id": p, "name": names.get(p, p), "offense": count["offense"][p], "defense": count["defense"][p]}
+               for p in {*count["offense"], *count["defense"]} - {None}]
+
+    def view(everybody):
+        rows = [r for r in everybody if not q.player or r[0] == q.player]
+        return {"attacks": len(rows), "points": sum(r[3] for r in rows) / len(rows) if rows else None,
+                "heat": lab.heat(np.array([r[1:3] for r in rows])), "areas": lab.attack_areas(rows, everybody)}
+
+    return {"players": sorted(players, key=lambda r: (-r["offense"] - r["defense"], r["name"])), **{side: view(rows) for side, rows in sides.items()}}
+
+
 FACTOR_NEEDS = {"efg": ("FGM", "3PM", "FGA"), "tov": ("TOV", "FGA", "FTA"), "orb": ("OREB",), "ftr": ("FTM", "FGA"), "ts": ("PTS", "FGA", "FTA")}
 PLAYER_NEEDS = {  # what of ours, what of theirs
     "usage": (("FGA", "FTA", "TOV"), ()), "ts": (("PTS", "FGA", "FTA"), ()), "assist": (("AST", "FGM"), ()), "turnover": (("TOV", "FGA", "FTA"), ()),
@@ -269,4 +289,4 @@ def opponent(source, d, seasons, q):
                          {"name": play, "rows": lab.versus(seasons, "defense", False, play=play)} if play and play != "Balanced" else None)}
 
 
-TABS = {f.__name__: f for f in (overview, possessions, floor, advanced, playbook, lineups, matchups, opponent, results, shots)}
+TABS = {f.__name__: f for f in (overview, possessions, floor, gravity, advanced, playbook, lineups, matchups, opponent, results, shots)}

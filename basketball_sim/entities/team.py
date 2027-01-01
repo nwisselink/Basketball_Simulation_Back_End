@@ -48,10 +48,14 @@ class Team:
 
         self.set_initial_lineup()
 
-    def set_initial_lineup(self):
+    def starting_five(self):
+        """Who starts a game: the chosen starters, filled up with the players who get the most minutes."""
         by_minutes = sorted(self.roster, key=lambda p: p.minutes, reverse=True)
         chosen = [p for p in self.roster if p.id in self.starters][:5]
-        self.active_lineup = chosen + [p for p in by_minutes if p not in chosen][:5 - len(chosen)]
+        return chosen + [p for p in by_minutes if p not in chosen][:5 - len(chosen)]
+
+    def set_initial_lineup(self):
+        self.active_lineup = self.starting_five()
 
     def set_rotation(self, minutes_override=None, starters=None):
         """User control: custom minutes and/or starters. Pass None to go back to automatic."""

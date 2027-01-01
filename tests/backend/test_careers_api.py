@@ -18,7 +18,7 @@ PAGES = ["", "/home", "/news", "/live", "/roster", "/development", "/gameplans",
          "/teams/kansas", "/standings", "/standings?conference=sec", "/polls", "/brackets", "/conference-polls", "/picks", "/computer",
          "/computer?conference=acc", "/postseason", "/team-stats", "/draft", "/history", "/awards", "/players", "/players?team=duke",
          "/leaders/BLK", "/tables/player_seasons", "/tables/games?mine=false", "/tables/team_all_time", "/recruiting", "/settings"]
-LAB = ["overview", "possessions", "floor", "advanced", "playbook", "lineups", "matchups", "opponent"]
+LAB = ["overview", "possessions", "floor", "gravity", "advanced", "playbook", "lineups", "matchups", "opponent"]
 
 
 class Api:

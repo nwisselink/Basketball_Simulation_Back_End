@@ -4,6 +4,7 @@ from collections import defaultdict
 
 from basketball_sim.analytics.dynasty import DETAIL, FIELDS
 from basketball_sim.analytics.lab.basics import _Tally, _strength, _value, tracked, verdict
+from basketball_sim.engine import floor
 
 
 # ---------------------------
@@ -79,6 +80,30 @@ def shot_rows(seasons, ours=True):
         for r in rows:
             r["defender"] = everyone.get(r["defender"], r["defender"])
     return rows
+
+
+def attacks(seasons, ours=True):
+    """[(player id, x, y, points)]: every shot with the one of the program's players it belongs to. ours: who took it.
+    Otherwise who was the nearest defender, None in games that didn't keep him."""
+    return [(shot[2] if ours else people[0] if people else None, x, y, shot[1])
+            for _, _, p, d in detailed(seasons) if p[0] == int(ours)
+            for shot, (x, y, _, _, _, *people) in zip(p[8], d["spots"])]
+
+
+def attack_areas(rows, everybody):
+    """Where these attacks come from, most first: attacks, share (percent), points per attack, and the share of everybody's
+    attacks that come from there."""
+    def count(some):
+        areas = defaultdict(lambda: [0, 0])
+        for _, x, y, points in some:
+            area = areas[floor.area(x, y)]
+            area[0] += 1
+            area[1] += points
+        return areas
+
+    mine, usual = count(rows), count(everybody)
+    return sorted(({"area": a, "attacks": n, "share": 100 * n / len(rows), "points": points / n, "team": 100 * usual[a][0] / len(everybody)}
+                   for a, (n, points) in mine.items()), key=lambda r: (-r["attacks"], r["area"]))
 
 
 def defenders(rows, min_shots=15):

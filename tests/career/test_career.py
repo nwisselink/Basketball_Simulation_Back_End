@@ -57,6 +57,25 @@ def test_play_until_next_game_returns_user_game(career):
     assert sum(r["GP"] for r in career.roster_rows()) >= 5
 
 
+def test_roster_shows_who_starts_not_who_finished(career):
+    def shown():
+        return {r["id"] for r in career.roster_rows() if r["starter"]}
+
+    by_minutes = [r["id"] for r in career.roster_rows()]
+    career.team.active_lineup = career.team.roster[-5:]  # the end of the bench finished the last game
+    assert shown() == set(by_minutes[:5])
+    chosen = by_minutes[1:4] + by_minutes[6:8]
+    career.set_rotation(None, chosen)
+    career.team.active_lineup = career.team.roster[-5:]
+    assert shown() == set(chosen)
+    career.team.reset_for_game()  # the next tip-off
+    assert {p.id for p in career.team.active_lineup} == set(chosen)
+    career.set_rotation(None, chosen[:2])  # the rest of the five by minutes
+    assert shown() == set(chosen[:2]) | set([i for i in by_minutes if i not in chosen[:2]][:3])
+    career.set_rotation()
+    assert shown() == set(by_minutes[:5])
+
+
 def test_rotation_and_strategy(career):
     rows = career.roster_rows()
     ids = [r["id"] for r in rows]
