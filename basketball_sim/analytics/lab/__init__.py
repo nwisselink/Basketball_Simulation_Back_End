@@ -12,7 +12,7 @@ from basketball_sim.analytics.lab.players import (
     CLUTCH_MARGIN, CLUTCH_SECONDS, PLAYER_SD, boxed, clutch, deserved, four_factors, impact, luck, player_stats,
 )
 from basketball_sim.analytics.lab.plays import (
-    assist_pairs, defenders, detailed, matchup_grid, playbook, shooters, shot_rows, shot_types, splits,
+    assist_pairs, attack_areas, attacks, defenders, detailed, matchup_grid, playbook, shooters, shot_rows, shot_types, splits,
 )
 from basketball_sim.analytics.lab.possessions import breakdown, finishers
 from basketball_sim.analytics.lab.uploaded import averages, lacking, results, shot_spots
