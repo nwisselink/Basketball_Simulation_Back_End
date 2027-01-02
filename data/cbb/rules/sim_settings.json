@@ -65,6 +65,10 @@
         {"best": 9, "positions": ["PG", "SG"], "at_least": 3}
       ]
     },
+    "start_center_within": {
+      "_doc": "By program tier: a team without a center among its five best players starts its best one if he is at most this many rating points worse than the fifth. Not with a rotation the coach set himself.",
+      "power": 3.0
+    },
     "rotation_minutes": [
       34,
       32,

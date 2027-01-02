@@ -5,17 +5,20 @@ class Team:
     ROSTER_SIZE = 13
     staff_calls = None  # {play in engine/library.py: how often}: what the assistants of a computer team call
     staff_looks = None  # the same for its defenses
+    center_within = None  # see __init__; here too for teams in older saves
     manual_subs = False  # live games: a coach makes the substitutions; only foul-outs are replaced
 
     def __init__(self, name, roster, total_minutes=None, foul_limit=None,
                  minutes_template=None, team_id=None, coach=None, roster_size=None,
-                 minutes_override=None, starters=None):
+                 minutes_override=None, starters=None, center_within=None):
         """
         roster: list of Player.
         minutes_template: minutes per roster slot, best player first (e.g. a 9-man
         rotation). None splits minutes by OVR share.
         minutes_override: {player id: minutes} set by a user; scaled to total_minutes.
         starters: up to 5 player ids to start games (default: the top 5 by minutes).
+        center_within: without a center among the five best, the best one starts for the fifth if he is at most this
+        many rating points worse. None: never. Only while minutes and starters are automatic.
         """
         self.name = name
         self.id = team_id or name
@@ -27,6 +30,7 @@ class Team:
         self.roster = list(roster)
         self.minutes_override = dict(minutes_override or {})
         self.starters = list(starters or [])
+        self.center_within = center_within
 
         self.allocate_minutes()
 
@@ -249,7 +253,7 @@ class Team:
             return
 
         if self.minutes_template:
-            ranked = sorted(self.roster, key=lambda p: p.ovr, reverse=True)
+            ranked = self._with_center(sorted(self.roster, key=lambda p: p.ovr, reverse=True))
             template = list(self.minutes_template)
             scale = self.total_minutes / sum(template)
             for i, player in enumerate(ranked):
@@ -261,6 +265,15 @@ class Team:
         for player in self.roster:
             share = player.ovr / total_ovr
             player.minutes = round(share * self.total_minutes, 1)
+
+    def _with_center(self, ranked):
+        """The players by who plays most, with the best center moved up to fifth if the rule asks for it (center_within)."""
+        if self.center_within is None or self.starters or len(ranked) < 6 or any(p.position == "C" for p in ranked[:5]):
+            return ranked
+        center = next((p for p in ranked[5:] if p.position == "C"), None)
+        if center is None or ranked[4].ovr - center.ovr > self.center_within:
+            return ranked
+        return ranked[:4] + [center] + [p for p in ranked[4:] if p is not center]
 
     # ---------------------------
     # TEAM OVR

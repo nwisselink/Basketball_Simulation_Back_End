@@ -94,7 +94,8 @@ class CBBSeason:
 
         self.rosters = self._rosters(regenerate_rosters, current_success)
         cfg = self.settings["roster_generation"]
-        self.teams = {tid: cbb_rosters.build_team(self.teams_meta[tid], self.rosters[tid], self.rules, cfg)
+        self.teams = {tid: cbb_rosters.build_team(self.teams_meta[tid], self.rosters[tid], self.rules, cfg,
+                                                  conference_tier(self.team_conf.get(tid), self.settings))
                       for tid in self.teams_meta}
 
         self.records = {tid: TeamRecord() for tid in self.teams}

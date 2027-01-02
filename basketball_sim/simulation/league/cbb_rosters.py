@@ -202,7 +202,8 @@ def player_from_dict(d):
     )
 
 
-def build_team(team_meta, roster, rules, cfg):
+def build_team(team_meta, roster, rules, cfg, tier=None):
+    """cfg: settings["roster_generation"]. tier: the program's, see tiers.py."""
     players = [player_from_dict(p) for p in roster["players"] if p.get("status", "active") == "active"]
     team = Team(
         team_meta["name"],
@@ -214,6 +215,7 @@ def build_team(team_meta, roster, rules, cfg):
         coach=roster.get("coach", {}).get("tendencies", {}),
         minutes_override=(roster.get("rotation") or {}).get("minutes"),
         starters=(roster.get("rotation") or {}).get("starters"),
+        center_within=cfg.get("start_center_within", {}).get(tier),
     )
     team.abbreviation = team_meta["abbreviation"]
     return team
