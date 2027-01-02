@@ -2,8 +2,6 @@
 import json
 import math
 
-from fastapi import Response
-
 
 class NotFound(LookupError):
     """A wrong id in the address."""
@@ -21,4 +19,5 @@ def clean(x):
 
 
 def reply(data):
+    from fastapi import Response  # not at the top: this file also runs in the browser, without FastAPI (device.py)
     return Response(json.dumps(clean(data), ensure_ascii=False, separators=(",", ":")), media_type="application/json")

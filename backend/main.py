@@ -16,12 +16,12 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 import psycopg
-from fastapi import APIRouter, Depends, FastAPI, HTTPException, Request
+from fastapi import APIRouter, Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from backend import auth, career_routes, games, league
+from backend import auth, career_routes, device, games, league
 from backend.auth import Owner
 from backend.common import NotFound
 from backend.schemas import Advance, Lineup, NewLiveGame, SimGame, SimSeries, Substitutions, Tactics
@@ -117,6 +117,12 @@ def simulate_game(matchup: SimGame):
 @api.post("/series")
 def simulate_series(matchup: SimSeries):
     return games.series(matchup)
+
+
+@api.get("/device")
+def on_device():
+    """The code and data for playing single games in the browser."""
+    return Response(device.bundle(), media_type="application/zip")
 
 
 # ---------------------------
