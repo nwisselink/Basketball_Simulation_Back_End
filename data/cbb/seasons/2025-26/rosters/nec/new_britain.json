@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "new_britain",
+  "season": "2025-26",
+  "program_talent": 57.1,
+  "coach": {
+    "id": "coach_new_britain",
+    "name": "New Britain Head Coach",
+    "tendencies": {
+      "pace": 0.07,
+      "three_point_emphasis": 0.28
+    }
+  },
+  "players": [
+    {
+      "id": "new_britain_2025_01",
+      "first_name": "Jaylen",
+      "last_name": "Russell",
+      "jersey": 25,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 57.7,
+        "finishing": 49.6,
+        "ball_handling": 55.1,
+        "passing": 44.9,
+        "perimeter_defense": 41.4,
+        "interior_defense": 51.7,
+        "rebounding": 47.9,
+        "speed": 54.1,
+        "strength": 40.0,
+        "stamina": 44.6
+      },
+      "potential": 56.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_02",
+      "first_name": "Jabari",
+      "last_name": "Okoro",
+      "jersey": 24,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 187
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 52.0,
+        "finishing": 66.4,
+        "ball_handling": 45.6,
+        "passing": 54.6,
+        "perimeter_defense": 44.3,
+        "interior_defense": 44.7,
+        "rebounding": 44.9,
+        "speed": 57.3,
+        "strength": 48.4,
+        "stamina": 50.0
+      },
+      "potential": 59.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_03",
+      "first_name": "Tyrese",
+      "last_name": "Hunt",
+      "jersey": 5,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 50.2,
+        "finishing": 68.5,
+        "ball_handling": 50.4,
+        "passing": 55.3,
+        "perimeter_defense": 57.9,
+        "interior_defense": 60.0,
+        "rebounding": 47.5,
+        "speed": 56.1,
+        "strength": 58.4,
+        "stamina": 51.2
+      },
+      "potential": 60.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_04",
+      "first_name": "Mateo",
+      "last_name": "James",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 45.8,
+        "finishing": 67.0,
+        "ball_handling": 63.4,
+        "passing": 56.6,
+        "perimeter_defense": 49.9,
+        "interior_defense": 51.0,
+        "rebounding": 53.8,
+        "speed": 58.1,
+        "strength": 54.5,
+        "stamina": 49.8
+      },
+      "potential": 62.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_05",
+      "first_name": "Ryan",
+      "last_name": "Baker",
+      "jersey": 31,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 188
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 51.1,
+        "finishing": 65.4,
+        "ball_handling": 50.6,
+        "passing": 47.1,
+        "perimeter_defense": 65.7,
+        "interior_defense": 55.8,
+        "rebounding": 47.7,
+        "speed": 63.3,
+        "strength": 58.1,
+        "stamina": 58.4
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_06",
+      "first_name": "Parker",
+      "last_name": "Sow",
+      "jersey": 26,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 61.1,
+        "ball_handling": 50.7,
+        "passing": 56.9,
+        "perimeter_defense": 65.1,
+        "interior_defense": 58.9,
+        "rebounding": 50.2,
+        "speed": 62.2,
+        "strength": 63.8,
+        "stamina": 56.9
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_07",
+      "first_name": "Miles",
+      "last_name": "Ortiz",
+      "jersey": 19,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.5,
+        "finishing": 62.3,
+        "ball_handling": 49.2,
+        "passing": 48.3,
+        "perimeter_defense": 51.5,
+        "interior_defense": 48.2,
+        "rebounding": 46.5,
+        "speed": 52.9,
+        "strength": 55.5,
+        "stamina": 49.9
+      },
+      "potential": 61.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_08",
+      "first_name": "Devin",
+      "last_name": "Castro",
+      "jersey": 0,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 47.3,
+        "finishing": 70.4,
+        "ball_handling": 61.7,
+        "passing": 48.6,
+        "perimeter_defense": 59.8,
+        "interior_defense": 58.9,
+        "rebounding": 48.3,
+        "speed": 50.0,
+        "strength": 34.1,
+        "stamina": 48.5
+      },
+      "potential": 63.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_09",
+      "first_name": "Isaiah",
+      "last_name": "Elliott",
+      "jersey": 23,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 76.0,
+        "finishing": 75.0,
+        "ball_handling": 81.4,
+        "passing": 90.1,
+        "perimeter_defense": 63.8,
+        "interior_defense": 73.8,
+        "rebounding": 68.4,
+        "speed": 72.7,
+        "strength": 54.5,
+        "stamina": 91.9
+      },
+      "potential": 86.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_10",
+      "first_name": "Chase",
+      "last_name": "Achiuwa",
+      "jersey": 20,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 79.2,
+        "finishing": 59.7,
+        "ball_handling": 67.5,
+        "passing": 67.3,
+        "perimeter_defense": 54.4,
+        "interior_defense": 65.7,
+        "rebounding": 63.6,
+        "speed": 63.1,
+        "strength": 55.4,
+        "stamina": 61.8
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_11",
+      "first_name": "Zion",
+      "last_name": "Stone",
+      "jersey": 13,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 183
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 54.0,
+        "ball_handling": 50.9,
+        "passing": 77.8,
+        "perimeter_defense": 58.2,
+        "interior_defense": 59.1,
+        "rebounding": 67.3,
+        "speed": 57.0,
+        "strength": 53.0,
+        "stamina": 66.6
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_12",
+      "first_name": "Garrett",
+      "last_name": "Stevens",
+      "jersey": 30,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 68.5,
+        "finishing": 61.6,
+        "ball_handling": 62.9,
+        "passing": 63.4,
+        "perimeter_defense": 81.6,
+        "interior_defense": 59.9,
+        "rebounding": 57.4,
+        "speed": 61.7,
+        "strength": 67.2,
+        "stamina": 59.3
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "new_britain_2025_13",
+      "first_name": "Lamar",
+      "last_name": "Gibson",
+      "jersey": 27,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 183
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.4,
+        "finishing": 69.3,
+        "ball_handling": 63.0,
+        "passing": 59.3,
+        "perimeter_defense": 75.7,
+        "interior_defense": 69.8,
+        "rebounding": 58.7,
+        "speed": 61.6,
+        "strength": 57.8,
+        "stamina": 62.1
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

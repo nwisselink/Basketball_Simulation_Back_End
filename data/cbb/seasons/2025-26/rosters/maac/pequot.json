@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "pequot",
+  "season": "2025-26",
+  "program_talent": 60.4,
+  "coach": {
+    "id": "coach_pequot",
+    "name": "Pequot Head Coach",
+    "tendencies": {
+      "pace": 0.39,
+      "three_point_emphasis": 0.53
+    }
+  },
+  "players": [
+    {
+      "id": "pequot_2025_01",
+      "first_name": "Jake",
+      "last_name": "Elliott",
+      "jersey": 1,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 192
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 50.6,
+        "finishing": 49.0,
+        "ball_handling": 40.5,
+        "passing": 44.9,
+        "perimeter_defense": 62.0,
+        "interior_defense": 48.4,
+        "rebounding": 46.6,
+        "speed": 56.9,
+        "strength": 45.8,
+        "stamina": 48.0
+      },
+      "potential": 59.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_02",
+      "first_name": "Evan",
+      "last_name": "Roberts",
+      "jersey": 10,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.3,
+        "finishing": 70.5,
+        "ball_handling": 49.8,
+        "passing": 65.7,
+        "perimeter_defense": 63.1,
+        "interior_defense": 55.9,
+        "rebounding": 55.0,
+        "speed": 60.0,
+        "strength": 53.3,
+        "stamina": 65.8
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_03",
+      "first_name": "Walker",
+      "last_name": "Peterson",
+      "jersey": 5,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 72.7,
+        "ball_handling": 58.7,
+        "passing": 58.5,
+        "perimeter_defense": 53.0,
+        "interior_defense": 59.6,
+        "rebounding": 56.6,
+        "speed": 58.6,
+        "strength": 68.5,
+        "stamina": 63.4
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_04",
+      "first_name": "Parker",
+      "last_name": "James",
+      "jersey": 0,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 83.7,
+        "finishing": 67.0,
+        "ball_handling": 67.1,
+        "passing": 66.7,
+        "perimeter_defense": 67.4,
+        "interior_defense": 61.4,
+        "rebounding": 70.9,
+        "speed": 66.3,
+        "strength": 58.8,
+        "stamina": 64.8
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_05",
+      "first_name": "Owen",
+      "last_name": "Jordan",
+      "jersey": 19,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 185
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 64.9,
+        "ball_handling": 70.9,
+        "passing": 80.0,
+        "perimeter_defense": 66.1,
+        "interior_defense": 49.5,
+        "rebounding": 69.2,
+        "speed": 62.7,
+        "strength": 60.2,
+        "stamina": 73.4
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_06",
+      "first_name": "Bennett",
+      "last_name": "Bell",
+      "jersey": 2,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 73.6,
+        "ball_handling": 67.9,
+        "passing": 86.5,
+        "perimeter_defense": 59.6,
+        "interior_defense": 67.0,
+        "rebounding": 66.8,
+        "speed": 75.5,
+        "strength": 66.2,
+        "stamina": 76.4
+      },
+      "potential": 74.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_07",
+      "first_name": "Bronny",
+      "last_name": "Scott",
+      "jersey": 16,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 91.6,
+        "finishing": 66.5,
+        "ball_handling": 74.7,
+        "passing": 62.0,
+        "perimeter_defense": 74.9,
+        "interior_defense": 75.0,
+        "rebounding": 73.6,
+        "speed": 68.0,
+        "strength": 70.2,
+        "stamina": 70.5
+      },
+      "potential": 82.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_08",
+      "first_name": "Jabari",
+      "last_name": "Henry",
+      "jersey": 28,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 66.7,
+        "ball_handling": 67.3,
+        "passing": 65.6,
+        "perimeter_defense": 67.4,
+        "interior_defense": 75.1,
+        "rebounding": 78.2,
+        "speed": 68.4,
+        "strength": 63.1,
+        "stamina": 66.4
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_09",
+      "first_name": "Ugo",
+      "last_name": "Hamilton",
+      "jersey": 12,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.1,
+        "finishing": 65.4,
+        "ball_handling": 56.4,
+        "passing": 58.2,
+        "perimeter_defense": 66.0,
+        "interior_defense": 62.9,
+        "rebounding": 60.4,
+        "speed": 54.5,
+        "strength": 59.1,
+        "stamina": 60.2
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_10",
+      "first_name": "Marcus",
+      "last_name": "Porter",
+      "jersey": 29,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 186
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 54.0,
+        "finishing": 47.8,
+        "ball_handling": 54.2,
+        "passing": 68.0,
+        "perimeter_defense": 50.6,
+        "interior_defense": 63.5,
+        "rebounding": 56.5,
+        "speed": 51.9,
+        "strength": 54.4,
+        "stamina": 62.0
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_11",
+      "first_name": "Rodney",
+      "last_name": "Boyd",
+      "jersey": 17,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 53.1,
+        "finishing": 71.1,
+        "ball_handling": 54.4,
+        "passing": 67.2,
+        "perimeter_defense": 53.9,
+        "interior_defense": 56.1,
+        "rebounding": 65.6,
+        "speed": 71.2,
+        "strength": 65.7,
+        "stamina": 60.1
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_12",
+      "first_name": "Bryce",
+      "last_name": "Jenkins",
+      "jersey": 21,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 48.5,
+        "finishing": 50.3,
+        "ball_handling": 60.5,
+        "passing": 72.6,
+        "perimeter_defense": 51.2,
+        "interior_defense": 56.1,
+        "rebounding": 45.5,
+        "speed": 59.5,
+        "strength": 56.7,
+        "stamina": 44.0
+      },
+      "potential": 65.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pequot_2025_13",
+      "first_name": "Tre",
+      "last_name": "Hawkins",
+      "jersey": 11,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.6,
+        "finishing": 63.6,
+        "ball_handling": 74.3,
+        "passing": 78.4,
+        "perimeter_defense": 70.0,
+        "interior_defense": 77.4,
+        "rebounding": 65.8,
+        "speed": 56.6,
+        "strength": 60.2,
+        "stamina": 69.0
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

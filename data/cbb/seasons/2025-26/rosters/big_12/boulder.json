@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "boulder",
+  "season": "2025-26",
+  "program_talent": 63.3,
+  "coach": {
+    "id": "coach_boulder",
+    "name": "Boulder Head Coach",
+    "tendencies": {
+      "pace": 0.3,
+      "three_point_emphasis": 0.42
+    }
+  },
+  "players": [
+    {
+      "id": "boulder_2025_01",
+      "first_name": "Tobias",
+      "last_name": "Miller",
+      "jersey": 32,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 54.0,
+        "finishing": 54.8,
+        "ball_handling": 58.3,
+        "passing": 52.1,
+        "perimeter_defense": 59.0,
+        "interior_defense": 67.0,
+        "rebounding": 64.7,
+        "speed": 51.4,
+        "strength": 58.7,
+        "stamina": 54.6
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_02",
+      "first_name": "Mateo",
+      "last_name": "Bennett",
+      "jersey": 34,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.1,
+        "finishing": 66.8,
+        "ball_handling": 65.7,
+        "passing": 65.3,
+        "perimeter_defense": 54.7,
+        "interior_defense": 75.6,
+        "rebounding": 70.3,
+        "speed": 71.3,
+        "strength": 62.4,
+        "stamina": 62.7
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_03",
+      "first_name": "Xavier",
+      "last_name": "Cook",
+      "jersey": 5,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 198
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 53.5,
+        "ball_handling": 51.3,
+        "passing": 52.9,
+        "perimeter_defense": 75.2,
+        "interior_defense": 51.0,
+        "rebounding": 63.2,
+        "speed": 56.4,
+        "strength": 61.9,
+        "stamina": 61.9
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_04",
+      "first_name": "Hunter",
+      "last_name": "Tucker",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 90.0,
+        "finishing": 79.3,
+        "ball_handling": 79.1,
+        "passing": 63.0,
+        "perimeter_defense": 64.2,
+        "interior_defense": 72.3,
+        "rebounding": 54.7,
+        "speed": 71.9,
+        "strength": 72.7,
+        "stamina": 69.7
+      },
+      "potential": 80.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_05",
+      "first_name": "Stephon",
+      "last_name": "Allen",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.7,
+        "finishing": 70.4,
+        "ball_handling": 61.4,
+        "passing": 69.5,
+        "perimeter_defense": 84.3,
+        "interior_defense": 69.3,
+        "rebounding": 60.0,
+        "speed": 60.2,
+        "strength": 60.0,
+        "stamina": 67.1
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_06",
+      "first_name": "Oscar",
+      "last_name": "Nelson",
+      "jersey": 15,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 181
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 79.5,
+        "finishing": 58.1,
+        "ball_handling": 65.6,
+        "passing": 53.1,
+        "perimeter_defense": 56.1,
+        "interior_defense": 64.2,
+        "rebounding": 63.7,
+        "speed": 68.4,
+        "strength": 60.8,
+        "stamina": 61.2
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_07",
+      "first_name": "Dante",
+      "last_name": "Scott",
+      "jersey": 28,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 65.3,
+        "ball_handling": 55.7,
+        "passing": 65.1,
+        "perimeter_defense": 53.8,
+        "interior_defense": 65.3,
+        "rebounding": 60.4,
+        "speed": 66.6,
+        "strength": 56.3,
+        "stamina": 64.2
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_08",
+      "first_name": "Wyatt",
+      "last_name": "Wood",
+      "jersey": 26,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 70.0,
+        "ball_handling": 61.5,
+        "passing": 62.9,
+        "perimeter_defense": 66.9,
+        "interior_defense": 70.0,
+        "rebounding": 64.0,
+        "speed": 71.9,
+        "strength": 71.0,
+        "stamina": 57.9
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_09",
+      "first_name": "Rodney",
+      "last_name": "Martin",
+      "jersey": 31,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 62.0,
+        "ball_handling": 68.6,
+        "passing": 73.4,
+        "perimeter_defense": 77.1,
+        "interior_defense": 57.7,
+        "rebounding": 52.7,
+        "speed": 56.9,
+        "strength": 57.0,
+        "stamina": 63.3
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_10",
+      "first_name": "Terrence",
+      "last_name": "Reyes",
+      "jersey": 29,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 77.7,
+        "finishing": 80.2,
+        "ball_handling": 68.2,
+        "passing": 73.3,
+        "perimeter_defense": 65.2,
+        "interior_defense": 64.0,
+        "rebounding": 69.9,
+        "speed": 78.9,
+        "strength": 75.7,
+        "stamina": 70.6
+      },
+      "potential": 80.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_11",
+      "first_name": "Emeka",
+      "last_name": "Butler",
+      "jersey": 1,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 71.4,
+        "ball_handling": 72.7,
+        "passing": 71.3,
+        "perimeter_defense": 73.2,
+        "interior_defense": 92.1,
+        "rebounding": 82.0,
+        "speed": 68.3,
+        "strength": 65.6,
+        "stamina": 62.9
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_12",
+      "first_name": "Tre",
+      "last_name": "Rose",
+      "jersey": 3,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 191
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.7,
+        "finishing": 60.8,
+        "ball_handling": 76.2,
+        "passing": 86.1,
+        "perimeter_defense": 71.8,
+        "interior_defense": 75.3,
+        "rebounding": 72.7,
+        "speed": 64.8,
+        "strength": 60.2,
+        "stamina": 61.9
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boulder_2025_13",
+      "first_name": "Kyle",
+      "last_name": "Wells",
+      "jersey": 12,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 180
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 58.2,
+        "ball_handling": 59.2,
+        "passing": 72.8,
+        "perimeter_defense": 62.8,
+        "interior_defense": 63.3,
+        "rebounding": 63.9,
+        "speed": 68.3,
+        "strength": 58.4,
+        "stamina": 75.0
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

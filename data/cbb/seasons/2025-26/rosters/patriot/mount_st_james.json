@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "mount_st_james",
+  "season": "2025-26",
+  "program_talent": 58.7,
+  "coach": {
+    "id": "coach_mount_st_james",
+    "name": "Mount St. James Head Coach",
+    "tendencies": {
+      "pace": 0.62,
+      "three_point_emphasis": 0.41
+    }
+  },
+  "players": [
+    {
+      "id": "mount_st_james_2025_01",
+      "first_name": "Reid",
+      "last_name": "Johnson",
+      "jersey": 10,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.1,
+        "finishing": 44.4,
+        "ball_handling": 49.6,
+        "passing": 64.8,
+        "perimeter_defense": 40.3,
+        "interior_defense": 38.5,
+        "rebounding": 45.3,
+        "speed": 53.0,
+        "strength": 47.6,
+        "stamina": 61.0
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_02",
+      "first_name": "Kyle",
+      "last_name": "Allen",
+      "jersey": 27,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 183
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 45.8,
+        "ball_handling": 51.6,
+        "passing": 46.3,
+        "perimeter_defense": 54.2,
+        "interior_defense": 50.9,
+        "rebounding": 40.2,
+        "speed": 41.9,
+        "strength": 46.6,
+        "stamina": 40.9
+      },
+      "potential": 55.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_03",
+      "first_name": "James",
+      "last_name": "James",
+      "jersey": 24,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 53.9,
+        "finishing": 59.7,
+        "ball_handling": 65.4,
+        "passing": 61.5,
+        "perimeter_defense": 54.8,
+        "interior_defense": 53.6,
+        "rebounding": 54.1,
+        "speed": 52.4,
+        "strength": 54.1,
+        "stamina": 55.6
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_04",
+      "first_name": "Noah",
+      "last_name": "Diaz",
+      "jersey": 30,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 183
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 56.7,
+        "finishing": 57.0,
+        "ball_handling": 68.1,
+        "passing": 59.9,
+        "perimeter_defense": 62.8,
+        "interior_defense": 81.6,
+        "rebounding": 69.9,
+        "speed": 58.7,
+        "strength": 54.6,
+        "stamina": 64.4
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_05",
+      "first_name": "Noah",
+      "last_name": "Green",
+      "jersey": 18,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.2,
+        "finishing": 55.7,
+        "ball_handling": 64.0,
+        "passing": 85.3,
+        "perimeter_defense": 66.1,
+        "interior_defense": 56.4,
+        "rebounding": 67.5,
+        "speed": 64.6,
+        "strength": 60.7,
+        "stamina": 74.3
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_06",
+      "first_name": "Jamal",
+      "last_name": "Schmidt",
+      "jersey": 25,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 62.3,
+        "ball_handling": 55.2,
+        "passing": 75.4,
+        "perimeter_defense": 56.4,
+        "interior_defense": 56.8,
+        "rebounding": 61.6,
+        "speed": 58.6,
+        "strength": 57.7,
+        "stamina": 55.7
+      },
+      "potential": 65.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_07",
+      "first_name": "Gabe",
+      "last_name": "Howard",
+      "jersey": 22,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 69.4,
+        "ball_handling": 66.2,
+        "passing": 74.7,
+        "perimeter_defense": 74.1,
+        "interior_defense": 65.2,
+        "rebounding": 59.7,
+        "speed": 51.4,
+        "strength": 60.0,
+        "stamina": 56.7
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_08",
+      "first_name": "Dante",
+      "last_name": "Patel",
+      "jersey": 15,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 51.7,
+        "finishing": 71.5,
+        "ball_handling": 67.1,
+        "passing": 59.7,
+        "perimeter_defense": 69.4,
+        "interior_defense": 55.8,
+        "rebounding": 66.3,
+        "speed": 50.8,
+        "strength": 63.1,
+        "stamina": 61.5
+      },
+      "potential": 63.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_09",
+      "first_name": "Mekhi",
+      "last_name": "Williams",
+      "jersey": 28,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.2,
+        "finishing": 72.6,
+        "ball_handling": 53.4,
+        "passing": 58.0,
+        "perimeter_defense": 65.9,
+        "interior_defense": 63.6,
+        "rebounding": 64.2,
+        "speed": 59.1,
+        "strength": 69.2,
+        "stamina": 61.1
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_10",
+      "first_name": "Hakeem",
+      "last_name": "Patterson",
+      "jersey": 20,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.9,
+        "finishing": 69.0,
+        "ball_handling": 77.5,
+        "passing": 77.7,
+        "perimeter_defense": 65.9,
+        "interior_defense": 64.6,
+        "rebounding": 76.2,
+        "speed": 63.0,
+        "strength": 67.5,
+        "stamina": 70.4
+      },
+      "potential": 81.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_11",
+      "first_name": "Chase",
+      "last_name": "Ruiz",
+      "jersey": 1,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 69.8,
+        "finishing": 77.9,
+        "ball_handling": 73.7,
+        "passing": 59.1,
+        "perimeter_defense": 66.4,
+        "interior_defense": 76.4,
+        "rebounding": 57.0,
+        "speed": 70.5,
+        "strength": 68.7,
+        "stamina": 74.1
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_12",
+      "first_name": "Kyrie",
+      "last_name": "Castro",
+      "jersey": 21,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 74.0,
+        "finishing": 58.0,
+        "ball_handling": 67.5,
+        "passing": 58.7,
+        "perimeter_defense": 65.4,
+        "interior_defense": 65.3,
+        "rebounding": 64.4,
+        "speed": 52.6,
+        "strength": 60.9,
+        "stamina": 52.4
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mount_st_james_2025_13",
+      "first_name": "Ulysses",
+      "last_name": "Okoro",
+      "jersey": 4,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.4,
+        "finishing": 61.6,
+        "ball_handling": 57.2,
+        "passing": 57.7,
+        "perimeter_defense": 64.1,
+        "interior_defense": 61.9,
+        "rebounding": 63.7,
+        "speed": 68.1,
+        "strength": 64.4,
+        "stamina": 59.6
+      },
+      "potential": 72.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -31,7 +31,7 @@ basketball_sim/
 ├── simulation/
 │   ├── helpers.py       small functions shared by the folders below
 │   ├── league/          schedule, season, tournaments, rosters, stats files
-│   ├── recruiting/      recruiting, transfers, NIL, player development, the NBA Draft
+│   ├── recruiting/      recruiting, transfers, NIL, player development, the Pro Basketball Draft
 │   ├── media/           polls, ratings, awards, daily column
 │   ├── coaching/        live games, scouting, CPU difficulty
 │   └── career/          coach mode, one file per topic

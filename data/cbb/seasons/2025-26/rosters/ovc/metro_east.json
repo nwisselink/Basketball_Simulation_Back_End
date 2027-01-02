@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "metro_east",
+  "season": "2025-26",
+  "program_talent": 58.5,
+  "coach": {
+    "id": "coach_metro_east",
+    "name": "Metro East Head Coach",
+    "tendencies": {
+      "pace": 0.57,
+      "three_point_emphasis": 0.52
+    }
+  },
+  "players": [
+    {
+      "id": "metro_east_2025_01",
+      "first_name": "Nico",
+      "last_name": "Martin",
+      "jersey": 15,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 202
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.7,
+        "finishing": 48.4,
+        "ball_handling": 56.8,
+        "passing": 51.7,
+        "perimeter_defense": 52.2,
+        "interior_defense": 58.7,
+        "rebounding": 54.9,
+        "speed": 45.7,
+        "strength": 48.6,
+        "stamina": 39.9
+      },
+      "potential": 59.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_02",
+      "first_name": "Cole",
+      "last_name": "Ramos",
+      "jersey": 21,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 48.6,
+        "ball_handling": 51.0,
+        "passing": 47.2,
+        "perimeter_defense": 42.3,
+        "interior_defense": 44.9,
+        "rebounding": 46.4,
+        "speed": 41.8,
+        "strength": 46.5,
+        "stamina": 54.2
+      },
+      "potential": 54.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_03",
+      "first_name": "Jaden",
+      "last_name": "Hunter",
+      "jersey": 30,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.2,
+        "finishing": 53.1,
+        "ball_handling": 57.3,
+        "passing": 59.3,
+        "perimeter_defense": 52.5,
+        "interior_defense": 54.4,
+        "rebounding": 60.5,
+        "speed": 51.1,
+        "strength": 52.2,
+        "stamina": 66.4
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_04",
+      "first_name": "Garrett",
+      "last_name": "Green",
+      "jersey": 27,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 61.0,
+        "finishing": 44.5,
+        "ball_handling": 48.7,
+        "passing": 44.8,
+        "perimeter_defense": 54.7,
+        "interior_defense": 63.3,
+        "rebounding": 58.2,
+        "speed": 55.9,
+        "strength": 56.8,
+        "stamina": 55.5
+      },
+      "potential": 65.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_05",
+      "first_name": "Brady",
+      "last_name": "Graham",
+      "jersey": 23,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 58.1,
+        "ball_handling": 53.3,
+        "passing": 63.7,
+        "perimeter_defense": 60.4,
+        "interior_defense": 56.2,
+        "rebounding": 64.8,
+        "speed": 62.4,
+        "strength": 62.1,
+        "stamina": 62.9
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_06",
+      "first_name": "Zion",
+      "last_name": "Castro",
+      "jersey": 32,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 73.6,
+        "ball_handling": 60.0,
+        "passing": 49.6,
+        "perimeter_defense": 51.7,
+        "interior_defense": 57.8,
+        "rebounding": 53.9,
+        "speed": 58.4,
+        "strength": 54.1,
+        "stamina": 54.1
+      },
+      "potential": 59.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_07",
+      "first_name": "Rodney",
+      "last_name": "Meyer",
+      "jersey": 10,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 78.1,
+        "ball_handling": 48.8,
+        "passing": 54.5,
+        "perimeter_defense": 55.6,
+        "interior_defense": 51.7,
+        "rebounding": 52.5,
+        "speed": 64.2,
+        "strength": 63.5,
+        "stamina": 61.2
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_08",
+      "first_name": "Gerald",
+      "last_name": "Morgan",
+      "jersey": 5,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 64.9,
+        "ball_handling": 55.0,
+        "passing": 58.8,
+        "perimeter_defense": 64.6,
+        "interior_defense": 57.2,
+        "rebounding": 63.9,
+        "speed": 68.6,
+        "strength": 63.2,
+        "stamina": 63.3
+      },
+      "potential": 76.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_09",
+      "first_name": "Evan",
+      "last_name": "Ortiz",
+      "jersey": 4,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.0,
+        "finishing": 50.3,
+        "ball_handling": 49.5,
+        "passing": 80.1,
+        "perimeter_defense": 53.3,
+        "interior_defense": 55.6,
+        "rebounding": 45.1,
+        "speed": 54.3,
+        "strength": 54.9,
+        "stamina": 59.6
+      },
+      "potential": 57.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_10",
+      "first_name": "Jack",
+      "last_name": "Hill",
+      "jersey": 18,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 197
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 65.6,
+        "ball_handling": 53.7,
+        "passing": 55.8,
+        "perimeter_defense": 60.2,
+        "interior_defense": 61.1,
+        "rebounding": 48.0,
+        "speed": 56.3,
+        "strength": 60.4,
+        "stamina": 68.2
+      },
+      "potential": 64.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_11",
+      "first_name": "Cameron",
+      "last_name": "Scott",
+      "jersey": 20,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 80.2,
+        "finishing": 59.2,
+        "ball_handling": 60.0,
+        "passing": 67.8,
+        "perimeter_defense": 54.6,
+        "interior_defense": 60.2,
+        "rebounding": 65.5,
+        "speed": 66.6,
+        "strength": 60.8,
+        "stamina": 56.7
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_12",
+      "first_name": "Tyler",
+      "last_name": "Robertson",
+      "jersey": 12,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 71.3,
+        "finishing": 76.5,
+        "ball_handling": 74.7,
+        "passing": 59.7,
+        "perimeter_defense": 65.4,
+        "interior_defense": 63.6,
+        "rebounding": 60.9,
+        "speed": 70.4,
+        "strength": 60.7,
+        "stamina": 66.5
+      },
+      "potential": 78.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "metro_east_2025_13",
+      "first_name": "Dylan",
+      "last_name": "Parker",
+      "jersey": 16,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 61.1,
+        "finishing": 63.4,
+        "ball_handling": 62.5,
+        "passing": 62.0,
+        "perimeter_defense": 58.7,
+        "interior_defense": 69.8,
+        "rebounding": 71.7,
+        "speed": 62.9,
+        "strength": 65.9,
+        "stamina": 64.5
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

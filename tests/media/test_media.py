@@ -90,7 +90,7 @@ def test_preseason_votes_and_awards(career):
 def test_early_polls_stay_close_to_the_preseason(career):
     preseason = {r["team"] for r in career.media.polls[0]["rows"]}
     weights = [preseason_weight(career.season, career.team_id)]
-    while career.season.next_round < 5:
+    while career.week < 1 or career.games_played() < 1:
         career.play_next_round()
     weights.append(preseason_weight(career.season, career.team_id))
     early = {r["team"] for r in career.media.polls[-1]["rows"]}

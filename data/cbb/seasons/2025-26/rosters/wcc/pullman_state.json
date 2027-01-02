@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "pullman_state",
+  "season": "2025-26",
+  "program_talent": 60.7,
+  "coach": {
+    "id": "coach_pullman_state",
+    "name": "Pullman State Head Coach",
+    "tendencies": {
+      "pace": 0.66,
+      "three_point_emphasis": 0.63
+    }
+  },
+  "players": [
+    {
+      "id": "pullman_state_2025_01",
+      "first_name": "Preston",
+      "last_name": "Butler",
+      "jersey": 15,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 51.0,
+        "ball_handling": 52.4,
+        "passing": 67.5,
+        "perimeter_defense": 48.8,
+        "interior_defense": 47.8,
+        "rebounding": 42.8,
+        "speed": 45.3,
+        "strength": 58.3,
+        "stamina": 62.1
+      },
+      "potential": 61.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_02",
+      "first_name": "Keegan",
+      "last_name": "Parker",
+      "jersey": 4,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 53.3,
+        "finishing": 48.2,
+        "ball_handling": 51.2,
+        "passing": 55.5,
+        "perimeter_defense": 64.6,
+        "interior_defense": 54.0,
+        "rebounding": 55.4,
+        "speed": 56.8,
+        "strength": 50.1,
+        "stamina": 58.3
+      },
+      "potential": 60.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_03",
+      "first_name": "Mekhi",
+      "last_name": "Torres",
+      "jersey": 31,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 75.4,
+        "ball_handling": 70.3,
+        "passing": 62.0,
+        "perimeter_defense": 63.7,
+        "interior_defense": 58.2,
+        "rebounding": 56.4,
+        "speed": 55.8,
+        "strength": 69.8,
+        "stamina": 69.4
+      },
+      "potential": 79.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_04",
+      "first_name": "Xavier",
+      "last_name": "Elliott",
+      "jersey": 19,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 182
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 72.3,
+        "ball_handling": 64.9,
+        "passing": 55.4,
+        "perimeter_defense": 64.2,
+        "interior_defense": 77.3,
+        "rebounding": 65.0,
+        "speed": 63.7,
+        "strength": 64.4,
+        "stamina": 66.4
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_05",
+      "first_name": "Chase",
+      "last_name": "Gonzales",
+      "jersey": 5,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.2,
+        "finishing": 58.0,
+        "ball_handling": 56.6,
+        "passing": 60.6,
+        "perimeter_defense": 49.3,
+        "interior_defense": 60.1,
+        "rebounding": 60.1,
+        "speed": 53.3,
+        "strength": 50.9,
+        "stamina": 66.4
+      },
+      "potential": 59.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_06",
+      "first_name": "Cameron",
+      "last_name": "Watson",
+      "jersey": 14,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 73.3,
+        "finishing": 63.5,
+        "ball_handling": 63.2,
+        "passing": 66.0,
+        "perimeter_defense": 52.9,
+        "interior_defense": 73.6,
+        "rebounding": 73.6,
+        "speed": 69.7,
+        "strength": 63.5,
+        "stamina": 66.6
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_07",
+      "first_name": "Kyrie",
+      "last_name": "Boyd",
+      "jersey": 34,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.6,
+        "finishing": 67.9,
+        "ball_handling": 60.9,
+        "passing": 68.2,
+        "perimeter_defense": 60.1,
+        "interior_defense": 78.1,
+        "rebounding": 67.6,
+        "speed": 56.0,
+        "strength": 60.4,
+        "stamina": 61.8
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_08",
+      "first_name": "Malik",
+      "last_name": "Pierce",
+      "jersey": 3,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 57.2,
+        "ball_handling": 64.5,
+        "passing": 55.2,
+        "perimeter_defense": 78.1,
+        "interior_defense": 63.8,
+        "rebounding": 56.3,
+        "speed": 61.9,
+        "strength": 54.0,
+        "stamina": 54.0
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_09",
+      "first_name": "Brady",
+      "last_name": "Cole",
+      "jersey": 32,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 62.4,
+        "ball_handling": 54.2,
+        "passing": 56.1,
+        "perimeter_defense": 66.6,
+        "interior_defense": 59.3,
+        "rebounding": 63.9,
+        "speed": 62.4,
+        "strength": 55.6,
+        "stamina": 62.4
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_10",
+      "first_name": "Jaden",
+      "last_name": "Sow",
+      "jersey": 24,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 180
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 65.7,
+        "finishing": 82.0,
+        "ball_handling": 66.0,
+        "passing": 64.2,
+        "perimeter_defense": 73.3,
+        "interior_defense": 60.6,
+        "rebounding": 57.2,
+        "speed": 72.7,
+        "strength": 76.1,
+        "stamina": 67.7
+      },
+      "potential": 79.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_11",
+      "first_name": "Cormac",
+      "last_name": "Bailey",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.4,
+        "finishing": 71.7,
+        "ball_handling": 67.4,
+        "passing": 69.0,
+        "perimeter_defense": 64.2,
+        "interior_defense": 69.5,
+        "rebounding": 68.4,
+        "speed": 56.7,
+        "strength": 62.6,
+        "stamina": 68.0
+      },
+      "potential": 79.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_12",
+      "first_name": "Mateo",
+      "last_name": "Ortiz",
+      "jersey": 28,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 69.4,
+        "ball_handling": 74.0,
+        "passing": 86.1,
+        "perimeter_defense": 63.2,
+        "interior_defense": 63.3,
+        "rebounding": 71.4,
+        "speed": 75.4,
+        "strength": 65.4,
+        "stamina": 78.1
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pullman_state_2025_13",
+      "first_name": "Vince",
+      "last_name": "Meyer",
+      "jersey": 25,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 188
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 66.5,
+        "ball_handling": 63.7,
+        "passing": 59.6,
+        "perimeter_defense": 62.5,
+        "interior_defense": 85.4,
+        "rebounding": 74.9,
+        "speed": 64.3,
+        "strength": 77.0,
+        "stamina": 58.2
+      },
+      "potential": 79.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

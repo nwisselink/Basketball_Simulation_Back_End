@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "ruston_tech",
+  "season": "2025-26",
+  "program_talent": 61.4,
+  "coach": {
+    "id": "coach_ruston_tech",
+    "name": "Ruston Tech Head Coach",
+    "tendencies": {
+      "pace": 0.27,
+      "three_point_emphasis": 0.41
+    }
+  },
+  "players": [
+    {
+      "id": "ruston_tech_2025_01",
+      "first_name": "Logan",
+      "last_name": "Perry",
+      "jersey": 0,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 51.1,
+        "finishing": 65.3,
+        "ball_handling": 56.4,
+        "passing": 54.1,
+        "perimeter_defense": 53.3,
+        "interior_defense": 54.8,
+        "rebounding": 51.6,
+        "speed": 71.7,
+        "strength": 54.7,
+        "stamina": 53.5
+      },
+      "potential": 63.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_02",
+      "first_name": "Brandon",
+      "last_name": "Carter",
+      "jersey": 17,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 65.7,
+        "ball_handling": 47.7,
+        "passing": 53.6,
+        "perimeter_defense": 49.0,
+        "interior_defense": 52.2,
+        "rebounding": 38.1,
+        "speed": 61.9,
+        "strength": 64.5,
+        "stamina": 39.0
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_03",
+      "first_name": "Tyler",
+      "last_name": "Palmer",
+      "jersey": 10,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 54.3,
+        "finishing": 79.5,
+        "ball_handling": 48.8,
+        "passing": 56.9,
+        "perimeter_defense": 68.2,
+        "interior_defense": 60.4,
+        "rebounding": 63.6,
+        "speed": 64.9,
+        "strength": 64.1,
+        "stamina": 67.0
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_04",
+      "first_name": "Ethan",
+      "last_name": "Green",
+      "jersey": 2,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 89.4,
+        "finishing": 69.6,
+        "ball_handling": 60.7,
+        "passing": 58.4,
+        "perimeter_defense": 67.4,
+        "interior_defense": 69.2,
+        "rebounding": 68.8,
+        "speed": 74.9,
+        "strength": 57.9,
+        "stamina": 65.3
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_05",
+      "first_name": "Quinn",
+      "last_name": "Cole",
+      "jersey": 26,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 52.1,
+        "finishing": 47.0,
+        "ball_handling": 51.6,
+        "passing": 47.2,
+        "perimeter_defense": 53.6,
+        "interior_defense": 50.8,
+        "rebounding": 46.7,
+        "speed": 54.6,
+        "strength": 54.7,
+        "stamina": 50.5
+      },
+      "potential": 58.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_06",
+      "first_name": "Bronny",
+      "last_name": "Marshall",
+      "jersey": 30,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 179
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.2,
+        "finishing": 67.7,
+        "ball_handling": 65.8,
+        "passing": 64.6,
+        "perimeter_defense": 83.4,
+        "interior_defense": 68.2,
+        "rebounding": 59.7,
+        "speed": 64.7,
+        "strength": 65.0,
+        "stamina": 66.1
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_07",
+      "first_name": "Jalen",
+      "last_name": "Stewart",
+      "jersey": 33,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 179
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 76.6,
+        "finishing": 71.0,
+        "ball_handling": 65.1,
+        "passing": 53.1,
+        "perimeter_defense": 72.8,
+        "interior_defense": 59.5,
+        "rebounding": 60.5,
+        "speed": 57.2,
+        "strength": 65.4,
+        "stamina": 57.6
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_08",
+      "first_name": "Hakeem",
+      "last_name": "Wright",
+      "jersey": 1,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.8,
+        "finishing": 59.3,
+        "ball_handling": 55.7,
+        "passing": 60.5,
+        "perimeter_defense": 73.9,
+        "interior_defense": 52.8,
+        "rebounding": 62.8,
+        "speed": 57.9,
+        "strength": 58.2,
+        "stamina": 62.9
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_09",
+      "first_name": "Bronny",
+      "last_name": "Weaver",
+      "jersey": 21,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 60.9,
+        "ball_handling": 72.2,
+        "passing": 73.7,
+        "perimeter_defense": 61.8,
+        "interior_defense": 56.2,
+        "rebounding": 56.4,
+        "speed": 58.9,
+        "strength": 53.5,
+        "stamina": 62.2
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_10",
+      "first_name": "Sam",
+      "last_name": "Young",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 182
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.6,
+        "finishing": 77.1,
+        "ball_handling": 65.0,
+        "passing": 64.5,
+        "perimeter_defense": 69.6,
+        "interior_defense": 60.1,
+        "rebounding": 74.6,
+        "speed": 65.4,
+        "strength": 79.1,
+        "stamina": 61.7
+      },
+      "potential": 80.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_11",
+      "first_name": "Hayden",
+      "last_name": "Cruz",
+      "jersey": 32,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 69.7,
+        "ball_handling": 72.0,
+        "passing": 86.2,
+        "perimeter_defense": 67.1,
+        "interior_defense": 69.9,
+        "rebounding": 66.0,
+        "speed": 73.6,
+        "strength": 55.0,
+        "stamina": 72.2
+      },
+      "potential": 83.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_12",
+      "first_name": "Ian",
+      "last_name": "Taylor",
+      "jersey": 20,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 185
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 63.7,
+        "ball_handling": 58.6,
+        "passing": 74.4,
+        "perimeter_defense": 73.5,
+        "interior_defense": 71.0,
+        "rebounding": 64.4,
+        "speed": 59.5,
+        "strength": 73.3,
+        "stamina": 62.5
+      },
+      "potential": 76.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ruston_tech_2025_13",
+      "first_name": "Rashad",
+      "last_name": "Phillips",
+      "jersey": 4,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 71.0,
+        "ball_handling": 63.0,
+        "passing": 67.9,
+        "perimeter_defense": 74.4,
+        "interior_defense": 63.8,
+        "rebounding": 62.1,
+        "speed": 67.5,
+        "strength": 73.5,
+        "stamina": 68.1
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

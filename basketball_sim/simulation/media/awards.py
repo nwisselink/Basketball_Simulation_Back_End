@@ -118,7 +118,7 @@ def coaches(season):
         r = season.records[t]
         above = season.srs.get(t, 0) - my - slope * (talent[t] - mx)
         rows.append({
-            "id": None, "name": (season.rosters[t].get("coach") or {}).get("name") or "Head Coach", "team": t,
+            "id": None, "name": f"{season.teams_meta[t]['name']} Head Coach", "team": t,
             "conference": season.team_conf[t], "record": f"{r.w}-{r.l}", "above_expected": round(above, 1),
             # Coaches of winners get the votes, and nationally only winners of note do
             "conf_value": above + 8 * r.conf_pct + 4 * r.win_pct,

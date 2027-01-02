@@ -71,7 +71,7 @@ def test_tournament_names(isolated_data):
 
 
 def test_remove_an_upload(isolated_data):
-    key = league_names.save_upload(as_file(teams={"duke": {"name": "Dookies"}}))
+    key = league_names.save_upload(as_file(teams={"durham": {"name": "Dookies"}}))
     league_names.remove_upload(key)
     assert set(league_names.packs()) == {"default"}
     for other in (key, "default", "real", "../default"):
@@ -96,13 +96,13 @@ def test_names_change_nothing_else(isolated_data):
 def test_upload(isolated_data):
     key = league_names.save_upload(as_file(
         league={"short_name": "XYZ"}, conferences={"acc": {"short_name": "My Conf"}},
-        teams={"duke": {"name": "Dookies", "colors": ["#00ff00", "#000000"]}}))
+        teams={"durham": {"name": "Dookies", "colors": ["#00ff00", "#000000"]}}))
     assert league_names.packs()[key] == "Mine"
     names = league_names.load(key)
-    assert names["teams"]["duke"]["name"] == "Dookies" and names["teams"]["duke"]["colors"] == ["#00FF00", "#000000"]
-    assert names["teams"]["kansas"] == league_names.load()["teams"]["kansas"]  # left out: the default
+    assert names["teams"]["durham"]["name"] == "Dookies" and names["teams"]["durham"]["colors"] == ["#00FF00", "#000000"]
+    assert names["teams"]["lawrence"] == league_names.load()["teams"]["lawrence"]  # left out: the default
     c = start(names)
-    assert c.team_name("duke") == c.season.teams["duke"].name == "Dookies"
+    assert c.team_name("durham") == c.season.teams["durham"].name == "Dookies"
     assert c.league_name == "XYZ" and c.season.conferences["acc"]["short_name"] == "My Conf"
     # The files that come with the game can't be replaced by an upload
     before = (league_names.folder() / "default.json").read_bytes()
@@ -114,10 +114,10 @@ def test_upload(isolated_data):
 @pytest.mark.parametrize("raw,problem", [
     (b"not json", "valid JSON"), (b"[]", "names file"), (b'{"schema": "other"}', "names file"),
     (as_file(), "doesn't name"), (as_file(teams={"dook": {"name": "X"}}), "Unknown team ids: dook"),
-    (as_file(teams=["duke"]), "laid out"), (as_file(teams={"duke": {"name": ""}}), "duke name"),
-    (as_file(teams={"duke": {"colors": ["red", "blue"]}}), "duke colors"),
-    (as_file(teams={"duke": {"name": "Same"}, "kansas": {"name": "same"}}), "same name"),
-    (as_file(teams={"duke": {"name": "x" * 200}}), "longer"),
+    (as_file(teams=["durham"]), "laid out"), (as_file(teams={"durham": {"name": ""}}), "durham name"),
+    (as_file(teams={"durham": {"colors": ["red", "blue"]}}), "durham colors"),
+    (as_file(teams={"durham": {"name": "Same"}, "lawrence": {"name": "same"}}), "same name"),
+    (as_file(teams={"durham": {"name": "x" * 200}}), "longer"),
 ])
 def test_bad_uploads_say_why(isolated_data, raw, problem):
     files = sorted(league_names.folder().iterdir())
@@ -131,7 +131,7 @@ def test_switching_in_a_career(isolated_data):
     c.set_names(league_names.load("real"))
     assert c.league_name == "NCAA" and c.team_name(c.team_id) == league_names.base()["teams"][c.team_id]["name"]
     again = Career.load(c.store)
-    assert again.names["title"] == "Real teams" and again.team_name("duke") == "Duke"
+    assert again.names["title"] == "Real teams" and again.team_name("durham") == "Duke"
 
 
 def test_older_saves_keep_the_real_names(isolated_data):
@@ -145,4 +145,4 @@ def test_older_saves_keep_the_real_names(isolated_data):
     c.sim_rest_of_season()
     c.begin_offseason()
     c.finish_offseason()
-    assert c.team_name("duke") == "Duke"
+    assert c.team_name("durham") == "Duke"

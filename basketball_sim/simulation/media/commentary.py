@@ -309,6 +309,27 @@ class _Day:
             self.add(45, "tournament", f"{len(crowned)} more tickets punched",
                      "Automatic bids for " + _list(f"{self.name(t, False)} ({short(conf)})" for conf, t in crowned) + ".", *[t for _, t in crowned])
 
+    def events(self):
+        """Early-season tournaments and challenges that ended today."""
+        for g in self.games:
+            if g.get("event_round") == "Championship":
+                w, l, mine = g["w"], g["l"], self.me in (g["w"], g["l"])
+                self.add(75 if mine else 58, "title", f"{self.name(w)} wins the {g['event_name']}",
+                         f"{self.name(w, False)} beat {self.name(l)}, {self.score(g)}, for the trophy. {self.star_text(w)}", w, l, a=w, b=l)
+        for event in {g["event"]: g for g in self.games if g.get("event_kind") == "challenge"}.values():
+            rows = [g for g in self.season.schedule if g.get("event") == event["event"]]
+            if not all(g.get("winner") for g in rows):
+                continue
+            wins = {}
+            for g in rows:
+                for t in (g["home"], g["away"]):
+                    c = self.season.team_conf[t]
+                    wins[c] = wins.get(c, 0) + (t == g["winner"])
+            (a, x), (b, y) = sorted(wins.items(), key=lambda i: -i[1])
+            short = {c: self.season.conferences[c]["short_name"] for c in wins}
+            self.add(57, "conference", f"The {event['event_name']} ends in a tie" if x == y else f"The {short[a]} wins the {event['event_name']}",
+                     f"{short[a]} {x}, {short[b]} {y}.")
+
     def selection(self):
         seeds = self.season.ncaa.get("seeds")
         if not seeds or self.before["seeded"]:
@@ -377,6 +398,7 @@ class _Day:
         self.poll()
         self.weekly()
         self.recruiting()
+        self.events()
         self.conference_tournaments()
         self.selection()
         self.ncaa()
@@ -445,7 +467,7 @@ def write_preseason(career):
 
 
 def write_draft(career, entry, declared):
-    """The morning after the NBA Draft. entry: {"year", "picks"}. declared: underclassmen who left."""
+    """The morning after the Pro Basketball Draft. entry: {"year", "picks"}. declared: underclassmen who left."""
     picks, items = entry["picks"], []
 
     def school(t):
@@ -457,13 +479,13 @@ def write_draft(career, entry, declared):
     if picks:
         first = picks[0]
         rest = _list([f"{p['name']} ({school(p['team'])})" for p in picks[1:5]])
-        add("draft", f"{first['name']} goes No. 1", f"The {first['nba_team']} take the {school(first['team'])} {first['position']}. "
+        add("draft", f"{first['name']} goes No. 1", f"The {first['pro_team']} take the {school(first['team'])} {first['position']}. "
             f"Next off the board: {rest}.", *dict.fromkeys(p["team"] for p in picks[:5]))
     me = career.team_id
     mine = [p for p in picks if p["team"] == me]
     if mine:
         add("you", f"{len(mine)} drafted from {school(me)}", "; ".join(
-            f"{p['name']} went {ordinal(p['pick'])} to the {p['nba_team']}" for p in mine) + ".", me)
+            f"{p['name']} went {ordinal(p['pick'])} to the {p['pro_team']}" for p in mine) + ".", me)
     counts = {}
     for p in picks:
         counts[p["team"]] = counts.get(p["team"], 0) + 1
@@ -480,4 +502,4 @@ def write_draft(career, entry, declared):
         add("draft", f"{len(unlucky)} who left early go undrafted" if len(unlucky) > 1 else "One who left early goes undrafted",
             f"{best['name']} of {school(best['team'])} is among those still looking for a job." if len(unlucky) > 1 else
             f"{best['name']} of {school(best['team'])} is still looking for a job.", best["team"])
-    _publish(career.media, {"date": f"{entry['year']}-06-25", "title": f"{entry['year']} NBA Draft", "items": items, "quotes": []})
+    _publish(career.media, {"date": f"{entry['year']}-06-25", "title": f"{entry['year']} Pro Basketball Draft", "items": items, "quotes": []})

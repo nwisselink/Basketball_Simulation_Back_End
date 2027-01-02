@@ -7,981 +7,13 @@
     "strip_non_alphanumeric": true
   },
   "aliases": {
-    "abilene_christian": [
+    "abilene_plains": [
       "Abilene Christian",
       "Abilene Christian Wildcats",
       "Abilene Christian University",
       "ACU"
     ],
-    "air_force": [
-      "Air Force",
-      "Air Force Falcons",
-      "United States Air Force Academy",
-      "AF",
-      "USAFA"
-    ],
-    "akron": [
-      "Akron",
-      "Akron Zips",
-      "University of Akron",
-      "AKR"
-    ],
-    "alabama": [
-      "Alabama",
-      "Alabama Crimson Tide",
-      "University of Alabama",
-      "ALA",
-      "Bama"
-    ],
-    "alabama_am": [
-      "Alabama A&M",
-      "Alabama A&M Bulldogs",
-      "Alabama A&M University",
-      "AAMU"
-    ],
-    "alabama_state": [
-      "Alabama State",
-      "Alabama State Hornets",
-      "Alabama State University",
-      "ALST",
-      "Alabama St."
-    ],
-    "albany": [
-      "UAlbany",
-      "UAlbany Great Danes",
-      "University at Albany",
-      "ALB",
-      "Albany",
-      "Albany (NY)"
-    ],
-    "alcorn_state": [
-      "Alcorn State",
-      "Alcorn State Braves",
-      "Alcorn State University",
-      "ALCN",
-      "Alcorn",
-      "Alcorn St."
-    ],
-    "american": [
-      "American",
-      "American Eagles",
-      "American University",
-      "AMER"
-    ],
-    "appalachian_state": [
-      "Appalachian State",
-      "Appalachian State Mountaineers",
-      "Appalachian State University",
-      "APP",
-      "App State",
-      "Appalachian St."
-    ],
-    "arizona": [
-      "Arizona",
-      "Arizona Wildcats",
-      "University of Arizona",
-      "ARIZ"
-    ],
-    "arizona_state": [
-      "Arizona State",
-      "Arizona State Sun Devils",
-      "Arizona State University",
-      "ASU",
-      "Arizona St."
-    ],
-    "arkansas": [
-      "Arkansas",
-      "Arkansas Razorbacks",
-      "University of Arkansas",
-      "ARK"
-    ],
-    "arkansas_pine_bluff": [
-      "Arkansas-Pine Bluff",
-      "Arkansas-Pine Bluff Golden Lions",
-      "University of Arkansas at Pine Bluff",
-      "UAPB",
-      "Arkansas Pine Bluff"
-    ],
-    "arkansas_state": [
-      "Arkansas State",
-      "Arkansas State Red Wolves",
-      "Arkansas State University",
-      "ARST",
-      "Arkansas St."
-    ],
-    "army": [
-      "Army",
-      "Army Black Knights",
-      "United States Military Academy",
-      "ARMY",
-      "Army West Point"
-    ],
-    "auburn": [
-      "Auburn",
-      "Auburn Tigers",
-      "Auburn University",
-      "AUB"
-    ],
-    "austin_peay": [
-      "Austin Peay",
-      "Austin Peay Governors",
-      "Austin Peay State University",
-      "APSU"
-    ],
-    "ball_state": [
-      "Ball State",
-      "Ball State Cardinals",
-      "Ball State University",
-      "BALL",
-      "Ball St."
-    ],
-    "baylor": [
-      "Baylor",
-      "Baylor Bears",
-      "Baylor University",
-      "BAY"
-    ],
-    "bellarmine": [
-      "Bellarmine",
-      "Bellarmine Knights",
-      "Bellarmine University",
-      "BELL"
-    ],
-    "belmont": [
-      "Belmont",
-      "Belmont Bruins",
-      "Belmont University",
-      "BEL"
-    ],
-    "bethune_cookman": [
-      "Bethune-Cookman",
-      "Bethune-Cookman Wildcats",
-      "Bethune-Cookman University",
-      "BCU",
-      "Bethune Cookman"
-    ],
-    "binghamton": [
-      "Binghamton",
-      "Binghamton Bearcats",
-      "Binghamton University",
-      "BING"
-    ],
-    "boise_state": [
-      "Boise State",
-      "Boise State Broncos",
-      "Boise State University",
-      "BSU",
-      "Boise St."
-    ],
-    "boston_college": [
-      "Boston College",
-      "Boston College Eagles",
-      "BC"
-    ],
-    "boston_university": [
-      "Boston University",
-      "Boston University Terriers",
-      "BU"
-    ],
-    "bowling_green": [
-      "Bowling Green",
-      "Bowling Green Falcons",
-      "Bowling Green State University",
-      "BGSU",
-      "Bowling Green State"
-    ],
-    "bradley": [
-      "Bradley",
-      "Bradley Braves",
-      "Bradley University",
-      "BRAD"
-    ],
-    "brown": [
-      "Brown",
-      "Brown Bears",
-      "Brown University",
-      "BRWN"
-    ],
-    "bryant": [
-      "Bryant",
-      "Bryant Bulldogs",
-      "Bryant University",
-      "BRY"
-    ],
-    "bucknell": [
-      "Bucknell",
-      "Bucknell Bison",
-      "Bucknell University",
-      "BUCK"
-    ],
-    "buffalo": [
-      "Buffalo",
-      "Buffalo Bulls",
-      "University at Buffalo",
-      "BUFF",
-      "UB"
-    ],
-    "butler": [
-      "Butler",
-      "Butler Bulldogs",
-      "Butler University",
-      "BUT"
-    ],
-    "byu": [
-      "BYU",
-      "BYU Cougars",
-      "Brigham Young University",
-      "Brigham Young"
-    ],
-    "cal_poly": [
-      "Cal Poly",
-      "Cal Poly Mustangs",
-      "California Polytechnic State University",
-      "CP",
-      "Cal Poly SLO"
-    ],
-    "cal_state_bakersfield": [
-      "Cal State Bakersfield",
-      "Cal State Bakersfield Roadrunners",
-      "California State University, Bakersfield",
-      "CSUB",
-      "CSU Bakersfield",
-      "Bakersfield"
-    ],
-    "cal_state_fullerton": [
-      "Cal State Fullerton",
-      "Cal State Fullerton Titans",
-      "California State University, Fullerton",
-      "CSUF",
-      "CSU Fullerton",
-      "Fullerton"
-    ],
-    "cal_state_northridge": [
-      "Cal State Northridge",
-      "Cal State Northridge Matadors",
-      "California State University, Northridge",
-      "CSUN",
-      "CSU Northridge",
-      "Northridge"
-    ],
-    "california": [
-      "California",
-      "California Golden Bears",
-      "University of California, Berkeley",
-      "CAL",
-      "Cal",
-      "UC Berkeley",
-      "Cal Berkeley"
-    ],
-    "california_baptist": [
-      "California Baptist",
-      "California Baptist Lancers",
-      "California Baptist University",
-      "CBU",
-      "Cal Baptist"
-    ],
-    "campbell": [
-      "Campbell",
-      "Campbell Fighting Camels",
-      "Campbell University",
-      "CAM"
-    ],
-    "canisius": [
-      "Canisius",
-      "Canisius Golden Griffins",
-      "Canisius University",
-      "CAN"
-    ],
-    "central_arkansas": [
-      "Central Arkansas",
-      "Central Arkansas Bears",
-      "University of Central Arkansas",
-      "UCA"
-    ],
-    "central_connecticut": [
-      "Central Connecticut",
-      "Central Connecticut Blue Devils",
-      "Central Connecticut State University",
-      "CCSU",
-      "Central Connecticut State",
-      "Central Conn. St."
-    ],
-    "central_michigan": [
-      "Central Michigan",
-      "Central Michigan Chippewas",
-      "Central Michigan University",
-      "CMU"
-    ],
-    "charleston": [
-      "Charleston",
-      "Charleston Cougars",
-      "College of Charleston",
-      "COFC",
-      "CofC",
-      "Charleston (SC)"
-    ],
-    "charleston_southern": [
-      "Charleston Southern",
-      "Charleston Southern Buccaneers",
-      "Charleston Southern University",
-      "CHSO"
-    ],
-    "charlotte": [
-      "Charlotte",
-      "Charlotte 49ers",
-      "University of North Carolina at Charlotte",
-      "CLT",
-      "UNC Charlotte"
-    ],
-    "chattanooga": [
-      "Chattanooga",
-      "Chattanooga Mocs",
-      "University of Tennessee at Chattanooga",
-      "UTC",
-      "UT Chattanooga",
-      "Tennessee-Chattanooga"
-    ],
-    "chicago_state": [
-      "Chicago State",
-      "Chicago State Cougars",
-      "Chicago State University",
-      "CHST",
-      "Chicago St."
-    ],
-    "cincinnati": [
-      "Cincinnati",
-      "Cincinnati Bearcats",
-      "University of Cincinnati",
-      "CIN",
-      "Cincy"
-    ],
-    "clemson": [
-      "Clemson",
-      "Clemson Tigers",
-      "Clemson University",
-      "CLEM"
-    ],
-    "cleveland_state": [
-      "Cleveland State",
-      "Cleveland State Vikings",
-      "Cleveland State University",
-      "CLEV",
-      "Cleveland St."
-    ],
-    "coastal_carolina": [
-      "Coastal Carolina",
-      "Coastal Carolina Chanticleers",
-      "Coastal Carolina University",
-      "CCU"
-    ],
-    "colgate": [
-      "Colgate",
-      "Colgate Raiders",
-      "Colgate University",
-      "COLG"
-    ],
-    "colorado": [
-      "Colorado",
-      "Colorado Buffaloes",
-      "University of Colorado Boulder",
-      "COLO",
-      "Buffs"
-    ],
-    "colorado_state": [
-      "Colorado State",
-      "Colorado State Rams",
-      "Colorado State University",
-      "CSU",
-      "Colorado St."
-    ],
-    "columbia": [
-      "Columbia",
-      "Columbia Lions",
-      "Columbia University",
-      "CLMB"
-    ],
-    "coppin_state": [
-      "Coppin State",
-      "Coppin State Eagles",
-      "Coppin State University",
-      "COPP",
-      "Coppin St."
-    ],
-    "cornell": [
-      "Cornell",
-      "Cornell Big Red",
-      "Cornell University",
-      "COR"
-    ],
-    "creighton": [
-      "Creighton",
-      "Creighton Bluejays",
-      "Creighton University",
-      "CREI"
-    ],
-    "dartmouth": [
-      "Dartmouth",
-      "Dartmouth Big Green",
-      "Dartmouth College",
-      "DART"
-    ],
-    "davidson": [
-      "Davidson",
-      "Davidson Wildcats",
-      "Davidson College",
-      "DAV"
-    ],
-    "dayton": [
-      "Dayton",
-      "Dayton Flyers",
-      "University of Dayton",
-      "DAY"
-    ],
-    "delaware": [
-      "Delaware",
-      "Delaware Fightin' Blue Hens",
-      "University of Delaware",
-      "DEL",
-      "Blue Hens"
-    ],
-    "delaware_state": [
-      "Delaware State",
-      "Delaware State Hornets",
-      "Delaware State University",
-      "DSU",
-      "Delaware St."
-    ],
-    "denver": [
-      "Denver",
-      "Denver Pioneers",
-      "University of Denver",
-      "DEN"
-    ],
-    "depaul": [
-      "DePaul",
-      "DePaul Blue Demons",
-      "DePaul University",
-      "DEP"
-    ],
-    "detroit_mercy": [
-      "Detroit Mercy",
-      "Detroit Mercy Titans",
-      "University of Detroit Mercy",
-      "DET",
-      "Detroit"
-    ],
-    "drake": [
-      "Drake",
-      "Drake Bulldogs",
-      "Drake University",
-      "DRKE"
-    ],
-    "drexel": [
-      "Drexel",
-      "Drexel Dragons",
-      "Drexel University",
-      "DREX"
-    ],
-    "duke": [
-      "Duke",
-      "Duke Blue Devils",
-      "Duke University",
-      "DUKE"
-    ],
-    "duquesne": [
-      "Duquesne",
-      "Duquesne Dukes",
-      "Duquesne University",
-      "DUQ"
-    ],
-    "east_carolina": [
-      "East Carolina",
-      "East Carolina Pirates",
-      "East Carolina University",
-      "ECU"
-    ],
-    "east_tennessee_state": [
-      "East Tennessee State",
-      "East Tennessee State Buccaneers",
-      "East Tennessee State University",
-      "ETSU",
-      "East Tennessee St.",
-      "East Tenn. St."
-    ],
-    "east_texas_am": [
-      "East Texas A&M",
-      "East Texas A&M Lions",
-      "East Texas A&M University",
-      "ETAM",
-      "Texas A&M-Commerce",
-      "A&M-Commerce"
-    ],
-    "eastern_illinois": [
-      "Eastern Illinois",
-      "Eastern Illinois Panthers",
-      "Eastern Illinois University",
-      "EIU"
-    ],
-    "eastern_kentucky": [
-      "Eastern Kentucky",
-      "Eastern Kentucky Colonels",
-      "Eastern Kentucky University",
-      "EKU"
-    ],
-    "eastern_michigan": [
-      "Eastern Michigan",
-      "Eastern Michigan Eagles",
-      "Eastern Michigan University",
-      "EMU"
-    ],
-    "eastern_washington": [
-      "Eastern Washington",
-      "Eastern Washington Eagles",
-      "Eastern Washington University",
-      "EWU"
-    ],
-    "elon": [
-      "Elon",
-      "Elon Phoenix",
-      "Elon University",
-      "ELON"
-    ],
-    "evansville": [
-      "Evansville",
-      "Evansville Purple Aces",
-      "University of Evansville",
-      "EVAN"
-    ],
-    "fairfield": [
-      "Fairfield",
-      "Fairfield Stags",
-      "Fairfield University",
-      "FAIR"
-    ],
-    "fairleigh_dickinson": [
-      "Fairleigh Dickinson",
-      "Fairleigh Dickinson Knights",
-      "Fairleigh Dickinson University",
-      "FDU"
-    ],
-    "fiu": [
-      "FIU",
-      "FIU Panthers",
-      "Florida International University",
-      "Florida International"
-    ],
-    "florida": [
-      "Florida",
-      "Florida Gators",
-      "University of Florida",
-      "FLA",
-      "UF"
-    ],
-    "florida_am": [
-      "Florida A&M",
-      "Florida A&M Rattlers",
-      "Florida A&M University",
-      "FAMU"
-    ],
-    "florida_atlantic": [
-      "Florida Atlantic",
-      "Florida Atlantic Owls",
-      "Florida Atlantic University",
-      "FAU"
-    ],
-    "florida_gulf_coast": [
-      "Florida Gulf Coast",
-      "Florida Gulf Coast Eagles",
-      "Florida Gulf Coast University",
-      "FGCU"
-    ],
-    "florida_state": [
-      "Florida State",
-      "Florida State Seminoles",
-      "Florida State University",
-      "FSU",
-      "Florida St.",
-      "Florida St"
-    ],
-    "fordham": [
-      "Fordham",
-      "Fordham Rams",
-      "Fordham University",
-      "FOR"
-    ],
-    "fresno_state": [
-      "Fresno State",
-      "Fresno State Bulldogs",
-      "California State University, Fresno",
-      "FRES",
-      "Fresno St."
-    ],
-    "furman": [
-      "Furman",
-      "Furman Paladins",
-      "Furman University",
-      "FUR"
-    ],
-    "gardner_webb": [
-      "Gardner-Webb",
-      "Gardner-Webb Runnin' Bulldogs",
-      "Gardner-Webb University",
-      "GWEB",
-      "Gardner Webb"
-    ],
-    "george_mason": [
-      "George Mason",
-      "George Mason Patriots",
-      "George Mason University",
-      "GMU"
-    ],
-    "george_washington": [
-      "George Washington",
-      "George Washington Revolutionaries",
-      "George Washington University",
-      "GW",
-      "GWU"
-    ],
-    "georgetown": [
-      "Georgetown",
-      "Georgetown Hoyas",
-      "Georgetown University",
-      "GTWN"
-    ],
-    "georgia": [
-      "Georgia",
-      "Georgia Bulldogs",
-      "University of Georgia",
-      "UGA"
-    ],
-    "georgia_southern": [
-      "Georgia Southern",
-      "Georgia Southern Eagles",
-      "Georgia Southern University",
-      "GASO"
-    ],
-    "georgia_state": [
-      "Georgia State",
-      "Georgia State Panthers",
-      "Georgia State University",
-      "GAST",
-      "Georgia St."
-    ],
-    "georgia_tech": [
-      "Georgia Tech",
-      "Georgia Tech Yellow Jackets",
-      "Georgia Institute of Technology",
-      "GT"
-    ],
-    "gonzaga": [
-      "Gonzaga",
-      "Gonzaga Bulldogs",
-      "Gonzaga University",
-      "GONZ",
-      "Zags"
-    ],
-    "grambling_state": [
-      "Grambling State",
-      "Grambling State Tigers",
-      "Grambling State University",
-      "GRAM",
-      "Grambling",
-      "Grambling St."
-    ],
-    "grand_canyon": [
-      "Grand Canyon",
-      "Grand Canyon Antelopes",
-      "Grand Canyon University",
-      "GCU",
-      "Lopes"
-    ],
-    "green_bay": [
-      "Green Bay",
-      "Green Bay Phoenix",
-      "University of Wisconsin-Green Bay",
-      "GB",
-      "UW-Green Bay",
-      "Wisconsin-Green Bay"
-    ],
-    "hampton": [
-      "Hampton",
-      "Hampton Pirates",
-      "Hampton University",
-      "HAMP"
-    ],
-    "harvard": [
-      "Harvard",
-      "Harvard Crimson",
-      "Harvard University",
-      "HARV"
-    ],
-    "hawaii": [
-      "Hawaii",
-      "Hawaii Rainbow Warriors",
-      "University of Hawaii at Manoa",
-      "HAW",
-      "Hawai'i"
-    ],
-    "high_point": [
-      "High Point",
-      "High Point Panthers",
-      "High Point University",
-      "HPU"
-    ],
-    "hofstra": [
-      "Hofstra",
-      "Hofstra Pride",
-      "Hofstra University",
-      "HOF"
-    ],
-    "holy_cross": [
-      "Holy Cross",
-      "Holy Cross Crusaders",
-      "College of the Holy Cross",
-      "HC"
-    ],
-    "houston": [
-      "Houston",
-      "Houston Cougars",
-      "University of Houston",
-      "HOU"
-    ],
-    "houston_christian": [
-      "Houston Christian",
-      "Houston Christian Huskies",
-      "Houston Christian University",
-      "HCU",
-      "Houston Baptist"
-    ],
-    "howard": [
-      "Howard",
-      "Howard Bison",
-      "Howard University",
-      "HOW"
-    ],
-    "idaho": [
-      "Idaho",
-      "Idaho Vandals",
-      "University of Idaho",
-      "IDHO"
-    ],
-    "idaho_state": [
-      "Idaho State",
-      "Idaho State Bengals",
-      "Idaho State University",
-      "IDST",
-      "Idaho St."
-    ],
-    "illinois": [
-      "Illinois",
-      "Illinois Fighting Illini",
-      "University of Illinois Urbana-Champaign",
-      "ILL",
-      "Illini"
-    ],
-    "illinois_state": [
-      "Illinois State",
-      "Illinois State Redbirds",
-      "Illinois State University",
-      "ILST",
-      "Illinois St."
-    ],
-    "incarnate_word": [
-      "Incarnate Word",
-      "Incarnate Word Cardinals",
-      "University of the Incarnate Word",
-      "UIW"
-    ],
-    "indiana": [
-      "Indiana",
-      "Indiana Hoosiers",
-      "Indiana University Bloomington",
-      "IND",
-      "IU"
-    ],
-    "indiana_state": [
-      "Indiana State",
-      "Indiana State Sycamores",
-      "Indiana State University",
-      "INST",
-      "Indiana St."
-    ],
-    "iona": [
-      "Iona",
-      "Iona Gaels",
-      "Iona University",
-      "IONA"
-    ],
-    "iowa": [
-      "Iowa",
-      "Iowa Hawkeyes",
-      "University of Iowa",
-      "IOWA"
-    ],
-    "iowa_state": [
-      "Iowa State",
-      "Iowa State Cyclones",
-      "Iowa State University",
-      "ISU",
-      "Iowa St."
-    ],
-    "iu_indianapolis": [
-      "IU Indianapolis",
-      "IU Indianapolis Jaguars",
-      "Indiana University Indianapolis",
-      "IUI",
-      "IU Indy",
-      "IUPUI"
-    ],
-    "jackson_state": [
-      "Jackson State",
-      "Jackson State Tigers",
-      "Jackson State University",
-      "JKST",
-      "Jackson St."
-    ],
-    "jacksonville": [
-      "Jacksonville",
-      "Jacksonville Dolphins",
-      "Jacksonville University",
-      "JAX"
-    ],
-    "jacksonville_state": [
-      "Jacksonville State",
-      "Jacksonville State Gamecocks",
-      "Jacksonville State University",
-      "JVST",
-      "Jax State",
-      "Jacksonville St."
-    ],
-    "james_madison": [
-      "James Madison",
-      "James Madison Dukes",
-      "James Madison University",
-      "JMU"
-    ],
-    "kansas": [
-      "Kansas",
-      "Kansas Jayhawks",
-      "University of Kansas",
-      "KU"
-    ],
-    "kansas_city": [
-      "Kansas City",
-      "Kansas City Roos",
-      "University of Missouri-Kansas City",
-      "KC",
-      "UMKC",
-      "Missouri-Kansas City"
-    ],
-    "kansas_state": [
-      "Kansas State",
-      "Kansas State Wildcats",
-      "Kansas State University",
-      "KSU",
-      "K-State",
-      "Kansas St."
-    ],
-    "kennesaw_state": [
-      "Kennesaw State",
-      "Kennesaw State Owls",
-      "Kennesaw State University",
-      "KENN",
-      "Kennesaw St."
-    ],
-    "kent_state": [
-      "Kent State",
-      "Kent State Golden Flashes",
-      "Kent State University",
-      "KENT",
-      "Kent St."
-    ],
-    "kentucky": [
-      "Kentucky",
-      "Kentucky Wildcats",
-      "University of Kentucky",
-      "UK"
-    ],
-    "la_salle": [
-      "La Salle",
-      "La Salle Explorers",
-      "La Salle University",
-      "LAS",
-      "LaSalle"
-    ],
-    "lafayette": [
-      "Lafayette",
-      "Lafayette Leopards",
-      "Lafayette College",
-      "LAF"
-    ],
-    "lamar": [
-      "Lamar",
-      "Lamar Cardinals",
-      "Lamar University",
-      "LAM"
-    ],
-    "le_moyne": [
-      "Le Moyne",
-      "Le Moyne Dolphins",
-      "Le Moyne College",
-      "LEM",
-      "LeMoyne"
-    ],
-    "lehigh": [
-      "Lehigh",
-      "Lehigh Mountain Hawks",
-      "Lehigh University",
-      "LEH"
-    ],
-    "liberty": [
-      "Liberty",
-      "Liberty Flames",
-      "Liberty University",
-      "LIB"
-    ],
-    "lindenwood": [
-      "Lindenwood",
-      "Lindenwood Lions",
-      "Lindenwood University",
-      "LIN"
-    ],
-    "lipscomb": [
-      "Lipscomb",
-      "Lipscomb Bisons",
-      "Lipscomb University",
-      "LIP"
-    ],
-    "little_rock": [
-      "Little Rock",
-      "Little Rock Trojans",
-      "University of Arkansas at Little Rock",
-      "LR",
-      "UALR",
-      "Arkansas-Little Rock"
-    ],
-    "liu": [
-      "LIU",
-      "LIU Sharks",
-      "Long Island University",
-      "Long Island",
-      "LIU Brooklyn"
-    ],
-    "long_beach_state": [
-      "Long Beach State",
-      "Long Beach State Beach",
-      "California State University, Long Beach",
-      "LBSU",
-      "Long Beach St.",
-      "Cal State Long Beach"
-    ],
-    "longwood": [
-      "Longwood",
-      "Longwood Lancers",
-      "Longwood University",
-      "LONG"
-    ],
-    "louisiana": [
+    "acadiana": [
       "Louisiana",
       "Louisiana Ragin' Cajuns",
       "University of Louisiana at Lafayette",
@@ -991,38 +23,84 @@
       "UL Lafayette",
       "ULL"
     ],
-    "louisiana_monroe": [
-      "Louisiana-Monroe",
-      "Louisiana-Monroe Warhawks",
-      "University of Louisiana at Monroe",
-      "ULM",
-      "Louisiana Monroe",
-      "UL Monroe"
+    "air_capital_state": [
+      "Wichita State",
+      "Wichita State Shockers",
+      "Wichita State University",
+      "WICH",
+      "Wichita St."
     ],
-    "louisiana_tech": [
-      "Louisiana Tech",
-      "Louisiana Tech Bulldogs",
-      "Louisiana Tech University",
-      "LT",
-      "La. Tech"
+    "alamo_heights": [
+      "Incarnate Word",
+      "Incarnate Word Cardinals",
+      "University of the Incarnate Word",
+      "UIW"
     ],
-    "louisville": [
-      "Louisville",
-      "Louisville Cardinals",
-      "University of Louisville",
-      "LOU",
-      "UofL"
+    "albuquerque": [
+      "New Mexico",
+      "New Mexico Lobos",
+      "University of New Mexico",
+      "UNM"
     ],
-    "loyola_chicago": [
-      "Loyola Chicago",
-      "Loyola Chicago Ramblers",
-      "Loyola University Chicago",
-      "LUC",
-      "Loyola (IL)",
-      "Loyola-Chicago",
-      "Loyola IL"
+    "alcala_park": [
+      "San Diego",
+      "San Diego Toreros",
+      "University of San Diego",
+      "USD"
     ],
-    "loyola_maryland": [
+    "allegany_franciscan": [
+      "St. Bonaventure",
+      "St. Bonaventure Bonnies",
+      "St. Bonaventure University",
+      "SBU",
+      "Saint Bonaventure"
+    ],
+    "ames_state": [
+      "Iowa State",
+      "Iowa State Cyclones",
+      "Iowa State University",
+      "ISU",
+      "Iowa St."
+    ],
+    "amherst": [
+      "UMass",
+      "UMass Minutemen",
+      "University of Massachusetts Amherst",
+      "MASS",
+      "Massachusetts",
+      "UMass Amherst"
+    ],
+    "ann_arbor": [
+      "Michigan",
+      "Michigan Wolverines",
+      "University of Michigan",
+      "MICH"
+    ],
+    "athens": [
+      "Georgia",
+      "Georgia Bulldogs",
+      "University of Georgia",
+      "UGA"
+    ],
+    "atlanta_tech": [
+      "Georgia Tech",
+      "Georgia Tech Yellow Jackets",
+      "Georgia Institute of Technology",
+      "GT"
+    ],
+    "austin": [
+      "Texas",
+      "Texas Longhorns",
+      "University of Texas at Austin",
+      "TEX",
+      "UT Austin"
+    ],
+    "back_bay": [
+      "Boston University",
+      "Boston University Terriers",
+      "BU"
+    ],
+    "baltimore_jesuit": [
       "Loyola Maryland",
       "Loyola Maryland Greyhounds",
       "Loyola University Maryland",
@@ -1031,50 +109,360 @@
       "Loyola-Maryland",
       "Loyola MD"
     ],
-    "loyola_marymount": [
-      "Loyola Marymount",
-      "Loyola Marymount Lions",
-      "Loyola Marymount University",
-      "LMU",
-      "Loyola (CA)"
+    "barren_river": [
+      "Western Kentucky",
+      "Western Kentucky Hilltoppers",
+      "Western Kentucky University",
+      "WKU"
     ],
-    "lsu": [
+    "baton_rouge": [
       "LSU",
       "LSU Tigers",
       "Louisiana State University",
       "Louisiana State"
     ],
-    "maine": [
-      "Maine",
-      "Maine Black Bears",
-      "University of Maine",
-      "ME"
+    "bayou_city": [
+      "Houston",
+      "Houston Cougars",
+      "University of Houston",
+      "HOU"
     ],
-    "manhattan": [
-      "Manhattan",
-      "Manhattan Jaspers",
-      "Manhattan University",
-      "MAN"
+    "bayou_city_christian": [
+      "Houston Christian",
+      "Houston Christian Huskies",
+      "Houston Christian University",
+      "HCU",
+      "Houston Baptist"
     ],
-    "marist": [
-      "Marist",
-      "Marist Red Foxes",
-      "Marist University",
-      "MRST"
+    "berkeley": [
+      "California",
+      "California Golden Bears",
+      "University of California, Berkeley",
+      "CAL",
+      "Cal",
+      "UC Berkeley",
+      "Cal Berkeley"
     ],
-    "marquette": [
-      "Marquette",
-      "Marquette Golden Eagles",
-      "Marquette University",
-      "MARQ"
+    "big_shanty_state": [
+      "Kennesaw State",
+      "Kennesaw State Owls",
+      "Kennesaw State University",
+      "KENN",
+      "Kennesaw St."
     ],
-    "marshall": [
-      "Marshall",
-      "Marshall Thundering Herd",
-      "Marshall University",
-      "MRSH"
+    "biscayne": [
+      "FIU",
+      "FIU Panthers",
+      "Florida International University",
+      "Florida International"
     ],
-    "maryland": [
+    "black_swamp": [
+      "Bowling Green",
+      "Bowling Green Falcons",
+      "Bowling Green State University",
+      "BGSU",
+      "Bowling Green State"
+    ],
+    "blacksburg_tech": [
+      "Virginia Tech",
+      "Virginia Tech Hokies",
+      "Virginia Polytechnic Institute and State University",
+      "VT",
+      "Va. Tech"
+    ],
+    "bloomington": [
+      "Indiana",
+      "Indiana Hoosiers",
+      "Indiana University Bloomington",
+      "IND",
+      "IU"
+    ],
+    "blue_ridge": [
+      "UNC Asheville",
+      "UNC Asheville Bulldogs",
+      "University of North Carolina Asheville",
+      "UNCA",
+      "NC-Asheville"
+    ],
+    "bluegrass_eastern": [
+      "Eastern Kentucky",
+      "Eastern Kentucky Colonels",
+      "Eastern Kentucky University",
+      "EKU"
+    ],
+    "bluff_city": [
+      "Memphis",
+      "Memphis Tigers",
+      "University of Memphis",
+      "MEM"
+    ],
+    "boca_raton": [
+      "Florida Atlantic",
+      "Florida Atlantic Owls",
+      "Florida Atlantic University",
+      "FAU"
+    ],
+    "boiling_springs": [
+      "Gardner-Webb",
+      "Gardner-Webb Runnin' Bulldogs",
+      "Gardner-Webb University",
+      "GWEB",
+      "Gardner Webb"
+    ],
+    "boone_county": [
+      "Missouri",
+      "Missouri Tigers",
+      "University of Missouri",
+      "MIZ",
+      "Mizzou"
+    ],
+    "boone_state": [
+      "Appalachian State",
+      "Appalachian State Mountaineers",
+      "Appalachian State University",
+      "APP",
+      "App State",
+      "Appalachian St."
+    ],
+    "boulder": [
+      "Colorado",
+      "Colorado Buffaloes",
+      "University of Colorado Boulder",
+      "COLO",
+      "Buffs"
+    ],
+    "bozeman_state": [
+      "Montana State",
+      "Montana State Bobcats",
+      "Montana State University",
+      "MTST",
+      "Montana St."
+    ],
+    "brazos_baptist": [
+      "Baylor",
+      "Baylor Bears",
+      "Baylor University",
+      "BAY"
+    ],
+    "brew_city": [
+      "Milwaukee",
+      "Milwaukee Panthers",
+      "University of Wisconsin-Milwaukee",
+      "MILW",
+      "UW-Milwaukee",
+      "Wisconsin-Milwaukee"
+    ],
+    "broad_street": [
+      "VCU",
+      "VCU Rams",
+      "Virginia Commonwealth University",
+      "Virginia Commonwealth"
+    ],
+    "brookings_state": [
+      "South Dakota State",
+      "South Dakota State Jackrabbits",
+      "South Dakota State University",
+      "SDST",
+      "South Dakota St."
+    ],
+    "brooklyn": [
+      "LIU",
+      "LIU Sharks",
+      "Long Island University",
+      "Long Island",
+      "LIU Brooklyn"
+    ],
+    "buies_creek": [
+      "Campbell",
+      "Campbell Fighting Camels",
+      "Campbell University",
+      "CAM"
+    ],
+    "bull_city_central": [
+      "North Carolina Central",
+      "North Carolina Central Eagles",
+      "North Carolina Central University",
+      "NCCU",
+      "NC Central",
+      "N.C. Central"
+    ],
+    "burlington": [
+      "Vermont",
+      "Vermont Catamounts",
+      "University of Vermont",
+      "UVM"
+    ],
+    "calhoun_county_state": [
+      "Jacksonville State",
+      "Jacksonville State Gamecocks",
+      "Jacksonville State University",
+      "JVST",
+      "Jax State",
+      "Jacksonville St."
+    ],
+    "cambridge": [
+      "Harvard",
+      "Harvard Crimson",
+      "Harvard University",
+      "HARV"
+    ],
+    "cape_fear": [
+      "UNC Wilmington",
+      "UNC Wilmington Seahawks",
+      "University of North Carolina Wilmington",
+      "UNCW",
+      "NC-Wilmington"
+    ],
+    "cape_girardeau_state": [
+      "Southeast Missouri State",
+      "Southeast Missouri State Redhawks",
+      "Southeast Missouri State University",
+      "SEMO",
+      "Southeast Missouri",
+      "SE Missouri State",
+      "Southeast Missouri St."
+    ],
+    "capitol_hill": [
+      "Seattle U",
+      "Seattle U Redhawks",
+      "Seattle University",
+      "SEA",
+      "Seattle"
+    ],
+    "carbondale": [
+      "Southern Illinois",
+      "Southern Illinois Salukis",
+      "Southern Illinois University Carbondale",
+      "SIU"
+    ],
+    "carrollton": [
+      "West Georgia",
+      "West Georgia Wolves",
+      "University of West Georgia",
+      "UWG"
+    ],
+    "catonsville": [
+      "UMBC",
+      "UMBC Retrievers",
+      "University of Maryland, Baltimore County",
+      "Maryland-Baltimore County"
+    ],
+    "cayuga": [
+      "Cornell",
+      "Cornell Big Red",
+      "Cornell University",
+      "COR"
+    ],
+    "cedar_city": [
+      "Southern Utah",
+      "Southern Utah Thunderbirds",
+      "Southern Utah University",
+      "SUU"
+    ],
+    "cedar_falls": [
+      "Northern Iowa",
+      "Northern Iowa Panthers",
+      "University of Northern Iowa",
+      "UNI"
+    ],
+    "champaign": [
+      "Illinois",
+      "Illinois Fighting Illini",
+      "University of Illinois Urbana-Champaign",
+      "ILL",
+      "Illini"
+    ],
+    "chapel_hill": [
+      "North Carolina",
+      "North Carolina Tar Heels",
+      "University of North Carolina at Chapel Hill",
+      "UNC",
+      "UNC Chapel Hill",
+      "N. Carolina"
+    ],
+    "charleston_military": [
+      "The Citadel",
+      "The Citadel Bulldogs",
+      "The Citadel, The Military College of South Carolina",
+      "CIT",
+      "Citadel"
+    ],
+    "charlottesville": [
+      "Virginia",
+      "Virginia Cavaliers",
+      "University of Virginia",
+      "UVA"
+    ],
+    "chenango_valley": [
+      "Colgate",
+      "Colgate Raiders",
+      "Colgate University",
+      "COLG"
+    ],
+    "cheney": [
+      "Eastern Washington",
+      "Eastern Washington Eagles",
+      "Eastern Washington University",
+      "EWU"
+    ],
+    "chesapeake_roads": [
+      "Hampton",
+      "Hampton Pirates",
+      "Hampton University",
+      "HAMP"
+    ],
+    "chesapeake_state": [
+      "Morgan State",
+      "Morgan State Bears",
+      "Morgan State University",
+      "MORG",
+      "Morgan St."
+    ],
+    "chestnut_hill": [
+      "Boston College",
+      "Boston College Eagles",
+      "BC"
+    ],
+    "chippewa_river": [
+      "Central Michigan",
+      "Central Michigan Chippewas",
+      "Central Michigan University",
+      "CMU"
+    ],
+    "circle_city": [
+      "IU Indianapolis",
+      "IU Indianapolis Jaguars",
+      "Indiana University Indianapolis",
+      "IUI",
+      "IU Indy",
+      "IUPUI"
+    ],
+    "citrus_belt": [
+      "UC Riverside",
+      "UC Riverside Highlanders",
+      "University of California, Riverside",
+      "UCR",
+      "California-Riverside"
+    ],
+    "clarksville": [
+      "Austin Peay",
+      "Austin Peay Governors",
+      "Austin Peay State University",
+      "APSU"
+    ],
+    "clinton": [
+      "Presbyterian",
+      "Presbyterian Blue Hose",
+      "Presbyterian College",
+      "PRE"
+    ],
+    "college_hill": [
+      "Brown",
+      "Brown Bears",
+      "Brown University",
+      "BRWN"
+    ],
+    "college_park": [
       "Maryland",
       "Maryland Terrapins",
       "University of Maryland, College Park",
@@ -1082,54 +470,47 @@
       "Terps",
       "UMD"
     ],
-    "maryland_eastern_shore": [
-      "Maryland Eastern Shore",
-      "Maryland Eastern Shore Hawks",
-      "University of Maryland Eastern Shore",
-      "UMES",
-      "Maryland-Eastern Shore"
+    "college_station_am": [
+      "Texas A&M",
+      "Texas A&M Aggies",
+      "Texas A&M University",
+      "TAMU",
+      "Texas A and M"
     ],
-    "massachusetts": [
-      "UMass",
-      "UMass Minutemen",
-      "University of Massachusetts Amherst",
-      "MASS",
-      "Massachusetts",
-      "UMass Amherst"
+    "columbus_state": [
+      "Ohio State",
+      "Ohio State Buckeyes",
+      "The Ohio State University",
+      "OSU",
+      "Ohio St."
     ],
-    "mcneese": [
-      "McNeese",
-      "McNeese Cowboys",
-      "McNeese State University",
-      "MCN",
-      "McNeese State",
-      "McNeese St."
+    "commerce_am": [
+      "East Texas A&M",
+      "East Texas A&M Lions",
+      "East Texas A&M University",
+      "ETAM",
+      "Texas A&M-Commerce",
+      "A&M-Commerce"
     ],
-    "memphis": [
-      "Memphis",
-      "Memphis Tigers",
-      "University of Memphis",
-      "MEM"
+    "congaree": [
+      "South Carolina",
+      "South Carolina Gamecocks",
+      "University of South Carolina",
+      "SC"
     ],
-    "mercer": [
-      "Mercer",
-      "Mercer Bears",
-      "Mercer University",
-      "MER"
+    "conway": [
+      "Central Arkansas",
+      "Central Arkansas Bears",
+      "University of Central Arkansas",
+      "UCA"
     ],
-    "mercyhurst": [
-      "Mercyhurst",
-      "Mercyhurst Lakers",
-      "Mercyhurst University",
-      "MERC"
+    "cookeville_tech": [
+      "Tennessee Tech",
+      "Tennessee Tech Golden Eagles",
+      "Tennessee Technological University",
+      "TNTC"
     ],
-    "merrimack": [
-      "Merrimack",
-      "Merrimack Warriors",
-      "Merrimack College",
-      "MRMK"
-    ],
-    "miami_fl": [
+    "coral_gables": [
       "Miami (FL)",
       "Miami (FL) Hurricanes",
       "University of Miami",
@@ -1140,7 +521,1159 @@
       "Miami-Florida",
       "Miami Hurricanes"
     ],
-    "miami_oh": [
+    "corvallis_state": [
+      "Oregon State",
+      "Oregon State Beavers",
+      "Oregon State University",
+      "ORST",
+      "Oregon St."
+    ],
+    "cream_city_jesuit": [
+      "Marquette",
+      "Marquette Golden Eagles",
+      "Marquette University",
+      "MARQ"
+    ],
+    "crown_city": [
+      "Charlotte",
+      "Charlotte 49ers",
+      "University of North Carolina at Charlotte",
+      "CLT",
+      "UNC Charlotte"
+    ],
+    "cullowhee": [
+      "Western Carolina",
+      "Western Carolina Catamounts",
+      "Western Carolina University",
+      "WCU"
+    ],
+    "cumberland_state": [
+      "Tennessee State",
+      "Tennessee State Tigers",
+      "Tennessee State University",
+      "TNST",
+      "Tennessee St."
+    ],
+    "daytona": [
+      "Bethune-Cookman",
+      "Bethune-Cookman Wildcats",
+      "Bethune-Cookman University",
+      "BCU",
+      "Bethune Cookman"
+    ],
+    "dekalb": [
+      "Northern Illinois",
+      "Northern Illinois Huskies",
+      "Northern Illinois University",
+      "NIU"
+    ],
+    "deland": [
+      "Stetson",
+      "Stetson Hatters",
+      "Stetson University",
+      "STET"
+    ],
+    "denton": [
+      "North Texas",
+      "North Texas Mean Green",
+      "University of North Texas",
+      "UNT"
+    ],
+    "derby_city": [
+      "Louisville",
+      "Louisville Cardinals",
+      "University of Louisville",
+      "LOU",
+      "UofL"
+    ],
+    "des_moines": [
+      "Drake",
+      "Drake Bulldogs",
+      "Drake University",
+      "DRKE"
+    ],
+    "dover_state": [
+      "Delaware State",
+      "Delaware State Hornets",
+      "Delaware State University",
+      "DSU",
+      "Delaware St."
+    ],
+    "dune_country": [
+      "Valparaiso",
+      "Valparaiso Beacons",
+      "Valparaiso University",
+      "VAL",
+      "Valpo"
+    ],
+    "durham": [
+      "Duke",
+      "Duke Blue Devils",
+      "Duke University",
+      "DUKE"
+    ],
+    "easton": [
+      "Lafayette",
+      "Lafayette Leopards",
+      "Lafayette College",
+      "LAF"
+    ],
+    "easton_hill": [
+      "Stonehill",
+      "Stonehill Skyhawks",
+      "Stonehill College",
+      "STO"
+    ],
+    "el_paso": [
+      "UTEP",
+      "UTEP Miners",
+      "University of Texas at El Paso",
+      "Texas-El Paso"
+    ],
+    "elizabeth_river": [
+      "Old Dominion",
+      "Old Dominion Monarchs",
+      "Old Dominion University",
+      "ODU"
+    ],
+    "embarras_valley": [
+      "Eastern Illinois",
+      "Eastern Illinois Panthers",
+      "Eastern Illinois University",
+      "EIU"
+    ],
+    "embassy_row": [
+      "American",
+      "American Eagles",
+      "American University",
+      "AMER"
+    ],
+    "emmitsburg_mountain": [
+      "Mount St. Mary's",
+      "Mount St. Mary's Mountaineers",
+      "Mount St. Mary's University",
+      "MSM",
+      "Mount Saint Mary's",
+      "Mt. St. Mary's"
+    ],
+    "empire_capital": [
+      "UAlbany",
+      "UAlbany Great Danes",
+      "University at Albany",
+      "ALB",
+      "Albany",
+      "Albany (NY)"
+    ],
+    "erie": [
+      "Mercyhurst",
+      "Mercyhurst Lakers",
+      "Mercyhurst University",
+      "MERC"
+    ],
+    "eugene": [
+      "Oregon",
+      "Oregon Ducks",
+      "University of Oregon",
+      "ORE"
+    ],
+    "evanston": [
+      "Northwestern",
+      "Northwestern Wildcats",
+      "Northwestern University",
+      "NU"
+    ],
+    "exposition_park": [
+      "USC",
+      "USC Trojans",
+      "University of Southern California",
+      "Southern California",
+      "Southern Cal"
+    ],
+    "fairfax": [
+      "George Mason",
+      "George Mason Patriots",
+      "George Mason University",
+      "GMU"
+    ],
+    "falls_city": [
+      "Bellarmine",
+      "Bellarmine Knights",
+      "Bellarmine University",
+      "BELL"
+    ],
+    "fargo_state": [
+      "North Dakota State",
+      "North Dakota State Bison",
+      "North Dakota State University",
+      "NDSU",
+      "North Dakota St."
+    ],
+    "farmville": [
+      "Longwood",
+      "Longwood Lancers",
+      "Longwood University",
+      "LONG"
+    ],
+    "fayetteville": [
+      "Arkansas",
+      "Arkansas Razorbacks",
+      "University of Arkansas",
+      "ARK"
+    ],
+    "fieldhouse": [
+      "Butler",
+      "Butler Bulldogs",
+      "Butler University",
+      "BUT"
+    ],
+    "first_coast": [
+      "North Florida",
+      "North Florida Ospreys",
+      "University of North Florida",
+      "UNF"
+    ],
+    "first_state": [
+      "Delaware",
+      "Delaware Fightin' Blue Hens",
+      "University of Delaware",
+      "DEL",
+      "Blue Hens"
+    ],
+    "flagstaff": [
+      "Northern Arizona",
+      "Northern Arizona Lumberjacks",
+      "Northern Arizona University",
+      "NAU"
+    ],
+    "foggy_bottom": [
+      "George Washington",
+      "George Washington Revolutionaries",
+      "George Washington University",
+      "GW",
+      "GWU"
+    ],
+    "forest_city_state": [
+      "Cleveland State",
+      "Cleveland State Vikings",
+      "Cleveland State University",
+      "CLEV",
+      "Cleveland St."
+    ],
+    "fort_collins_state": [
+      "Colorado State",
+      "Colorado State Rams",
+      "Colorado State University",
+      "CSU",
+      "Colorado St."
+    ],
+    "fort_hill": [
+      "Clemson",
+      "Clemson Tigers",
+      "Clemson University",
+      "CLEM"
+    ],
+    "fort_myers_coast": [
+      "Florida Gulf Coast",
+      "Florida Gulf Coast Eagles",
+      "Florida Gulf Coast University",
+      "FGCU"
+    ],
+    "fort_worth_christian": [
+      "TCU",
+      "TCU Horned Frogs",
+      "Texas Christian University",
+      "Texas Christian"
+    ],
+    "fountain_city": [
+      "Kansas City",
+      "Kansas City Roos",
+      "University of Missouri-Kansas City",
+      "KC",
+      "UMKC",
+      "Missouri-Kansas City"
+    ],
+    "furniture_city": [
+      "High Point",
+      "High Point Panthers",
+      "High Point University",
+      "HPU"
+    ],
+    "gainesville": [
+      "Florida",
+      "Florida Gators",
+      "University of Florida",
+      "FLA",
+      "UF"
+    ],
+    "garden_state_tech": [
+      "NJIT",
+      "NJIT Highlanders",
+      "New Jersey Institute of Technology"
+    ],
+    "gate_city": [
+      "UNC Greensboro",
+      "UNC Greensboro Spartans",
+      "University of North Carolina at Greensboro",
+      "UNCG",
+      "NC-Greensboro"
+    ],
+    "gateway_city": [
+      "Omaha",
+      "Omaha Mavericks",
+      "University of Nebraska Omaha",
+      "OMA",
+      "Nebraska-Omaha",
+      "Nebraska Omaha"
+    ],
+    "gateway_jesuit": [
+      "Saint Louis",
+      "Saint Louis Billikens",
+      "Saint Louis University",
+      "SLU",
+      "St. Louis"
+    ],
+    "gem_city": [
+      "Dayton",
+      "Dayton Flyers",
+      "University of Dayton",
+      "DAY"
+    ],
+    "glass_city": [
+      "Toledo",
+      "Toledo Rockets",
+      "University of Toledo",
+      "TOL"
+    ],
+    "gold_rush_state": [
+      "Sacramento State",
+      "Sacramento State Hornets",
+      "California State University, Sacramento",
+      "SAC",
+      "Sac State",
+      "Sacramento St."
+    ],
+    "golden_gate": [
+      "San Francisco",
+      "San Francisco Dons",
+      "University of San Francisco",
+      "SF"
+    ],
+    "grand_forks": [
+      "North Dakota",
+      "North Dakota Fighting Hawks",
+      "University of North Dakota",
+      "UND"
+    ],
+    "grand_strand": [
+      "Coastal Carolina",
+      "Coastal Carolina Chanticleers",
+      "Coastal Carolina University",
+      "CCU"
+    ],
+    "great_bay": [
+      "New Hampshire",
+      "New Hampshire Wildcats",
+      "University of New Hampshire",
+      "UNH"
+    ],
+    "great_lakes_north": [
+      "Oakland",
+      "Oakland Golden Grizzlies",
+      "Oakland University",
+      "OAK"
+    ],
+    "greeley": [
+      "Northern Colorado",
+      "Northern Colorado Bears",
+      "University of Northern Colorado",
+      "UNCO"
+    ],
+    "greensboro_at": [
+      "North Carolina A&T",
+      "North Carolina A&T Aggies",
+      "North Carolina A&T State University",
+      "NCAT",
+      "NC A&T",
+      "N.C. A&T"
+    ],
+    "hamden": [
+      "Quinnipiac",
+      "Quinnipiac Bobcats",
+      "Quinnipiac University",
+      "QUIN"
+    ],
+    "hammond": [
+      "Southeastern Louisiana",
+      "Southeastern Louisiana Lions",
+      "Southeastern Louisiana University",
+      "SELA",
+      "SE Louisiana",
+      "SELU"
+    ],
+    "hanover": [
+      "Dartmouth",
+      "Dartmouth Big Green",
+      "Dartmouth College",
+      "DART"
+    ],
+    "happy_valley_state": [
+      "Penn State",
+      "Penn State Nittany Lions",
+      "Pennsylvania State University",
+      "PSU",
+      "Penn St."
+    ],
+    "harrisonburg": [
+      "James Madison",
+      "James Madison Dukes",
+      "James Madison University",
+      "JMU"
+    ],
+    "hattiesburg": [
+      "Southern Miss",
+      "Southern Miss Golden Eagles",
+      "University of Southern Mississippi",
+      "USM",
+      "Southern Mississippi"
+    ],
+    "hawk_hill": [
+      "Saint Joseph's",
+      "Saint Joseph's Hawks",
+      "Saint Joseph's University",
+      "JOES",
+      "St. Joseph's",
+      "Saint Joe's",
+      "Saint Joseph's (PA)"
+    ],
+    "hempstead": [
+      "Hofstra",
+      "Hofstra Pride",
+      "Hofstra University",
+      "HOF"
+    ],
+    "highland_heights": [
+      "Northern Kentucky",
+      "Northern Kentucky Norse",
+      "Northern Kentucky University",
+      "NKU"
+    ],
+    "hilltop_dallas": [
+      "SMU",
+      "SMU Mustangs",
+      "Southern Methodist University",
+      "Southern Methodist"
+    ],
+    "hilltop_jesuit": [
+      "Georgetown",
+      "Georgetown Hoyas",
+      "Georgetown University",
+      "GTWN"
+    ],
+    "hocking": [
+      "Ohio",
+      "Ohio Bobcats",
+      "Ohio University",
+      "OHIO",
+      "Ohio U"
+    ],
+    "homewood": [
+      "Samford",
+      "Samford Bulldogs",
+      "Samford University",
+      "SAM"
+    ],
+    "honolulu": [
+      "Hawaii",
+      "Hawaii Rainbow Warriors",
+      "University of Hawaii at Manoa",
+      "HAW",
+      "Hawai'i"
+    ],
+    "hub_city": [
+      "Wofford",
+      "Wofford Terriers",
+      "Wofford College",
+      "WOF"
+    ],
+    "hudson_military": [
+      "Army",
+      "Army Black Knights",
+      "United States Military Academy",
+      "ARMY",
+      "Army West Point"
+    ],
+    "huntington": [
+      "Marshall",
+      "Marshall Thundering Herd",
+      "Marshall University",
+      "MRSH"
+    ],
+    "huntington_avenue": [
+      "Northeastern",
+      "Northeastern Huskies",
+      "Northeastern University",
+      "NE"
+    ],
+    "huntsville_am": [
+      "Alabama A&M",
+      "Alabama A&M Bulldogs",
+      "Alabama A&M University",
+      "AAMU"
+    ],
+    "inland_empire_christian": [
+      "California Baptist",
+      "California Baptist Lancers",
+      "California Baptist University",
+      "CBU",
+      "Cal Baptist"
+    ],
+    "iowa_city": [
+      "Iowa",
+      "Iowa Hawkeyes",
+      "University of Iowa",
+      "IOWA"
+    ],
+    "isla_vista": [
+      "UC Santa Barbara",
+      "UC Santa Barbara Gauchos",
+      "University of California, Santa Barbara",
+      "UCSB",
+      "California-Santa Barbara"
+    ],
+    "itta_bena_state": [
+      "Mississippi Valley State",
+      "Mississippi Valley State Delta Devils",
+      "Mississippi Valley State University",
+      "MVSU",
+      "Mississippi Valley St.",
+      "Miss Valley State"
+    ],
+    "jackson_purchase_state": [
+      "Murray State",
+      "Murray State Racers",
+      "Murray State University",
+      "MUR",
+      "Murray St."
+    ],
+    "james_river": [
+      "Richmond",
+      "Richmond Spiders",
+      "University of Richmond",
+      "RICH"
+    ],
+    "jefferson_county": [
+      "Arkansas-Pine Bluff",
+      "Arkansas-Pine Bluff Golden Lions",
+      "University of Arkansas at Pine Bluff",
+      "UAPB",
+      "Arkansas Pine Bluff"
+    ],
+    "jersey_city": [
+      "Saint Peter's",
+      "Saint Peter's Peacocks",
+      "Saint Peter's University",
+      "SPU",
+      "St. Peter's"
+    ],
+    "jersey_shore": [
+      "Monmouth",
+      "Monmouth Hawks",
+      "Monmouth University",
+      "MONM"
+    ],
+    "jonesboro_state": [
+      "Arkansas State",
+      "Arkansas State Red Wolves",
+      "Arkansas State University",
+      "ARST",
+      "Arkansas St."
+    ],
+    "kalamazoo": [
+      "Western Michigan",
+      "Western Michigan Broncos",
+      "Western Michigan University",
+      "WMU"
+    ],
+    "kern_county": [
+      "Cal State Bakersfield",
+      "Cal State Bakersfield Roadrunners",
+      "California State University, Bakersfield",
+      "CSUB",
+      "CSU Bakersfield",
+      "Bakersfield"
+    ],
+    "kitty_hawk_state": [
+      "Wright State",
+      "Wright State Raiders",
+      "Wright State University",
+      "WRST",
+      "Wright St."
+    ],
+    "knoxville": [
+      "Tennessee",
+      "Tennessee Volunteers",
+      "University of Tennessee",
+      "TENN",
+      "Vols"
+    ],
+    "lake_charles": [
+      "McNeese",
+      "McNeese Cowboys",
+      "McNeese State University",
+      "MCN",
+      "McNeese State",
+      "McNeese St."
+    ],
+    "lake_erie_jesuit": [
+      "Canisius",
+      "Canisius Golden Griffins",
+      "Canisius University",
+      "CAN"
+    ],
+    "lake_norman": [
+      "Davidson",
+      "Davidson Wildcats",
+      "Davidson College",
+      "DAV"
+    ],
+    "lakefront": [
+      "New Orleans",
+      "New Orleans Privateers",
+      "University of New Orleans",
+      "UNO"
+    ],
+    "lansing_state": [
+      "Michigan State",
+      "Michigan State Spartans",
+      "Michigan State University",
+      "MSU",
+      "Michigan St."
+    ],
+    "laramie": [
+      "Wyoming",
+      "Wyoming Cowboys",
+      "University of Wyoming",
+      "WYO"
+    ],
+    "las_cruces_state": [
+      "New Mexico State",
+      "New Mexico State Aggies",
+      "New Mexico State University",
+      "NMSU",
+      "New Mexico St."
+    ],
+    "las_vegas": [
+      "UNLV",
+      "UNLV Rebels",
+      "University of Nevada, Las Vegas",
+      "Nevada-Las Vegas"
+    ],
+    "lawrence": [
+      "Kansas",
+      "Kansas Jayhawks",
+      "University of Kansas",
+      "KU"
+    ],
+    "lawrenceville": [
+      "Rider",
+      "Rider Broncs",
+      "Rider University",
+      "RID"
+    ],
+    "lewisburg": [
+      "Bucknell",
+      "Bucknell Bison",
+      "Bucknell University",
+      "BUCK"
+    ],
+    "lewiston_falls": [
+      "Niagara",
+      "Niagara Purple Eagles",
+      "Niagara University",
+      "NIAG"
+    ],
+    "lexington": [
+      "Kentucky",
+      "Kentucky Wildcats",
+      "University of Kentucky",
+      "UK"
+    ],
+    "lincoln": [
+      "Nebraska",
+      "Nebraska Cornhuskers",
+      "University of Nebraska-Lincoln",
+      "NEB",
+      "Huskers"
+    ],
+    "lincoln_parish_state": [
+      "Grambling State",
+      "Grambling State Tigers",
+      "Grambling State University",
+      "GRAM",
+      "Grambling",
+      "Grambling St."
+    ],
+    "lincoln_park": [
+      "DePaul",
+      "DePaul Blue Demons",
+      "DePaul University",
+      "DEP"
+    ],
+    "logan_state": [
+      "Utah State",
+      "Utah State Aggies",
+      "Utah State University",
+      "USU",
+      "Utah St."
+    ],
+    "long_island_sound": [
+      "Fairfield",
+      "Fairfield Stags",
+      "Fairfield University",
+      "FAIR"
+    ],
+    "loretto": [
+      "Saint Francis",
+      "Saint Francis Red Flash",
+      "Saint Francis University",
+      "SFPA",
+      "Saint Francis (PA)",
+      "St. Francis (PA)",
+      "St. Francis PA"
+    ],
+    "lorman_state": [
+      "Alcorn State",
+      "Alcorn State Braves",
+      "Alcorn State University",
+      "ALCN",
+      "Alcorn",
+      "Alcorn St."
+    ],
+    "loudonville": [
+      "Siena",
+      "Siena Saints",
+      "Siena University",
+      "SIE"
+    ],
+    "loveliest_plains": [
+      "Auburn",
+      "Auburn Tigers",
+      "Auburn University",
+      "AUB"
+    ],
+    "lowcountry_baptist": [
+      "Charleston Southern",
+      "Charleston Southern Buccaneers",
+      "Charleston Southern University",
+      "CHSO"
+    ],
+    "lubbock_tech": [
+      "Texas Tech",
+      "Texas Tech Red Raiders",
+      "Texas Tech University",
+      "TTU"
+    ],
+    "lynchburg": [
+      "Liberty",
+      "Liberty Flames",
+      "Liberty University",
+      "LIB"
+    ],
+    "macomb": [
+      "Western Illinois",
+      "Western Illinois Leathernecks",
+      "Western Illinois University",
+      "WIU"
+    ],
+    "macon": [
+      "Mercer",
+      "Mercer Bears",
+      "Mercer University",
+      "MER"
+    ],
+    "madison": [
+      "Wisconsin",
+      "Wisconsin Badgers",
+      "University of Wisconsin-Madison",
+      "WIS"
+    ],
+    "magic_city": [
+      "UAB",
+      "UAB Blazers",
+      "University of Alabama at Birmingham",
+      "Alabama-Birmingham",
+      "Alabama Birmingham"
+    ],
+    "mahoning_state": [
+      "Youngstown State",
+      "Youngstown State Penguins",
+      "Youngstown State University",
+      "YSU",
+      "Youngstown St."
+    ],
+    "main_line": [
+      "Villanova",
+      "Villanova Wildcats",
+      "Villanova University",
+      "VILL",
+      "Nova"
+    ],
+    "malibu": [
+      "Pepperdine",
+      "Pepperdine Waves",
+      "Pepperdine University",
+      "PEPP"
+    ],
+    "manhattan_state": [
+      "Kansas State",
+      "Kansas State Wildcats",
+      "Kansas State University",
+      "KSU",
+      "K-State",
+      "Kansas St."
+    ],
+    "mclean_county_state": [
+      "Illinois State",
+      "Illinois State Redbirds",
+      "Illinois State University",
+      "ILST",
+      "Illinois St."
+    ],
+    "meadowlands": [
+      "Fairleigh Dickinson",
+      "Fairleigh Dickinson Knights",
+      "Fairleigh Dickinson University",
+      "FDU"
+    ],
+    "metro_east": [
+      "SIU Edwardsville",
+      "SIU Edwardsville Cougars",
+      "Southern Illinois University Edwardsville",
+      "SIUE"
+    ],
+    "mid_cities": [
+      "UT Arlington",
+      "UT Arlington Mavericks",
+      "University of Texas at Arlington",
+      "UTA",
+      "Texas-Arlington",
+      "Texas Arlington"
+    ],
+    "mile_high": [
+      "Denver",
+      "Denver Pioneers",
+      "University of Denver",
+      "DEN"
+    ],
+    "mill_city": [
+      "UMass Lowell",
+      "UMass Lowell River Hawks",
+      "University of Massachusetts Lowell",
+      "UML",
+      "Massachusetts-Lowell"
+    ],
+    "mission_valley": [
+      "Santa Clara",
+      "Santa Clara Broncos",
+      "Santa Clara University",
+      "SCU"
+    ],
+    "missoula": [
+      "Montana",
+      "Montana Grizzlies",
+      "University of Montana",
+      "MONT"
+    ],
+    "mobile_bay": [
+      "South Alabama",
+      "South Alabama Jaguars",
+      "University of South Alabama",
+      "USA"
+    ],
+    "montezuma_mesa_state": [
+      "San Diego State",
+      "San Diego State Aztecs",
+      "San Diego State University",
+      "SDSU",
+      "San Diego St."
+    ],
+    "montgomery_state": [
+      "Alabama State",
+      "Alabama State Hornets",
+      "Alabama State University",
+      "ALST",
+      "Alabama St."
+    ],
+    "montlake": [
+      "Washington",
+      "Washington Huskies",
+      "University of Washington",
+      "WASH",
+      "UW"
+    ],
+    "moon_township": [
+      "Robert Morris",
+      "Robert Morris Colonials",
+      "Robert Morris University",
+      "RMU"
+    ],
+    "moraga": [
+      "Saint Mary's",
+      "Saint Mary's Gaels",
+      "Saint Mary's College of California",
+      "SMC",
+      "St. Mary's",
+      "Saint Mary's (CA)",
+      "St. Mary's (CA)"
+    ],
+    "morgantown": [
+      "West Virginia",
+      "West Virginia Mountaineers",
+      "West Virginia University",
+      "WVU"
+    ],
+    "morningside": [
+      "Columbia",
+      "Columbia Lions",
+      "Columbia University",
+      "CLMB"
+    ],
+    "motor_city_jesuit": [
+      "Detroit Mercy",
+      "Detroit Mercy Titans",
+      "University of Detroit Mercy",
+      "DET",
+      "Detroit"
+    ],
+    "mount_st_james": [
+      "Holy Cross",
+      "Holy Cross Crusaders",
+      "College of the Holy Cross",
+      "HC"
+    ],
+    "muncie_state": [
+      "Ball State",
+      "Ball State Cardinals",
+      "Ball State University",
+      "BALL",
+      "Ball St."
+    ],
+    "murfreesboro": [
+      "Middle Tennessee",
+      "Middle Tennessee Blue Raiders",
+      "Middle Tennessee State University",
+      "MTSU",
+      "Middle Tennessee State",
+      "Middle Tenn."
+    ],
+    "museum_district": [
+      "Rice",
+      "Rice Owls",
+      "Rice University",
+      "RICE"
+    ],
+    "music_row": [
+      "Belmont",
+      "Belmont Bruins",
+      "Belmont University",
+      "BEL"
+    ],
+    "myers_park": [
+      "Queens",
+      "Queens Royals",
+      "Queens University of Charlotte",
+      "QUC",
+      "Queens (NC)"
+    ],
+    "nacogdoches": [
+      "Stephen F. Austin",
+      "Stephen F. Austin Lumberjacks",
+      "Stephen F. Austin State University",
+      "SFA",
+      "Stephen F Austin"
+    ],
+    "nashville_christian": [
+      "Lipscomb",
+      "Lipscomb Bisons",
+      "Lipscomb University",
+      "LIP"
+    ],
+    "nassau": [
+      "Princeton",
+      "Princeton Tigers",
+      "Princeton University",
+      "PRIN"
+    ],
+    "natchitoches_state": [
+      "Northwestern State",
+      "Northwestern State Demons",
+      "Northwestern State University",
+      "NWST",
+      "Northwestern St."
+    ],
+    "near_west_side": [
+      "UIC",
+      "UIC Flames",
+      "University of Illinois Chicago",
+      "Illinois-Chicago",
+      "Illinois Chicago"
+    ],
+    "new_britain": [
+      "Central Connecticut",
+      "Central Connecticut Blue Devils",
+      "Central Connecticut State University",
+      "CCSU",
+      "Central Connecticut State",
+      "Central Conn. St."
+    ],
+    "new_haven_elms": [
+      "Yale",
+      "Yale Bulldogs",
+      "Yale University",
+      "YALE"
+    ],
+    "new_river_valley": [
+      "Radford",
+      "Radford Highlanders",
+      "Radford University",
+      "RAD"
+    ],
+    "new_rochelle": [
+      "Iona",
+      "Iona Gaels",
+      "Iona University",
+      "IONA"
+    ],
+    "norman": [
+      "Oklahoma",
+      "Oklahoma Sooners",
+      "University of Oklahoma",
+      "OU"
+    ],
+    "north_andover": [
+      "Merrimack",
+      "Merrimack Warriors",
+      "Merrimack College",
+      "MRMK"
+    ],
+    "north_baltimore": [
+      "Towson",
+      "Towson Tigers",
+      "Towson University",
+      "TOW"
+    ],
+    "north_broad": [
+      "Temple",
+      "Temple Owls",
+      "Temple University",
+      "TEM"
+    ],
+    "north_shore": [
+      "Stony Brook",
+      "Stony Brook Seawolves",
+      "Stony Brook University",
+      "STBK"
+    ],
+    "norwood_jesuit": [
+      "Xavier",
+      "Xavier Musketeers",
+      "Xavier University",
+      "XAV"
+    ],
+    "ocean_state": [
+      "Rhode Island",
+      "Rhode Island Rams",
+      "University of Rhode Island",
+      "URI"
+    ],
+    "ogden_state": [
+      "Weber State",
+      "Weber State Wildcats",
+      "Weber State University",
+      "WEB",
+      "Weber St."
+    ],
+    "ohio_bend": [
+      "Southern Indiana",
+      "Southern Indiana Screaming Eagles",
+      "University of Southern Indiana",
+      "USI"
+    ],
+    "oil_capital": [
+      "Tulsa",
+      "Tulsa Golden Hurricane",
+      "University of Tulsa",
+      "TLSA"
+    ],
+    "old_oak": [
+      "Elon",
+      "Elon Phoenix",
+      "Elon University",
+      "ELON"
+    ],
+    "old_salem": [
+      "Wake Forest",
+      "Wake Forest Demon Deacons",
+      "Wake Forest University",
+      "WAKE"
+    ],
+    "olney": [
+      "La Salle",
+      "La Salle Explorers",
+      "La Salle University",
+      "LAS",
+      "LaSalle"
+    ],
+    "orange_county": [
+      "UC Irvine",
+      "UC Irvine Anteaters",
+      "University of California, Irvine",
+      "UCI",
+      "California-Irvine"
+    ],
+    "orange_grove_state": [
+      "Cal State Fullerton",
+      "Cal State Fullerton Titans",
+      "California State University, Fullerton",
+      "CSUF",
+      "CSU Fullerton",
+      "Fullerton"
+    ],
+    "orangeburg_state": [
+      "South Carolina State",
+      "South Carolina State Bulldogs",
+      "South Carolina State University",
+      "SCST",
+      "South Carolina St.",
+      "SC State"
+    ],
+    "orem": [
+      "Utah Valley",
+      "Utah Valley Wolverines",
+      "Utah Valley University",
+      "UVU"
+    ],
+    "orlando": [
+      "UCF",
+      "UCF Knights",
+      "University of Central Florida",
+      "Central Florida"
+    ],
+    "orono": [
+      "Maine",
+      "Maine Black Bears",
+      "University of Maine",
+      "ME"
+    ],
+    "ouachita": [
+      "Louisiana-Monroe",
+      "Louisiana-Monroe Warhawks",
+      "University of Louisiana at Monroe",
+      "ULM",
+      "Louisiana Monroe",
+      "UL Monroe"
+    ],
+    "oxford_hills": [
       "Miami (OH)",
       "Miami (OH) RedHawks",
       "Miami University",
@@ -1150,128 +1683,128 @@
       "Miami Ohio",
       "Miami-Ohio"
     ],
-    "michigan": [
-      "Michigan",
-      "Michigan Wolverines",
-      "University of Michigan",
-      "MICH"
-    ],
-    "michigan_state": [
-      "Michigan State",
-      "Michigan State Spartans",
-      "Michigan State University",
-      "MSU",
-      "Michigan St."
-    ],
-    "middle_tennessee": [
-      "Middle Tennessee",
-      "Middle Tennessee Blue Raiders",
-      "Middle Tennessee State University",
-      "MTSU",
-      "Middle Tennessee State",
-      "Middle Tenn."
-    ],
-    "milwaukee": [
-      "Milwaukee",
-      "Milwaukee Panthers",
-      "University of Wisconsin-Milwaukee",
-      "MILW",
-      "UW-Milwaukee",
-      "Wisconsin-Milwaukee"
-    ],
-    "minnesota": [
-      "Minnesota",
-      "Minnesota Golden Gophers",
-      "University of Minnesota",
-      "MINN",
-      "Gophers"
-    ],
-    "mississippi_state": [
-      "Mississippi State",
-      "Mississippi State Bulldogs",
-      "Mississippi State University",
-      "MSST",
-      "Mississippi St.",
-      "Miss State",
-      "Miss. St."
-    ],
-    "mississippi_valley_state": [
-      "Mississippi Valley State",
-      "Mississippi Valley State Delta Devils",
-      "Mississippi Valley State University",
-      "MVSU",
-      "Mississippi Valley St.",
-      "Miss Valley State"
-    ],
-    "missouri": [
-      "Missouri",
-      "Missouri Tigers",
-      "University of Missouri",
-      "MIZ",
-      "Mizzou"
-    ],
-    "missouri_state": [
+    "ozark_state": [
       "Missouri State",
       "Missouri State Bears",
       "Missouri State University",
       "MOST",
       "Missouri St."
     ],
-    "monmouth": [
-      "Monmouth",
-      "Monmouth Hawks",
-      "Monmouth University",
-      "MONM"
+    "palmetto_city": [
+      "Charleston",
+      "Charleston Cougars",
+      "College of Charleston",
+      "COFC",
+      "CofC",
+      "Charleston (SC)"
     ],
-    "montana": [
-      "Montana",
-      "Montana Grizzlies",
-      "University of Montana",
-      "MONT"
+    "palo_alto": [
+      "Stanford",
+      "Stanford Cardinal",
+      "Stanford University",
+      "STAN"
     ],
-    "montana_state": [
-      "Montana State",
-      "Montana State Bobcats",
-      "Montana State University",
-      "MTST",
-      "Montana St."
+    "palouse": [
+      "Idaho",
+      "Idaho Vandals",
+      "University of Idaho",
+      "IDHO"
     ],
-    "morehead_state": [
-      "Morehead State",
-      "Morehead State Eagles",
-      "Morehead State University",
-      "MORE",
-      "Morehead St."
+    "pamlico": [
+      "East Carolina",
+      "East Carolina Pirates",
+      "East Carolina University",
+      "ECU"
     ],
-    "morgan_state": [
-      "Morgan State",
-      "Morgan State Bears",
-      "Morgan State University",
-      "MORG",
-      "Morgan St."
+    "peachtree_state": [
+      "Georgia State",
+      "Georgia State Panthers",
+      "Georgia State University",
+      "GAST",
+      "Georgia St."
     ],
-    "mount_st_marys": [
-      "Mount St. Mary's",
-      "Mount St. Mary's Mountaineers",
-      "Mount St. Mary's University",
-      "MSM",
-      "Mount Saint Mary's",
-      "Mt. St. Mary's"
+    "pearl_river_state": [
+      "Jackson State",
+      "Jackson State Tigers",
+      "Jackson State University",
+      "JKST",
+      "Jackson St."
     ],
-    "murray_state": [
-      "Murray State",
-      "Murray State Racers",
-      "Murray State University",
-      "MUR",
-      "Murray St."
+    "peoria": [
+      "Bradley",
+      "Bradley Braves",
+      "Bradley University",
+      "BRAD"
     ],
-    "navy": [
-      "Navy",
-      "Navy Midshipmen",
-      "United States Naval Academy",
-      "NAVY"
+    "pequot": [
+      "Sacred Heart",
+      "Sacred Heart Pioneers",
+      "Sacred Heart University",
+      "SHU"
     ],
-    "nc_state": [
+    "pike_county": [
+      "Troy",
+      "Troy Trojans",
+      "Troy University",
+      "TROY"
+    ],
+    "piney_woods_state": [
+      "Sam Houston",
+      "Sam Houston Bearkats",
+      "Sam Houston State University",
+      "SHSU",
+      "Sam Houston State",
+      "Sam Houston St."
+    ],
+    "pocatello_state": [
+      "Idaho State",
+      "Idaho State Bengals",
+      "Idaho State University",
+      "IDST",
+      "Idaho St."
+    ],
+    "pocket_city": [
+      "Evansville",
+      "Evansville Purple Aces",
+      "University of Evansville",
+      "EVAN"
+    ],
+    "portage_state": [
+      "Kent State",
+      "Kent State Golden Flashes",
+      "Kent State University",
+      "KENT",
+      "Kent St."
+    ],
+    "poughkeepsie": [
+      "Marist",
+      "Marist Red Foxes",
+      "Marist University",
+      "MRST"
+    ],
+    "princess_anne": [
+      "Maryland Eastern Shore",
+      "Maryland Eastern Shore Hawks",
+      "University of Maryland Eastern Shore",
+      "UMES",
+      "Maryland-Eastern Shore"
+    ],
+    "pullman_state": [
+      "Washington State",
+      "Washington State Cougars",
+      "Washington State University",
+      "WSU",
+      "Wazzu",
+      "Washington St."
+    ],
+    "queen_city": [
+      "Buffalo",
+      "Buffalo Bulls",
+      "University at Buffalo",
+      "BUFF",
+      "UB"
+    ],
+    "raleigh_state": [
       "NC State",
       "NC State Wolfpack",
       "North Carolina State University",
@@ -1280,591 +1813,177 @@
       "North Carolina State",
       "NC St."
     ],
-    "nebraska": [
-      "Nebraska",
-      "Nebraska Cornhuskers",
-      "University of Nebraska-Lincoln",
-      "NEB",
-      "Huskers"
+    "rampart_air_academy": [
+      "Air Force",
+      "Air Force Falcons",
+      "United States Air Force Academy",
+      "AF",
+      "USAFA"
     ],
-    "nevada": [
+    "raritan": [
+      "Rutgers",
+      "Rutgers Scarlet Knights",
+      "Rutgers University-New Brunswick",
+      "RUTG"
+    ],
+    "reedy_river": [
+      "Furman",
+      "Furman Paladins",
+      "Furman University",
+      "FUR"
+    ],
+    "reno": [
       "Nevada",
       "Nevada Wolf Pack",
       "University of Nevada, Reno",
       "NEV",
       "Nevada-Reno"
     ],
-    "new_hampshire": [
-      "New Hampshire",
-      "New Hampshire Wildcats",
-      "University of New Hampshire",
-      "UNH"
+    "rio_grande": [
+      "UT Rio Grande Valley",
+      "UT Rio Grande Valley Vaqueros",
+      "University of Texas Rio Grande Valley",
+      "UTRGV",
+      "Texas-Rio Grande Valley"
     ],
-    "new_haven": [
-      "New Haven",
-      "New Haven Chargers",
-      "University of New Haven",
-      "NHVN"
+    "river_city_jesuit": [
+      "Creighton",
+      "Creighton Bluejays",
+      "Creighton University",
+      "CREI"
     ],
-    "new_mexico": [
-      "New Mexico",
-      "New Mexico Lobos",
-      "University of New Mexico",
-      "UNM"
+    "river_queen": [
+      "Cincinnati",
+      "Cincinnati Bearcats",
+      "University of Cincinnati",
+      "CIN",
+      "Cincy"
     ],
-    "new_mexico_state": [
-      "New Mexico State",
-      "New Mexico State Aggies",
-      "New Mexico State University",
-      "NMSU",
-      "New Mexico St."
+    "riverdale": [
+      "Manhattan",
+      "Manhattan Jaspers",
+      "Manhattan University",
+      "MAN"
     ],
-    "new_orleans": [
-      "New Orleans",
-      "New Orleans Privateers",
-      "University of New Orleans",
-      "UNO"
+    "rock_hill": [
+      "Winthrop",
+      "Winthrop Eagles",
+      "Winthrop University",
+      "WIN"
     ],
-    "niagara": [
-      "Niagara",
-      "Niagara Purple Eagles",
-      "Niagara University",
-      "NIAG"
+    "rock_town": [
+      "Little Rock",
+      "Little Rock Trojans",
+      "University of Arkansas at Little Rock",
+      "LR",
+      "UALR",
+      "Arkansas-Little Rock"
     ],
-    "nicholls": [
-      "Nicholls",
-      "Nicholls Colonels",
-      "Nicholls State University",
-      "NICH",
-      "Nicholls State",
-      "Nicholls St."
+    "rogers_park_jesuit": [
+      "Loyola Chicago",
+      "Loyola Chicago Ramblers",
+      "Loyola University Chicago",
+      "LUC",
+      "Loyola (IL)",
+      "Loyola-Chicago",
+      "Loyola IL"
     ],
-    "njit": [
-      "NJIT",
-      "NJIT Highlanders",
-      "New Jersey Institute of Technology"
-    ],
-    "norfolk_state": [
-      "Norfolk State",
-      "Norfolk State Spartans",
-      "Norfolk State University",
-      "NORF",
-      "Norfolk St."
-    ],
-    "north_alabama": [
-      "North Alabama",
-      "North Alabama Lions",
-      "University of North Alabama",
-      "UNA"
-    ],
-    "north_carolina": [
-      "North Carolina",
-      "North Carolina Tar Heels",
-      "University of North Carolina at Chapel Hill",
-      "UNC",
-      "UNC Chapel Hill",
-      "N. Carolina"
-    ],
-    "north_carolina_at": [
-      "North Carolina A&T",
-      "North Carolina A&T Aggies",
-      "North Carolina A&T State University",
-      "NCAT",
-      "NC A&T",
-      "N.C. A&T"
-    ],
-    "north_carolina_central": [
-      "North Carolina Central",
-      "North Carolina Central Eagles",
-      "North Carolina Central University",
-      "NCCU",
-      "NC Central",
-      "N.C. Central"
-    ],
-    "north_dakota": [
-      "North Dakota",
-      "North Dakota Fighting Hawks",
-      "University of North Dakota",
-      "UND"
-    ],
-    "north_dakota_state": [
-      "North Dakota State",
-      "North Dakota State Bison",
-      "North Dakota State University",
-      "NDSU",
-      "North Dakota St."
-    ],
-    "north_florida": [
-      "North Florida",
-      "North Florida Ospreys",
-      "University of North Florida",
-      "UNF"
-    ],
-    "north_texas": [
-      "North Texas",
-      "North Texas Mean Green",
-      "University of North Texas",
-      "UNT"
-    ],
-    "northeastern": [
-      "Northeastern",
-      "Northeastern Huskies",
-      "Northeastern University",
-      "NE"
-    ],
-    "northern_arizona": [
-      "Northern Arizona",
-      "Northern Arizona Lumberjacks",
-      "Northern Arizona University",
-      "NAU"
-    ],
-    "northern_colorado": [
-      "Northern Colorado",
-      "Northern Colorado Bears",
-      "University of Northern Colorado",
-      "UNCO"
-    ],
-    "northern_illinois": [
-      "Northern Illinois",
-      "Northern Illinois Huskies",
-      "Northern Illinois University",
-      "NIU"
-    ],
-    "northern_iowa": [
-      "Northern Iowa",
-      "Northern Iowa Panthers",
-      "University of Northern Iowa",
-      "UNI"
-    ],
-    "northern_kentucky": [
-      "Northern Kentucky",
-      "Northern Kentucky Norse",
-      "Northern Kentucky University",
-      "NKU"
-    ],
-    "northwestern": [
-      "Northwestern",
-      "Northwestern Wildcats",
-      "Northwestern University",
-      "NU"
-    ],
-    "northwestern_state": [
-      "Northwestern State",
-      "Northwestern State Demons",
-      "Northwestern State University",
-      "NWST",
-      "Northwestern St."
-    ],
-    "notre_dame": [
-      "Notre Dame",
-      "Notre Dame Fighting Irish",
-      "University of Notre Dame",
-      "ND"
-    ],
-    "oakland": [
-      "Oakland",
-      "Oakland Golden Grizzlies",
-      "Oakland University",
-      "OAK"
-    ],
-    "ohio": [
-      "Ohio",
-      "Ohio Bobcats",
-      "Ohio University",
-      "OHIO",
-      "Ohio U"
-    ],
-    "ohio_state": [
-      "Ohio State",
-      "Ohio State Buckeyes",
-      "The Ohio State University",
-      "OSU",
-      "Ohio St."
-    ],
-    "oklahoma": [
-      "Oklahoma",
-      "Oklahoma Sooners",
-      "University of Oklahoma",
-      "OU"
-    ],
-    "oklahoma_state": [
-      "Oklahoma State",
-      "Oklahoma State Cowboys",
-      "Oklahoma State University",
-      "OKST",
-      "Oklahoma St.",
-      "Okla. State"
-    ],
-    "old_dominion": [
-      "Old Dominion",
-      "Old Dominion Monarchs",
-      "Old Dominion University",
-      "ODU"
-    ],
-    "ole_miss": [
-      "Ole Miss",
-      "Ole Miss Rebels",
-      "University of Mississippi",
-      "MISS",
-      "Mississippi"
-    ],
-    "omaha": [
-      "Omaha",
-      "Omaha Mavericks",
-      "University of Nebraska Omaha",
-      "OMA",
-      "Nebraska-Omaha",
-      "Nebraska Omaha"
-    ],
-    "oral_roberts": [
-      "Oral Roberts",
-      "Oral Roberts Golden Eagles",
-      "Oral Roberts University",
-      "ORU"
-    ],
-    "oregon": [
-      "Oregon",
-      "Oregon Ducks",
-      "University of Oregon",
-      "ORE"
-    ],
-    "oregon_state": [
-      "Oregon State",
-      "Oregon State Beavers",
-      "Oregon State University",
-      "ORST",
-      "Oregon St."
-    ],
-    "pacific": [
-      "Pacific",
-      "Pacific Tigers",
-      "University of the Pacific",
-      "PAC"
-    ],
-    "penn": [
-      "Penn",
-      "Penn Quakers",
-      "University of Pennsylvania",
-      "PENN",
-      "Pennsylvania",
-      "UPenn"
-    ],
-    "penn_state": [
-      "Penn State",
-      "Penn State Nittany Lions",
-      "Pennsylvania State University",
-      "PSU",
-      "Penn St."
-    ],
-    "pepperdine": [
-      "Pepperdine",
-      "Pepperdine Waves",
-      "Pepperdine University",
-      "PEPP"
-    ],
-    "pittsburgh": [
-      "Pittsburgh",
-      "Pittsburgh Panthers",
-      "University of Pittsburgh",
-      "PITT"
-    ],
-    "portland": [
+    "rose_city_catholic": [
       "Portland",
       "Portland Pilots",
       "University of Portland",
       "PORT"
     ],
-    "portland_state": [
+    "rose_city_state": [
       "Portland State",
       "Portland State Vikings",
       "Portland State University",
       "PRST",
       "Portland St."
     ],
-    "prairie_view_am": [
-      "Prairie View A&M",
-      "Prairie View A&M Panthers",
-      "Prairie View A&M University",
-      "PV",
-      "Prairie View"
+    "rose_hill": [
+      "Fordham",
+      "Fordham Rams",
+      "Fordham University",
+      "FOR"
     ],
-    "presbyterian": [
-      "Presbyterian",
-      "Presbyterian Blue Hose",
-      "Presbyterian College",
-      "PRE"
+    "rowan_county_state": [
+      "Morehead State",
+      "Morehead State Eagles",
+      "Morehead State University",
+      "MORE",
+      "Morehead St."
     ],
-    "princeton": [
-      "Princeton",
-      "Princeton Tigers",
-      "Princeton University",
-      "PRIN"
+    "rubber_city": [
+      "Akron",
+      "Akron Zips",
+      "University of Akron",
+      "AKR"
     ],
-    "providence": [
-      "Providence",
-      "Providence Friars",
-      "Providence College",
-      "PROV"
+    "ruston_tech": [
+      "Louisiana Tech",
+      "Louisiana Tech Bulldogs",
+      "Louisiana Tech University",
+      "LT",
+      "La. Tech"
     ],
-    "purdue": [
-      "Purdue",
-      "Purdue Boilermakers",
-      "Purdue University",
-      "PUR"
+    "salt_city": [
+      "Syracuse",
+      "Syracuse Orange",
+      "Syracuse University",
+      "SYR",
+      "Cuse"
     ],
-    "purdue_fort_wayne": [
-      "Purdue Fort Wayne",
-      "Purdue Fort Wayne Mastodons",
-      "Purdue University Fort Wayne",
-      "PFW",
-      "Fort Wayne",
-      "IPFW"
+    "salt_city_jesuit": [
+      "Le Moyne",
+      "Le Moyne Dolphins",
+      "Le Moyne College",
+      "LEM",
+      "LeMoyne"
     ],
-    "queens": [
-      "Queens",
-      "Queens Royals",
-      "Queens University of Charlotte",
-      "QUC",
-      "Queens (NC)"
+    "salt_lake": [
+      "Utah",
+      "Utah Utes",
+      "University of Utah",
+      "UTAH"
     ],
-    "quinnipiac": [
-      "Quinnipiac",
-      "Quinnipiac Bobcats",
-      "Quinnipiac University",
-      "QUIN"
+    "san_antonio": [
+      "UTSA",
+      "UTSA Roadrunners",
+      "University of Texas at San Antonio",
+      "Texas-San Antonio",
+      "UT San Antonio"
     ],
-    "radford": [
-      "Radford",
-      "Radford Highlanders",
-      "Radford University",
-      "RAD"
+    "san_joaquin_state": [
+      "Fresno State",
+      "Fresno State Bulldogs",
+      "California State University, Fresno",
+      "FRES",
+      "Fresno St."
     ],
-    "rhode_island": [
-      "Rhode Island",
-      "Rhode Island Rams",
-      "University of Rhode Island",
-      "URI"
+    "san_luis_poly": [
+      "Cal Poly",
+      "Cal Poly Mustangs",
+      "California Polytechnic State University",
+      "CP",
+      "Cal Poly SLO"
     ],
-    "rice": [
-      "Rice",
-      "Rice Owls",
-      "Rice University",
-      "RICE"
+    "san_marcos_state": [
+      "Texas State",
+      "Texas State Bobcats",
+      "Texas State University",
+      "TXST",
+      "Texas St."
     ],
-    "richmond": [
-      "Richmond",
-      "Richmond Spiders",
-      "University of Richmond",
-      "RICH"
+    "scenic_city": [
+      "Chattanooga",
+      "Chattanooga Mocs",
+      "University of Tennessee at Chattanooga",
+      "UTC",
+      "UT Chattanooga",
+      "Tennessee-Chattanooga"
     ],
-    "rider": [
-      "Rider",
-      "Rider Broncs",
-      "Rider University",
-      "RID"
-    ],
-    "robert_morris": [
-      "Robert Morris",
-      "Robert Morris Colonials",
-      "Robert Morris University",
-      "RMU"
-    ],
-    "rutgers": [
-      "Rutgers",
-      "Rutgers Scarlet Knights",
-      "Rutgers University-New Brunswick",
-      "RUTG"
-    ],
-    "sacramento_state": [
-      "Sacramento State",
-      "Sacramento State Hornets",
-      "California State University, Sacramento",
-      "SAC",
-      "Sac State",
-      "Sacramento St."
-    ],
-    "sacred_heart": [
-      "Sacred Heart",
-      "Sacred Heart Pioneers",
-      "Sacred Heart University",
-      "SHU"
-    ],
-    "saint_francis_pa": [
-      "Saint Francis",
-      "Saint Francis Red Flash",
-      "Saint Francis University",
-      "SFPA",
-      "Saint Francis (PA)",
-      "St. Francis (PA)",
-      "St. Francis PA"
-    ],
-    "saint_josephs": [
-      "Saint Joseph's",
-      "Saint Joseph's Hawks",
-      "Saint Joseph's University",
-      "JOES",
-      "St. Joseph's",
-      "Saint Joe's",
-      "Saint Joseph's (PA)"
-    ],
-    "saint_louis": [
-      "Saint Louis",
-      "Saint Louis Billikens",
-      "Saint Louis University",
-      "SLU",
-      "St. Louis"
-    ],
-    "saint_marys": [
-      "Saint Mary's",
-      "Saint Mary's Gaels",
-      "Saint Mary's College of California",
-      "SMC",
-      "St. Mary's",
-      "Saint Mary's (CA)",
-      "St. Mary's (CA)"
-    ],
-    "saint_peters": [
-      "Saint Peter's",
-      "Saint Peter's Peacocks",
-      "Saint Peter's University",
-      "SPU",
-      "St. Peter's"
-    ],
-    "sam_houston": [
-      "Sam Houston",
-      "Sam Houston Bearkats",
-      "Sam Houston State University",
-      "SHSU",
-      "Sam Houston State",
-      "Sam Houston St."
-    ],
-    "samford": [
-      "Samford",
-      "Samford Bulldogs",
-      "Samford University",
-      "SAM"
-    ],
-    "san_diego": [
-      "San Diego",
-      "San Diego Toreros",
-      "University of San Diego",
-      "USD"
-    ],
-    "san_diego_state": [
-      "San Diego State",
-      "San Diego State Aztecs",
-      "San Diego State University",
-      "SDSU",
-      "San Diego St."
-    ],
-    "san_francisco": [
-      "San Francisco",
-      "San Francisco Dons",
-      "University of San Francisco",
-      "SF"
-    ],
-    "san_jose_state": [
-      "San Jose State",
-      "San Jose State Spartans",
-      "San José State University",
-      "SJSU",
-      "San José State",
-      "San Jose St."
-    ],
-    "santa_clara": [
-      "Santa Clara",
-      "Santa Clara Broncos",
-      "Santa Clara University",
-      "SCU"
-    ],
-    "seattle": [
-      "Seattle U",
-      "Seattle U Redhawks",
-      "Seattle University",
-      "SEA",
-      "Seattle"
-    ],
-    "seton_hall": [
-      "Seton Hall",
-      "Seton Hall Pirates",
-      "Seton Hall University",
-      "HALL"
-    ],
-    "siena": [
-      "Siena",
-      "Siena Saints",
-      "Siena University",
-      "SIE"
-    ],
-    "siu_edwardsville": [
-      "SIU Edwardsville",
-      "SIU Edwardsville Cougars",
-      "Southern Illinois University Edwardsville",
-      "SIUE"
-    ],
-    "smu": [
-      "SMU",
-      "SMU Mustangs",
-      "Southern Methodist University",
-      "Southern Methodist"
-    ],
-    "south_alabama": [
-      "South Alabama",
-      "South Alabama Jaguars",
-      "University of South Alabama",
-      "USA"
-    ],
-    "south_carolina": [
-      "South Carolina",
-      "South Carolina Gamecocks",
-      "University of South Carolina",
-      "SC"
-    ],
-    "south_carolina_state": [
-      "South Carolina State",
-      "South Carolina State Bulldogs",
-      "South Carolina State University",
-      "SCST",
-      "South Carolina St.",
-      "SC State"
-    ],
-    "south_dakota": [
-      "South Dakota",
-      "South Dakota Coyotes",
-      "University of South Dakota",
-      "SDAK"
-    ],
-    "south_dakota_state": [
-      "South Dakota State",
-      "South Dakota State Jackrabbits",
-      "South Dakota State University",
-      "SDST",
-      "South Dakota St."
-    ],
-    "south_florida": [
-      "South Florida",
-      "South Florida Bulls",
-      "University of South Florida",
-      "USF"
-    ],
-    "southeast_missouri_state": [
-      "Southeast Missouri State",
-      "Southeast Missouri State Redhawks",
-      "Southeast Missouri State University",
-      "SEMO",
-      "Southeast Missouri",
-      "SE Missouri State",
-      "Southeast Missouri St."
-    ],
-    "southeastern_louisiana": [
-      "Southeastern Louisiana",
-      "Southeastern Louisiana Lions",
-      "Southeastern Louisiana University",
-      "SELA",
-      "SE Louisiana",
-      "SELU"
-    ],
-    "southern": [
+    "scotlandville": [
       "Southern",
       "Southern Jaguars",
       "Southern University and A&M College",
@@ -1872,149 +1991,90 @@
       "Southern University",
       "Southern U"
     ],
-    "southern_illinois": [
-      "Southern Illinois",
-      "Southern Illinois Salukis",
-      "Southern Illinois University Carbondale",
-      "SIU"
+    "severn_naval": [
+      "Navy",
+      "Navy Midshipmen",
+      "United States Naval Academy",
+      "NAVY"
     ],
-    "southern_indiana": [
-      "Southern Indiana",
-      "Southern Indiana Screaming Eagles",
-      "University of Southern Indiana",
-      "USI"
+    "shaw": [
+      "Howard",
+      "Howard Bison",
+      "Howard University",
+      "HOW"
     ],
-    "southern_miss": [
-      "Southern Miss",
-      "Southern Miss Golden Eagles",
-      "University of Southern Mississippi",
-      "USM",
-      "Southern Mississippi"
+    "shenandoah_military": [
+      "VMI",
+      "VMI Keydets",
+      "Virginia Military Institute",
+      "Virginia Military"
     ],
-    "southern_utah": [
-      "Southern Utah",
-      "Southern Utah Thunderbirds",
-      "Southern Utah University",
-      "SUU"
+    "shoals": [
+      "North Alabama",
+      "North Alabama Lions",
+      "University of North Alabama",
+      "UNA"
     ],
-    "st_bonaventure": [
-      "St. Bonaventure",
-      "St. Bonaventure Bonnies",
-      "St. Bonaventure University",
-      "SBU",
-      "Saint Bonaventure"
+    "shoreline_state": [
+      "Long Beach State",
+      "Long Beach State Beach",
+      "California State University, Long Beach",
+      "LBSU",
+      "Long Beach St.",
+      "Cal State Long Beach"
     ],
-    "st_johns": [
-      "St. John's",
-      "St. John's Red Storm",
-      "St. John's University",
-      "SJU",
-      "St. John's (NY)",
-      "Saint John's",
-      "St. John's NY"
+    "silicon_valley_state": [
+      "San Jose State",
+      "San Jose State Spartans",
+      "San José State University",
+      "SJSU",
+      "San José State",
+      "San Jose St."
     ],
-    "st_thomas": [
-      "St. Thomas",
-      "St. Thomas Tommies",
-      "University of St. Thomas",
-      "STMN",
-      "St. Thomas (MN)",
-      "Saint Thomas",
-      "St. Thomas-Minnesota"
+    "smith_hill": [
+      "Providence",
+      "Providence Friars",
+      "Providence College",
+      "PROV"
     ],
-    "stanford": [
-      "Stanford",
-      "Stanford Cardinal",
-      "Stanford University",
-      "STAN"
+    "smithfield": [
+      "Bryant",
+      "Bryant Bulldogs",
+      "Bryant University",
+      "BRY"
     ],
-    "stephen_f_austin": [
-      "Stephen F. Austin",
-      "Stephen F. Austin Lumberjacks",
-      "Stephen F. Austin State University",
-      "SFA",
-      "Stephen F Austin"
+    "south_bend": [
+      "Notre Dame",
+      "Notre Dame Fighting Irish",
+      "University of Notre Dame",
+      "ND"
     ],
-    "stetson": [
-      "Stetson",
-      "Stetson Hatters",
-      "Stetson University",
-      "STET"
+    "south_mountain": [
+      "Lehigh",
+      "Lehigh Mountain Hawks",
+      "Lehigh University",
+      "LEH"
     ],
-    "stonehill": [
-      "Stonehill",
-      "Stonehill Skyhawks",
-      "Stonehill College",
-      "STO"
+    "south_orange": [
+      "Seton Hall",
+      "Seton Hall Pirates",
+      "Seton Hall University",
+      "HALL"
     ],
-    "stony_brook": [
-      "Stony Brook",
-      "Stony Brook Seawolves",
-      "Stony Brook University",
-      "STBK"
+    "south_side_state": [
+      "Chicago State",
+      "Chicago State Cougars",
+      "Chicago State University",
+      "CHST",
+      "Chicago St."
     ],
-    "syracuse": [
-      "Syracuse",
-      "Syracuse Orange",
-      "Syracuse University",
-      "SYR",
-      "Cuse"
+    "south_tulsa": [
+      "Oral Roberts",
+      "Oral Roberts Golden Eagles",
+      "Oral Roberts University",
+      "ORU"
     ],
-    "tarleton_state": [
-      "Tarleton State",
-      "Tarleton State Texans",
-      "Tarleton State University",
-      "TAR",
-      "Tarleton",
-      "Tarleton St."
-    ],
-    "tcu": [
-      "TCU",
-      "TCU Horned Frogs",
-      "Texas Christian University",
-      "Texas Christian"
-    ],
-    "temple": [
-      "Temple",
-      "Temple Owls",
-      "Temple University",
-      "TEM"
-    ],
-    "tennessee": [
-      "Tennessee",
-      "Tennessee Volunteers",
-      "University of Tennessee",
-      "TENN",
-      "Vols"
-    ],
-    "tennessee_state": [
-      "Tennessee State",
-      "Tennessee State Tigers",
-      "Tennessee State University",
-      "TNST",
-      "Tennessee St."
-    ],
-    "tennessee_tech": [
-      "Tennessee Tech",
-      "Tennessee Tech Golden Eagles",
-      "Tennessee Technological University",
-      "TNTC"
-    ],
-    "texas": [
-      "Texas",
-      "Texas Longhorns",
-      "University of Texas at Austin",
-      "TEX",
-      "UT Austin"
-    ],
-    "texas_am": [
-      "Texas A&M",
-      "Texas A&M Aggies",
-      "Texas A&M University",
-      "TAMU",
-      "Texas A and M"
-    ],
-    "texas_am_corpus_christi": [
+    "sparkling_bay": [
       "Texas A&M-Corpus Christi",
       "Texas A&M-Corpus Christi Islanders",
       "Texas A&M University-Corpus Christi",
@@ -2024,177 +2084,7 @@
       "Texas A&M Corpus Christi",
       "Corpus Christi"
     ],
-    "texas_southern": [
-      "Texas Southern",
-      "Texas Southern Tigers",
-      "Texas Southern University",
-      "TXSO"
-    ],
-    "texas_state": [
-      "Texas State",
-      "Texas State Bobcats",
-      "Texas State University",
-      "TXST",
-      "Texas St."
-    ],
-    "texas_tech": [
-      "Texas Tech",
-      "Texas Tech Red Raiders",
-      "Texas Tech University",
-      "TTU"
-    ],
-    "the_citadel": [
-      "The Citadel",
-      "The Citadel Bulldogs",
-      "The Citadel, The Military College of South Carolina",
-      "CIT",
-      "Citadel"
-    ],
-    "toledo": [
-      "Toledo",
-      "Toledo Rockets",
-      "University of Toledo",
-      "TOL"
-    ],
-    "towson": [
-      "Towson",
-      "Towson Tigers",
-      "Towson University",
-      "TOW"
-    ],
-    "troy": [
-      "Troy",
-      "Troy Trojans",
-      "Troy University",
-      "TROY"
-    ],
-    "tulane": [
-      "Tulane",
-      "Tulane Green Wave",
-      "Tulane University",
-      "TULN"
-    ],
-    "tulsa": [
-      "Tulsa",
-      "Tulsa Golden Hurricane",
-      "University of Tulsa",
-      "TLSA"
-    ],
-    "uab": [
-      "UAB",
-      "UAB Blazers",
-      "University of Alabama at Birmingham",
-      "Alabama-Birmingham",
-      "Alabama Birmingham"
-    ],
-    "uc_davis": [
-      "UC Davis",
-      "UC Davis Aggies",
-      "University of California, Davis",
-      "UCD",
-      "California-Davis"
-    ],
-    "uc_irvine": [
-      "UC Irvine",
-      "UC Irvine Anteaters",
-      "University of California, Irvine",
-      "UCI",
-      "California-Irvine"
-    ],
-    "uc_riverside": [
-      "UC Riverside",
-      "UC Riverside Highlanders",
-      "University of California, Riverside",
-      "UCR",
-      "California-Riverside"
-    ],
-    "uc_san_diego": [
-      "UC San Diego",
-      "UC San Diego Tritons",
-      "University of California San Diego",
-      "UCSD",
-      "California-San Diego"
-    ],
-    "uc_santa_barbara": [
-      "UC Santa Barbara",
-      "UC Santa Barbara Gauchos",
-      "University of California, Santa Barbara",
-      "UCSB",
-      "California-Santa Barbara"
-    ],
-    "ucf": [
-      "UCF",
-      "UCF Knights",
-      "University of Central Florida",
-      "Central Florida"
-    ],
-    "ucla": [
-      "UCLA",
-      "UCLA Bruins",
-      "University of California, Los Angeles"
-    ],
-    "uconn": [
-      "UConn",
-      "UConn Huskies",
-      "University of Connecticut",
-      "CONN",
-      "Connecticut"
-    ],
-    "uic": [
-      "UIC",
-      "UIC Flames",
-      "University of Illinois Chicago",
-      "Illinois-Chicago",
-      "Illinois Chicago"
-    ],
-    "umass_lowell": [
-      "UMass Lowell",
-      "UMass Lowell River Hawks",
-      "University of Massachusetts Lowell",
-      "UML",
-      "Massachusetts-Lowell"
-    ],
-    "umbc": [
-      "UMBC",
-      "UMBC Retrievers",
-      "University of Maryland, Baltimore County",
-      "Maryland-Baltimore County"
-    ],
-    "unc_asheville": [
-      "UNC Asheville",
-      "UNC Asheville Bulldogs",
-      "University of North Carolina Asheville",
-      "UNCA",
-      "NC-Asheville"
-    ],
-    "unc_greensboro": [
-      "UNC Greensboro",
-      "UNC Greensboro Spartans",
-      "University of North Carolina at Greensboro",
-      "UNCG",
-      "NC-Greensboro"
-    ],
-    "unc_wilmington": [
-      "UNC Wilmington",
-      "UNC Wilmington Seahawks",
-      "University of North Carolina Wilmington",
-      "UNCW",
-      "NC-Wilmington"
-    ],
-    "unlv": [
-      "UNLV",
-      "UNLV Rebels",
-      "University of Nevada, Las Vegas",
-      "Nevada-Las Vegas"
-    ],
-    "usc": [
-      "USC",
-      "USC Trojans",
-      "University of Southern California",
-      "Southern California",
-      "Southern Cal"
-    ],
-    "usc_upstate": [
+    "spartanburg": [
       "USC Upstate",
       "USC Upstate Spartans",
       "University of South Carolina Upstate",
@@ -2202,273 +2092,383 @@
       "South Carolina Upstate",
       "SC Upstate"
     ],
-    "ut_arlington": [
-      "UT Arlington",
-      "UT Arlington Mavericks",
-      "University of Texas at Arlington",
-      "UTA",
-      "Texas-Arlington",
-      "Texas Arlington"
+    "spindletop": [
+      "Lamar",
+      "Lamar Cardinals",
+      "Lamar University",
+      "LAM"
     ],
-    "ut_martin": [
-      "UT Martin",
-      "UT Martin Skyhawks",
-      "University of Tennessee at Martin",
-      "UTM",
-      "Tennessee-Martin"
+    "spokane": [
+      "Gonzaga",
+      "Gonzaga Bulldogs",
+      "Gonzaga University",
+      "GONZ",
+      "Zags"
     ],
-    "ut_rio_grande_valley": [
-      "UT Rio Grande Valley",
-      "UT Rio Grande Valley Vaqueros",
-      "University of Texas Rio Grande Valley",
-      "UTRGV",
-      "Texas-Rio Grande Valley"
+    "st_charles": [
+      "Lindenwood",
+      "Lindenwood Lions",
+      "Lindenwood University",
+      "LIN"
     ],
-    "utah": [
-      "Utah",
-      "Utah Utes",
-      "University of Utah",
-      "UTAH"
-    ],
-    "utah_state": [
-      "Utah State",
-      "Utah State Aggies",
-      "Utah State University",
-      "USU",
-      "Utah St."
-    ],
-    "utah_tech": [
+    "st_george_tech": [
       "Utah Tech",
       "Utah Tech Trailblazers",
       "Utah Tech University",
       "UTU",
       "Dixie State"
     ],
-    "utah_valley": [
-      "Utah Valley",
-      "Utah Valley Wolverines",
-      "Utah Valley University",
-      "UVU"
+    "st_johns_river": [
+      "Jacksonville",
+      "Jacksonville Dolphins",
+      "Jacksonville University",
+      "JAX"
     ],
-    "utep": [
-      "UTEP",
-      "UTEP Miners",
-      "University of Texas at El Paso",
-      "Texas-El Paso"
+    "starkville_state": [
+      "Mississippi State",
+      "Mississippi State Bulldogs",
+      "Mississippi State University",
+      "MSST",
+      "Mississippi St.",
+      "Miss State",
+      "Miss. St."
     ],
-    "utsa": [
-      "UTSA",
-      "UTSA Roadrunners",
-      "University of Texas at San Antonio",
-      "Texas-San Antonio",
-      "UT San Antonio"
+    "staten_island": [
+      "Wagner",
+      "Wagner Seahawks",
+      "Wagner College",
+      "WAG"
     ],
-    "valparaiso": [
-      "Valparaiso",
-      "Valparaiso Beacons",
-      "Valparaiso University",
-      "VAL",
-      "Valpo"
+    "statesboro": [
+      "Georgia Southern",
+      "Georgia Southern Eagles",
+      "Georgia Southern University",
+      "GASO"
     ],
-    "vanderbilt": [
+    "steel_city_catholic": [
+      "Duquesne",
+      "Duquesne Dukes",
+      "Duquesne University",
+      "DUQ"
+    ],
+    "stephenville_state": [
+      "Tarleton State",
+      "Tarleton State Texans",
+      "Tarleton State University",
+      "TAR",
+      "Tarleton",
+      "Tarleton St."
+    ],
+    "stillwater_state": [
+      "Oklahoma State",
+      "Oklahoma State Cowboys",
+      "Oklahoma State University",
+      "OKST",
+      "Oklahoma St.",
+      "Okla. State"
+    ],
+    "stockton": [
+      "Pacific",
+      "Pacific Tigers",
+      "University of the Pacific",
+      "PAC"
+    ],
+    "storrs": [
+      "UConn",
+      "UConn Huskies",
+      "University of Connecticut",
+      "CONN",
+      "Connecticut"
+    ],
+    "summit_avenue": [
+      "St. Thomas",
+      "St. Thomas Tommies",
+      "University of St. Thomas",
+      "STMN",
+      "St. Thomas (MN)",
+      "Saint Thomas",
+      "St. Thomas-Minnesota"
+    ],
+    "summit_city": [
+      "Purdue Fort Wayne",
+      "Purdue Fort Wayne Mastodons",
+      "Purdue University Fort Wayne",
+      "PFW",
+      "Fort Wayne",
+      "IPFW"
+    ],
+    "tallahassee_am": [
+      "Florida A&M",
+      "Florida A&M Rattlers",
+      "Florida A&M University",
+      "FAMU"
+    ],
+    "tallahassee_state": [
+      "Florida State",
+      "Florida State Seminoles",
+      "Florida State University",
+      "FSU",
+      "Florida St.",
+      "Florida St"
+    ],
+    "tampa_bay": [
+      "South Florida",
+      "South Florida Bulls",
+      "University of South Florida",
+      "USF"
+    ],
+    "tempe_state": [
+      "Arizona State",
+      "Arizona State Sun Devils",
+      "Arizona State University",
+      "ASU",
+      "Arizona St."
+    ],
+    "terre_haute_state": [
+      "Indiana State",
+      "Indiana State Sycamores",
+      "Indiana State University",
+      "INST",
+      "Indiana St."
+    ],
+    "thibodaux": [
+      "Nicholls",
+      "Nicholls Colonels",
+      "Nicholls State University",
+      "NICH",
+      "Nicholls State",
+      "Nicholls St."
+    ],
+    "third_ward_southern": [
+      "Texas Southern",
+      "Texas Southern Tigers",
+      "Texas Southern University",
+      "TXSO"
+    ],
+    "three_rivers": [
+      "Pittsburgh",
+      "Pittsburgh Panthers",
+      "University of Pittsburgh",
+      "PITT"
+    ],
+    "tidewater_state": [
+      "Norfolk State",
+      "Norfolk State Spartans",
+      "Norfolk State University",
+      "NORF",
+      "Norfolk St."
+    ],
+    "titletown": [
+      "Green Bay",
+      "Green Bay Phoenix",
+      "University of Wisconsin-Green Bay",
+      "GB",
+      "UW-Green Bay",
+      "Wisconsin-Green Bay"
+    ],
+    "torrey_pines": [
+      "UC San Diego",
+      "UC San Diego Tritons",
+      "University of California San Diego",
+      "UCSD",
+      "California-San Diego"
+    ],
+    "treasure_valley_state": [
+      "Boise State",
+      "Boise State Broncos",
+      "Boise State University",
+      "BSU",
+      "Boise St."
+    ],
+    "tri_cities_state": [
+      "East Tennessee State",
+      "East Tennessee State Buccaneers",
+      "East Tennessee State University",
+      "ETSU",
+      "East Tennessee St.",
+      "East Tenn. St."
+    ],
+    "triple_cities": [
+      "Binghamton",
+      "Binghamton Bearcats",
+      "Binghamton University",
+      "BING"
+    ],
+    "tucson": [
+      "Arizona",
+      "Arizona Wildcats",
+      "University of Arizona",
+      "ARIZ"
+    ],
+    "tuscaloosa": [
+      "Alabama",
+      "Alabama Crimson Tide",
+      "University of Alabama",
+      "ALA",
+      "Bama"
+    ],
+    "twin_cities": [
+      "Minnesota",
+      "Minnesota Golden Gophers",
+      "University of Minnesota",
+      "MINN",
+      "Gophers"
+    ],
+    "university_city": [
+      "Drexel",
+      "Drexel Dragons",
+      "Drexel University",
+      "DREX"
+    ],
+    "uptown_new_orleans": [
+      "Tulane",
+      "Tulane Green Wave",
+      "Tulane University",
+      "TULN"
+    ],
+    "utopia_parkway": [
+      "St. John's",
+      "St. John's Red Storm",
+      "St. John's University",
+      "SJU",
+      "St. John's (NY)",
+      "Saint John's",
+      "St. John's NY"
+    ],
+    "valley_of_the_sun": [
+      "Grand Canyon",
+      "Grand Canyon Antelopes",
+      "Grand Canyon University",
+      "GCU",
+      "Lopes"
+    ],
+    "valley_state": [
+      "Cal State Northridge",
+      "Cal State Northridge Matadors",
+      "California State University, Northridge",
+      "CSUN",
+      "CSU Northridge",
+      "Northridge"
+    ],
+    "velvet_ditch": [
+      "Ole Miss",
+      "Ole Miss Rebels",
+      "University of Mississippi",
+      "MISS",
+      "Mississippi"
+    ],
+    "vermillion": [
+      "South Dakota",
+      "South Dakota Coyotes",
+      "University of South Dakota",
+      "SDAK"
+    ],
+    "waller_county_am": [
+      "Prairie View A&M",
+      "Prairie View A&M Panthers",
+      "Prairie View A&M University",
+      "PV",
+      "Prairie View"
+    ],
+    "wasatch_valley": [
+      "BYU",
+      "BYU Cougars",
+      "Brigham Young University",
+      "Brigham Young"
+    ],
+    "weakley_county": [
+      "UT Martin",
+      "UT Martin Skyhawks",
+      "University of Tennessee at Martin",
+      "UTM",
+      "Tennessee-Martin"
+    ],
+    "west_baltimore_state": [
+      "Coppin State",
+      "Coppin State Eagles",
+      "Coppin State University",
+      "COPP",
+      "Coppin St."
+    ],
+    "west_end": [
       "Vanderbilt",
       "Vanderbilt Commodores",
       "Vanderbilt University",
       "VAN",
       "Vandy"
     ],
-    "vcu": [
-      "VCU",
-      "VCU Rams",
-      "Virginia Commonwealth University",
-      "Virginia Commonwealth"
+    "west_haven": [
+      "New Haven",
+      "New Haven Chargers",
+      "University of New Haven",
+      "NHVN"
     ],
-    "vermont": [
-      "Vermont",
-      "Vermont Catamounts",
-      "University of Vermont",
-      "UVM"
+    "west_lafayette": [
+      "Purdue",
+      "Purdue Boilermakers",
+      "Purdue University",
+      "PUR"
     ],
-    "villanova": [
-      "Villanova",
-      "Villanova Wildcats",
-      "Villanova University",
-      "VILL",
-      "Nova"
+    "west_philadelphia": [
+      "Penn",
+      "Penn Quakers",
+      "University of Pennsylvania",
+      "PENN",
+      "Pennsylvania",
+      "UPenn"
     ],
-    "virginia": [
-      "Virginia",
-      "Virginia Cavaliers",
-      "University of Virginia",
-      "UVA"
+    "westchester_jesuit": [
+      "Loyola Marymount",
+      "Loyola Marymount Lions",
+      "Loyola Marymount University",
+      "LMU",
+      "Loyola (CA)"
     ],
-    "virginia_tech": [
-      "Virginia Tech",
-      "Virginia Tech Hokies",
-      "Virginia Polytechnic Institute and State University",
-      "VT",
-      "Va. Tech"
+    "westwood": [
+      "UCLA",
+      "UCLA Bruins",
+      "University of California, Los Angeles"
     ],
-    "vmi": [
-      "VMI",
-      "VMI Keydets",
-      "Virginia Military Institute",
-      "Virginia Military"
-    ],
-    "wagner": [
-      "Wagner",
-      "Wagner Seahawks",
-      "Wagner College",
-      "WAG"
-    ],
-    "wake_forest": [
-      "Wake Forest",
-      "Wake Forest Demon Deacons",
-      "Wake Forest University",
-      "WAKE"
-    ],
-    "washington": [
-      "Washington",
-      "Washington Huskies",
-      "University of Washington",
-      "WASH",
-      "UW"
-    ],
-    "washington_state": [
-      "Washington State",
-      "Washington State Cougars",
-      "Washington State University",
-      "WSU",
-      "Wazzu",
-      "Washington St."
-    ],
-    "weber_state": [
-      "Weber State",
-      "Weber State Wildcats",
-      "Weber State University",
-      "WEB",
-      "Weber St."
-    ],
-    "west_georgia": [
-      "West Georgia",
-      "West Georgia Wolves",
-      "University of West Georgia",
-      "UWG"
-    ],
-    "west_virginia": [
-      "West Virginia",
-      "West Virginia Mountaineers",
-      "West Virginia University",
-      "WVU"
-    ],
-    "western_carolina": [
-      "Western Carolina",
-      "Western Carolina Catamounts",
-      "Western Carolina University",
-      "WCU"
-    ],
-    "western_illinois": [
-      "Western Illinois",
-      "Western Illinois Leathernecks",
-      "Western Illinois University",
-      "WIU"
-    ],
-    "western_kentucky": [
-      "Western Kentucky",
-      "Western Kentucky Hilltoppers",
-      "Western Kentucky University",
-      "WKU"
-    ],
-    "western_michigan": [
-      "Western Michigan",
-      "Western Michigan Broncos",
-      "Western Michigan University",
-      "WMU"
-    ],
-    "wichita_state": [
-      "Wichita State",
-      "Wichita State Shockers",
-      "Wichita State University",
-      "WICH",
-      "Wichita St."
-    ],
-    "william_mary": [
+    "williamsburg": [
       "William & Mary",
       "William & Mary Tribe",
       "College of William & Mary",
       "W&M",
       "William and Mary"
     ],
-    "winthrop": [
-      "Winthrop",
-      "Winthrop Eagles",
-      "Winthrop University",
-      "WIN"
+    "yolo": [
+      "UC Davis",
+      "UC Davis Aggies",
+      "University of California, Davis",
+      "UCD",
+      "California-Davis"
     ],
-    "wisconsin": [
-      "Wisconsin",
-      "Wisconsin Badgers",
-      "University of Wisconsin-Madison",
-      "WIS"
-    ],
-    "wofford": [
-      "Wofford",
-      "Wofford Terriers",
-      "Wofford College",
-      "WOF"
-    ],
-    "wright_state": [
-      "Wright State",
-      "Wright State Raiders",
-      "Wright State University",
-      "WRST",
-      "Wright St."
-    ],
-    "wyoming": [
-      "Wyoming",
-      "Wyoming Cowboys",
-      "University of Wyoming",
-      "WYO"
-    ],
-    "xavier": [
-      "Xavier",
-      "Xavier Musketeers",
-      "Xavier University",
-      "XAV"
-    ],
-    "yale": [
-      "Yale",
-      "Yale Bulldogs",
-      "Yale University",
-      "YALE"
-    ],
-    "youngstown_state": [
-      "Youngstown State",
-      "Youngstown State Penguins",
-      "Youngstown State University",
-      "YSU",
-      "Youngstown St."
+    "ypsilanti": [
+      "Eastern Michigan",
+      "Eastern Michigan Eagles",
+      "Eastern Michigan University",
+      "EMU"
     ]
   },
   "ambiguous": {
     "Miami": [
-      "miami_fl",
-      "miami_oh"
+      "coral_gables",
+      "oxford_hills"
     ],
     "Loyola": [
-      "loyola_chicago",
-      "loyola_maryland",
-      "loyola_marymount"
+      "rogers_park_jesuit",
+      "baltimore_jesuit",
+      "westchester_jesuit"
     ],
     "Carolina": [
-      "north_carolina",
-      "south_carolina",
-      "coastal_carolina"
+      "chapel_hill",
+      "congaree",
+      "grand_strand"
     ],
     "UT": [
-      "texas",
-      "tennessee",
-      "utah"
+      "austin",
+      "knoxville",
+      "salt_lake"
     ]
   }
 }

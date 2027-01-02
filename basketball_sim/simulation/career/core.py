@@ -24,7 +24,7 @@ How much of the job the user does is up to them (set_options, PRESETS):
 
 How good the other programs are is set apart from that (set_opponents, difficulty.py): a level for
 how well they prepare, plus team power and recruiting for all of them, a conference or one team.
-Every program has a development rating, and players leave for the NBA Draft (recruiting/draft.py).
+Every program has a development rating, and players leave for the Pro Basketball Draft (recruiting/draft.py).
 After every day of games the media writes a column (commentary.py).
 
 Career is put together from one class per topic (the Mixin files next to this one).
@@ -33,6 +33,7 @@ import pickle
 import random
 
 from basketball_sim import storage
+from basketball_sim.analytics import game_format
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career.draft import DraftMixin
 from basketball_sim.simulation.career.money import NilMixin
@@ -50,6 +51,7 @@ from basketball_sim.simulation.career.views import ViewsMixin
 from basketball_sim.simulation.coaching.difficulty import Opponents
 from basketball_sim.simulation.league import cbb_rosters
 from basketball_sim.simulation.league import names as league_names
+from basketball_sim.simulation.league import old_ids
 from basketball_sim.simulation.league.league import load_or_init_prestige
 from basketball_sim.simulation.league.season import CBBSeason
 from basketball_sim.simulation.league.success import apply_current_success
@@ -59,6 +61,24 @@ from basketball_sim.simulation.league.tiers import team_tiers
 from basketball_sim.simulation.recruiting import recruiting
 from basketball_sim.simulation.recruiting.scouts import Scouts
 from basketball_sim.simulation.recruiting.season_recruiting import SeasonRecruiting
+
+
+
+def _with_new_ids(old, raw, store):
+    """A career from before teams got their made-up ids, and everything its store has, with the new ones."""
+    new = read_pickle(old_ids.convert_pickle(raw))
+    new.name, new.slug = old.name, old.slug  # what people typed themselves stays, also when it looks like an id
+    if old.names:
+        new.names = {**old.names, "teams": {old_ids.rename(t): v for t, v in old.names["teams"].items()}}
+    new.season.day_logs = [(place, old_ids.rename(home), old_ids.rename(away), game_format.rename(data, old_ids.rename), paths)
+                           for place, home, away, data, paths in getattr(old.season, "day_logs", None) or []]
+    try:
+        store.convert(old_ids.rename, old_ids.convert)
+        store.write_save(pickle.dumps(new))  # last: until it is there, the career counts as an old one
+    except BaseException:
+        store.rollback()
+        raise
+    return new
 
 
 class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin, NilMixin, OffseasonMixin, DraftMixin,
@@ -156,8 +176,9 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
         self.season.volatility = self.volatility
         self.season.keep_logs = True
         self._link_opponents()
-        self.season.build_schedule(self._agreed_games())
         self.prestige = load_or_init_prestige(self.season, self.settings, reset=reset_prestige)
+        agreed = self._agreed_games()
+        self.season.build_schedule(agreed, strength=self.prestige, fields=self._event_fields(agreed))
         self.phase = "regular_season"
         self.live = None
         self.offseason_state = None
@@ -245,7 +266,10 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
     @staticmethod
     def load(store):
         """store: from storage.career(). Loading a pickle can run code, so never load one that somebody else made."""
-        career = read_pickle(store.read_save())
+        raw = store.read_save()
+        career = read_pickle(raw)
+        if old_ids.is_old(career.team_id):
+            career = _with_new_ids(career, raw, store)
         career.store = career.season.store = store
         if career.opponents is None:
             career.opponents = Opponents(career.team_id)

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "starkville_state",
+  "season": "2025-26",
+  "program_talent": 63.8,
+  "coach": {
+    "id": "coach_starkville_state",
+    "name": "Starkville State Head Coach",
+    "tendencies": {
+      "pace": 0.24,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "starkville_state_2025_01",
+      "first_name": "Nnamdi",
+      "last_name": "Kennedy",
+      "jersey": 32,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 194
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.9,
+        "finishing": 49.4,
+        "ball_handling": 50.2,
+        "passing": 51.7,
+        "perimeter_defense": 63.0,
+        "interior_defense": 62.6,
+        "rebounding": 52.1,
+        "speed": 62.3,
+        "strength": 67.5,
+        "stamina": 49.6
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_02",
+      "first_name": "Zaire",
+      "last_name": "Bryant",
+      "jersey": 28,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 184
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 82.9,
+        "ball_handling": 61.5,
+        "passing": 60.8,
+        "perimeter_defense": 68.1,
+        "interior_defense": 69.4,
+        "rebounding": 69.8,
+        "speed": 64.6,
+        "strength": 75.8,
+        "stamina": 63.8
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_03",
+      "first_name": "Mateo",
+      "last_name": "Perry",
+      "jersey": 22,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 192
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 82.7,
+        "finishing": 61.4,
+        "ball_handling": 72.8,
+        "passing": 56.0,
+        "perimeter_defense": 70.5,
+        "interior_defense": 67.1,
+        "rebounding": 67.6,
+        "speed": 60.2,
+        "strength": 69.0,
+        "stamina": 65.0
+      },
+      "potential": 74.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_04",
+      "first_name": "Quinn",
+      "last_name": "Bennett",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.2,
+        "finishing": 55.6,
+        "ball_handling": 60.7,
+        "passing": 62.1,
+        "perimeter_defense": 71.0,
+        "interior_defense": 47.7,
+        "rebounding": 57.5,
+        "speed": 56.2,
+        "strength": 57.4,
+        "stamina": 66.1
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_05",
+      "first_name": "Jaylen",
+      "last_name": "Medina",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 64.5,
+        "ball_handling": 57.9,
+        "passing": 66.3,
+        "perimeter_defense": 77.9,
+        "interior_defense": 64.6,
+        "rebounding": 59.2,
+        "speed": 62.5,
+        "strength": 57.6,
+        "stamina": 60.3
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_06",
+      "first_name": "Felix",
+      "last_name": "Jackson",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 60.4,
+        "ball_handling": 54.2,
+        "passing": 66.6,
+        "perimeter_defense": 81.4,
+        "interior_defense": 65.5,
+        "rebounding": 63.0,
+        "speed": 61.7,
+        "strength": 60.5,
+        "stamina": 61.7
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_07",
+      "first_name": "Bennett",
+      "last_name": "Jimenez",
+      "jersey": 16,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 192
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.3,
+        "finishing": 62.3,
+        "ball_handling": 65.0,
+        "passing": 72.1,
+        "perimeter_defense": 83.0,
+        "interior_defense": 65.5,
+        "rebounding": 57.5,
+        "speed": 69.9,
+        "strength": 69.6,
+        "stamina": 76.2
+      },
+      "potential": 73.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_08",
+      "first_name": "Ulysses",
+      "last_name": "Porter",
+      "jersey": 33,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 79.6,
+        "finishing": 76.5,
+        "ball_handling": 70.9,
+        "passing": 69.7,
+        "perimeter_defense": 72.8,
+        "interior_defense": 68.1,
+        "rebounding": 57.5,
+        "speed": 67.7,
+        "strength": 63.8,
+        "stamina": 64.4
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_09",
+      "first_name": "Paolo",
+      "last_name": "Stevens",
+      "jersey": 12,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 81.1,
+        "finishing": 65.5,
+        "ball_handling": 71.7,
+        "passing": 69.2,
+        "perimeter_defense": 77.5,
+        "interior_defense": 68.3,
+        "rebounding": 58.5,
+        "speed": 60.0,
+        "strength": 73.0,
+        "stamina": 70.2
+      },
+      "potential": 80.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_10",
+      "first_name": "Cedric",
+      "last_name": "Diaz",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 65.1,
+        "finishing": 79.4,
+        "ball_handling": 80.4,
+        "passing": 58.3,
+        "perimeter_defense": 68.9,
+        "interior_defense": 70.3,
+        "rebounding": 63.0,
+        "speed": 67.9,
+        "strength": 70.7,
+        "stamina": 81.4
+      },
+      "potential": 84.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_11",
+      "first_name": "Zach",
+      "last_name": "Stone",
+      "jersey": 1,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 76.2,
+        "finishing": 66.6,
+        "ball_handling": 63.8,
+        "passing": 65.4,
+        "perimeter_defense": 79.4,
+        "interior_defense": 66.9,
+        "rebounding": 61.9,
+        "speed": 64.4,
+        "strength": 53.9,
+        "stamina": 61.2
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_12",
+      "first_name": "Oliver",
+      "last_name": "Black",
+      "jersey": 17,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 78.2,
+        "finishing": 76.0,
+        "ball_handling": 71.5,
+        "passing": 65.2,
+        "perimeter_defense": 63.4,
+        "interior_defense": 64.6,
+        "rebounding": 64.0,
+        "speed": 69.5,
+        "strength": 62.4,
+        "stamina": 60.4
+      },
+      "potential": 83.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "starkville_state_2025_13",
+      "first_name": "Trey",
+      "last_name": "Mbaye",
+      "jersey": 31,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 60.0,
+        "ball_handling": 80.4,
+        "passing": 76.1,
+        "perimeter_defense": 58.4,
+        "interior_defense": 69.7,
+        "rebounding": 59.3,
+        "speed": 66.8,
+        "strength": 63.9,
+        "stamina": 70.6
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

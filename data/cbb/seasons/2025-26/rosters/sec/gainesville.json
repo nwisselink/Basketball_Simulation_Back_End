@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "gainesville",
+  "season": "2025-26",
+  "program_talent": 64.1,
+  "coach": {
+    "id": "coach_gainesville",
+    "name": "Gainesville Head Coach",
+    "tendencies": {
+      "pace": 0.51,
+      "three_point_emphasis": 0.26
+    }
+  },
+  "players": [
+    {
+      "id": "gainesville_2025_01",
+      "first_name": "Cameron",
+      "last_name": "Diaz",
+      "jersey": 16,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 179
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 62.5,
+        "ball_handling": 54.4,
+        "passing": 82.2,
+        "perimeter_defense": 64.6,
+        "interior_defense": 57.0,
+        "rebounding": 58.2,
+        "speed": 54.7,
+        "strength": 55.5,
+        "stamina": 69.8
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_02",
+      "first_name": "Andre",
+      "last_name": "Martin",
+      "jersey": 19,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.4,
+        "finishing": 67.5,
+        "ball_handling": 77.2,
+        "passing": 67.4,
+        "perimeter_defense": 64.6,
+        "interior_defense": 75.7,
+        "rebounding": 72.0,
+        "speed": 69.9,
+        "strength": 69.3,
+        "stamina": 69.3
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_03",
+      "first_name": "Devin",
+      "last_name": "Elliott",
+      "jersey": 1,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.9,
+        "finishing": 53.2,
+        "ball_handling": 56.0,
+        "passing": 42.9,
+        "perimeter_defense": 51.6,
+        "interior_defense": 46.2,
+        "rebounding": 44.1,
+        "speed": 50.2,
+        "strength": 48.4,
+        "stamina": 40.2
+      },
+      "potential": 54.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_04",
+      "first_name": "Hayden",
+      "last_name": "Young",
+      "jersey": 34,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 194
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.0,
+        "finishing": 56.4,
+        "ball_handling": 66.1,
+        "passing": 73.7,
+        "perimeter_defense": 61.4,
+        "interior_defense": 64.4,
+        "rebounding": 59.2,
+        "speed": 66.4,
+        "strength": 60.3,
+        "stamina": 64.2
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_05",
+      "first_name": "Blake",
+      "last_name": "Torres",
+      "jersey": 18,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 68.9,
+        "ball_handling": 68.3,
+        "passing": 81.7,
+        "perimeter_defense": 72.2,
+        "interior_defense": 65.6,
+        "rebounding": 73.2,
+        "speed": 69.9,
+        "strength": 77.7,
+        "stamina": 69.4
+      },
+      "potential": 81.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_06",
+      "first_name": "Wendell",
+      "last_name": "Washington",
+      "jersey": 2,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 82.5,
+        "finishing": 52.5,
+        "ball_handling": 78.8,
+        "passing": 65.1,
+        "perimeter_defense": 74.7,
+        "interior_defense": 66.8,
+        "rebounding": 59.2,
+        "speed": 59.3,
+        "strength": 67.5,
+        "stamina": 57.3
+      },
+      "potential": 79.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_07",
+      "first_name": "Tre",
+      "last_name": "Morgan",
+      "jersey": 4,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 54.6,
+        "ball_handling": 58.4,
+        "passing": 53.2,
+        "perimeter_defense": 61.2,
+        "interior_defense": 68.0,
+        "rebounding": 57.2,
+        "speed": 49.6,
+        "strength": 62.9,
+        "stamina": 61.8
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_08",
+      "first_name": "Ian",
+      "last_name": "Cox",
+      "jersey": 26,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 190
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 68.3,
+        "finishing": 69.0,
+        "ball_handling": 65.5,
+        "passing": 88.5,
+        "perimeter_defense": 60.4,
+        "interior_defense": 58.6,
+        "rebounding": 69.3,
+        "speed": 69.7,
+        "strength": 64.3,
+        "stamina": 79.3
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_09",
+      "first_name": "Carter",
+      "last_name": "Myers",
+      "jersey": 14,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 72.0,
+        "finishing": 86.8,
+        "ball_handling": 76.9,
+        "passing": 64.2,
+        "perimeter_defense": 76.1,
+        "interior_defense": 65.5,
+        "rebounding": 73.3,
+        "speed": 74.9,
+        "strength": 67.2,
+        "stamina": 59.0
+      },
+      "potential": 72.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_10",
+      "first_name": "Nate",
+      "last_name": "Reed",
+      "jersey": 28,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 76.4,
+        "finishing": 84.7,
+        "ball_handling": 68.9,
+        "passing": 73.8,
+        "perimeter_defense": 77.3,
+        "interior_defense": 67.7,
+        "rebounding": 64.2,
+        "speed": 66.7,
+        "strength": 80.5,
+        "stamina": 68.8
+      },
+      "potential": 82.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_11",
+      "first_name": "Lamar",
+      "last_name": "Butler",
+      "jersey": 15,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 183
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 73.6,
+        "ball_handling": 74.1,
+        "passing": 69.9,
+        "perimeter_defense": 75.0,
+        "interior_defense": 89.8,
+        "rebounding": 79.8,
+        "speed": 68.6,
+        "strength": 65.7,
+        "stamina": 62.7
+      },
+      "potential": 91.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_12",
+      "first_name": "Mekhi",
+      "last_name": "Mitchell",
+      "jersey": 21,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 89.0,
+        "ball_handling": 82.9,
+        "passing": 74.1,
+        "perimeter_defense": 71.3,
+        "interior_defense": 77.2,
+        "rebounding": 63.9,
+        "speed": 88.9,
+        "strength": 72.2,
+        "stamina": 74.2
+      },
+      "potential": 82.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "gainesville_2025_13",
+      "first_name": "Gavin",
+      "last_name": "Mendoza",
+      "jersey": 23,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 178
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 89.1,
+        "finishing": 75.7,
+        "ball_handling": 75.9,
+        "passing": 59.7,
+        "perimeter_defense": 84.0,
+        "interior_defense": 62.0,
+        "rebounding": 76.1,
+        "speed": 75.2,
+        "strength": 77.0,
+        "stamina": 71.3
+      },
+      "potential": 85.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

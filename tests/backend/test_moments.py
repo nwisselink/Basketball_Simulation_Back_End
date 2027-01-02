@@ -15,7 +15,7 @@ def look(c, seen):
     return now
 
 
-@pytest.mark.parametrize("team,seed", [("duke", 3), ("kansas", 4), ("alabama", 5), ("gonzaga", 6)])
+@pytest.mark.parametrize("team,seed", [("durham", 3), ("lawrence", 4), ("tuscaloosa", 5), ("spokane", 6)])
 def test_a_year_of_milestones(isolated_data, team, seed):
     _, membership = isolated_data
     team = team if any(team in m for m in membership.values()) else membership["wcc"][0]

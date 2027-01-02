@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "mid_cities",
+  "season": "2025-26",
+  "program_talent": 57.6,
+  "coach": {
+    "id": "coach_mid_cities",
+    "name": "Mid-Cities Head Coach",
+    "tendencies": {
+      "pace": 0.58,
+      "three_point_emphasis": 0.39
+    }
+  },
+  "players": [
+    {
+      "id": "mid_cities_2025_01",
+      "first_name": "Jake",
+      "last_name": "Clark",
+      "jersey": 18,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 54.4,
+        "finishing": 53.7,
+        "ball_handling": 60.1,
+        "passing": 65.8,
+        "perimeter_defense": 55.6,
+        "interior_defense": 47.3,
+        "rebounding": 55.2,
+        "speed": 58.0,
+        "strength": 59.3,
+        "stamina": 65.2
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_02",
+      "first_name": "Cole",
+      "last_name": "Gray",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 184
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.4,
+        "finishing": 44.8,
+        "ball_handling": 60.9,
+        "passing": 51.0,
+        "perimeter_defense": 63.8,
+        "interior_defense": 55.4,
+        "rebounding": 42.0,
+        "speed": 54.2,
+        "strength": 54.2,
+        "stamina": 53.8
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_03",
+      "first_name": "Jake",
+      "last_name": "Stone",
+      "jersey": 19,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 50.2,
+        "finishing": 44.9,
+        "ball_handling": 58.7,
+        "passing": 66.6,
+        "perimeter_defense": 44.8,
+        "interior_defense": 44.6,
+        "rebounding": 46.9,
+        "speed": 59.5,
+        "strength": 52.0,
+        "stamina": 55.0
+      },
+      "potential": 58.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_04",
+      "first_name": "Darius",
+      "last_name": "Graham",
+      "jersey": 24,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 178
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 51.5,
+        "finishing": 63.7,
+        "ball_handling": 44.2,
+        "passing": 41.1,
+        "perimeter_defense": 46.4,
+        "interior_defense": 48.7,
+        "rebounding": 45.0,
+        "speed": 56.0,
+        "strength": 46.5,
+        "stamina": 44.7
+      },
+      "potential": 50.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_05",
+      "first_name": "Ryan",
+      "last_name": "Achiuwa",
+      "jersey": 10,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 53.1,
+        "ball_handling": 57.5,
+        "passing": 66.0,
+        "perimeter_defense": 53.8,
+        "interior_defense": 58.1,
+        "rebounding": 53.3,
+        "speed": 57.1,
+        "strength": 67.5,
+        "stamina": 71.2
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_06",
+      "first_name": "Tyler",
+      "last_name": "Wagner",
+      "jersey": 12,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 67.9,
+        "ball_handling": 61.2,
+        "passing": 52.3,
+        "perimeter_defense": 65.7,
+        "interior_defense": 57.9,
+        "rebounding": 58.7,
+        "speed": 48.1,
+        "strength": 65.7,
+        "stamina": 53.6
+      },
+      "potential": 64.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_07",
+      "first_name": "Jalen",
+      "last_name": "Wells",
+      "jersey": 16,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 78.6,
+        "finishing": 60.9,
+        "ball_handling": 61.7,
+        "passing": 62.6,
+        "perimeter_defense": 58.2,
+        "interior_defense": 65.5,
+        "rebounding": 53.0,
+        "speed": 58.0,
+        "strength": 60.3,
+        "stamina": 57.2
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_08",
+      "first_name": "Sam",
+      "last_name": "Hicks",
+      "jersey": 27,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.8,
+        "finishing": 60.3,
+        "ball_handling": 67.1,
+        "passing": 56.7,
+        "perimeter_defense": 73.2,
+        "interior_defense": 53.0,
+        "rebounding": 57.2,
+        "speed": 51.1,
+        "strength": 57.8,
+        "stamina": 56.1
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_09",
+      "first_name": "Victor",
+      "last_name": "Simmons",
+      "jersey": 26,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 51.8,
+        "ball_handling": 53.6,
+        "passing": 54.2,
+        "perimeter_defense": 53.3,
+        "interior_defense": 55.7,
+        "rebounding": 51.9,
+        "speed": 54.0,
+        "strength": 48.8,
+        "stamina": 49.3
+      },
+      "potential": 60.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_10",
+      "first_name": "Victor",
+      "last_name": "Nelson",
+      "jersey": 17,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 74.8,
+        "ball_handling": 58.0,
+        "passing": 63.7,
+        "perimeter_defense": 60.0,
+        "interior_defense": 65.9,
+        "rebounding": 65.0,
+        "speed": 68.8,
+        "strength": 81.9,
+        "stamina": 68.1
+      },
+      "potential": 79.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_11",
+      "first_name": "Riley",
+      "last_name": "Price",
+      "jersey": 31,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 184
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 61.5,
+        "ball_handling": 60.0,
+        "passing": 55.3,
+        "perimeter_defense": 55.1,
+        "interior_defense": 65.6,
+        "rebounding": 62.4,
+        "speed": 64.3,
+        "strength": 64.5,
+        "stamina": 56.0
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_12",
+      "first_name": "Chase",
+      "last_name": "Richardson",
+      "jersey": 34,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.2,
+        "finishing": 60.0,
+        "ball_handling": 61.1,
+        "passing": 69.3,
+        "perimeter_defense": 73.2,
+        "interior_defense": 67.5,
+        "rebounding": 66.4,
+        "speed": 66.6,
+        "strength": 71.4,
+        "stamina": 56.2
+      },
+      "potential": 78.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mid_cities_2025_13",
+      "first_name": "Noah",
+      "last_name": "Okafor",
+      "jersey": 3,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 188
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 49.7,
+        "finishing": 48.6,
+        "ball_handling": 41.1,
+        "passing": 56.1,
+        "perimeter_defense": 49.3,
+        "interior_defense": 72.9,
+        "rebounding": 65.6,
+        "speed": 55.5,
+        "strength": 58.4,
+        "stamina": 51.4
+      },
+      "potential": 56.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

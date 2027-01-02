@@ -207,6 +207,10 @@ class Offers(Body):
     nil: dict[str, Amount] = {}
 
 
+class Invitation(Body):
+    yes: bool
+
+
 class GameRequest(Body):
     """H: at home, A: on their floor, N: on a neutral floor."""
     site: Literal["H", "A", "N"]

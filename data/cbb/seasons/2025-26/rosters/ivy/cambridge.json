@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "cambridge",
+  "season": "2025-26",
+  "program_talent": 57.7,
+  "coach": {
+    "id": "coach_cambridge",
+    "name": "Cambridge Head Coach",
+    "tendencies": {
+      "pace": 0.51,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "cambridge_2025_01",
+      "first_name": "Bronny",
+      "last_name": "Stevens",
+      "jersey": 34,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 46.2,
+        "finishing": 51.4,
+        "ball_handling": 50.2,
+        "passing": 74.2,
+        "perimeter_defense": 52.4,
+        "interior_defense": 51.2,
+        "rebounding": 41.7,
+        "speed": 56.2,
+        "strength": 49.0,
+        "stamina": 66.5
+      },
+      "potential": 57.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_02",
+      "first_name": "Jaylen",
+      "last_name": "Medina",
+      "jersey": 30,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 52.8,
+        "finishing": 59.4,
+        "ball_handling": 53.8,
+        "passing": 54.0,
+        "perimeter_defense": 77.1,
+        "interior_defense": 55.5,
+        "rebounding": 57.0,
+        "speed": 62.8,
+        "strength": 55.5,
+        "stamina": 62.4
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_03",
+      "first_name": "Ethan",
+      "last_name": "Phillips",
+      "jersey": 15,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 55.5,
+        "ball_handling": 59.1,
+        "passing": 61.2,
+        "perimeter_defense": 69.6,
+        "interior_defense": 40.2,
+        "rebounding": 47.1,
+        "speed": 53.7,
+        "strength": 56.7,
+        "stamina": 60.7
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_04",
+      "first_name": "Rodney",
+      "last_name": "Cooper",
+      "jersey": 17,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.8,
+        "finishing": 63.6,
+        "ball_handling": 64.7,
+        "passing": 53.7,
+        "perimeter_defense": 57.5,
+        "interior_defense": 62.0,
+        "rebounding": 65.6,
+        "speed": 61.8,
+        "strength": 55.9,
+        "stamina": 60.2
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_05",
+      "first_name": "Elijah",
+      "last_name": "Simpson",
+      "jersey": 1,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 192
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 57.2,
+        "ball_handling": 71.0,
+        "passing": 73.8,
+        "perimeter_defense": 56.5,
+        "interior_defense": 65.9,
+        "rebounding": 61.1,
+        "speed": 54.2,
+        "strength": 66.0,
+        "stamina": 68.8
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_06",
+      "first_name": "Eli",
+      "last_name": "Davis",
+      "jersey": 5,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 186
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 65.6,
+        "finishing": 61.6,
+        "ball_handling": 58.5,
+        "passing": 48.8,
+        "perimeter_defense": 57.2,
+        "interior_defense": 66.4,
+        "rebounding": 48.2,
+        "speed": 64.9,
+        "strength": 77.8,
+        "stamina": 58.4
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_07",
+      "first_name": "Wesley",
+      "last_name": "Herrera",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 80.8,
+        "finishing": 57.7,
+        "ball_handling": 58.6,
+        "passing": 66.4,
+        "perimeter_defense": 76.6,
+        "interior_defense": 53.7,
+        "rebounding": 59.9,
+        "speed": 55.6,
+        "strength": 73.4,
+        "stamina": 73.8
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_08",
+      "first_name": "Tanner",
+      "last_name": "Bamba",
+      "jersey": 26,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 203
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 73.0,
+        "ball_handling": 56.0,
+        "passing": 56.0,
+        "perimeter_defense": 51.5,
+        "interior_defense": 65.9,
+        "rebounding": 61.6,
+        "speed": 79.5,
+        "strength": 55.6,
+        "stamina": 61.2
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_09",
+      "first_name": "Jake",
+      "last_name": "Tran",
+      "jersey": 22,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 188
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 45.4,
+        "finishing": 59.6,
+        "ball_handling": 56.6,
+        "passing": 52.5,
+        "perimeter_defense": 57.1,
+        "interior_defense": 56.9,
+        "rebounding": 44.5,
+        "speed": 71.2,
+        "strength": 49.2,
+        "stamina": 50.7
+      },
+      "potential": 60.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_10",
+      "first_name": "Zion",
+      "last_name": "Chavez",
+      "jersey": 18,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.4,
+        "finishing": 71.9,
+        "ball_handling": 63.3,
+        "passing": 68.5,
+        "perimeter_defense": 63.1,
+        "interior_defense": 56.1,
+        "rebounding": 59.0,
+        "speed": 68.7,
+        "strength": 61.9,
+        "stamina": 61.3
+      },
+      "potential": 72.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_11",
+      "first_name": "Leon",
+      "last_name": "Traore",
+      "jersey": 24,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 197
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.9,
+        "finishing": 58.8,
+        "ball_handling": 69.6,
+        "passing": 59.2,
+        "perimeter_defense": 59.3,
+        "interior_defense": 58.8,
+        "rebounding": 74.6,
+        "speed": 57.5,
+        "strength": 60.9,
+        "stamina": 68.7
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_12",
+      "first_name": "Jack",
+      "last_name": "Black",
+      "jersey": 21,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 48.3,
+        "finishing": 75.9,
+        "ball_handling": 60.8,
+        "passing": 55.6,
+        "perimeter_defense": 53.7,
+        "interior_defense": 66.6,
+        "rebounding": 53.3,
+        "speed": 55.2,
+        "strength": 46.6,
+        "stamina": 50.8
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cambridge_2025_13",
+      "first_name": "Leon",
+      "last_name": "Coleman",
+      "jersey": 16,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 61.9,
+        "ball_handling": 65.5,
+        "passing": 50.1,
+        "perimeter_defense": 48.5,
+        "interior_defense": 56.7,
+        "rebounding": 61.3,
+        "speed": 60.6,
+        "strength": 52.7,
+        "stamina": 55.6
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

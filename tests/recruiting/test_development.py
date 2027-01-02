@@ -1,4 +1,4 @@
-"""Detailed player development and the NBA Draft."""
+"""Detailed player development and the Pro Basketball Draft."""
 import random
 import statistics
 
@@ -97,4 +97,4 @@ def test_the_better_the_pick_the_likelier_he_leaves(settings):
     assert [p["pick"] for p in picks] == list(range(1, min(draft.PICKS, len(leaving)) + 1))
     assert {p["id"] for p in picks} <= leaving and len({p["id"] for p in picks}) == len(picks)
     assert picks[0]["round"] == 1 and picks[-1]["round"] == 2
-    assert len({p["nba_team"] for p in picks[:30]}) == 30
+    assert len({p["pro_team"] for p in picks[:30]}) == 30

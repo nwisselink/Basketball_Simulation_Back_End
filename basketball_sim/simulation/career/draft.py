@@ -1,4 +1,4 @@
-"""The NBA Draft: the projections during the season and what happened in earlier years."""
+"""The Pro Basketball Draft: the projections during the season and what happened in earlier years."""
 from basketball_sim.simulation.media import commentary
 from basketball_sim.simulation.recruiting import draft
 
@@ -24,7 +24,7 @@ class DraftMixin:
         picks = draft.run(rows, set(out), self.settings, self.rng)
         for p in picks:
             out[p["id"]]["pick"] = p["pick"]
-            out[p["id"]]["nba_team"] = p["nba_team"]
+            out[p["id"]]["pro_team"] = p["pro_team"]
         entry = {"season": self.season.season, "year": int(self.season.season.split("-")[0]) + 1, "picks": picks}
         self.drafts = [d for d in self.drafts or [] if d["season"] != entry["season"]] + [entry]
         state["draft"] = {"schema": "cbb.draft/v1", **entry}

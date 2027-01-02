@@ -103,19 +103,27 @@ def moment(c):
     return {"regular_season": _regular, "postseason": _postseason, "season_complete": _complete, "recruiting": _offseason}[c.phase](c)
 
 
+def _events(c):
+    """The early-season events the team is in."""
+    names = list(dict.fromkeys(r["event"] for r in c.schedule_rows() if r.get("event")))
+    return f"You're in the {' and the '.join([', the '.join(names[:-1]), names[-1]] if len(names) > 1 else names)}." if names else None
+
+
 def _regular(c):
     season, s = c.season, c.summary()
     if not season.next_round:
         guarantees = sum((c.guarantees or {}).values())
         return _make(c, "start", "plain", s["season"], "A new season", [
-            f"{len(season.round_ids)} dates until the {c.tournament_name(c.conference)}.",
+            f"{sum(r['result'] == '' for r in c.schedule_rows())} games until the {c.tournament_name(c.conference)}.",
+            _events(c),
             f"The games you agreed to play at bigger programs add ${guarantees:.0f}K to your NIL budget." if guarantees and c.nil else None],
             ["First come the games outside your conference, then your conference schedule.",
              f"Win your conference tournament, or have a strong enough season, to reach the {c.tournament_name()}."], ["schedule", "See the schedule"])
     left = {g["type"] for g in season.schedule if g["round"] in set(season.round_ids[season.next_round:]) and c.team_id in (g["home"], g["away"])}
     r = season.records[c.team_id]
-    if left == {"conference"} and not r.cw + r.cl:
-        return _make(c, "conference", "plain", "The games outside your conference are done", "Conference play begins", [f"You are {s['record']} so far."],
+    if left == {"conference"} and r.games and r.games[-1][2] == "non_conference":
+        return _make(c, "conference", "plain", "The games outside your conference are done", "Conference play begins", [
+            f"You are {s['record']} so far.", f"Your early conference games count: you are {r.cw}-{r.cl} there." if r.cw + r.cl else None],
                      ["Every game from here counts in the standings.", f"The standings decide your seed in the {c.tournament_name(c.conference)}."],
                      ["standings", "See the standings"])
     return None

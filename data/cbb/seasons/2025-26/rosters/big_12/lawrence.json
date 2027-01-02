@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "lawrence",
+  "season": "2025-26",
+  "program_talent": 63.5,
+  "coach": {
+    "id": "coach_lawrence",
+    "name": "Lawrence Head Coach",
+    "tendencies": {
+      "pace": 0.83,
+      "three_point_emphasis": 0.64
+    }
+  },
+  "players": [
+    {
+      "id": "lawrence_2025_01",
+      "first_name": "Omari",
+      "last_name": "Cunningham",
+      "jersey": 28,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.6,
+        "finishing": 73.3,
+        "ball_handling": 61.6,
+        "passing": 66.2,
+        "perimeter_defense": 57.4,
+        "interior_defense": 61.2,
+        "rebounding": 56.0,
+        "speed": 63.9,
+        "strength": 50.2,
+        "stamina": 59.4
+      },
+      "potential": 77.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_02",
+      "first_name": "Shawn",
+      "last_name": "Vasquez",
+      "jersey": 16,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 183
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.0,
+        "finishing": 53.4,
+        "ball_handling": 68.3,
+        "passing": 76.3,
+        "perimeter_defense": 65.9,
+        "interior_defense": 60.0,
+        "rebounding": 58.4,
+        "speed": 52.1,
+        "strength": 56.8,
+        "stamina": 54.6
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_03",
+      "first_name": "Reggie",
+      "last_name": "Harrison",
+      "jersey": 18,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 54.9,
+        "ball_handling": 70.5,
+        "passing": 55.8,
+        "perimeter_defense": 75.1,
+        "interior_defense": 52.8,
+        "rebounding": 57.9,
+        "speed": 58.7,
+        "strength": 59.1,
+        "stamina": 57.4
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_04",
+      "first_name": "Tyler",
+      "last_name": "Torres",
+      "jersey": 5,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 62.2,
+        "finishing": 78.9,
+        "ball_handling": 64.0,
+        "passing": 69.8,
+        "perimeter_defense": 62.0,
+        "interior_defense": 77.2,
+        "rebounding": 68.9,
+        "speed": 71.7,
+        "strength": 73.0,
+        "stamina": 72.7
+      },
+      "potential": 81.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_05",
+      "first_name": "Liam",
+      "last_name": "Fernandez",
+      "jersey": 30,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 184
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.1,
+        "finishing": 55.3,
+        "ball_handling": 49.0,
+        "passing": 41.0,
+        "perimeter_defense": 58.3,
+        "interior_defense": 53.4,
+        "rebounding": 51.2,
+        "speed": 48.6,
+        "strength": 46.7,
+        "stamina": 53.7
+      },
+      "potential": 64.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_06",
+      "first_name": "Chase",
+      "last_name": "Baker",
+      "jersey": 12,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 81.2,
+        "ball_handling": 74.3,
+        "passing": 60.2,
+        "perimeter_defense": 60.5,
+        "interior_defense": 64.9,
+        "rebounding": 66.1,
+        "speed": 90.1,
+        "strength": 65.2,
+        "stamina": 63.4
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_07",
+      "first_name": "Anthony",
+      "last_name": "Campbell",
+      "jersey": 33,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 190
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 82.8,
+        "finishing": 69.3,
+        "ball_handling": 70.9,
+        "passing": 72.2,
+        "perimeter_defense": 74.5,
+        "interior_defense": 65.5,
+        "rebounding": 54.9,
+        "speed": 70.1,
+        "strength": 74.9,
+        "stamina": 74.5
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_08",
+      "first_name": "Cedric",
+      "last_name": "Ross",
+      "jersey": 17,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 83.7,
+        "finishing": 68.1,
+        "ball_handling": 60.9,
+        "passing": 68.3,
+        "perimeter_defense": 61.0,
+        "interior_defense": 65.5,
+        "rebounding": 68.2,
+        "speed": 69.5,
+        "strength": 72.4,
+        "stamina": 58.2
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_09",
+      "first_name": "Mason",
+      "last_name": "Crawford",
+      "jersey": 24,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 67.9,
+        "finishing": 67.8,
+        "ball_handling": 65.5,
+        "passing": 60.3,
+        "perimeter_defense": 72.0,
+        "interior_defense": 60.2,
+        "rebounding": 70.2,
+        "speed": 52.2,
+        "strength": 69.9,
+        "stamina": 68.9
+      },
+      "potential": 80.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_10",
+      "first_name": "Kendall",
+      "last_name": "Nichols",
+      "jersey": 32,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 74.4,
+        "ball_handling": 63.1,
+        "passing": 76.7,
+        "perimeter_defense": 70.4,
+        "interior_defense": 55.0,
+        "rebounding": 69.0,
+        "speed": 68.0,
+        "strength": 63.9,
+        "stamina": 69.9
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_11",
+      "first_name": "Keegan",
+      "last_name": "Patel",
+      "jersey": 4,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 59.3,
+        "ball_handling": 73.1,
+        "passing": 77.5,
+        "perimeter_defense": 65.5,
+        "interior_defense": 60.1,
+        "rebounding": 53.0,
+        "speed": 68.8,
+        "strength": 64.0,
+        "stamina": 67.5
+      },
+      "potential": 70.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_12",
+      "first_name": "Femi",
+      "last_name": "Dixon",
+      "jersey": 19,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 62.0,
+        "ball_handling": 58.4,
+        "passing": 81.4,
+        "perimeter_defense": 64.5,
+        "interior_defense": 67.1,
+        "rebounding": 62.7,
+        "speed": 67.4,
+        "strength": 65.3,
+        "stamina": 80.5
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lawrence_2025_13",
+      "first_name": "Collin",
+      "last_name": "Baker",
+      "jersey": 27,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 79.6,
+        "finishing": 78.5,
+        "ball_handling": 63.7,
+        "passing": 66.2,
+        "perimeter_defense": 65.9,
+        "interior_defense": 67.2,
+        "rebounding": 69.7,
+        "speed": 74.9,
+        "strength": 72.0,
+        "stamina": 63.0
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

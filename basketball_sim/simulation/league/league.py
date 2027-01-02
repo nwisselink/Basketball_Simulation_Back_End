@@ -24,6 +24,10 @@ def _shift_year(iso):
         return d.replace(year=d.year + 1, day=28).isoformat()
 
 
+def next_season_start(start):
+    return _shift_year(start)
+
+
 def ensure_season_config(season, previous, store=None):
     """Create seasons/<season>/ from the previous one unless it already exists.
     An existing conferences.json (e.g. real realignment) is left untouched.

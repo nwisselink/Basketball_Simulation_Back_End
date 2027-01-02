@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "columbus_state",
+  "season": "2025-26",
+  "program_talent": 64.0,
+  "coach": {
+    "id": "coach_columbus_state",
+    "name": "Columbus State Head Coach",
+    "tendencies": {
+      "pace": 0.69,
+      "three_point_emphasis": 0.61
+    }
+  },
+  "players": [
+    {
+      "id": "columbus_state_2025_01",
+      "first_name": "Parker",
+      "last_name": "Snyder",
+      "jersey": 24,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.3,
+        "finishing": 70.4,
+        "ball_handling": 59.3,
+        "passing": 55.6,
+        "perimeter_defense": 69.1,
+        "interior_defense": 53.9,
+        "rebounding": 59.2,
+        "speed": 59.2,
+        "strength": 61.6,
+        "stamina": 62.8
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_02",
+      "first_name": "Amari",
+      "last_name": "Fisher",
+      "jersey": 31,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 184
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 69.8,
+        "finishing": 61.7,
+        "ball_handling": 60.4,
+        "passing": 62.9,
+        "perimeter_defense": 53.2,
+        "interior_defense": 70.1,
+        "rebounding": 65.8,
+        "speed": 60.1,
+        "strength": 66.6,
+        "stamina": 68.4
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_03",
+      "first_name": "Ugo",
+      "last_name": "Knight",
+      "jersey": 14,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 66.0,
+        "finishing": 63.6,
+        "ball_handling": 67.6,
+        "passing": 77.9,
+        "perimeter_defense": 55.9,
+        "interior_defense": 73.6,
+        "rebounding": 66.7,
+        "speed": 64.5,
+        "strength": 59.6,
+        "stamina": 77.1
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_04",
+      "first_name": "Marcus",
+      "last_name": "Moore",
+      "jersey": 26,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 193
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.1,
+        "finishing": 68.4,
+        "ball_handling": 61.3,
+        "passing": 55.6,
+        "perimeter_defense": 56.5,
+        "interior_defense": 61.9,
+        "rebounding": 52.1,
+        "speed": 60.1,
+        "strength": 62.5,
+        "stamina": 64.7
+      },
+      "potential": 68.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_05",
+      "first_name": "Nnamdi",
+      "last_name": "Alvarez",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 63.5,
+        "ball_handling": 57.5,
+        "passing": 59.3,
+        "perimeter_defense": 76.8,
+        "interior_defense": 65.4,
+        "rebounding": 70.3,
+        "speed": 52.6,
+        "strength": 68.1,
+        "stamina": 66.6
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_06",
+      "first_name": "Tariq",
+      "last_name": "Mills",
+      "jersey": 1,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 183
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 64.9,
+        "finishing": 77.0,
+        "ball_handling": 67.8,
+        "passing": 61.6,
+        "perimeter_defense": 75.0,
+        "interior_defense": 73.0,
+        "rebounding": 69.2,
+        "speed": 62.3,
+        "strength": 70.3,
+        "stamina": 60.8
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_07",
+      "first_name": "Cole",
+      "last_name": "Cooper",
+      "jersey": 18,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.4,
+        "finishing": 65.6,
+        "ball_handling": 70.2,
+        "passing": 51.9,
+        "perimeter_defense": 65.9,
+        "interior_defense": 69.0,
+        "rebounding": 61.1,
+        "speed": 63.6,
+        "strength": 62.1,
+        "stamina": 65.3
+      },
+      "potential": 72.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_08",
+      "first_name": "Rashad",
+      "last_name": "Taylor",
+      "jersey": 2,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 61.7,
+        "finishing": 74.4,
+        "ball_handling": 58.2,
+        "passing": 67.8,
+        "perimeter_defense": 63.6,
+        "interior_defense": 61.7,
+        "rebounding": 70.2,
+        "speed": 60.9,
+        "strength": 63.7,
+        "stamina": 70.1
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_09",
+      "first_name": "Caleb",
+      "last_name": "Dunn",
+      "jersey": 13,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 86.4,
+        "ball_handling": 75.8,
+        "passing": 72.1,
+        "perimeter_defense": 81.5,
+        "interior_defense": 69.0,
+        "rebounding": 77.1,
+        "speed": 73.6,
+        "strength": 90.3,
+        "stamina": 77.1
+      },
+      "potential": 81.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_10",
+      "first_name": "Pierre",
+      "last_name": "Robertson",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.9,
+        "finishing": 74.5,
+        "ball_handling": 62.9,
+        "passing": 75.6,
+        "perimeter_defense": 65.2,
+        "interior_defense": 83.6,
+        "rebounding": 80.6,
+        "speed": 72.1,
+        "strength": 65.7,
+        "stamina": 65.7
+      },
+      "potential": 77.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_11",
+      "first_name": "Lucas",
+      "last_name": "Alexander",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 183
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 83.2,
+        "finishing": 75.8,
+        "ball_handling": 66.0,
+        "passing": 77.2,
+        "perimeter_defense": 68.4,
+        "interior_defense": 84.6,
+        "rebounding": 65.6,
+        "speed": 71.7,
+        "strength": 73.2,
+        "stamina": 82.1
+      },
+      "potential": 83.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_12",
+      "first_name": "Zach",
+      "last_name": "Olson",
+      "jersey": 21,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 181
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 80.5,
+        "ball_handling": 65.0,
+        "passing": 73.8,
+        "perimeter_defense": 78.7,
+        "interior_defense": 63.4,
+        "rebounding": 67.8,
+        "speed": 81.2,
+        "strength": 68.1,
+        "stamina": 75.8
+      },
+      "potential": 78.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "columbus_state_2025_13",
+      "first_name": "Oliver",
+      "last_name": "Gonzales",
+      "jersey": 19,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 68.0,
+        "finishing": 79.2,
+        "ball_handling": 66.7,
+        "passing": 74.2,
+        "perimeter_defense": 61.0,
+        "interior_defense": 63.1,
+        "rebounding": 68.8,
+        "speed": 76.8,
+        "strength": 71.1,
+        "stamina": 69.7
+      },
+      "potential": 80.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

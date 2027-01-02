@@ -15,6 +15,7 @@ import re
 
 from basketball_sim import storage
 from basketball_sim.entities import data_loader as dl
+from basketball_sim.simulation.league import old_ids
 from basketball_sim.storage.files import NamesFiles
 
 SCHEMA = "cbb.league_names/v1"
@@ -92,6 +93,7 @@ def check(data, fallback=None):
     if not isinstance(data, dict) or data.get("schema") != SCHEMA:
         raise ValueError(f'This isn\'t a names file: it has to say "schema": "{SCHEMA}".')
     league, conferences, teams = (_part(data, k) for k in ("league", "conferences", "teams"))
+    teams = {old_ids.rename(i): v for i, v in teams.items()}  # files from before the ids changed
     for kind, given, known in (("conference", conferences, fallback["conferences"]), ("team", teams, fallback["teams"])):
         unknown = sorted(set(given) - set(known))
         if unknown:

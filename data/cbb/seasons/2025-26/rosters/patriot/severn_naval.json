@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "severn_naval",
+  "season": "2025-26",
+  "program_talent": 54.2,
+  "coach": {
+    "id": "coach_severn_naval",
+    "name": "Severn Naval Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.41
+    }
+  },
+  "players": [
+    {
+      "id": "severn_naval_2025_01",
+      "first_name": "Oliver",
+      "last_name": "Watson",
+      "jersey": 11,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.7,
+        "finishing": 59.2,
+        "ball_handling": 42.1,
+        "passing": 70.3,
+        "perimeter_defense": 51.3,
+        "interior_defense": 57.0,
+        "rebounding": 60.9,
+        "speed": 60.0,
+        "strength": 56.0,
+        "stamina": 57.8
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_02",
+      "first_name": "Cameron",
+      "last_name": "Simpson",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 196
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 42.9,
+        "finishing": 48.6,
+        "ball_handling": 44.9,
+        "passing": 43.8,
+        "perimeter_defense": 41.7,
+        "interior_defense": 39.8,
+        "rebounding": 40.4,
+        "speed": 49.5,
+        "strength": 51.6,
+        "stamina": 37.8
+      },
+      "potential": 44.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_03",
+      "first_name": "Collin",
+      "last_name": "White",
+      "jersey": 14,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 189
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.0,
+        "finishing": 61.7,
+        "ball_handling": 56.1,
+        "passing": 52.1,
+        "perimeter_defense": 54.4,
+        "interior_defense": 48.9,
+        "rebounding": 42.8,
+        "speed": 43.7,
+        "strength": 65.4,
+        "stamina": 57.6
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_04",
+      "first_name": "Evan",
+      "last_name": "Spencer",
+      "jersey": 30,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.5,
+        "finishing": 53.4,
+        "ball_handling": 52.0,
+        "passing": 52.2,
+        "perimeter_defense": 54.4,
+        "interior_defense": 52.6,
+        "rebounding": 47.1,
+        "speed": 48.4,
+        "strength": 56.5,
+        "stamina": 50.1
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_05",
+      "first_name": "Noah",
+      "last_name": "Fernandez",
+      "jersey": 2,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.6,
+        "finishing": 69.6,
+        "ball_handling": 49.6,
+        "passing": 53.9,
+        "perimeter_defense": 53.1,
+        "interior_defense": 59.6,
+        "rebounding": 48.4,
+        "speed": 61.5,
+        "strength": 51.8,
+        "stamina": 50.9
+      },
+      "potential": 62.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_06",
+      "first_name": "Tariq",
+      "last_name": "Gonzales",
+      "jersey": 0,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.7,
+        "finishing": 67.9,
+        "ball_handling": 61.0,
+        "passing": 71.8,
+        "perimeter_defense": 60.2,
+        "interior_defense": 70.3,
+        "rebounding": 71.9,
+        "speed": 61.3,
+        "strength": 67.9,
+        "stamina": 63.6
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_07",
+      "first_name": "Kobe",
+      "last_name": "Ross",
+      "jersey": 22,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 50.3,
+        "finishing": 51.1,
+        "ball_handling": 61.9,
+        "passing": 59.8,
+        "perimeter_defense": 54.7,
+        "interior_defense": 72.6,
+        "rebounding": 69.7,
+        "speed": 49.4,
+        "strength": 55.9,
+        "stamina": 53.0
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_08",
+      "first_name": "Cole",
+      "last_name": "Thompson",
+      "jersey": 17,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 192
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.1,
+        "finishing": 72.7,
+        "ball_handling": 55.8,
+        "passing": 56.4,
+        "perimeter_defense": 58.0,
+        "interior_defense": 50.8,
+        "rebounding": 54.0,
+        "speed": 63.0,
+        "strength": 58.3,
+        "stamina": 54.4
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_09",
+      "first_name": "Caleb",
+      "last_name": "Herrera",
+      "jersey": 15,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 53.0,
+        "finishing": 53.1,
+        "ball_handling": 71.5,
+        "passing": 79.2,
+        "perimeter_defense": 49.9,
+        "interior_defense": 57.6,
+        "rebounding": 48.4,
+        "speed": 55.5,
+        "strength": 64.7,
+        "stamina": 54.7
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_10",
+      "first_name": "Ryan",
+      "last_name": "Hicks",
+      "jersey": 5,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 60.5,
+        "finishing": 53.1,
+        "ball_handling": 66.0,
+        "passing": 56.4,
+        "perimeter_defense": 61.9,
+        "interior_defense": 80.0,
+        "rebounding": 64.8,
+        "speed": 57.6,
+        "strength": 58.5,
+        "stamina": 61.4
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_11",
+      "first_name": "Dylan",
+      "last_name": "Gomez",
+      "jersey": 28,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 191
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 59.3,
+        "ball_handling": 52.7,
+        "passing": 52.9,
+        "perimeter_defense": 59.0,
+        "interior_defense": 51.1,
+        "rebounding": 49.7,
+        "speed": 52.2,
+        "strength": 52.1,
+        "stamina": 49.5
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_12",
+      "first_name": "Zach",
+      "last_name": "Kennedy",
+      "jersey": 18,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 53.4,
+        "finishing": 54.1,
+        "ball_handling": 49.4,
+        "passing": 70.4,
+        "perimeter_defense": 52.0,
+        "interior_defense": 52.1,
+        "rebounding": 57.4,
+        "speed": 60.9,
+        "strength": 55.0,
+        "stamina": 69.8
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "severn_naval_2025_13",
+      "first_name": "Grant",
+      "last_name": "Hawkins",
+      "jersey": 19,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 179
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 59.5,
+        "ball_handling": 52.9,
+        "passing": 51.6,
+        "perimeter_defense": 47.1,
+        "interior_defense": 59.9,
+        "rebounding": 53.1,
+        "speed": 54.6,
+        "strength": 62.3,
+        "stamina": 53.2
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

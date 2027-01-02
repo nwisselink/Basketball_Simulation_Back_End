@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "huntsville_am",
+  "season": "2025-26",
+  "program_talent": 57.1,
+  "coach": {
+    "id": "coach_huntsville_am",
+    "name": "Huntsville A&M Head Coach",
+    "tendencies": {
+      "pace": 0.46,
+      "three_point_emphasis": 0.66
+    }
+  },
+  "players": [
+    {
+      "id": "huntsville_am_2025_01",
+      "first_name": "Rashad",
+      "last_name": "Perry",
+      "jersey": 29,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 60.8,
+        "ball_handling": 63.0,
+        "passing": 48.7,
+        "perimeter_defense": 48.8,
+        "interior_defense": 62.8,
+        "rebounding": 57.5,
+        "speed": 56.2,
+        "strength": 62.8,
+        "stamina": 54.1
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_02",
+      "first_name": "Cameron",
+      "last_name": "Okafor",
+      "jersey": 23,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 197
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 52.5,
+        "ball_handling": 71.9,
+        "passing": 59.8,
+        "perimeter_defense": 69.6,
+        "interior_defense": 78.4,
+        "rebounding": 76.0,
+        "speed": 59.3,
+        "strength": 66.2,
+        "stamina": 62.2
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_03",
+      "first_name": "Terrence",
+      "last_name": "Campbell",
+      "jersey": 4,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 41.2,
+        "ball_handling": 43.8,
+        "passing": 46.4,
+        "perimeter_defense": 40.5,
+        "interior_defense": 53.0,
+        "rebounding": 41.1,
+        "speed": 40.4,
+        "strength": 42.7,
+        "stamina": 43.2
+      },
+      "potential": 52.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_04",
+      "first_name": "Omari",
+      "last_name": "Robinson",
+      "jersey": 10,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 57.6,
+        "ball_handling": 64.1,
+        "passing": 50.6,
+        "perimeter_defense": 46.5,
+        "interior_defense": 55.2,
+        "rebounding": 51.5,
+        "speed": 65.2,
+        "strength": 53.1,
+        "stamina": 54.1
+      },
+      "potential": 62.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_05",
+      "first_name": "Oscar",
+      "last_name": "Simmons",
+      "jersey": 16,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 49.8,
+        "finishing": 59.9,
+        "ball_handling": 52.8,
+        "passing": 51.7,
+        "perimeter_defense": 56.4,
+        "interior_defense": 56.6,
+        "rebounding": 49.4,
+        "speed": 57.8,
+        "strength": 53.9,
+        "stamina": 64.6
+      },
+      "potential": 58.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_06",
+      "first_name": "Ian",
+      "last_name": "Mbaye",
+      "jersey": 13,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.8,
+        "finishing": 67.5,
+        "ball_handling": 41.5,
+        "passing": 55.1,
+        "perimeter_defense": 46.3,
+        "interior_defense": 39.1,
+        "rebounding": 51.5,
+        "speed": 58.1,
+        "strength": 42.1,
+        "stamina": 49.4
+      },
+      "potential": 51.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_07",
+      "first_name": "Ryan",
+      "last_name": "Okafor",
+      "jersey": 12,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 193
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 50.5,
+        "ball_handling": 50.5,
+        "passing": 49.3,
+        "perimeter_defense": 45.7,
+        "interior_defense": 52.7,
+        "rebounding": 38.8,
+        "speed": 51.1,
+        "strength": 55.4,
+        "stamina": 58.6
+      },
+      "potential": 64.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_08",
+      "first_name": "Rashad",
+      "last_name": "Shaw",
+      "jersey": 14,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.4,
+        "finishing": 61.3,
+        "ball_handling": 47.4,
+        "passing": 53.3,
+        "perimeter_defense": 55.3,
+        "interior_defense": 53.3,
+        "rebounding": 59.7,
+        "speed": 58.4,
+        "strength": 49.5,
+        "stamina": 55.5
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_09",
+      "first_name": "Wesley",
+      "last_name": "Meyer",
+      "jersey": 20,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 66.2,
+        "finishing": 61.0,
+        "ball_handling": 59.2,
+        "passing": 78.5,
+        "perimeter_defense": 73.3,
+        "interior_defense": 61.8,
+        "rebounding": 63.5,
+        "speed": 65.3,
+        "strength": 61.9,
+        "stamina": 75.7
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_10",
+      "first_name": "Devin",
+      "last_name": "Spencer",
+      "jersey": 5,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.1,
+        "finishing": 63.1,
+        "ball_handling": 67.6,
+        "passing": 58.9,
+        "perimeter_defense": 64.9,
+        "interior_defense": 53.7,
+        "rebounding": 52.0,
+        "speed": 64.4,
+        "strength": 56.7,
+        "stamina": 64.5
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_11",
+      "first_name": "Walker",
+      "last_name": "Martin",
+      "jersey": 19,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 77.0,
+        "finishing": 67.0,
+        "ball_handling": 63.6,
+        "passing": 84.3,
+        "perimeter_defense": 66.6,
+        "interior_defense": 62.1,
+        "rebounding": 65.8,
+        "speed": 59.5,
+        "strength": 65.3,
+        "stamina": 75.7
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_12",
+      "first_name": "Zach",
+      "last_name": "Reyes",
+      "jersey": 25,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.6,
+        "finishing": 47.6,
+        "ball_handling": 53.0,
+        "passing": 61.5,
+        "perimeter_defense": 55.5,
+        "interior_defense": 54.1,
+        "rebounding": 61.4,
+        "speed": 58.1,
+        "strength": 50.1,
+        "stamina": 61.4
+      },
+      "potential": 62.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "huntsville_am_2025_13",
+      "first_name": "Cormac",
+      "last_name": "Romero",
+      "jersey": 32,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 46.4,
+        "finishing": 65.4,
+        "ball_handling": 45.8,
+        "passing": 44.2,
+        "perimeter_defense": 60.6,
+        "interior_defense": 38.0,
+        "rebounding": 45.4,
+        "speed": 52.4,
+        "strength": 57.3,
+        "stamina": 41.5
+      },
+      "potential": 57.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

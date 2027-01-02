@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "south_tulsa",
+  "season": "2025-26",
+  "program_talent": 58.3,
+  "coach": {
+    "id": "coach_south_tulsa",
+    "name": "South Tulsa Head Coach",
+    "tendencies": {
+      "pace": 0.52,
+      "three_point_emphasis": 0.68
+    }
+  },
+  "players": [
+    {
+      "id": "south_tulsa_2025_01",
+      "first_name": "Isaiah",
+      "last_name": "Allen",
+      "jersey": 2,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.1,
+        "finishing": 63.6,
+        "ball_handling": 49.2,
+        "passing": 50.7,
+        "perimeter_defense": 58.6,
+        "interior_defense": 60.9,
+        "rebounding": 58.5,
+        "speed": 60.5,
+        "strength": 67.0,
+        "stamina": 60.6
+      },
+      "potential": 65.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_02",
+      "first_name": "Tanner",
+      "last_name": "Taylor",
+      "jersey": 24,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 51.3,
+        "finishing": 59.1,
+        "ball_handling": 40.4,
+        "passing": 55.6,
+        "perimeter_defense": 55.3,
+        "interior_defense": 50.2,
+        "rebounding": 46.5,
+        "speed": 49.6,
+        "strength": 53.9,
+        "stamina": 56.5
+      },
+      "potential": 53.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_03",
+      "first_name": "Paolo",
+      "last_name": "Baker",
+      "jersey": 19,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.5,
+        "finishing": 55.6,
+        "ball_handling": 58.9,
+        "passing": 41.5,
+        "perimeter_defense": 52.1,
+        "interior_defense": 60.7,
+        "rebounding": 51.5,
+        "speed": 59.2,
+        "strength": 50.7,
+        "stamina": 49.9
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_04",
+      "first_name": "Jack",
+      "last_name": "Ortiz",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 186
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 45.1,
+        "finishing": 49.7,
+        "ball_handling": 60.8,
+        "passing": 60.7,
+        "perimeter_defense": 67.7,
+        "interior_defense": 68.9,
+        "rebounding": 75.5,
+        "speed": 63.3,
+        "strength": 56.8,
+        "stamina": 57.0
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_05",
+      "first_name": "Cedric",
+      "last_name": "Price",
+      "jersey": 29,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.3,
+        "finishing": 62.7,
+        "ball_handling": 49.2,
+        "passing": 60.9,
+        "perimeter_defense": 55.3,
+        "interior_defense": 48.2,
+        "rebounding": 55.2,
+        "speed": 46.2,
+        "strength": 40.9,
+        "stamina": 51.8
+      },
+      "potential": 63.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_06",
+      "first_name": "Leon",
+      "last_name": "Richardson",
+      "jersey": 17,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 181
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.4,
+        "finishing": 54.0,
+        "ball_handling": 58.3,
+        "passing": 73.1,
+        "perimeter_defense": 59.1,
+        "interior_defense": 82.7,
+        "rebounding": 64.2,
+        "speed": 61.6,
+        "strength": 60.4,
+        "stamina": 70.5
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_07",
+      "first_name": "Tariq",
+      "last_name": "Cooper",
+      "jersey": 15,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 54.9,
+        "finishing": 71.9,
+        "ball_handling": 54.7,
+        "passing": 51.9,
+        "perimeter_defense": 48.7,
+        "interior_defense": 48.9,
+        "rebounding": 46.8,
+        "speed": 52.9,
+        "strength": 63.0,
+        "stamina": 49.8
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_08",
+      "first_name": "Shawn",
+      "last_name": "Dixon",
+      "jersey": 1,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 36.2,
+        "finishing": 57.6,
+        "ball_handling": 47.6,
+        "passing": 40.7,
+        "perimeter_defense": 51.6,
+        "interior_defense": 48.3,
+        "rebounding": 48.1,
+        "speed": 52.0,
+        "strength": 64.8,
+        "stamina": 47.8
+      },
+      "potential": 54.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_09",
+      "first_name": "Andre",
+      "last_name": "Butler",
+      "jersey": 10,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 68.9,
+        "ball_handling": 69.3,
+        "passing": 59.1,
+        "perimeter_defense": 58.8,
+        "interior_defense": 57.9,
+        "rebounding": 73.0,
+        "speed": 60.2,
+        "strength": 76.1,
+        "stamina": 72.1
+      },
+      "potential": 73.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_10",
+      "first_name": "Shawn",
+      "last_name": "Williams",
+      "jersey": 27,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 63.1,
+        "ball_handling": 72.2,
+        "passing": 84.3,
+        "perimeter_defense": 66.5,
+        "interior_defense": 65.5,
+        "rebounding": 55.1,
+        "speed": 49.9,
+        "strength": 64.4,
+        "stamina": 60.5
+      },
+      "potential": 76.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_11",
+      "first_name": "Darius",
+      "last_name": "Henderson",
+      "jersey": 33,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 65.1,
+        "finishing": 73.5,
+        "ball_handling": 52.1,
+        "passing": 60.7,
+        "perimeter_defense": 66.0,
+        "interior_defense": 64.1,
+        "rebounding": 58.5,
+        "speed": 58.1,
+        "strength": 59.1,
+        "stamina": 58.3
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_12",
+      "first_name": "Cameron",
+      "last_name": "Fernandez",
+      "jersey": 31,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 65.3,
+        "finishing": 59.0,
+        "ball_handling": 71.4,
+        "passing": 64.7,
+        "perimeter_defense": 64.9,
+        "interior_defense": 49.4,
+        "rebounding": 55.0,
+        "speed": 58.8,
+        "strength": 61.6,
+        "stamina": 66.6
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "south_tulsa_2025_13",
+      "first_name": "Quinn",
+      "last_name": "Robertson",
+      "jersey": 5,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 190
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.2,
+        "finishing": 62.4,
+        "ball_handling": 73.2,
+        "passing": 84.3,
+        "perimeter_defense": 58.9,
+        "interior_defense": 63.0,
+        "rebounding": 66.3,
+        "speed": 70.7,
+        "strength": 65.5,
+        "stamina": 65.4
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

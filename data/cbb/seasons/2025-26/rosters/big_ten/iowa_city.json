@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "iowa_city",
+  "season": "2025-26",
+  "program_talent": 64.7,
+  "coach": {
+    "id": "coach_iowa_city",
+    "name": "Iowa City Head Coach",
+    "tendencies": {
+      "pace": 0.46,
+      "three_point_emphasis": 0.35
+    }
+  },
+  "players": [
+    {
+      "id": "iowa_city_2025_01",
+      "first_name": "Ugo",
+      "last_name": "Moreno",
+      "jersey": 32,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 60.8,
+        "ball_handling": 65.3,
+        "passing": 60.1,
+        "perimeter_defense": 80.7,
+        "interior_defense": 62.4,
+        "rebounding": 58.8,
+        "speed": 63.7,
+        "strength": 55.3,
+        "stamina": 63.2
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_02",
+      "first_name": "Isaiah",
+      "last_name": "Wallace",
+      "jersey": 22,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 199
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.7,
+        "finishing": 67.2,
+        "ball_handling": 53.2,
+        "passing": 57.3,
+        "perimeter_defense": 64.5,
+        "interior_defense": 69.6,
+        "rebounding": 71.0,
+        "speed": 58.3,
+        "strength": 74.2,
+        "stamina": 53.9
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_03",
+      "first_name": "Riley",
+      "last_name": "Martin",
+      "jersey": 24,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 188
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 69.9,
+        "finishing": 74.3,
+        "ball_handling": 68.2,
+        "passing": 69.1,
+        "perimeter_defense": 63.2,
+        "interior_defense": 76.9,
+        "rebounding": 64.3,
+        "speed": 81.0,
+        "strength": 78.3,
+        "stamina": 60.5
+      },
+      "potential": 79.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_04",
+      "first_name": "Preston",
+      "last_name": "Spencer",
+      "jersey": 31,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 190
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 82.5,
+        "finishing": 75.7,
+        "ball_handling": 74.6,
+        "passing": 73.2,
+        "perimeter_defense": 63.2,
+        "interior_defense": 69.3,
+        "rebounding": 75.1,
+        "speed": 70.4,
+        "strength": 72.8,
+        "stamina": 68.3
+      },
+      "potential": 83.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_05",
+      "first_name": "Aiden",
+      "last_name": "Kelly",
+      "jersey": 21,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 193
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 69.5,
+        "finishing": 75.8,
+        "ball_handling": 69.2,
+        "passing": 69.6,
+        "perimeter_defense": 69.6,
+        "interior_defense": 67.0,
+        "rebounding": 64.6,
+        "speed": 65.8,
+        "strength": 80.4,
+        "stamina": 65.7
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_06",
+      "first_name": "Logan",
+      "last_name": "Castro",
+      "jersey": 20,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 77.3,
+        "finishing": 60.5,
+        "ball_handling": 61.6,
+        "passing": 79.0,
+        "perimeter_defense": 70.8,
+        "interior_defense": 72.2,
+        "rebounding": 64.3,
+        "speed": 67.0,
+        "strength": 78.5,
+        "stamina": 81.4
+      },
+      "potential": 82.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_07",
+      "first_name": "Reid",
+      "last_name": "Hughes",
+      "jersey": 12,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.6,
+        "finishing": 66.3,
+        "ball_handling": 63.5,
+        "passing": 70.5,
+        "perimeter_defense": 61.9,
+        "interior_defense": 60.0,
+        "rebounding": 57.7,
+        "speed": 49.3,
+        "strength": 67.7,
+        "stamina": 64.7
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_08",
+      "first_name": "Jaden",
+      "last_name": "Washington",
+      "jersey": 23,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 178
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 68.2,
+        "finishing": 64.0,
+        "ball_handling": 69.5,
+        "passing": 69.4,
+        "perimeter_defense": 72.4,
+        "interior_defense": 87.8,
+        "rebounding": 86.5,
+        "speed": 65.7,
+        "strength": 64.3,
+        "stamina": 67.5
+      },
+      "potential": 84.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_09",
+      "first_name": "Nnamdi",
+      "last_name": "Wright",
+      "jersey": 0,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 65.9,
+        "ball_handling": 66.7,
+        "passing": 69.0,
+        "perimeter_defense": 65.8,
+        "interior_defense": 75.5,
+        "rebounding": 72.0,
+        "speed": 64.3,
+        "strength": 65.7,
+        "stamina": 61.4
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_10",
+      "first_name": "Jack",
+      "last_name": "Arnold",
+      "jersey": 3,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 74.0,
+        "finishing": 65.6,
+        "ball_handling": 74.5,
+        "passing": 85.2,
+        "perimeter_defense": 62.2,
+        "interior_defense": 69.8,
+        "rebounding": 58.0,
+        "speed": 63.8,
+        "strength": 69.2,
+        "stamina": 62.1
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_11",
+      "first_name": "Nolan",
+      "last_name": "Diallo",
+      "jersey": 25,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.9,
+        "finishing": 72.5,
+        "ball_handling": 86.2,
+        "passing": 85.9,
+        "perimeter_defense": 69.5,
+        "interior_defense": 81.4,
+        "rebounding": 65.3,
+        "speed": 77.2,
+        "strength": 69.7,
+        "stamina": 69.0
+      },
+      "potential": 82.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_12",
+      "first_name": "Kobe",
+      "last_name": "Stevens",
+      "jersey": 1,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 66.3,
+        "finishing": 67.6,
+        "ball_handling": 62.2,
+        "passing": 67.4,
+        "perimeter_defense": 63.8,
+        "interior_defense": 64.9,
+        "rebounding": 56.4,
+        "speed": 66.0,
+        "strength": 59.1,
+        "stamina": 64.1
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "iowa_city_2025_13",
+      "first_name": "Femi",
+      "last_name": "Parker",
+      "jersey": 15,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.5,
+        "finishing": 52.3,
+        "ball_handling": 67.0,
+        "passing": 71.6,
+        "perimeter_defense": 74.7,
+        "interior_defense": 55.8,
+        "rebounding": 60.0,
+        "speed": 60.5,
+        "strength": 63.1,
+        "stamina": 65.0
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

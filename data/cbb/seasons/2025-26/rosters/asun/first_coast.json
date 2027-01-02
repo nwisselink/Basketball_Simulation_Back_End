@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "first_coast",
+  "season": "2025-26",
+  "program_talent": 60.4,
+  "coach": {
+    "id": "coach_first_coast",
+    "name": "First Coast Head Coach",
+    "tendencies": {
+      "pace": 0.55,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "first_coast_2025_01",
+      "first_name": "Michael",
+      "last_name": "Adebayo",
+      "jersey": 25,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 62.3,
+        "finishing": 58.0,
+        "ball_handling": 56.7,
+        "passing": 59.5,
+        "perimeter_defense": 72.3,
+        "interior_defense": 44.5,
+        "rebounding": 69.0,
+        "speed": 62.2,
+        "strength": 55.6,
+        "stamina": 55.6
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_02",
+      "first_name": "Cormac",
+      "last_name": "Okoro",
+      "jersey": 31,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.9,
+        "finishing": 65.0,
+        "ball_handling": 55.5,
+        "passing": 53.1,
+        "perimeter_defense": 70.4,
+        "interior_defense": 62.4,
+        "rebounding": 71.0,
+        "speed": 58.9,
+        "strength": 67.3,
+        "stamina": 59.2
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_03",
+      "first_name": "Jordan",
+      "last_name": "Turner",
+      "jersey": 34,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 200
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 64.3,
+        "ball_handling": 59.8,
+        "passing": 77.1,
+        "perimeter_defense": 55.9,
+        "interior_defense": 56.2,
+        "rebounding": 61.6,
+        "speed": 55.6,
+        "strength": 63.9,
+        "stamina": 71.7
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_04",
+      "first_name": "Sam",
+      "last_name": "Alexander",
+      "jersey": 20,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.8,
+        "finishing": 58.4,
+        "ball_handling": 51.8,
+        "passing": 55.6,
+        "perimeter_defense": 51.4,
+        "interior_defense": 64.9,
+        "rebounding": 54.4,
+        "speed": 56.8,
+        "strength": 55.9,
+        "stamina": 47.7
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_05",
+      "first_name": "Shawn",
+      "last_name": "Arnold",
+      "jersey": 23,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 184
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 50.6,
+        "finishing": 49.9,
+        "ball_handling": 61.4,
+        "passing": 72.1,
+        "perimeter_defense": 51.4,
+        "interior_defense": 53.9,
+        "rebounding": 58.3,
+        "speed": 58.2,
+        "strength": 50.0,
+        "stamina": 67.3
+      },
+      "potential": 70.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_06",
+      "first_name": "Carter",
+      "last_name": "Wright",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 55.4,
+        "ball_handling": 54.4,
+        "passing": 51.7,
+        "perimeter_defense": 67.7,
+        "interior_defense": 69.8,
+        "rebounding": 54.8,
+        "speed": 55.3,
+        "strength": 59.7,
+        "stamina": 59.7
+      },
+      "potential": 73.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_07",
+      "first_name": "Jordan",
+      "last_name": "Moreno",
+      "jersey": 13,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 187
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.1,
+        "finishing": 66.3,
+        "ball_handling": 64.7,
+        "passing": 80.2,
+        "perimeter_defense": 73.7,
+        "interior_defense": 70.5,
+        "rebounding": 57.3,
+        "speed": 69.2,
+        "strength": 64.9,
+        "stamina": 70.1
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_08",
+      "first_name": "Jalen",
+      "last_name": "Young",
+      "jersey": 0,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.6,
+        "finishing": 54.4,
+        "ball_handling": 61.9,
+        "passing": 72.0,
+        "perimeter_defense": 55.3,
+        "interior_defense": 62.6,
+        "rebounding": 73.6,
+        "speed": 64.2,
+        "strength": 50.6,
+        "stamina": 60.7
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_09",
+      "first_name": "Femi",
+      "last_name": "Torres",
+      "jersey": 32,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 86.9,
+        "finishing": 79.2,
+        "ball_handling": 78.7,
+        "passing": 87.8,
+        "perimeter_defense": 81.8,
+        "interior_defense": 80.3,
+        "rebounding": 79.9,
+        "speed": 77.0,
+        "strength": 68.4,
+        "stamina": 80.9
+      },
+      "potential": 88.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_10",
+      "first_name": "Tre",
+      "last_name": "Bell",
+      "jersey": 16,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 72.4,
+        "ball_handling": 62.6,
+        "passing": 62.2,
+        "perimeter_defense": 80.4,
+        "interior_defense": 55.8,
+        "rebounding": 69.9,
+        "speed": 68.1,
+        "strength": 55.9,
+        "stamina": 62.5
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_11",
+      "first_name": "Aiden",
+      "last_name": "Gutierrez",
+      "jersey": 24,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 52.2,
+        "finishing": 70.4,
+        "ball_handling": 84.1,
+        "passing": 81.0,
+        "perimeter_defense": 66.1,
+        "interior_defense": 66.8,
+        "rebounding": 67.9,
+        "speed": 57.8,
+        "strength": 62.0,
+        "stamina": 55.5
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_12",
+      "first_name": "Pierre",
+      "last_name": "Tran",
+      "jersey": 26,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 198
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 83.9,
+        "ball_handling": 65.9,
+        "passing": 55.0,
+        "perimeter_defense": 62.8,
+        "interior_defense": 61.3,
+        "rebounding": 61.7,
+        "speed": 70.8,
+        "strength": 74.7,
+        "stamina": 62.9
+      },
+      "potential": 79.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "first_coast_2025_13",
+      "first_name": "Quinn",
+      "last_name": "Mason",
+      "jersey": 19,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.0,
+        "finishing": 63.3,
+        "ball_handling": 66.4,
+        "passing": 72.6,
+        "perimeter_defense": 62.6,
+        "interior_defense": 79.5,
+        "rebounding": 72.7,
+        "speed": 68.7,
+        "strength": 72.9,
+        "stamina": 68.3
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

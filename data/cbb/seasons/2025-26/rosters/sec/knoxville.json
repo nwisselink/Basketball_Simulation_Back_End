@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "knoxville",
+  "season": "2025-26",
+  "program_talent": 63.9,
+  "coach": {
+    "id": "coach_knoxville",
+    "name": "Knoxville Head Coach",
+    "tendencies": {
+      "pace": 0.49,
+      "three_point_emphasis": 0.39
+    }
+  },
+  "players": [
+    {
+      "id": "knoxville_2025_01",
+      "first_name": "Terrence",
+      "last_name": "Hicks",
+      "jersey": 0,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 63.8,
+        "finishing": 69.8,
+        "ball_handling": 62.2,
+        "passing": 71.8,
+        "perimeter_defense": 54.1,
+        "interior_defense": 62.6,
+        "rebounding": 54.0,
+        "speed": 65.4,
+        "strength": 60.5,
+        "stamina": 65.0
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_02",
+      "first_name": "Ugo",
+      "last_name": "Olson",
+      "jersey": 33,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 60.2,
+        "ball_handling": 51.5,
+        "passing": 47.8,
+        "perimeter_defense": 52.1,
+        "interior_defense": 59.2,
+        "rebounding": 53.5,
+        "speed": 54.8,
+        "strength": 60.6,
+        "stamina": 56.5
+      },
+      "potential": 59.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_03",
+      "first_name": "Cormac",
+      "last_name": "Parker",
+      "jersey": 27,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.9,
+        "finishing": 63.3,
+        "ball_handling": 40.9,
+        "passing": 48.6,
+        "perimeter_defense": 52.7,
+        "interior_defense": 48.9,
+        "rebounding": 49.4,
+        "speed": 56.6,
+        "strength": 60.7,
+        "stamina": 47.4
+      },
+      "potential": 56.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_04",
+      "first_name": "Gabe",
+      "last_name": "Wallace",
+      "jersey": 18,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 65.7,
+        "finishing": 70.0,
+        "ball_handling": 61.8,
+        "passing": 65.2,
+        "perimeter_defense": 63.2,
+        "interior_defense": 53.1,
+        "rebounding": 63.7,
+        "speed": 61.6,
+        "strength": 62.3,
+        "stamina": 64.3
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_05",
+      "first_name": "Nate",
+      "last_name": "Walker",
+      "jersey": 31,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.0,
+        "finishing": 64.7,
+        "ball_handling": 64.3,
+        "passing": 72.1,
+        "perimeter_defense": 63.8,
+        "interior_defense": 65.7,
+        "rebounding": 63.5,
+        "speed": 67.9,
+        "strength": 71.0,
+        "stamina": 58.7
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_06",
+      "first_name": "Jalen",
+      "last_name": "Wallace",
+      "jersey": 30,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 69.0,
+        "finishing": 72.9,
+        "ball_handling": 59.8,
+        "passing": 66.3,
+        "perimeter_defense": 66.6,
+        "interior_defense": 58.6,
+        "rebounding": 59.7,
+        "speed": 67.4,
+        "strength": 65.4,
+        "stamina": 60.8
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_07",
+      "first_name": "Reid",
+      "last_name": "Gibson",
+      "jersey": 17,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 67.9,
+        "ball_handling": 75.9,
+        "passing": 77.5,
+        "perimeter_defense": 58.9,
+        "interior_defense": 66.5,
+        "rebounding": 67.9,
+        "speed": 52.9,
+        "strength": 68.7,
+        "stamina": 59.1
+      },
+      "potential": 73.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_08",
+      "first_name": "Isaiah",
+      "last_name": "Brown",
+      "jersey": 23,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 77.6,
+        "finishing": 78.8,
+        "ball_handling": 77.6,
+        "passing": 73.9,
+        "perimeter_defense": 86.5,
+        "interior_defense": 79.4,
+        "rebounding": 77.6,
+        "speed": 80.2,
+        "strength": 69.9,
+        "stamina": 80.3
+      },
+      "potential": 87.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_09",
+      "first_name": "Mateo",
+      "last_name": "Jenkins",
+      "jersey": 14,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 73.1,
+        "finishing": 73.6,
+        "ball_handling": 71.8,
+        "passing": 67.6,
+        "perimeter_defense": 74.0,
+        "interior_defense": 73.9,
+        "rebounding": 65.0,
+        "speed": 73.7,
+        "strength": 84.1,
+        "stamina": 74.7
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_10",
+      "first_name": "Leon",
+      "last_name": "Harrison",
+      "jersey": 21,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.0,
+        "finishing": 63.0,
+        "ball_handling": 74.3,
+        "passing": 78.9,
+        "perimeter_defense": 77.2,
+        "interior_defense": 77.4,
+        "rebounding": 66.0,
+        "speed": 79.2,
+        "strength": 76.8,
+        "stamina": 66.6
+      },
+      "potential": 85.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_11",
+      "first_name": "Quinn",
+      "last_name": "Okoro",
+      "jersey": 1,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 179
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 96.2,
+        "finishing": 62.2,
+        "ball_handling": 74.8,
+        "passing": 64.5,
+        "perimeter_defense": 72.8,
+        "interior_defense": 64.5,
+        "rebounding": 76.8,
+        "speed": 73.1,
+        "strength": 67.9,
+        "stamina": 74.5
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_12",
+      "first_name": "Eli",
+      "last_name": "Porter",
+      "jersey": 13,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 186
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 72.8,
+        "finishing": 83.6,
+        "ball_handling": 66.4,
+        "passing": 70.8,
+        "perimeter_defense": 66.8,
+        "interior_defense": 73.6,
+        "rebounding": 65.8,
+        "speed": 81.7,
+        "strength": 69.0,
+        "stamina": 61.0
+      },
+      "potential": 73.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "knoxville_2025_13",
+      "first_name": "Aiden",
+      "last_name": "Hunt",
+      "jersey": 12,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 190
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 57.7,
+        "finishing": 69.1,
+        "ball_handling": 60.3,
+        "passing": 59.8,
+        "perimeter_defense": 76.7,
+        "interior_defense": 63.4,
+        "rebounding": 66.0,
+        "speed": 65.7,
+        "strength": 68.7,
+        "stamina": 64.0
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 """Stores in a folder: seasons/<season>/, stats/, and for a career also analytics/ and career.pkl. See __init__.py."""
+import csv
 import json
 import re
 import shutil
@@ -130,6 +131,23 @@ class CareerFiles(Files):
     def version(self):
         s = self._save.stat()
         return s.st_mtime_ns, s.st_size
+
+    def convert(self, rename, convert):
+        """Other team ids in everything but the save itself. See league/old_ids.py."""
+        for path in [*(self.root / "seasons").rglob("*.json"), *(self.root / "analytics").glob("*.json")]:
+            old = dl._read(path)
+            new = path.with_name(f"{rename(path.stem)}.json")
+            if new != path or convert(old) != old:
+                dl.write_json(new, convert(old))
+            if new != path:
+                _retry(path.unlink)
+        for path in (self.root / "stats").glob("*.csv"):
+            with open(path, newline="", encoding="utf-8") as f:
+                rows = [["|".join(map(rename, x.split("|"))) for x in row] for row in csv.reader(f)]  # a player's teams: a|b
+            with open(path, "w", newline="", encoding="utf-8") as f:
+                csv.writer(f).writerows(rows)
+        if not game_log.rename(self._log(), rename):
+            raise RuntimeError("This career's games can't be opened right now. Try again in a moment.")
 
     def read_save(self):
         return self._save.read_bytes()

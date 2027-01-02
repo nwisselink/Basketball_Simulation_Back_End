@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "crown_city",
+  "season": "2025-26",
+  "program_talent": 59.5,
+  "coach": {
+    "id": "coach_crown_city",
+    "name": "Crown City Head Coach",
+    "tendencies": {
+      "pace": 0.63,
+      "three_point_emphasis": 0.52
+    }
+  },
+  "players": [
+    {
+      "id": "crown_city_2025_01",
+      "first_name": "Wyatt",
+      "last_name": "Stone",
+      "jersey": 29,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 73.6,
+        "ball_handling": 53.4,
+        "passing": 55.6,
+        "perimeter_defense": 65.2,
+        "interior_defense": 51.8,
+        "rebounding": 53.3,
+        "speed": 66.1,
+        "strength": 59.6,
+        "stamina": 56.4
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_02",
+      "first_name": "Tyler",
+      "last_name": "Miller",
+      "jersey": 12,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 187
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.1,
+        "finishing": 52.3,
+        "ball_handling": 73.0,
+        "passing": 75.4,
+        "perimeter_defense": 58.8,
+        "interior_defense": 57.9,
+        "rebounding": 52.1,
+        "speed": 53.4,
+        "strength": 59.8,
+        "stamina": 50.6
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_03",
+      "first_name": "Leon",
+      "last_name": "Reynolds",
+      "jersey": 0,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 191
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 56.8,
+        "ball_handling": 63.5,
+        "passing": 77.4,
+        "perimeter_defense": 68.3,
+        "interior_defense": 57.4,
+        "rebounding": 72.6,
+        "speed": 65.3,
+        "strength": 61.0,
+        "stamina": 70.3
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_04",
+      "first_name": "Victor",
+      "last_name": "Reyes",
+      "jersey": 27,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 47.0,
+        "ball_handling": 54.4,
+        "passing": 75.2,
+        "perimeter_defense": 46.2,
+        "interior_defense": 51.2,
+        "rebounding": 52.5,
+        "speed": 41.7,
+        "strength": 48.6,
+        "stamina": 63.6
+      },
+      "potential": 62.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_05",
+      "first_name": "Dylan",
+      "last_name": "Castillo",
+      "jersey": 15,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 59.7,
+        "ball_handling": 61.7,
+        "passing": 58.1,
+        "perimeter_defense": 81.9,
+        "interior_defense": 65.2,
+        "rebounding": 67.3,
+        "speed": 56.2,
+        "strength": 64.7,
+        "stamina": 52.2
+      },
+      "potential": 76.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_06",
+      "first_name": "Ian",
+      "last_name": "Henderson",
+      "jersey": 26,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 63.4,
+        "ball_handling": 68.5,
+        "passing": 65.0,
+        "perimeter_defense": 76.4,
+        "interior_defense": 66.0,
+        "rebounding": 56.7,
+        "speed": 65.1,
+        "strength": 66.7,
+        "stamina": 57.8
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_07",
+      "first_name": "Brandon",
+      "last_name": "Rogers",
+      "jersey": 24,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 58.2,
+        "ball_handling": 61.0,
+        "passing": 64.2,
+        "perimeter_defense": 82.4,
+        "interior_defense": 59.5,
+        "rebounding": 71.5,
+        "speed": 58.9,
+        "strength": 66.4,
+        "stamina": 54.4
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_08",
+      "first_name": "Chase",
+      "last_name": "King",
+      "jersey": 4,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 74.8,
+        "ball_handling": 67.9,
+        "passing": 57.7,
+        "perimeter_defense": 54.2,
+        "interior_defense": 62.6,
+        "rebounding": 65.2,
+        "speed": 59.7,
+        "strength": 66.6,
+        "stamina": 69.1
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_09",
+      "first_name": "Jamal",
+      "last_name": "Jackson",
+      "jersey": 28,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 60.7,
+        "ball_handling": 62.7,
+        "passing": 80.6,
+        "perimeter_defense": 67.2,
+        "interior_defense": 60.2,
+        "rebounding": 52.7,
+        "speed": 61.9,
+        "strength": 57.7,
+        "stamina": 66.4
+      },
+      "potential": 63.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_10",
+      "first_name": "Ian",
+      "last_name": "Ward",
+      "jersey": 3,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 184
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 62.9,
+        "ball_handling": 64.6,
+        "passing": 56.4,
+        "perimeter_defense": 83.3,
+        "interior_defense": 65.7,
+        "rebounding": 65.7,
+        "speed": 64.4,
+        "strength": 59.3,
+        "stamina": 66.8
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_11",
+      "first_name": "Kyle",
+      "last_name": "Harrison",
+      "jersey": 20,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 200
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 66.4,
+        "finishing": 72.0,
+        "ball_handling": 79.6,
+        "passing": 90.0,
+        "perimeter_defense": 66.1,
+        "interior_defense": 65.9,
+        "rebounding": 66.1,
+        "speed": 70.1,
+        "strength": 65.8,
+        "stamina": 76.3
+      },
+      "potential": 83.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_12",
+      "first_name": "Riley",
+      "last_name": "Morales",
+      "jersey": 21,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 73.1,
+        "ball_handling": 83.3,
+        "passing": 80.3,
+        "perimeter_defense": 65.2,
+        "interior_defense": 67.0,
+        "rebounding": 68.5,
+        "speed": 59.9,
+        "strength": 77.2,
+        "stamina": 70.4
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "crown_city_2025_13",
+      "first_name": "Lucas",
+      "last_name": "Woods",
+      "jersey": 11,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.8,
+        "finishing": 60.8,
+        "ball_handling": 61.2,
+        "passing": 81.3,
+        "perimeter_defense": 66.3,
+        "interior_defense": 66.6,
+        "rebounding": 59.4,
+        "speed": 63.2,
+        "strength": 63.1,
+        "stamina": 79.9
+      },
+      "potential": 84.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

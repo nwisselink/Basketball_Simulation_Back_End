@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "poughkeepsie",
+  "season": "2025-26",
+  "program_talent": 57.3,
+  "coach": {
+    "id": "coach_poughkeepsie",
+    "name": "Poughkeepsie Head Coach",
+    "tendencies": {
+      "pace": 0.44,
+      "three_point_emphasis": 0.31
+    }
+  },
+  "players": [
+    {
+      "id": "poughkeepsie_2025_01",
+      "first_name": "Cormac",
+      "last_name": "Bamba",
+      "jersey": 10,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 70.0,
+        "finishing": 47.2,
+        "ball_handling": 55.1,
+        "passing": 56.4,
+        "perimeter_defense": 54.7,
+        "interior_defense": 59.8,
+        "rebounding": 52.5,
+        "speed": 51.1,
+        "strength": 51.6,
+        "stamina": 55.3
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_02",
+      "first_name": "Owen",
+      "last_name": "Diaz",
+      "jersey": 17,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 190
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.6,
+        "finishing": 58.1,
+        "ball_handling": 54.6,
+        "passing": 62.0,
+        "perimeter_defense": 63.3,
+        "interior_defense": 45.8,
+        "rebounding": 62.8,
+        "speed": 58.5,
+        "strength": 63.2,
+        "stamina": 68.4
+      },
+      "potential": 62.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_03",
+      "first_name": "Tanner",
+      "last_name": "Richardson",
+      "jersey": 21,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 51.0,
+        "finishing": 63.1,
+        "ball_handling": 59.4,
+        "passing": 58.1,
+        "perimeter_defense": 44.5,
+        "interior_defense": 52.1,
+        "rebounding": 49.2,
+        "speed": 50.6,
+        "strength": 57.6,
+        "stamina": 56.1
+      },
+      "potential": 58.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_04",
+      "first_name": "Owen",
+      "last_name": "Wagner",
+      "jersey": 0,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 59.3,
+        "ball_handling": 56.6,
+        "passing": 62.6,
+        "perimeter_defense": 73.4,
+        "interior_defense": 58.0,
+        "rebounding": 61.2,
+        "speed": 50.5,
+        "strength": 65.4,
+        "stamina": 56.4
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_05",
+      "first_name": "Ulysses",
+      "last_name": "Dixon",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 66.7,
+        "ball_handling": 59.8,
+        "passing": 64.7,
+        "perimeter_defense": 55.5,
+        "interior_defense": 54.7,
+        "rebounding": 66.6,
+        "speed": 49.8,
+        "strength": 71.4,
+        "stamina": 53.8
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_06",
+      "first_name": "Tanner",
+      "last_name": "Miller",
+      "jersey": 28,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 53.9,
+        "ball_handling": 52.8,
+        "passing": 62.1,
+        "perimeter_defense": 61.7,
+        "interior_defense": 53.8,
+        "rebounding": 66.0,
+        "speed": 55.6,
+        "strength": 54.8,
+        "stamina": 60.0
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_07",
+      "first_name": "Liam",
+      "last_name": "Tran",
+      "jersey": 33,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 196
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 51.3,
+        "finishing": 44.1,
+        "ball_handling": 42.7,
+        "passing": 69.3,
+        "perimeter_defense": 49.0,
+        "interior_defense": 44.8,
+        "rebounding": 51.5,
+        "speed": 50.6,
+        "strength": 42.5,
+        "stamina": 57.3
+      },
+      "potential": 59.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_08",
+      "first_name": "Nico",
+      "last_name": "Webb",
+      "jersey": 34,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 67.8,
+        "ball_handling": 74.1,
+        "passing": 86.1,
+        "perimeter_defense": 53.6,
+        "interior_defense": 64.8,
+        "rebounding": 64.8,
+        "speed": 71.2,
+        "strength": 70.1,
+        "stamina": 70.8
+      },
+      "potential": 72.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_09",
+      "first_name": "Tyler",
+      "last_name": "Allen",
+      "jersey": 1,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 53.5,
+        "finishing": 76.9,
+        "ball_handling": 49.9,
+        "passing": 49.7,
+        "perimeter_defense": 65.3,
+        "interior_defense": 59.1,
+        "rebounding": 46.4,
+        "speed": 54.6,
+        "strength": 54.0,
+        "stamina": 57.9
+      },
+      "potential": 64.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_10",
+      "first_name": "Cormac",
+      "last_name": "Gordon",
+      "jersey": 25,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 79.0,
+        "finishing": 61.2,
+        "ball_handling": 63.8,
+        "passing": 65.5,
+        "perimeter_defense": 70.9,
+        "interior_defense": 67.0,
+        "rebounding": 69.2,
+        "speed": 63.8,
+        "strength": 63.1,
+        "stamina": 67.2
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_11",
+      "first_name": "Tariq",
+      "last_name": "Hoffman",
+      "jersey": 4,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.9,
+        "finishing": 61.5,
+        "ball_handling": 63.0,
+        "passing": 52.7,
+        "perimeter_defense": 57.1,
+        "interior_defense": 53.8,
+        "rebounding": 65.8,
+        "speed": 50.6,
+        "strength": 68.5,
+        "stamina": 66.4
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_12",
+      "first_name": "Mateo",
+      "last_name": "Adams",
+      "jersey": 29,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 186
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 66.3,
+        "ball_handling": 68.5,
+        "passing": 57.2,
+        "perimeter_defense": 59.6,
+        "interior_defense": 75.0,
+        "rebounding": 58.6,
+        "speed": 69.5,
+        "strength": 63.0,
+        "stamina": 58.5
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "poughkeepsie_2025_13",
+      "first_name": "Hassan",
+      "last_name": "Perry",
+      "jersey": 16,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 49.4,
+        "ball_handling": 60.7,
+        "passing": 59.6,
+        "perimeter_defense": 79.9,
+        "interior_defense": 67.2,
+        "rebounding": 58.7,
+        "speed": 67.8,
+        "strength": 64.1,
+        "stamina": 62.5
+      },
+      "potential": 64.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

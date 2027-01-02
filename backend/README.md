@@ -14,6 +14,7 @@ python -m uvicorn backend.main:app        # from the project folder: http://127.
 | `FRONTEND_ORIGINS` | Addresses of apps hosted somewhere else that may use the API, separated by commas |
 | `BIGGEST_UPLOAD_MB` | The biggest file somebody can upload. Without it: 200 |
 | `CAREERS_PER_HOUR` | How many careers one user, or without a login one visitor, can start in an hour. Without it: no limit |
+| `GAMES_PER_MINUTE` | How many times a minute one user can simulate: a single game, a step of a career, a practice. A sixth of it for a series. Without it: 60 with a login, no limit without one. 0: no limit |
 | `SUPABASE_URL` | The Supabase project whose users can log in, such as `https://abcd.supabase.co`. Without it there is no login and everybody shares the same careers, so a server on Railway or Render, or with a database that isn't on the same computer, doesn't start |
 | `CAREERS_PER_USER` | With a login: how many careers somebody can have. Without it: 1. 0: no limit |
 | `UPLOADS_PER_USER_MB` | With a login: how much lab data somebody can keep. Without it: no limit |

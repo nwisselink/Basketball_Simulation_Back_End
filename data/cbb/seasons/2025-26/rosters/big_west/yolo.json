@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "yolo",
+  "season": "2025-26",
+  "program_talent": 57.7,
+  "coach": {
+    "id": "coach_yolo",
+    "name": "Yolo Head Coach",
+    "tendencies": {
+      "pace": 0.49,
+      "three_point_emphasis": 0.66
+    }
+  },
+  "players": [
+    {
+      "id": "yolo_2025_01",
+      "first_name": "Miles",
+      "last_name": "Kelly",
+      "jersey": 28,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.7,
+        "finishing": 48.4,
+        "ball_handling": 52.5,
+        "passing": 60.4,
+        "perimeter_defense": 53.8,
+        "interior_defense": 59.6,
+        "rebounding": 50.0,
+        "speed": 56.6,
+        "strength": 59.6,
+        "stamina": 58.9
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_02",
+      "first_name": "Jack",
+      "last_name": "Shaw",
+      "jersey": 15,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 68.4,
+        "finishing": 62.8,
+        "ball_handling": 53.5,
+        "passing": 63.7,
+        "perimeter_defense": 64.1,
+        "interior_defense": 81.8,
+        "rebounding": 81.8,
+        "speed": 62.5,
+        "strength": 67.1,
+        "stamina": 66.2
+      },
+      "potential": 80.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_03",
+      "first_name": "Carter",
+      "last_name": "Rice",
+      "jersey": 12,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 192
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 53.2,
+        "finishing": 52.5,
+        "ball_handling": 63.3,
+        "passing": 57.2,
+        "perimeter_defense": 51.4,
+        "interior_defense": 68.4,
+        "rebounding": 67.4,
+        "speed": 46.2,
+        "strength": 59.1,
+        "stamina": 44.4
+      },
+      "potential": 61.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_04",
+      "first_name": "Tre",
+      "last_name": "Mbaye",
+      "jersey": 14,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 67.8,
+        "ball_handling": 54.0,
+        "passing": 51.4,
+        "perimeter_defense": 54.2,
+        "interior_defense": 50.5,
+        "rebounding": 54.7,
+        "speed": 54.6,
+        "strength": 61.4,
+        "stamina": 59.7
+      },
+      "potential": 62.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_05",
+      "first_name": "Tyrese",
+      "last_name": "Robertson",
+      "jersey": 4,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 52.1,
+        "finishing": 53.4,
+        "ball_handling": 62.7,
+        "passing": 71.9,
+        "perimeter_defense": 58.2,
+        "interior_defense": 60.2,
+        "rebounding": 59.1,
+        "speed": 55.4,
+        "strength": 49.8,
+        "stamina": 54.6
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_06",
+      "first_name": "Elijah",
+      "last_name": "Gutierrez",
+      "jersey": 21,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 54.1,
+        "finishing": 50.7,
+        "ball_handling": 52.8,
+        "passing": 51.2,
+        "perimeter_defense": 48.0,
+        "interior_defense": 53.3,
+        "rebounding": 53.2,
+        "speed": 54.3,
+        "strength": 46.0,
+        "stamina": 51.8
+      },
+      "potential": 56.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_07",
+      "first_name": "Kyle",
+      "last_name": "Gibson",
+      "jersey": 20,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 74.5,
+        "finishing": 45.2,
+        "ball_handling": 60.9,
+        "passing": 63.4,
+        "perimeter_defense": 68.0,
+        "interior_defense": 67.0,
+        "rebounding": 58.5,
+        "speed": 61.0,
+        "strength": 63.6,
+        "stamina": 58.2
+      },
+      "potential": 78.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_08",
+      "first_name": "Tariq",
+      "last_name": "Castillo",
+      "jersey": 16,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 187
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 62.3,
+        "ball_handling": 58.2,
+        "passing": 62.8,
+        "perimeter_defense": 65.2,
+        "interior_defense": 74.5,
+        "rebounding": 74.0,
+        "speed": 58.6,
+        "strength": 66.3,
+        "stamina": 52.1
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_09",
+      "first_name": "Mateo",
+      "last_name": "Black",
+      "jersey": 11,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 52.6,
+        "ball_handling": 56.6,
+        "passing": 74.2,
+        "perimeter_defense": 61.9,
+        "interior_defense": 60.8,
+        "rebounding": 61.5,
+        "speed": 53.1,
+        "strength": 50.6,
+        "stamina": 65.9
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_10",
+      "first_name": "Walker",
+      "last_name": "Traore",
+      "jersey": 31,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 53.4,
+        "finishing": 72.8,
+        "ball_handling": 42.3,
+        "passing": 52.1,
+        "perimeter_defense": 62.0,
+        "interior_defense": 51.2,
+        "rebounding": 41.5,
+        "speed": 53.2,
+        "strength": 67.2,
+        "stamina": 49.4
+      },
+      "potential": 61.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_11",
+      "first_name": "Hakeem",
+      "last_name": "Crawford",
+      "jersey": 24,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 181
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.2,
+        "finishing": 64.0,
+        "ball_handling": 52.0,
+        "passing": 57.0,
+        "perimeter_defense": 51.3,
+        "interior_defense": 58.0,
+        "rebounding": 55.3,
+        "speed": 60.5,
+        "strength": 56.9,
+        "stamina": 52.5
+      },
+      "potential": 60.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_12",
+      "first_name": "Gabe",
+      "last_name": "Patel",
+      "jersey": 33,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.2,
+        "finishing": 74.3,
+        "ball_handling": 60.8,
+        "passing": 70.5,
+        "perimeter_defense": 71.1,
+        "interior_defense": 69.0,
+        "rebounding": 68.7,
+        "speed": 57.5,
+        "strength": 68.9,
+        "stamina": 64.3
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "yolo_2025_13",
+      "first_name": "Zaire",
+      "last_name": "Porter",
+      "jersey": 2,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.4,
+        "finishing": 70.4,
+        "ball_handling": 50.1,
+        "passing": 55.1,
+        "perimeter_defense": 50.7,
+        "interior_defense": 56.0,
+        "rebounding": 60.8,
+        "speed": 53.0,
+        "strength": 59.4,
+        "stamina": 52.3
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

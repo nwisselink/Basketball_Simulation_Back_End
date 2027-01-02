@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "brookings_state",
+  "season": "2025-26",
+  "program_talent": 58.3,
+  "coach": {
+    "id": "coach_brookings_state",
+    "name": "Brookings State Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.75
+    }
+  },
+  "players": [
+    {
+      "id": "brookings_state_2025_01",
+      "first_name": "Sekou",
+      "last_name": "Holmes",
+      "jersey": 5,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 57.0,
+        "finishing": 61.6,
+        "ball_handling": 50.4,
+        "passing": 60.1,
+        "perimeter_defense": 63.2,
+        "interior_defense": 74.6,
+        "rebounding": 69.6,
+        "speed": 52.7,
+        "strength": 52.1,
+        "stamina": 52.7
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_02",
+      "first_name": "Leon",
+      "last_name": "Nichols",
+      "jersey": 14,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.8,
+        "finishing": 66.8,
+        "ball_handling": 61.4,
+        "passing": 62.1,
+        "perimeter_defense": 56.6,
+        "interior_defense": 59.7,
+        "rebounding": 63.2,
+        "speed": 69.5,
+        "strength": 57.2,
+        "stamina": 63.8
+      },
+      "potential": 68.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_03",
+      "first_name": "Liam",
+      "last_name": "Marshall",
+      "jersey": 31,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 53.6,
+        "finishing": 79.6,
+        "ball_handling": 65.1,
+        "passing": 57.8,
+        "perimeter_defense": 71.7,
+        "interior_defense": 65.7,
+        "rebounding": 57.7,
+        "speed": 55.3,
+        "strength": 62.3,
+        "stamina": 53.8
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_04",
+      "first_name": "Jaden",
+      "last_name": "Adebayo",
+      "jersey": 21,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 53.1,
+        "finishing": 58.2,
+        "ball_handling": 57.9,
+        "passing": 58.2,
+        "perimeter_defense": 61.8,
+        "interior_defense": 70.2,
+        "rebounding": 69.1,
+        "speed": 60.5,
+        "strength": 57.9,
+        "stamina": 59.6
+      },
+      "potential": 63.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_05",
+      "first_name": "Owen",
+      "last_name": "Pierce",
+      "jersey": 30,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 60.0,
+        "ball_handling": 59.8,
+        "passing": 63.9,
+        "perimeter_defense": 48.6,
+        "interior_defense": 67.6,
+        "rebounding": 61.4,
+        "speed": 58.6,
+        "strength": 57.9,
+        "stamina": 59.2
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_06",
+      "first_name": "Kobe",
+      "last_name": "Taylor",
+      "jersey": 16,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.6,
+        "finishing": 53.1,
+        "ball_handling": 43.7,
+        "passing": 67.3,
+        "perimeter_defense": 56.0,
+        "interior_defense": 56.3,
+        "rebounding": 50.5,
+        "speed": 52.5,
+        "strength": 50.1,
+        "stamina": 65.4
+      },
+      "potential": 60.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_07",
+      "first_name": "Tariq",
+      "last_name": "Russell",
+      "jersey": 10,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 62.8,
+        "ball_handling": 63.3,
+        "passing": 76.4,
+        "perimeter_defense": 67.0,
+        "interior_defense": 62.2,
+        "rebounding": 64.4,
+        "speed": 62.4,
+        "strength": 60.3,
+        "stamina": 64.1
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_08",
+      "first_name": "Luke",
+      "last_name": "Scott",
+      "jersey": 1,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 60.6,
+        "ball_handling": 48.3,
+        "passing": 68.5,
+        "perimeter_defense": 57.6,
+        "interior_defense": 63.7,
+        "rebounding": 61.9,
+        "speed": 55.5,
+        "strength": 49.4,
+        "stamina": 62.6
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_09",
+      "first_name": "Kyle",
+      "last_name": "Russell",
+      "jersey": 20,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 47.2,
+        "finishing": 60.5,
+        "ball_handling": 53.6,
+        "passing": 48.3,
+        "perimeter_defense": 65.5,
+        "interior_defense": 55.9,
+        "rebounding": 55.2,
+        "speed": 51.6,
+        "strength": 53.0,
+        "stamina": 56.3
+      },
+      "potential": 58.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_10",
+      "first_name": "Jaylen",
+      "last_name": "Hayes",
+      "jersey": 3,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 179
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 60.4,
+        "finishing": 56.4,
+        "ball_handling": 66.4,
+        "passing": 53.4,
+        "perimeter_defense": 63.2,
+        "interior_defense": 72.0,
+        "rebounding": 73.7,
+        "speed": 58.6,
+        "strength": 60.5,
+        "stamina": 60.5
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_11",
+      "first_name": "Amari",
+      "last_name": "Hamilton",
+      "jersey": 13,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 53.2,
+        "finishing": 58.9,
+        "ball_handling": 57.1,
+        "passing": 64.7,
+        "perimeter_defense": 74.1,
+        "interior_defense": 61.5,
+        "rebounding": 68.8,
+        "speed": 58.2,
+        "strength": 67.7,
+        "stamina": 51.3
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_12",
+      "first_name": "Nate",
+      "last_name": "Achiuwa",
+      "jersey": 18,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 186
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.0,
+        "finishing": 53.9,
+        "ball_handling": 57.6,
+        "passing": 58.3,
+        "perimeter_defense": 64.0,
+        "interior_defense": 69.4,
+        "rebounding": 71.3,
+        "speed": 58.2,
+        "strength": 72.6,
+        "stamina": 57.6
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brookings_state_2025_13",
+      "first_name": "Riley",
+      "last_name": "Fernandez",
+      "jersey": 28,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 55.9,
+        "finishing": 76.3,
+        "ball_handling": 57.8,
+        "passing": 48.5,
+        "perimeter_defense": 61.8,
+        "interior_defense": 61.5,
+        "rebounding": 58.9,
+        "speed": 69.5,
+        "strength": 71.4,
+        "stamina": 61.0
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

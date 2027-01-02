@@ -70,6 +70,25 @@ def unpack(data, paths=None):
     return unpack_json(data) if data[:1] == b"x" else _unpack(data, paths)
 
 
+def rename(data, change):
+    """A packed game with other ids. change: {text: text}, as a function. Only the list of ids is written again."""
+    if data[:1] == b"x":
+        def walk(x):
+            if isinstance(x, dict):
+                return {change(k): walk(v) for k, v in x.items()}
+            return [walk(v) for v in x] if isinstance(x, list) else change(x) if isinstance(x, str) else x
+        return pack_json(walk(unpack_json(data)))
+    _check(data[:1] == b"\x01", "a format from a newer version")
+    raw = _expand(data[1:])
+    size = 2 * (len(SIDES) + len(GROUPS) + 2)
+    head = array("H", raw[:size])
+    many, length, at = head[-2], head[-1], size + len(COLUMNS)
+    texts = raw[at:at + length].decode("utf-8").split("\n")
+    names = "\n".join([*map(change, texts[:many]), *texts[many:]]).encode("utf-8")
+    head[-1] = len(names)
+    return b"\x01" + _squeeze(head.tobytes() + raw[size:at] + names + raw[at + length:])
+
+
 def pack_json(data):
     return zlib.compress(json.dumps(data, separators=(",", ":")).encode("utf-8"), 6)
 

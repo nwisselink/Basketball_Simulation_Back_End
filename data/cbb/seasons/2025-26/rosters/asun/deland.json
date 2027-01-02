@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "deland",
+  "season": "2025-26",
+  "program_talent": 55.0,
+  "coach": {
+    "id": "coach_deland",
+    "name": "DeLand Head Coach",
+    "tendencies": {
+      "pace": 0.72,
+      "three_point_emphasis": 0.47
+    }
+  },
+  "players": [
+    {
+      "id": "deland_2025_01",
+      "first_name": "Sam",
+      "last_name": "Parker",
+      "jersey": 23,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 52.8,
+        "finishing": 42.5,
+        "ball_handling": 46.8,
+        "passing": 59.9,
+        "perimeter_defense": 42.5,
+        "interior_defense": 47.2,
+        "rebounding": 47.8,
+        "speed": 43.2,
+        "strength": 40.6,
+        "stamina": 43.3
+      },
+      "potential": 54.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_02",
+      "first_name": "Ethan",
+      "last_name": "Edwards",
+      "jersey": 14,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 49.4,
+        "finishing": 54.8,
+        "ball_handling": 42.3,
+        "passing": 59.1,
+        "perimeter_defense": 77.6,
+        "interior_defense": 59.6,
+        "rebounding": 54.4,
+        "speed": 51.2,
+        "strength": 57.5,
+        "stamina": 55.4
+      },
+      "potential": 62.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_03",
+      "first_name": "Tyler",
+      "last_name": "Black",
+      "jersey": 11,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 50.6,
+        "finishing": 70.1,
+        "ball_handling": 42.6,
+        "passing": 43.2,
+        "perimeter_defense": 47.5,
+        "interior_defense": 57.6,
+        "rebounding": 58.0,
+        "speed": 50.0,
+        "strength": 45.5,
+        "stamina": 54.3
+      },
+      "potential": 56.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_04",
+      "first_name": "Bilal",
+      "last_name": "Jackson",
+      "jersey": 18,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 65.3,
+        "finishing": 61.6,
+        "ball_handling": 62.4,
+        "passing": 55.4,
+        "perimeter_defense": 64.0,
+        "interior_defense": 63.3,
+        "rebounding": 67.4,
+        "speed": 57.0,
+        "strength": 56.1,
+        "stamina": 52.1
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_05",
+      "first_name": "Jabari",
+      "last_name": "Kelley",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 51.2,
+        "finishing": 54.4,
+        "ball_handling": 56.3,
+        "passing": 57.0,
+        "perimeter_defense": 58.3,
+        "interior_defense": 55.0,
+        "rebounding": 51.5,
+        "speed": 62.3,
+        "strength": 48.2,
+        "stamina": 49.2
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_06",
+      "first_name": "Nate",
+      "last_name": "Allen",
+      "jersey": 0,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 52.5,
+        "ball_handling": 51.0,
+        "passing": 55.9,
+        "perimeter_defense": 54.7,
+        "interior_defense": 57.6,
+        "rebounding": 43.9,
+        "speed": 53.7,
+        "strength": 46.9,
+        "stamina": 56.3
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_07",
+      "first_name": "Preston",
+      "last_name": "Richardson",
+      "jersey": 25,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 183
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.3,
+        "finishing": 73.3,
+        "ball_handling": 57.6,
+        "passing": 56.5,
+        "perimeter_defense": 56.8,
+        "interior_defense": 64.3,
+        "rebounding": 62.6,
+        "speed": 62.2,
+        "strength": 61.9,
+        "stamina": 49.6
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_08",
+      "first_name": "Reggie",
+      "last_name": "Nichols",
+      "jersey": 17,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 45.6,
+        "finishing": 53.9,
+        "ball_handling": 50.8,
+        "passing": 63.1,
+        "perimeter_defense": 55.5,
+        "interior_defense": 44.3,
+        "rebounding": 45.3,
+        "speed": 51.8,
+        "strength": 51.3,
+        "stamina": 52.6
+      },
+      "potential": 57.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_09",
+      "first_name": "Riley",
+      "last_name": "Tran",
+      "jersey": 15,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 57.3,
+        "ball_handling": 65.4,
+        "passing": 76.5,
+        "perimeter_defense": 56.6,
+        "interior_defense": 62.2,
+        "rebounding": 52.5,
+        "speed": 53.9,
+        "strength": 47.8,
+        "stamina": 44.8
+      },
+      "potential": 63.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_10",
+      "first_name": "Miles",
+      "last_name": "Bailey",
+      "jersey": 29,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 74.0,
+        "ball_handling": 66.7,
+        "passing": 66.7,
+        "perimeter_defense": 63.1,
+        "interior_defense": 72.1,
+        "rebounding": 68.4,
+        "speed": 77.9,
+        "strength": 72.6,
+        "stamina": 74.5
+      },
+      "potential": 81.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_11",
+      "first_name": "Hakeem",
+      "last_name": "Gibson",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.7,
+        "finishing": 64.2,
+        "ball_handling": 59.4,
+        "passing": 67.4,
+        "perimeter_defense": 70.4,
+        "interior_defense": 63.0,
+        "rebounding": 68.1,
+        "speed": 61.0,
+        "strength": 70.4,
+        "stamina": 67.8
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_12",
+      "first_name": "Aiden",
+      "last_name": "Alexander",
+      "jersey": 4,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 51.8,
+        "ball_handling": 48.0,
+        "passing": 55.8,
+        "perimeter_defense": 59.2,
+        "interior_defense": 59.3,
+        "rebounding": 48.3,
+        "speed": 70.2,
+        "strength": 44.5,
+        "stamina": 54.1
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "deland_2025_13",
+      "first_name": "Isaiah",
+      "last_name": "Cook",
+      "jersey": 27,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 75.0,
+        "ball_handling": 63.0,
+        "passing": 60.4,
+        "perimeter_defense": 62.1,
+        "interior_defense": 51.8,
+        "rebounding": 56.0,
+        "speed": 56.1,
+        "strength": 66.1,
+        "stamina": 57.8
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

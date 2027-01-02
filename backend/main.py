@@ -20,7 +20,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
-from backend import auth, career_routes, device, games, league
+from backend import auth, career_routes, device, games, league, limits
 from backend.auth import Owner
 from backend.common import NotFound
 from backend.schemas import Advance, Lineup, NewLiveGame, SimGame, SimSeries, Substitutions, Tactics
@@ -118,12 +118,12 @@ def team(team_id: str):
 # Simulated games
 # ---------------------------
 
-@api.post("/games")
+@api.post("/games", dependencies=[Depends(limits.game)])
 def simulate_game(matchup: SimGame):
     return games.simulate(matchup)
 
 
-@api.post("/series")
+@api.post("/series", dependencies=[Depends(limits.series)])
 def simulate_series(matchup: SimSeries):
     return games.series(matchup)
 
@@ -138,7 +138,7 @@ def on_device():
 # Live games
 # ---------------------------
 
-@api.post("/live", status_code=201)
+@api.post("/live", status_code=201, dependencies=[Depends(limits.game)])
 def start_live_game(owner: Owner, matchup: NewLiveGame):
     return live_games.create(owner, matchup)
 

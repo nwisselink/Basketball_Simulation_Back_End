@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "weakley_county",
+  "season": "2025-26",
+  "program_talent": 59.9,
+  "coach": {
+    "id": "coach_weakley_county",
+    "name": "Weakley County Head Coach",
+    "tendencies": {
+      "pace": 0.36,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "weakley_county_2025_01",
+      "first_name": "Jack",
+      "last_name": "Ryan",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 54.9,
+        "ball_handling": 45.4,
+        "passing": 43.7,
+        "perimeter_defense": 60.2,
+        "interior_defense": 50.9,
+        "rebounding": 60.9,
+        "speed": 49.2,
+        "strength": 52.3,
+        "stamina": 51.1
+      },
+      "potential": 58.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_02",
+      "first_name": "Liam",
+      "last_name": "Taylor",
+      "jersey": 16,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 182
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 64.2,
+        "ball_handling": 70.5,
+        "passing": 79.2,
+        "perimeter_defense": 61.4,
+        "interior_defense": 63.0,
+        "rebounding": 69.8,
+        "speed": 59.9,
+        "strength": 62.7,
+        "stamina": 63.4
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_03",
+      "first_name": "Hassan",
+      "last_name": "Diaz",
+      "jersey": 33,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 52.8,
+        "finishing": 43.7,
+        "ball_handling": 70.9,
+        "passing": 70.9,
+        "perimeter_defense": 57.1,
+        "interior_defense": 55.9,
+        "rebounding": 51.8,
+        "speed": 60.4,
+        "strength": 50.9,
+        "stamina": 53.2
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_04",
+      "first_name": "Ian",
+      "last_name": "Stevens",
+      "jersey": 24,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 54.0,
+        "ball_handling": 58.6,
+        "passing": 63.5,
+        "perimeter_defense": 46.0,
+        "interior_defense": 55.5,
+        "rebounding": 57.5,
+        "speed": 45.4,
+        "strength": 56.2,
+        "stamina": 60.2
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_05",
+      "first_name": "Ian",
+      "last_name": "Price",
+      "jersey": 22,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.9,
+        "finishing": 61.5,
+        "ball_handling": 55.7,
+        "passing": 58.7,
+        "perimeter_defense": 54.7,
+        "interior_defense": 48.9,
+        "rebounding": 60.0,
+        "speed": 61.9,
+        "strength": 57.7,
+        "stamina": 52.1
+      },
+      "potential": 74.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_06",
+      "first_name": "Reggie",
+      "last_name": "Hart",
+      "jersey": 4,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 88.0,
+        "finishing": 59.2,
+        "ball_handling": 70.3,
+        "passing": 61.2,
+        "perimeter_defense": 59.9,
+        "interior_defense": 58.2,
+        "rebounding": 65.3,
+        "speed": 65.5,
+        "strength": 68.2,
+        "stamina": 67.3
+      },
+      "potential": 74.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_07",
+      "first_name": "Riley",
+      "last_name": "Fernandez",
+      "jersey": 18,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 65.2,
+        "finishing": 83.1,
+        "ball_handling": 61.5,
+        "passing": 62.8,
+        "perimeter_defense": 70.8,
+        "interior_defense": 67.6,
+        "rebounding": 59.8,
+        "speed": 71.5,
+        "strength": 55.5,
+        "stamina": 73.9
+      },
+      "potential": 81.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_08",
+      "first_name": "Shawn",
+      "last_name": "Scott",
+      "jersey": 1,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.0,
+        "finishing": 59.6,
+        "ball_handling": 66.1,
+        "passing": 64.6,
+        "perimeter_defense": 59.6,
+        "interior_defense": 63.4,
+        "rebounding": 62.8,
+        "speed": 63.7,
+        "strength": 63.4,
+        "stamina": 54.5
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_09",
+      "first_name": "Ian",
+      "last_name": "Jackson",
+      "jersey": 12,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 78.0,
+        "ball_handling": 54.5,
+        "passing": 57.0,
+        "perimeter_defense": 58.3,
+        "interior_defense": 58.1,
+        "rebounding": 63.9,
+        "speed": 62.1,
+        "strength": 50.2,
+        "stamina": 62.4
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_10",
+      "first_name": "Jalen",
+      "last_name": "Sanders",
+      "jersey": 20,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 62.4,
+        "ball_handling": 70.3,
+        "passing": 58.0,
+        "perimeter_defense": 77.6,
+        "interior_defense": 60.0,
+        "rebounding": 60.3,
+        "speed": 61.5,
+        "strength": 59.1,
+        "stamina": 62.5
+      },
+      "potential": 77.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_11",
+      "first_name": "Oscar",
+      "last_name": "Murray",
+      "jersey": 32,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 185
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.9,
+        "finishing": 57.0,
+        "ball_handling": 59.5,
+        "passing": 54.8,
+        "perimeter_defense": 56.3,
+        "interior_defense": 66.2,
+        "rebounding": 59.2,
+        "speed": 60.2,
+        "strength": 59.9,
+        "stamina": 56.7
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_12",
+      "first_name": "Wesley",
+      "last_name": "Walker",
+      "jersey": 5,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 62.8,
+        "ball_handling": 55.0,
+        "passing": 51.2,
+        "perimeter_defense": 57.5,
+        "interior_defense": 62.0,
+        "rebounding": 54.9,
+        "speed": 52.8,
+        "strength": 50.0,
+        "stamina": 53.3
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "weakley_county_2025_13",
+      "first_name": "Jalen",
+      "last_name": "Hawkins",
+      "jersey": 17,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 54.7,
+        "ball_handling": 69.9,
+        "passing": 54.1,
+        "perimeter_defense": 64.4,
+        "interior_defense": 55.5,
+        "rebounding": 60.2,
+        "speed": 62.8,
+        "strength": 63.8,
+        "stamina": 57.4
+      },
+      "potential": 62.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "hattiesburg",
+  "season": "2025-26",
+  "program_talent": 61.0,
+  "coach": {
+    "id": "coach_hattiesburg",
+    "name": "Hattiesburg Head Coach",
+    "tendencies": {
+      "pace": 0.51,
+      "three_point_emphasis": 0.38
+    }
+  },
+  "players": [
+    {
+      "id": "hattiesburg_2025_01",
+      "first_name": "Terrence",
+      "last_name": "Brown",
+      "jersey": 21,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 59.9,
+        "ball_handling": 57.4,
+        "passing": 56.2,
+        "perimeter_defense": 64.3,
+        "interior_defense": 63.2,
+        "rebounding": 63.0,
+        "speed": 56.9,
+        "strength": 60.3,
+        "stamina": 55.2
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_02",
+      "first_name": "Tanner",
+      "last_name": "Daniels",
+      "jersey": 16,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 80.6,
+        "finishing": 61.9,
+        "ball_handling": 65.8,
+        "passing": 64.6,
+        "perimeter_defense": 69.1,
+        "interior_defense": 67.8,
+        "rebounding": 60.8,
+        "speed": 69.0,
+        "strength": 68.3,
+        "stamina": 74.0
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_03",
+      "first_name": "DeShawn",
+      "last_name": "Hoffman",
+      "jersey": 10,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 47.7,
+        "finishing": 48.1,
+        "ball_handling": 49.1,
+        "passing": 54.0,
+        "perimeter_defense": 42.6,
+        "interior_defense": 66.0,
+        "rebounding": 52.8,
+        "speed": 53.7,
+        "strength": 49.3,
+        "stamina": 40.4
+      },
+      "potential": 64.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_04",
+      "first_name": "Noah",
+      "last_name": "Dixon",
+      "jersey": 0,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 186
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.7,
+        "finishing": 72.3,
+        "ball_handling": 70.0,
+        "passing": 67.4,
+        "perimeter_defense": 64.1,
+        "interior_defense": 60.8,
+        "rebounding": 72.2,
+        "speed": 76.3,
+        "strength": 54.8,
+        "stamina": 65.9
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_05",
+      "first_name": "Tyler",
+      "last_name": "Arnold",
+      "jersey": 1,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 69.0,
+        "ball_handling": 60.1,
+        "passing": 61.2,
+        "perimeter_defense": 57.4,
+        "interior_defense": 61.4,
+        "rebounding": 63.7,
+        "speed": 66.1,
+        "strength": 58.5,
+        "stamina": 61.5
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_06",
+      "first_name": "Parker",
+      "last_name": "Ford",
+      "jersey": 2,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 72.0,
+        "ball_handling": 53.9,
+        "passing": 59.9,
+        "perimeter_defense": 55.5,
+        "interior_defense": 65.0,
+        "rebounding": 64.1,
+        "speed": 56.0,
+        "strength": 60.7,
+        "stamina": 66.5
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_07",
+      "first_name": "Sekou",
+      "last_name": "Achiuwa",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 188
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 68.3,
+        "finishing": 76.1,
+        "ball_handling": 66.3,
+        "passing": 63.6,
+        "perimeter_defense": 68.7,
+        "interior_defense": 61.8,
+        "rebounding": 62.2,
+        "speed": 73.5,
+        "strength": 62.1,
+        "stamina": 69.5
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_08",
+      "first_name": "Xavier",
+      "last_name": "Kim",
+      "jersey": 5,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 183
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 56.7,
+        "ball_handling": 59.9,
+        "passing": 73.8,
+        "perimeter_defense": 59.0,
+        "interior_defense": 56.1,
+        "rebounding": 48.9,
+        "speed": 63.3,
+        "strength": 60.1,
+        "stamina": 73.5
+      },
+      "potential": 74.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_09",
+      "first_name": "Ryan",
+      "last_name": "Cunningham",
+      "jersey": 22,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 183
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.1,
+        "finishing": 69.5,
+        "ball_handling": 66.1,
+        "passing": 74.0,
+        "perimeter_defense": 68.4,
+        "interior_defense": 69.0,
+        "rebounding": 63.2,
+        "speed": 67.6,
+        "strength": 67.5,
+        "stamina": 73.0
+      },
+      "potential": 80.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_10",
+      "first_name": "Cedric",
+      "last_name": "Black",
+      "jersey": 33,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 69.2,
+        "ball_handling": 70.7,
+        "passing": 77.2,
+        "perimeter_defense": 73.8,
+        "interior_defense": 68.1,
+        "rebounding": 66.8,
+        "speed": 63.3,
+        "strength": 59.5,
+        "stamina": 71.5
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_11",
+      "first_name": "Gerald",
+      "last_name": "Barnes",
+      "jersey": 19,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 62.2,
+        "ball_handling": 58.9,
+        "passing": 58.1,
+        "perimeter_defense": 60.2,
+        "interior_defense": 81.4,
+        "rebounding": 73.3,
+        "speed": 65.2,
+        "strength": 59.2,
+        "stamina": 64.5
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_12",
+      "first_name": "Blake",
+      "last_name": "Green",
+      "jersey": 12,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 51.1,
+        "finishing": 58.6,
+        "ball_handling": 61.6,
+        "passing": 67.9,
+        "perimeter_defense": 62.9,
+        "interior_defense": 58.0,
+        "rebounding": 52.1,
+        "speed": 47.6,
+        "strength": 55.0,
+        "stamina": 47.0
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hattiesburg_2025_13",
+      "first_name": "Josiah",
+      "last_name": "Johnson",
+      "jersey": 20,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 188
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 83.8,
+        "finishing": 70.1,
+        "ball_handling": 63.2,
+        "passing": 60.9,
+        "perimeter_defense": 76.2,
+        "interior_defense": 65.9,
+        "rebounding": 70.6,
+        "speed": 69.8,
+        "strength": 73.0,
+        "stamina": 63.1
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

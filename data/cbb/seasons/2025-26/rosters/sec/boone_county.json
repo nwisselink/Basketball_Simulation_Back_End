@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "boone_county",
+  "season": "2025-26",
+  "program_talent": 61.2,
+  "coach": {
+    "id": "coach_boone_county",
+    "name": "Boone County Head Coach",
+    "tendencies": {
+      "pace": 0.44,
+      "three_point_emphasis": 0.43
+    }
+  },
+  "players": [
+    {
+      "id": "boone_county_2025_01",
+      "first_name": "Elijah",
+      "last_name": "Ford",
+      "jersey": 5,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 194
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.5,
+        "finishing": 53.3,
+        "ball_handling": 51.3,
+        "passing": 48.8,
+        "perimeter_defense": 52.8,
+        "interior_defense": 58.0,
+        "rebounding": 51.0,
+        "speed": 59.5,
+        "strength": 58.3,
+        "stamina": 60.0
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_02",
+      "first_name": "Cormac",
+      "last_name": "Rogers",
+      "jersey": 2,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.3,
+        "finishing": 66.3,
+        "ball_handling": 74.8,
+        "passing": 73.8,
+        "perimeter_defense": 51.6,
+        "interior_defense": 60.8,
+        "rebounding": 57.2,
+        "speed": 67.8,
+        "strength": 68.7,
+        "stamina": 72.5
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_03",
+      "first_name": "Zach",
+      "last_name": "Ward",
+      "jersey": 27,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 186
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.1,
+        "finishing": 59.4,
+        "ball_handling": 77.1,
+        "passing": 77.2,
+        "perimeter_defense": 52.5,
+        "interior_defense": 64.1,
+        "rebounding": 61.8,
+        "speed": 67.1,
+        "strength": 63.1,
+        "stamina": 59.6
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_04",
+      "first_name": "Jalen",
+      "last_name": "Freeman",
+      "jersey": 19,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 60.7,
+        "ball_handling": 55.1,
+        "passing": 55.7,
+        "perimeter_defense": 56.3,
+        "interior_defense": 53.4,
+        "rebounding": 53.2,
+        "speed": 58.0,
+        "strength": 49.6,
+        "stamina": 51.1
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_05",
+      "first_name": "Tyler",
+      "last_name": "Boyd",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 45.2,
+        "finishing": 71.9,
+        "ball_handling": 49.4,
+        "passing": 60.6,
+        "perimeter_defense": 49.0,
+        "interior_defense": 45.3,
+        "rebounding": 47.4,
+        "speed": 49.5,
+        "strength": 66.1,
+        "stamina": 46.9
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_06",
+      "first_name": "Wyatt",
+      "last_name": "Mason",
+      "jersey": 21,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 64.6,
+        "ball_handling": 58.4,
+        "passing": 68.3,
+        "perimeter_defense": 64.2,
+        "interior_defense": 59.9,
+        "rebounding": 60.1,
+        "speed": 52.9,
+        "strength": 52.2,
+        "stamina": 63.0
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_07",
+      "first_name": "Zach",
+      "last_name": "Schmidt",
+      "jersey": 10,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 183
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.7,
+        "finishing": 53.7,
+        "ball_handling": 60.6,
+        "passing": 58.7,
+        "perimeter_defense": 56.4,
+        "interior_defense": 73.2,
+        "rebounding": 73.0,
+        "speed": 69.0,
+        "strength": 61.3,
+        "stamina": 60.2
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_08",
+      "first_name": "Zach",
+      "last_name": "Owens",
+      "jersey": 32,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 200
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 66.6,
+        "finishing": 69.8,
+        "ball_handling": 49.6,
+        "passing": 52.0,
+        "perimeter_defense": 60.9,
+        "interior_defense": 83.5,
+        "rebounding": 71.9,
+        "speed": 63.7,
+        "strength": 56.2,
+        "stamina": 54.7
+      },
+      "potential": 64.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_09",
+      "first_name": "Yves",
+      "last_name": "Martin",
+      "jersey": 18,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 78.7,
+        "ball_handling": 72.6,
+        "passing": 75.5,
+        "perimeter_defense": 68.3,
+        "interior_defense": 65.2,
+        "rebounding": 73.2,
+        "speed": 71.0,
+        "strength": 77.3,
+        "stamina": 66.7
+      },
+      "potential": 78.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_10",
+      "first_name": "Zaire",
+      "last_name": "Okafor",
+      "jersey": 11,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 191
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 57.7,
+        "ball_handling": 58.7,
+        "passing": 56.3,
+        "perimeter_defense": 66.4,
+        "interior_defense": 54.1,
+        "rebounding": 54.6,
+        "speed": 58.6,
+        "strength": 61.0,
+        "stamina": 67.0
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_11",
+      "first_name": "Josiah",
+      "last_name": "Young",
+      "jersey": 16,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.4,
+        "finishing": 63.4,
+        "ball_handling": 69.9,
+        "passing": 64.4,
+        "perimeter_defense": 62.1,
+        "interior_defense": 53.9,
+        "rebounding": 60.0,
+        "speed": 66.3,
+        "strength": 57.0,
+        "stamina": 61.3
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_12",
+      "first_name": "Reggie",
+      "last_name": "Hawkins",
+      "jersey": 17,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 74.0,
+        "finishing": 77.4,
+        "ball_handling": 71.7,
+        "passing": 77.6,
+        "perimeter_defense": 86.8,
+        "interior_defense": 80.4,
+        "rebounding": 66.0,
+        "speed": 74.2,
+        "strength": 78.0,
+        "stamina": 72.5
+      },
+      "potential": 83.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_county_2025_13",
+      "first_name": "Cameron",
+      "last_name": "Henry",
+      "jersey": 20,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 184
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 81.4,
+        "finishing": 81.7,
+        "ball_handling": 69.3,
+        "passing": 74.8,
+        "perimeter_defense": 85.6,
+        "interior_defense": 66.5,
+        "rebounding": 73.7,
+        "speed": 70.4,
+        "strength": 79.5,
+        "stamina": 79.4
+      },
+      "potential": 87.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

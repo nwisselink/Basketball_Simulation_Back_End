@@ -235,11 +235,11 @@ def test_generated_rosters_match_schema(mini_league):
 def test_rosters_are_read_and_kept_in_both_layouts(tmp_path):
     from basketball_sim.simulation.league.cbb_rosters import load_existing, save_rosters
 
-    membership = {"acc": ["duke", "clemson"]}
-    (tmp_path / "duke.json").write_text('{"players": []}', encoding="utf-8")  # the old, flat layout
-    save_rosters({"duke": {"players": [1]}, "clemson": {"players": [2]}}, tmp_path, membership)
-    assert sorted(p.relative_to(tmp_path).as_posix() for p in tmp_path.rglob("*.json")) == ["acc/clemson.json", "duke.json"]
-    assert load_existing(tmp_path, ["duke", "clemson", "elon"]) == {"duke": {"players": [1]}, "clemson": {"players": [2]}}
+    membership = {"acc": ["durham", "fort_hill"]}
+    (tmp_path / "durham.json").write_text('{"players": []}', encoding="utf-8")  # the old, flat layout
+    save_rosters({"durham": {"players": [1]}, "fort_hill": {"players": [2]}}, tmp_path, membership)
+    assert sorted(p.relative_to(tmp_path).as_posix() for p in tmp_path.rglob("*.json")) == ["acc/fort_hill.json", "durham.json"]
+    assert load_existing(tmp_path, ["durham", "fort_hill", "old_oak"]) == {"durham": {"players": [1]}, "fort_hill": {"players": [2]}}
 
 
 def test_srs_is_margin_plus_schedule(mini_league):

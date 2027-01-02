@@ -51,6 +51,12 @@ def test_an_api_alone_is_not_for_search_engines(monkeypatch, tmp_path):
     assert client.get("/robots.txt").text == "the app's"
 
 
+def test_the_code_for_the_browser_has_no_real_names():
+    files = zipfile.ZipFile(io.BytesIO(device.bundle()))
+    data = b"".join(files.read(n) for n in files.namelist() if n.startswith("data/"))
+    assert b"Durham" in data and not [x for x in (b"\"Duke\"", b"\"duke\"", b"Duke University", b"Gonzaga", b"Atlantic Coast Conference") if x in data]
+
+
 def test_the_code_for_the_browser_is_without_the_database():
     names = zipfile.ZipFile(io.BytesIO(device.bundle())).namelist()
     assert "basketball_sim/storage/__init__.py" in names and not [n for n in names if "postgres" in n or n.endswith((".sql", ".env"))]

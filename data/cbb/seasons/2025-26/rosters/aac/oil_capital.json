@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "oil_capital",
+  "season": "2025-26",
+  "program_talent": 59.5,
+  "coach": {
+    "id": "coach_oil_capital",
+    "name": "Oil Capital Head Coach",
+    "tendencies": {
+      "pace": 0.42,
+      "three_point_emphasis": 0.38
+    }
+  },
+  "players": [
+    {
+      "id": "oil_capital_2025_01",
+      "first_name": "Bryce",
+      "last_name": "Henry",
+      "jersey": 29,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 48.6,
+        "finishing": 73.6,
+        "ball_handling": 51.4,
+        "passing": 49.3,
+        "perimeter_defense": 50.0,
+        "interior_defense": 53.2,
+        "rebounding": 51.9,
+        "speed": 66.5,
+        "strength": 51.5,
+        "stamina": 57.4
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_02",
+      "first_name": "Malik",
+      "last_name": "Graham",
+      "jersey": 11,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 69.0,
+        "finishing": 71.1,
+        "ball_handling": 62.4,
+        "passing": 64.9,
+        "perimeter_defense": 65.0,
+        "interior_defense": 61.8,
+        "rebounding": 66.2,
+        "speed": 71.2,
+        "strength": 66.0,
+        "stamina": 68.2
+      },
+      "potential": 73.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_03",
+      "first_name": "Noah",
+      "last_name": "Brooks",
+      "jersey": 24,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 194
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 43.4,
+        "finishing": 42.7,
+        "ball_handling": 37.8,
+        "passing": 52.0,
+        "perimeter_defense": 46.1,
+        "interior_defense": 41.0,
+        "rebounding": 41.0,
+        "speed": 30.4,
+        "strength": 39.1,
+        "stamina": 36.7
+      },
+      "potential": 51.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_04",
+      "first_name": "Gavin",
+      "last_name": "Cooper",
+      "jersey": 30,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.3,
+        "finishing": 58.6,
+        "ball_handling": 56.3,
+        "passing": 57.3,
+        "perimeter_defense": 67.5,
+        "interior_defense": 59.6,
+        "rebounding": 61.1,
+        "speed": 58.0,
+        "strength": 57.4,
+        "stamina": 59.9
+      },
+      "potential": 61.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_05",
+      "first_name": "Emeka",
+      "last_name": "Morris",
+      "jersey": 33,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 192
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 52.0,
+        "finishing": 45.4,
+        "ball_handling": 57.0,
+        "passing": 61.2,
+        "perimeter_defense": 49.1,
+        "interior_defense": 74.4,
+        "rebounding": 53.9,
+        "speed": 50.4,
+        "strength": 49.4,
+        "stamina": 47.5
+      },
+      "potential": 60.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_06",
+      "first_name": "Ian",
+      "last_name": "Carter",
+      "jersey": 3,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 51.9,
+        "finishing": 67.5,
+        "ball_handling": 53.6,
+        "passing": 71.7,
+        "perimeter_defense": 58.8,
+        "interior_defense": 69.1,
+        "rebounding": 58.8,
+        "speed": 54.2,
+        "strength": 53.1,
+        "stamina": 72.4
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_07",
+      "first_name": "Nico",
+      "last_name": "Arnold",
+      "jersey": 27,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.4,
+        "finishing": 74.6,
+        "ball_handling": 84.8,
+        "passing": 72.7,
+        "perimeter_defense": 66.3,
+        "interior_defense": 68.7,
+        "rebounding": 70.8,
+        "speed": 79.4,
+        "strength": 62.6,
+        "stamina": 56.7
+      },
+      "potential": 74.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_08",
+      "first_name": "Lucas",
+      "last_name": "Ford",
+      "jersey": 22,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 80.6,
+        "ball_handling": 80.2,
+        "passing": 69.5,
+        "perimeter_defense": 73.9,
+        "interior_defense": 82.8,
+        "rebounding": 73.4,
+        "speed": 76.5,
+        "strength": 82.4,
+        "stamina": 70.8
+      },
+      "potential": 87.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_09",
+      "first_name": "Walker",
+      "last_name": "Wood",
+      "jersey": 12,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 202
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 48.1,
+        "finishing": 55.7,
+        "ball_handling": 67.9,
+        "passing": 66.6,
+        "perimeter_defense": 44.3,
+        "interior_defense": 52.8,
+        "rebounding": 49.3,
+        "speed": 50.8,
+        "strength": 55.3,
+        "stamina": 50.7
+      },
+      "potential": 61.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_10",
+      "first_name": "Gabe",
+      "last_name": "Jenkins",
+      "jersey": 17,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 195
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 55.9,
+        "finishing": 68.4,
+        "ball_handling": 59.0,
+        "passing": 65.5,
+        "perimeter_defense": 62.0,
+        "interior_defense": 61.7,
+        "rebounding": 60.9,
+        "speed": 68.9,
+        "strength": 61.1,
+        "stamina": 63.0
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_11",
+      "first_name": "Kyrie",
+      "last_name": "Kelley",
+      "jersey": 28,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.9,
+        "finishing": 49.4,
+        "ball_handling": 67.4,
+        "passing": 63.2,
+        "perimeter_defense": 42.5,
+        "interior_defense": 45.3,
+        "rebounding": 56.1,
+        "speed": 45.0,
+        "strength": 50.5,
+        "stamina": 41.8
+      },
+      "potential": 52.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_12",
+      "first_name": "Eli",
+      "last_name": "Knight",
+      "jersey": 31,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 49.4,
+        "finishing": 56.3,
+        "ball_handling": 51.8,
+        "passing": 56.0,
+        "perimeter_defense": 55.0,
+        "interior_defense": 78.0,
+        "rebounding": 65.3,
+        "speed": 49.7,
+        "strength": 58.9,
+        "stamina": 51.5
+      },
+      "potential": 62.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "oil_capital_2025_13",
+      "first_name": "Leon",
+      "last_name": "Hughes",
+      "jersey": 4,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.0,
+        "finishing": 62.3,
+        "ball_handling": 46.9,
+        "passing": 54.6,
+        "perimeter_defense": 47.2,
+        "interior_defense": 60.6,
+        "rebounding": 54.4,
+        "speed": 42.6,
+        "strength": 61.1,
+        "stamina": 54.4
+      },
+      "potential": 67.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

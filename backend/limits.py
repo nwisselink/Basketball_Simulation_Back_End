@@ -7,7 +7,10 @@ from collections import deque
 from contextlib import contextmanager
 from threading import Lock
 
-from fastapi import HTTPException
+from fastapi import HTTPException, Request
+
+from backend import auth
+from backend.auth import Owner
 
 MOST_VISITORS = 10_000  # to remember, before those who left are forgotten
 
@@ -58,3 +61,29 @@ class Limit:
                 if now in turns:
                     turns.remove(now)
             raise
+
+
+# ---------------------------
+# Simulating games
+# ---------------------------
+
+# For each user. 0: no limit, as for somebody on their own computer without a login
+GAMES_PER_MINUTE = int(os.environ.get("GAMES_PER_MINUTE", 60 if auth.login else 0))
+SERIES = 6  # a series is up to 100 games, so this many times fewer of them
+one_game = Limit(GAMES_PER_MINUTE, 60, "You have simulated a lot of games in the last minute.")
+one_series = Limit(math.ceil(GAMES_PER_MINUTE / SERIES), 60, "You have simulated a lot of series in the last minute.")
+
+
+def who(request, owner):
+    return owner if auth.login else visitor(request)
+
+
+# Dependencies of the routes that simulate. One that fails doesn't count
+def game(request: Request, owner: Owner):
+    with one_game.turn(who(request, owner)):
+        yield
+
+
+def series(request: Request, owner: Owner):
+    with one_series.turn(who(request, owner)):
+        yield

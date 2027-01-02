@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "tallahassee_state",
+  "season": "2025-26",
+  "program_talent": 65.4,
+  "coach": {
+    "id": "coach_tallahassee_state",
+    "name": "Tallahassee State Head Coach",
+    "tendencies": {
+      "pace": 0.56,
+      "three_point_emphasis": 0.22
+    }
+  },
+  "players": [
+    {
+      "id": "tallahassee_state_2025_01",
+      "first_name": "Carter",
+      "last_name": "Scott",
+      "jersey": 33,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 68.9,
+        "ball_handling": 83.3,
+        "passing": 71.2,
+        "perimeter_defense": 60.8,
+        "interior_defense": 66.2,
+        "rebounding": 63.6,
+        "speed": 67.8,
+        "strength": 70.9,
+        "stamina": 68.1
+      },
+      "potential": 78.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_02",
+      "first_name": "Tobias",
+      "last_name": "Schmidt",
+      "jersey": 16,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 79.0,
+        "finishing": 71.0,
+        "ball_handling": 63.9,
+        "passing": 69.9,
+        "perimeter_defense": 76.5,
+        "interior_defense": 68.6,
+        "rebounding": 59.2,
+        "speed": 75.1,
+        "strength": 71.8,
+        "stamina": 77.1
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_03",
+      "first_name": "Josiah",
+      "last_name": "Mendoza",
+      "jersey": 17,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.5,
+        "finishing": 53.0,
+        "ball_handling": 67.5,
+        "passing": 75.7,
+        "perimeter_defense": 61.0,
+        "interior_defense": 58.5,
+        "rebounding": 64.6,
+        "speed": 58.6,
+        "strength": 64.9,
+        "stamina": 58.3
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_04",
+      "first_name": "Ivan",
+      "last_name": "Henderson",
+      "jersey": 27,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 68.4,
+        "finishing": 71.5,
+        "ball_handling": 67.6,
+        "passing": 67.4,
+        "perimeter_defense": 86.8,
+        "interior_defense": 72.2,
+        "rebounding": 62.6,
+        "speed": 74.9,
+        "strength": 67.1,
+        "stamina": 80.0
+      },
+      "potential": 84.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_05",
+      "first_name": "Jake",
+      "last_name": "Shaw",
+      "jersey": 10,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.3,
+        "finishing": 76.2,
+        "ball_handling": 91.7,
+        "passing": 88.0,
+        "perimeter_defense": 67.3,
+        "interior_defense": 63.6,
+        "rebounding": 71.3,
+        "speed": 70.0,
+        "strength": 63.8,
+        "stamina": 73.4
+      },
+      "potential": 79.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_06",
+      "first_name": "Amari",
+      "last_name": "Patterson",
+      "jersey": 2,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 71.6,
+        "ball_handling": 76.6,
+        "passing": 81.5,
+        "perimeter_defense": 67.9,
+        "interior_defense": 73.0,
+        "rebounding": 75.7,
+        "speed": 67.3,
+        "strength": 70.2,
+        "stamina": 62.5
+      },
+      "potential": 77.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_07",
+      "first_name": "Stephon",
+      "last_name": "Green",
+      "jersey": 34,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 76.2,
+        "finishing": 58.1,
+        "ball_handling": 62.1,
+        "passing": 54.8,
+        "perimeter_defense": 67.2,
+        "interior_defense": 55.7,
+        "rebounding": 69.9,
+        "speed": 57.5,
+        "strength": 67.5,
+        "stamina": 64.1
+      },
+      "potential": 70.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_08",
+      "first_name": "Hunter",
+      "last_name": "Hayes",
+      "jersey": 28,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 84.5,
+        "finishing": 75.1,
+        "ball_handling": 75.5,
+        "passing": 79.8,
+        "perimeter_defense": 89.9,
+        "interior_defense": 78.2,
+        "rebounding": 67.4,
+        "speed": 81.5,
+        "strength": 73.6,
+        "stamina": 76.0
+      },
+      "potential": 87.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_09",
+      "first_name": "Tanner",
+      "last_name": "Murray",
+      "jersey": 1,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 185
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 65.1,
+        "ball_handling": 67.0,
+        "passing": 80.6,
+        "perimeter_defense": 70.3,
+        "interior_defense": 69.8,
+        "rebounding": 65.3,
+        "speed": 76.4,
+        "strength": 73.1,
+        "stamina": 74.6
+      },
+      "potential": 82.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_10",
+      "first_name": "Trey",
+      "last_name": "Porter",
+      "jersey": 21,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 81.3,
+        "finishing": 70.3,
+        "ball_handling": 73.0,
+        "passing": 67.7,
+        "perimeter_defense": 69.1,
+        "interior_defense": 75.3,
+        "rebounding": 61.7,
+        "speed": 78.2,
+        "strength": 73.7,
+        "stamina": 65.7
+      },
+      "potential": 78.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_11",
+      "first_name": "Tyrese",
+      "last_name": "Castillo",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 93.7,
+        "finishing": 70.3,
+        "ball_handling": 74.5,
+        "passing": 71.2,
+        "perimeter_defense": 90.3,
+        "interior_defense": 77.9,
+        "rebounding": 78.4,
+        "speed": 76.6,
+        "strength": 78.1,
+        "stamina": 75.9
+      },
+      "potential": 87.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_12",
+      "first_name": "Hassan",
+      "last_name": "Weaver",
+      "jersey": 18,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 74.4,
+        "finishing": 74.2,
+        "ball_handling": 82.6,
+        "passing": 83.4,
+        "perimeter_defense": 76.3,
+        "interior_defense": 68.6,
+        "rebounding": 62.8,
+        "speed": 74.0,
+        "strength": 75.1,
+        "stamina": 70.8
+      },
+      "potential": 85.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tallahassee_state_2025_13",
+      "first_name": "Rashad",
+      "last_name": "Martin",
+      "jersey": 24,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 85.3,
+        "finishing": 97.9,
+        "ball_handling": 69.5,
+        "passing": 76.2,
+        "perimeter_defense": 71.2,
+        "interior_defense": 81.1,
+        "rebounding": 77.6,
+        "speed": 78.5,
+        "strength": 93.6,
+        "stamina": 71.6
+      },
+      "potential": 92.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

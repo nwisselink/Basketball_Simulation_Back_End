@@ -140,7 +140,7 @@
     "draft_credit_max": 3.0
   },
   "draft": {
-    "_doc": "Coach mode: the NBA Draft. leave: [last projected pick, chance that an underclassman leaves]. See simulation/recruiting/draft.py.",
+    "_doc": "Coach mode: the Pro Basketball Draft. leave: [last projected pick, chance that an underclassman leaves]. See simulation/recruiting/draft.py.",
     "leave": [
       [5, 0.95],
       [14, 0.85],
@@ -407,6 +407,14 @@
       "low_major": 1
     }
   },
+  "calendar": {
+    "_doc": "When games are played. early_conference_games: conference games a team plays in December, before the rest starts after the holiday. opening_day: how popular the first day is. nonconference_days / conference_days: how popular the days of the week are, Monday first.",
+    "holiday": ["12-24", "12-26"],
+    "early_conference_games": {"big_ten": 2, "acc": 1, "big_east": 2, "mwc": 1, "maac": 2, "horizon": 2},
+    "opening_day": 4.0,
+    "nonconference_days": [3, 4, 4, 2, 4, 5, 3],
+    "conference_days": [1, 3, 4, 2, 1, 8, 2]
+  },
   "nonconference_scheduling": {
     "_doc": "Non-conference scheduling. Power / high-major programs first play marquee_games[tier] games against each other (marquee_neutral_rate of them on neutral courts). The rest are picked with opponent_weights[my tier][their tier]; the higher tier hosts with probability higher_tier_hosts (buy games).",
     "opponent_weights": {
@@ -444,6 +452,51 @@
       "high_major": 2
     },
     "marquee_neutral_rate": 0.4,
+    "events": [
+      {
+        "id": "old_guard_classic", "name": "Old Guard Classic", "kind": "showcase", "week": 2, "days": [1],
+        "about": "The same four programs on one night, every November.",
+        "teams": ["durham", "lawrence", "lexington", "lansing_state"]
+      },
+      {
+        "id": "coral_island_classic", "name": "Coral Island Classic", "kind": "bracket", "week": 4, "days": [2, 3, 4], "reach": 30,
+        "about": "Eight teams and three games in three days on an island, over Thanksgiving."
+      },
+      {
+        "id": "lava_coast_invitational", "name": "Lava Coast Invitational", "kind": "bracket", "week": 4, "days": [0, 1, 2], "reach": 40,
+        "about": "A tiny gym by the ocean, and one of the strongest fields of November."
+      },
+      {
+        "id": "neon_desert_invitational", "name": "Neon Desert Invitational", "kind": "bracket", "week": 4, "days": [0, 1, 2], "reach": 60,
+        "about": "Three days in the desert in Thanksgiving week."
+      },
+      {
+        "id": "palm_row_shootout", "name": "Palm Row Shootout", "kind": "bracket", "week": 3, "days": [3, 4, 6], "reach": 90,
+        "about": "The first tournament of the season."
+      },
+      {
+        "id": "sunset_bay_tipoff", "name": "Sunset Bay Tip-Off", "kind": "bracket", "week": 4, "days": [3, 4, 6], "reach": 140, "any_power": true,
+        "about": "Thanksgiving weekend, with a field that is open to anybody."
+      },
+      {
+        "id": "shore_lakes_challenge", "name": "Shore-Lakes Challenge", "kind": "challenge", "week": 5, "days": [1, 2],
+        "about": "One game for every team, one conference against the other.",
+        "conferences": ["acc", "big_ten"]
+      },
+      {
+        "id": "heartland_challenge", "name": "Heartland Challenge", "kind": "challenge", "week": 5, "days": [1, 2, 3],
+        "about": "One game for every team, one conference against the other.",
+        "conferences": ["sec", "big_12"]
+      },
+      {
+        "id": "bright_lights_classic", "name": "Bright Lights Classic", "kind": "showcase", "week": 7, "days": [1], "reach": 25,
+        "about": "Two games between big names in the biggest arena in the country."
+      },
+      {
+        "id": "holiday_hardwood_classic", "name": "Holiday Hardwood Classic", "kind": "showcase", "week": 7, "days": [5], "reach": 50, "any_power": true,
+        "about": "A doubleheader on the last Saturday before Christmas."
+      }
+    ],
     "early": {
       "_doc": "Coach mode: games for next season. done: share of a program's non-conference games that is set a year ahead. accept[what they are next to you][site for you]: how likely they say yes, before their own schedule counts. open: below this share of open dates they get picky. most_easy / most_tough / most_even: share of their games against smaller / bigger / even or bigger programs after which they have enough. danger: a smaller program within this many points is a risk.",
       "done": [0.3, 0.95],

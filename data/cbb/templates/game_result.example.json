@@ -1,6 +1,6 @@
 {
   "schema": "cbb.game_result/v1",
-  "game_id": "2025-11-03_norfolk_state_at_duke",
+  "game_id": "2025-11-03_tidewater_state_at_durham",
   "season": "2025-26",
   "seed": 12345,
   "final": { "home": 84, "away": 61, "overtimes": 0 },
@@ -15,7 +15,7 @@
   },
   "box_score": {
     "home": [
-      { "player_id": "duke_2025_01", "min": 32, "pts": 18, "fgm": 7, "fga": 12, "tpm": 2, "tpa": 5, "ftm": 2, "fta": 2, "oreb": 1, "dreb": 4, "ast": 6, "stl": 2, "blk": 0, "tov": 2, "pf": 1 }
+      { "player_id": "durham_2025_01", "min": 32, "pts": 18, "fgm": 7, "fga": 12, "tpm": 2, "tpa": 5, "ftm": 2, "fta": 2, "oreb": 1, "dreb": 4, "ast": 6, "stl": 2, "blk": 0, "tov": 2, "pf": 1 }
     ],
     "away": []
   },

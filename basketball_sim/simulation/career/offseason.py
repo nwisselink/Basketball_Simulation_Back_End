@@ -56,8 +56,8 @@ class OffseasonMixin:
         """Players leaving the user's team this offseason."""
         self._require("recruiting")
         st = self.offseason_state
-        out = [dict(p, reason=reason + (f", No. {p['pick']} pick by the {p['nba_team']}" if p.get("pick") else ""))
-               for key, reason in (("graduated", "graduated"), ("declared", "left for the NBA Draft"))
+        out = [dict(p, reason=reason + (f", No. {p['pick']} pick by the {p['pro_team']}" if p.get("pick") else ""))
+               for key, reason in (("graduated", "graduated"), ("declared", "left for the Pro Basketball Draft"))
                for p in st[key] if p["team"] == self.team_id]
         out += [{"id": p["id"], "name": f"{p['first_name']} {p['last_name']}", "team": self.team_id,
                  "ovr": round(mean_rating(p["ratings"]), 1), "reason": f"transfer portal ({p['portal']['reason']})"}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "fort_myers_coast",
+  "season": "2025-26",
+  "program_talent": 59.3,
+  "coach": {
+    "id": "coach_fort_myers_coast",
+    "name": "Fort Myers Coast Head Coach",
+    "tendencies": {
+      "pace": 0.69,
+      "three_point_emphasis": 0.74
+    }
+  },
+  "players": [
+    {
+      "id": "fort_myers_coast_2025_01",
+      "first_name": "Caleb",
+      "last_name": "Washington",
+      "jersey": 26,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 76.0,
+        "finishing": 71.6,
+        "ball_handling": 60.5,
+        "passing": 71.7,
+        "perimeter_defense": 80.7,
+        "interior_defense": 68.1,
+        "rebounding": 70.3,
+        "speed": 64.2,
+        "strength": 70.5,
+        "stamina": 64.5
+      },
+      "potential": 77.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_02",
+      "first_name": "Michael",
+      "last_name": "Nichols",
+      "jersey": 20,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 51.5,
+        "finishing": 67.8,
+        "ball_handling": 52.0,
+        "passing": 38.2,
+        "perimeter_defense": 52.3,
+        "interior_defense": 52.0,
+        "rebounding": 45.6,
+        "speed": 50.0,
+        "strength": 64.5,
+        "stamina": 58.3
+      },
+      "potential": 67.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_03",
+      "first_name": "Brady",
+      "last_name": "Clark",
+      "jersey": 29,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 189
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.6,
+        "finishing": 64.5,
+        "ball_handling": 56.1,
+        "passing": 53.2,
+        "perimeter_defense": 61.9,
+        "interior_defense": 53.2,
+        "rebounding": 58.7,
+        "speed": 49.7,
+        "strength": 75.8,
+        "stamina": 63.9
+      },
+      "potential": 63.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_04",
+      "first_name": "Jake",
+      "last_name": "Torres",
+      "jersey": 34,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 182
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 60.1,
+        "ball_handling": 62.0,
+        "passing": 63.9,
+        "perimeter_defense": 47.5,
+        "interior_defense": 79.5,
+        "rebounding": 69.8,
+        "speed": 64.6,
+        "strength": 64.9,
+        "stamina": 60.8
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_05",
+      "first_name": "Jaden",
+      "last_name": "Romero",
+      "jersey": 3,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.2,
+        "finishing": 58.4,
+        "ball_handling": 70.0,
+        "passing": 84.5,
+        "perimeter_defense": 62.9,
+        "interior_defense": 68.1,
+        "rebounding": 67.3,
+        "speed": 72.8,
+        "strength": 58.3,
+        "stamina": 58.4
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_06",
+      "first_name": "Wendell",
+      "last_name": "Gordon",
+      "jersey": 14,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 180
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 46.3,
+        "finishing": 55.2,
+        "ball_handling": 50.2,
+        "passing": 40.1,
+        "perimeter_defense": 46.7,
+        "interior_defense": 47.5,
+        "rebounding": 53.0,
+        "speed": 57.0,
+        "strength": 48.8,
+        "stamina": 47.1
+      },
+      "potential": 54.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_07",
+      "first_name": "Reggie",
+      "last_name": "Daniels",
+      "jersey": 19,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 44.6,
+        "finishing": 34.9,
+        "ball_handling": 47.0,
+        "passing": 51.1,
+        "perimeter_defense": 71.8,
+        "interior_defense": 52.7,
+        "rebounding": 45.2,
+        "speed": 44.2,
+        "strength": 42.2,
+        "stamina": 54.2
+      },
+      "potential": 53.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_08",
+      "first_name": "Wendell",
+      "last_name": "Crawford",
+      "jersey": 5,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 68.7,
+        "ball_handling": 70.9,
+        "passing": 74.9,
+        "perimeter_defense": 72.3,
+        "interior_defense": 80.2,
+        "rebounding": 78.0,
+        "speed": 73.6,
+        "strength": 58.2,
+        "stamina": 68.6
+      },
+      "potential": 82.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_09",
+      "first_name": "Nico",
+      "last_name": "Stephens",
+      "jersey": 28,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 186
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 53.6,
+        "ball_handling": 55.7,
+        "passing": 64.5,
+        "perimeter_defense": 56.5,
+        "interior_defense": 66.9,
+        "rebounding": 51.7,
+        "speed": 61.4,
+        "strength": 48.4,
+        "stamina": 47.5
+      },
+      "potential": 58.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_10",
+      "first_name": "Mason",
+      "last_name": "Barnes",
+      "jersey": 32,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 55.4,
+        "ball_handling": 65.0,
+        "passing": 75.3,
+        "perimeter_defense": 54.0,
+        "interior_defense": 54.3,
+        "rebounding": 54.4,
+        "speed": 56.7,
+        "strength": 55.4,
+        "stamina": 57.2
+      },
+      "potential": 58.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_11",
+      "first_name": "Rashad",
+      "last_name": "Hicks",
+      "jersey": 23,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 67.2,
+        "finishing": 56.2,
+        "ball_handling": 60.6,
+        "passing": 60.4,
+        "perimeter_defense": 67.2,
+        "interior_defense": 58.8,
+        "rebounding": 65.0,
+        "speed": 61.1,
+        "strength": 61.0,
+        "stamina": 63.0
+      },
+      "potential": 67.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_12",
+      "first_name": "Garrett",
+      "last_name": "Green",
+      "jersey": 15,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.1,
+        "finishing": 59.8,
+        "ball_handling": 69.1,
+        "passing": 61.4,
+        "perimeter_defense": 61.9,
+        "interior_defense": 64.0,
+        "rebounding": 67.6,
+        "speed": 62.3,
+        "strength": 68.4,
+        "stamina": 63.6
+      },
+      "potential": 73.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_myers_coast_2025_13",
+      "first_name": "Aiden",
+      "last_name": "Tucker",
+      "jersey": 13,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 72.4,
+        "finishing": 79.0,
+        "ball_handling": 63.1,
+        "passing": 69.2,
+        "perimeter_defense": 71.5,
+        "interior_defense": 66.2,
+        "rebounding": 67.1,
+        "speed": 91.8,
+        "strength": 65.7,
+        "stamina": 57.0
+      },
+      "potential": 80.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

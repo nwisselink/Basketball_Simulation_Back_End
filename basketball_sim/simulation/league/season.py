@@ -15,7 +15,7 @@ from basketball_sim.engine.intermediate import IntermediateGame
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.coaching.difficulty import swing
 from basketball_sim.simulation.coaching.playcalling import staff_calls, staff_looks
-from basketball_sim.simulation.league import cbb_rosters
+from basketball_sim.simulation.league import cbb_rosters, events
 from basketball_sim.simulation.league import names as league_names
 from basketball_sim.simulation.league.schedule import build_schedule
 from basketball_sim.simulation.league.tiers import conference_tier, team_tiers
@@ -265,13 +265,14 @@ class CBBSeason:
     # -----------------------
     # Regular season, round by round
     # -----------------------
-    def build_schedule(self, agreed=()):
-        """Builds the schedule (once). agreed: games that are set already, see schedule.build_schedule."""
+    def build_schedule(self, agreed=(), strength=None, fields=None):
+        """Builds the schedule (once). agreed, strength, fields: see schedule.build_schedule."""
         if self.schedule is None:
             talent = {t: r.get("program_talent", 0) for t, r in self.rosters.items()}
             self.schedule = build_schedule(self.season_cfg, self.membership, talent, self.rng,
                                            tiers=team_tiers(self.membership, self.settings),
-                                           nc_cfg=self.settings.get("nonconference_scheduling"), agreed=agreed)
+                                           nc_cfg=self.settings.get("nonconference_scheduling"), agreed=agreed,
+                                           strength=strength, fields=fields, calendar=self.settings.get("calendar"))
             self.round_ids = sorted({g["round"] for g in self.schedule})
             self.next_round = 0
             self.log(f"Regular season: {len(self.schedule)} games")
@@ -292,8 +293,11 @@ class CBBSeason:
             self.day_lines = []
         for g in self.schedule:
             if g["round"] == rnd:
-                self.play(g["home"], g["away"], g["neutral_site"], g["type"],
-                          game_id=g["game_id"], date=g["date"])
+                event = {k: g[k] for k in ("event", "event_name", "event_kind", "event_round", "key")} if g.get("event") else {}
+                winner = self.play(g["home"], g["away"], g["neutral_site"], g["type"],
+                                   game_id=g["game_id"], date=g["date"], **event)
+                if event:
+                    events.advance(self.schedule, g, winner, [self.games[-1]["home_score"], self.games[-1]["away_score"]])
         self.next_round += 1
         return self.games[start:]
 
@@ -425,7 +429,7 @@ class CBBSeason:
             for g in self.schedule:
                 if g["round"] == rnd and team in (g["home"], g["away"]):
                     return {"home": g["home"], "away": g["away"], "neutral": g["neutral_site"], "date": g["date"],
-                            "type": g["type"], "round": None}
+                            "type": g["type"], "round": g.get("event_round"), "event": g.get("event_name")}
             return None
         day = self.next_postseason_date
         for g in self.postseason_games:

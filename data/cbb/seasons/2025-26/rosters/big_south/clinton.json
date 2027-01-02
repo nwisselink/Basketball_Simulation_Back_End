@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "clinton",
+  "season": "2025-26",
+  "program_talent": 56.7,
+  "coach": {
+    "id": "coach_clinton",
+    "name": "Clinton Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.37
+    }
+  },
+  "players": [
+    {
+      "id": "clinton_2025_01",
+      "first_name": "Tariq",
+      "last_name": "Davis",
+      "jersey": 17,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 192
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 50.2,
+        "ball_handling": 61.1,
+        "passing": 55.1,
+        "perimeter_defense": 46.4,
+        "interior_defense": 52.9,
+        "rebounding": 54.3,
+        "speed": 52.6,
+        "strength": 50.5,
+        "stamina": 55.8
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_02",
+      "first_name": "Jalen",
+      "last_name": "Ferguson",
+      "jersey": 23,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 53.5,
+        "finishing": 64.2,
+        "ball_handling": 61.9,
+        "passing": 69.1,
+        "perimeter_defense": 62.3,
+        "interior_defense": 60.1,
+        "rebounding": 57.6,
+        "speed": 64.0,
+        "strength": 50.4,
+        "stamina": 82.4
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_03",
+      "first_name": "Cedric",
+      "last_name": "Rose",
+      "jersey": 18,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 69.1,
+        "finishing": 64.3,
+        "ball_handling": 51.9,
+        "passing": 61.7,
+        "perimeter_defense": 53.5,
+        "interior_defense": 64.9,
+        "rebounding": 52.6,
+        "speed": 52.1,
+        "strength": 57.3,
+        "stamina": 63.9
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_04",
+      "first_name": "Hassan",
+      "last_name": "Fox",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 185
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.0,
+        "finishing": 59.2,
+        "ball_handling": 56.6,
+        "passing": 52.3,
+        "perimeter_defense": 64.8,
+        "interior_defense": 74.9,
+        "rebounding": 65.5,
+        "speed": 58.8,
+        "strength": 50.5,
+        "stamina": 50.8
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_05",
+      "first_name": "Zion",
+      "last_name": "Evans",
+      "jersey": 28,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 55.4,
+        "ball_handling": 66.9,
+        "passing": 73.5,
+        "perimeter_defense": 52.1,
+        "interior_defense": 59.1,
+        "rebounding": 55.3,
+        "speed": 58.9,
+        "strength": 56.2,
+        "stamina": 68.6
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_06",
+      "first_name": "Brady",
+      "last_name": "Hayes",
+      "jersey": 5,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.8,
+        "finishing": 56.7,
+        "ball_handling": 61.7,
+        "passing": 53.0,
+        "perimeter_defense": 72.8,
+        "interior_defense": 51.1,
+        "rebounding": 57.2,
+        "speed": 58.7,
+        "strength": 54.2,
+        "stamina": 51.7
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_07",
+      "first_name": "Luke",
+      "last_name": "Wallace",
+      "jersey": 4,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 53.9,
+        "ball_handling": 56.1,
+        "passing": 51.8,
+        "perimeter_defense": 81.5,
+        "interior_defense": 42.0,
+        "rebounding": 64.7,
+        "speed": 58.1,
+        "strength": 57.8,
+        "stamina": 55.6
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_08",
+      "first_name": "Quinn",
+      "last_name": "Allen",
+      "jersey": 15,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 177
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 60.1,
+        "ball_handling": 57.3,
+        "passing": 62.2,
+        "perimeter_defense": 81.8,
+        "interior_defense": 53.6,
+        "rebounding": 60.8,
+        "speed": 57.6,
+        "strength": 56.9,
+        "stamina": 57.2
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_09",
+      "first_name": "Chase",
+      "last_name": "Sullivan",
+      "jersey": 25,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.0,
+        "finishing": 46.3,
+        "ball_handling": 48.3,
+        "passing": 57.1,
+        "perimeter_defense": 54.5,
+        "interior_defense": 58.1,
+        "rebounding": 57.9,
+        "speed": 57.5,
+        "strength": 56.2,
+        "stamina": 51.5
+      },
+      "potential": 62.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_10",
+      "first_name": "Brady",
+      "last_name": "Snyder",
+      "jersey": 31,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 200
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.2,
+        "finishing": 52.2,
+        "ball_handling": 51.5,
+        "passing": 47.9,
+        "perimeter_defense": 48.3,
+        "interior_defense": 49.6,
+        "rebounding": 44.1,
+        "speed": 47.5,
+        "strength": 58.9,
+        "stamina": 45.2
+      },
+      "potential": 62.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_11",
+      "first_name": "Preston",
+      "last_name": "Allen",
+      "jersey": 2,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.3,
+        "finishing": 61.4,
+        "ball_handling": 64.2,
+        "passing": 73.8,
+        "perimeter_defense": 60.8,
+        "interior_defense": 64.2,
+        "rebounding": 66.7,
+        "speed": 57.2,
+        "strength": 60.5,
+        "stamina": 75.4
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_12",
+      "first_name": "Quinn",
+      "last_name": "Peterson",
+      "jersey": 14,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 76.3,
+        "finishing": 88.8,
+        "ball_handling": 74.4,
+        "passing": 77.2,
+        "perimeter_defense": 74.3,
+        "interior_defense": 71.4,
+        "rebounding": 61.6,
+        "speed": 68.3,
+        "strength": 82.0,
+        "stamina": 70.4
+      },
+      "potential": 83.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "clinton_2025_13",
+      "first_name": "Walker",
+      "last_name": "Anderson",
+      "jersey": 11,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 189
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 53.8,
+        "ball_handling": 53.9,
+        "passing": 50.7,
+        "perimeter_defense": 53.9,
+        "interior_defense": 56.6,
+        "rebounding": 46.9,
+        "speed": 53.2,
+        "strength": 50.4,
+        "stamina": 53.0
+      },
+      "potential": 62.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

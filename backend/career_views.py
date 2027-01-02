@@ -146,8 +146,8 @@ def live(c):
         side["players"] = hide(c, side["players"])
     names = game.team.name, game.other.name
     event = (c.tournament_name() if info["type"] == "ncaa" else c.tournament_name(c.conference)
-             if info["type"] == "conference_tournament" else info["type"].replace("_", " ").capitalize())
-    return {**out, "date": info["date"], "event": event, "round": ROUND_LABELS.get(info["round"]),
+             if info["type"] == "conference_tournament" else info.get("event") or info["type"].replace("_", " ").capitalize())
+    return {**out, "date": info["date"], "event": event, "round": ROUND_LABELS.get(info["round"], info["round"]),
             "compare": [[r["stat"], r[names[0]], r[names[1]]] for r in game.team_rows()]}
 
 
@@ -238,11 +238,51 @@ def standings(c, conference=None):
     return c.standings(check_conference(c, conference))
 
 
+def events(c):
+    """This season's tournaments, showcases and challenges between conferences."""
+    season, out = c.season, {}
+    about = {e["id"]: e["about"] for e in c.settings["nonconference_scheduling"].get("events") or []}
+    seeds = {}  # {event: {team: its seed in the bracket}}
+    for n, g in enumerate(season.schedule or []):
+        if not g.get("event"):
+            continue
+        e = out.setdefault(g["event"], {"id": g["event"], "name": g["event_name"], "kind": g["event_kind"], "about": about.get(g["event"]),
+                                        "dates": [], "games": [], "you": False, "score": {}, "champion": None})
+        if g["date"] not in e["dates"]:
+            e["dates"].append(g["date"])
+        won = g.get("winner")
+        if e["kind"] == "bracket" and not g["feeders"]:
+            first = sum(x["round"] == "First round" for x in e["games"])
+            seeds.setdefault(g["event"], {}).update(zip((g["home"], g["away"]), ((1, 8), (4, 5), (2, 7), (3, 6))[first]))
+        teams = []
+        for i, t in enumerate((g["home"], g["away"])):
+            e["you"] = e["you"] or t == c.team_id
+            teams.append({"id": t, "name": c.team_name(t), "short": season.teams_meta[t]["abbreviation"], "you": t == c.team_id,
+                          "seed": seeds.get(g["event"], {}).get(t), "score": g["score"][i] if won else None, "won": won == t,
+                          "conference": season.conferences[season.team_conf[t]]["short_name"]} if t else
+                         {"name": "TBD", "short": "TBD", "seed": None, "score": None, "won": False})
+            if t and e["kind"] == "challenge":
+                e["score"].setdefault(teams[-1]["conference"], 0)
+                e["score"][teams[-1]["conference"]] += won == t
+        e["games"].append({"id": g["key"], "date": g["date"], "round": g["event_round"], "neutral": g["neutral_site"], "teams": teams, "next": None, "slot": 0})
+        if g["event_round"] == "Championship" and won:
+            e["champion"] = c.team_name(won)
+    for e in out.values():
+        ids = {g["id"]: g for g in e["games"]}
+        for g in season.schedule:
+            if g.get("event") == e["id"] and g["event_round"] in ("Semifinal", "Championship"):
+                for slot, (key, _) in enumerate(g["feeders"]):
+                    ids[key].update(next=g["key"], slot=slot)
+    return sorted(out.values(), key=lambda e: (not e["you"], e["dates"][0]))
+
+
 def next_schedule(c):
     """Who could be on next season's schedule, and what they would say."""
     page, conferences = c.next_schedule(), c.season.conferences
     out = {**page, "rows": [{**r, "team": c.team_name(r["team"]), "team_id": r["team"], "conference": conferences[r["conference"]]["short_name"]}
                             for r in page["rows"]], "nil": bool(c.nil), "league": c.league_name}
+    out["events"] = [{**e, "field": [{"team_id": t, "team": c.team_name(t)} for t in e["field"] if t != c.team_id],
+                      "conferences": [conferences[x]["short_name"] for x in e["conferences"] or []]} for e in page["events"]]
     out["games"] = [r for r in out["rows"] if r["agreed"]]
     out["asked"] = len(c.turned_down or {}) + len(out["games"])
     out["pay"] = sum(r["agreed"]["pay"] for r in out["games"])
@@ -477,7 +517,7 @@ def draft(c):
     if c.phase != "recruiting":
         board = [{**pick(r, "id", *keys, "school", "you", "chance"), "team_id": r["team"]} for r in c.draft_board(100)]
     drafts = [{"year": d["year"], "picks": hide(c, [
-        {**pick(p, "pick", "round", "nba_team", *keys), "school": c.team_name_or_id(p["team"]), "you": p["team"] == c.team_id}
+        {**pick(p, "pick", "round", "pro_team", *keys), "school": c.team_name_or_id(p["team"]), "you": p["team"] == c.team_id}
         for p in d["picks"]])} for d in sorted(c.drafts or [], key=lambda d: -d["year"])]
     return {"projecting": c.phase != "recruiting", "board": hide(c, board), "drafts": drafts, "programs": c.draft_table()}
 

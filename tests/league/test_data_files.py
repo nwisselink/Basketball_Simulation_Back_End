@@ -62,9 +62,9 @@ def test_aliases_cover_every_team_and_never_collide(teams):
 
 
 @pytest.mark.parametrize("alias,team", [
-    ("St. John's (NY)", "st_johns"), ("Miami (Ohio)", "miami_oh"), ("UConn", "uconn"),
-    ("Texas A&M-Commerce", "east_texas_am"), ("IUPUI", "iu_indianapolis"), ("LSU", "lsu"),
-    ("Saint Mary's (CA)", "saint_marys"), ("Ole Miss", "ole_miss"), ("Mississippi", "ole_miss"),
+    ("St. John's (NY)", "utopia_parkway"), ("Miami (Ohio)", "oxford_hills"), ("UConn", "storrs"),
+    ("Texas A&M-Commerce", "commerce_am"), ("IUPUI", "circle_city"), ("LSU", "baton_rouge"),
+    ("Saint Mary's (CA)", "moraga"), ("Ole Miss", "velvet_ditch"), ("Mississippi", "velvet_ditch"),
 ])
 def test_known_aliases_resolve(alias, team):
     index = {norm(a): t for t, names in dl.load_cbb_aliases()["aliases"].items() for a in names}

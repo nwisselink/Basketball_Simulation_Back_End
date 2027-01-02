@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "hanover",
+  "season": "2025-26",
+  "program_talent": 57.8,
+  "coach": {
+    "id": "coach_hanover",
+    "name": "Hanover Head Coach",
+    "tendencies": {
+      "pace": 0.45,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "hanover_2025_01",
+      "first_name": "Isaiah",
+      "last_name": "Russell",
+      "jersey": 12,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 195
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 39.2,
+        "finishing": 50.7,
+        "ball_handling": 59.2,
+        "passing": 72.1,
+        "perimeter_defense": 46.9,
+        "interior_defense": 49.8,
+        "rebounding": 42.8,
+        "speed": 48.7,
+        "strength": 54.5,
+        "stamina": 48.3
+      },
+      "potential": 60.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_02",
+      "first_name": "Devin",
+      "last_name": "Simpson",
+      "jersey": 26,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 191
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 74.3,
+        "finishing": 64.9,
+        "ball_handling": 57.7,
+        "passing": 65.2,
+        "perimeter_defense": 52.6,
+        "interior_defense": 51.8,
+        "rebounding": 73.4,
+        "speed": 62.9,
+        "strength": 63.8,
+        "stamina": 58.6
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_03",
+      "first_name": "Kyrie",
+      "last_name": "Rose",
+      "jersey": 13,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 53.3,
+        "finishing": 72.7,
+        "ball_handling": 53.7,
+        "passing": 65.2,
+        "perimeter_defense": 46.0,
+        "interior_defense": 61.0,
+        "rebounding": 57.9,
+        "speed": 66.4,
+        "strength": 57.8,
+        "stamina": 59.5
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_04",
+      "first_name": "Grant",
+      "last_name": "Cunningham",
+      "jersey": 5,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 184
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 84.7,
+        "ball_handling": 72.0,
+        "passing": 64.8,
+        "perimeter_defense": 73.8,
+        "interior_defense": 65.4,
+        "rebounding": 61.0,
+        "speed": 67.5,
+        "strength": 75.2,
+        "stamina": 64.4
+      },
+      "potential": 80.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_05",
+      "first_name": "Mason",
+      "last_name": "Peterson",
+      "jersey": 14,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 52.7,
+        "finishing": 59.4,
+        "ball_handling": 50.0,
+        "passing": 56.0,
+        "perimeter_defense": 71.6,
+        "interior_defense": 41.9,
+        "rebounding": 59.5,
+        "speed": 52.5,
+        "strength": 55.9,
+        "stamina": 52.7
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_06",
+      "first_name": "Xavier",
+      "last_name": "Henderson",
+      "jersey": 22,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 59.1,
+        "ball_handling": 56.4,
+        "passing": 61.2,
+        "perimeter_defense": 60.2,
+        "interior_defense": 61.2,
+        "rebounding": 50.6,
+        "speed": 47.5,
+        "strength": 50.8,
+        "stamina": 58.8
+      },
+      "potential": 61.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_07",
+      "first_name": "Anthony",
+      "last_name": "Long",
+      "jersey": 2,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 48.0,
+        "finishing": 47.9,
+        "ball_handling": 54.8,
+        "passing": 54.0,
+        "perimeter_defense": 59.3,
+        "interior_defense": 72.6,
+        "rebounding": 59.4,
+        "speed": 61.5,
+        "strength": 54.4,
+        "stamina": 62.8
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_08",
+      "first_name": "Michael",
+      "last_name": "Gomez",
+      "jersey": 1,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 187
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 60.7,
+        "finishing": 64.0,
+        "ball_handling": 64.0,
+        "passing": 73.2,
+        "perimeter_defense": 61.7,
+        "interior_defense": 76.9,
+        "rebounding": 69.2,
+        "speed": 53.8,
+        "strength": 74.2,
+        "stamina": 72.9
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_09",
+      "first_name": "Grant",
+      "last_name": "Gibson",
+      "jersey": 15,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 50.4,
+        "finishing": 58.7,
+        "ball_handling": 53.3,
+        "passing": 61.1,
+        "perimeter_defense": 77.1,
+        "interior_defense": 51.2,
+        "rebounding": 57.9,
+        "speed": 64.7,
+        "strength": 55.8,
+        "stamina": 58.3
+      },
+      "potential": 67.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_10",
+      "first_name": "Liam",
+      "last_name": "Traore",
+      "jersey": 25,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 185
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.7,
+        "finishing": 56.2,
+        "ball_handling": 64.7,
+        "passing": 62.7,
+        "perimeter_defense": 80.5,
+        "interior_defense": 54.3,
+        "rebounding": 60.4,
+        "speed": 60.4,
+        "strength": 64.9,
+        "stamina": 60.1
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_11",
+      "first_name": "Elijah",
+      "last_name": "Alvarez",
+      "jersey": 23,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 74.0,
+        "ball_handling": 57.2,
+        "passing": 59.2,
+        "perimeter_defense": 62.6,
+        "interior_defense": 58.6,
+        "rebounding": 61.7,
+        "speed": 71.4,
+        "strength": 60.6,
+        "stamina": 60.7
+      },
+      "potential": 78.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_12",
+      "first_name": "Brady",
+      "last_name": "Hart",
+      "jersey": 11,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 78.5,
+        "finishing": 78.2,
+        "ball_handling": 73.8,
+        "passing": 64.3,
+        "perimeter_defense": 77.2,
+        "interior_defense": 83.2,
+        "rebounding": 81.0,
+        "speed": 75.0,
+        "strength": 72.2,
+        "stamina": 74.6
+      },
+      "potential": 90.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hanover_2025_13",
+      "first_name": "Mekhi",
+      "last_name": "Parker",
+      "jersey": 21,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 195
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.7,
+        "finishing": 69.0,
+        "ball_handling": 52.1,
+        "passing": 57.7,
+        "perimeter_defense": 57.8,
+        "interior_defense": 61.4,
+        "rebounding": 57.2,
+        "speed": 69.0,
+        "strength": 64.9,
+        "stamina": 57.3
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

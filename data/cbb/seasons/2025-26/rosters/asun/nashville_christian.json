@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "nashville_christian",
+  "season": "2025-26",
+  "program_talent": 60.3,
+  "coach": {
+    "id": "coach_nashville_christian",
+    "name": "Nashville Christian Head Coach",
+    "tendencies": {
+      "pace": 0.68,
+      "three_point_emphasis": 0.58
+    }
+  },
+  "players": [
+    {
+      "id": "nashville_christian_2025_01",
+      "first_name": "Nate",
+      "last_name": "Meyer",
+      "jersey": 23,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 71.6,
+        "ball_handling": 57.0,
+        "passing": 55.7,
+        "perimeter_defense": 67.3,
+        "interior_defense": 52.9,
+        "rebounding": 59.7,
+        "speed": 73.6,
+        "strength": 63.8,
+        "stamina": 62.0
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_02",
+      "first_name": "Mateo",
+      "last_name": "Myers",
+      "jersey": 5,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 54.7,
+        "ball_handling": 59.1,
+        "passing": 70.7,
+        "perimeter_defense": 58.1,
+        "interior_defense": 60.5,
+        "rebounding": 64.1,
+        "speed": 68.4,
+        "strength": 61.5,
+        "stamina": 66.2
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_03",
+      "first_name": "Jabari",
+      "last_name": "Weaver",
+      "jersey": 22,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 60.5,
+        "ball_handling": 57.4,
+        "passing": 48.5,
+        "perimeter_defense": 63.1,
+        "interior_defense": 63.3,
+        "rebounding": 62.9,
+        "speed": 60.0,
+        "strength": 51.8,
+        "stamina": 50.9
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_04",
+      "first_name": "Brandon",
+      "last_name": "Ross",
+      "jersey": 16,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 50.4,
+        "finishing": 66.8,
+        "ball_handling": 63.5,
+        "passing": 72.5,
+        "perimeter_defense": 57.1,
+        "interior_defense": 52.0,
+        "rebounding": 53.6,
+        "speed": 51.5,
+        "strength": 59.3,
+        "stamina": 69.0
+      },
+      "potential": 79.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_05",
+      "first_name": "Ivan",
+      "last_name": "Okafor",
+      "jersey": 14,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 178
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.1,
+        "finishing": 62.4,
+        "ball_handling": 68.0,
+        "passing": 60.0,
+        "perimeter_defense": 71.8,
+        "interior_defense": 51.4,
+        "rebounding": 60.8,
+        "speed": 57.8,
+        "strength": 56.8,
+        "stamina": 53.4
+      },
+      "potential": 77.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_06",
+      "first_name": "Sam",
+      "last_name": "Traore",
+      "jersey": 19,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 191
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 66.6,
+        "finishing": 49.5,
+        "ball_handling": 58.5,
+        "passing": 58.4,
+        "perimeter_defense": 61.6,
+        "interior_defense": 62.7,
+        "rebounding": 57.7,
+        "speed": 57.5,
+        "strength": 64.5,
+        "stamina": 55.1
+      },
+      "potential": 64.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_07",
+      "first_name": "Brandon",
+      "last_name": "Miller",
+      "jersey": 4,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 62.8,
+        "ball_handling": 59.2,
+        "passing": 64.1,
+        "perimeter_defense": 88.4,
+        "interior_defense": 72.6,
+        "rebounding": 61.5,
+        "speed": 60.7,
+        "strength": 65.9,
+        "stamina": 65.0
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_08",
+      "first_name": "Mateo",
+      "last_name": "Marshall",
+      "jersey": 33,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 183
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 65.2,
+        "ball_handling": 65.1,
+        "passing": 80.1,
+        "perimeter_defense": 59.3,
+        "interior_defense": 62.8,
+        "rebounding": 61.4,
+        "speed": 49.2,
+        "strength": 65.9,
+        "stamina": 71.3
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_09",
+      "first_name": "Vince",
+      "last_name": "Dunn",
+      "jersey": 25,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.1,
+        "finishing": 53.0,
+        "ball_handling": 51.0,
+        "passing": 52.3,
+        "perimeter_defense": 76.2,
+        "interior_defense": 53.8,
+        "rebounding": 55.0,
+        "speed": 62.2,
+        "strength": 57.4,
+        "stamina": 65.8
+      },
+      "potential": 65.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_10",
+      "first_name": "Jaden",
+      "last_name": "Owens",
+      "jersey": 31,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 70.5,
+        "finishing": 57.5,
+        "ball_handling": 58.0,
+        "passing": 59.7,
+        "perimeter_defense": 56.5,
+        "interior_defense": 63.0,
+        "rebounding": 52.9,
+        "speed": 62.1,
+        "strength": 62.0,
+        "stamina": 52.0
+      },
+      "potential": 66.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_11",
+      "first_name": "Tanner",
+      "last_name": "Hughes",
+      "jersey": 21,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 60.2,
+        "ball_handling": 46.5,
+        "passing": 54.4,
+        "perimeter_defense": 45.9,
+        "interior_defense": 72.9,
+        "rebounding": 66.4,
+        "speed": 45.5,
+        "strength": 45.2,
+        "stamina": 56.5
+      },
+      "potential": 59.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_12",
+      "first_name": "Kobe",
+      "last_name": "Turner",
+      "jersey": 10,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.7,
+        "finishing": 63.7,
+        "ball_handling": 61.1,
+        "passing": 66.5,
+        "perimeter_defense": 80.8,
+        "interior_defense": 60.7,
+        "rebounding": 62.6,
+        "speed": 63.3,
+        "strength": 59.4,
+        "stamina": 59.2
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "nashville_christian_2025_13",
+      "first_name": "Shawn",
+      "last_name": "Schmidt",
+      "jersey": 18,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 189
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 59.7,
+        "finishing": 46.5,
+        "ball_handling": 56.9,
+        "passing": 54.5,
+        "perimeter_defense": 47.9,
+        "interior_defense": 51.6,
+        "rebounding": 45.5,
+        "speed": 55.1,
+        "strength": 47.2,
+        "stamina": 39.1
+      },
+      "potential": 60.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

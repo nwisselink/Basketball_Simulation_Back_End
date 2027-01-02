@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "brooklyn",
+  "season": "2025-26",
+  "program_talent": 58.1,
+  "coach": {
+    "id": "coach_brooklyn",
+    "name": "Brooklyn Head Coach",
+    "tendencies": {
+      "pace": 0.55,
+      "three_point_emphasis": 0.33
+    }
+  },
+  "players": [
+    {
+      "id": "brooklyn_2025_01",
+      "first_name": "Jaylen",
+      "last_name": "Tucker",
+      "jersey": 15,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.5,
+        "finishing": 68.4,
+        "ball_handling": 45.9,
+        "passing": 47.9,
+        "perimeter_defense": 50.7,
+        "interior_defense": 53.5,
+        "rebounding": 41.2,
+        "speed": 59.3,
+        "strength": 58.8,
+        "stamina": 53.6
+      },
+      "potential": 58.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_02",
+      "first_name": "Tobias",
+      "last_name": "Clark",
+      "jersey": 1,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 51.4,
+        "ball_handling": 50.5,
+        "passing": 62.5,
+        "perimeter_defense": 73.0,
+        "interior_defense": 66.3,
+        "rebounding": 52.6,
+        "speed": 62.2,
+        "strength": 53.3,
+        "stamina": 54.1
+      },
+      "potential": 70.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_03",
+      "first_name": "Oliver",
+      "last_name": "Murphy",
+      "jersey": 31,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.3,
+        "finishing": 64.1,
+        "ball_handling": 51.7,
+        "passing": 56.8,
+        "perimeter_defense": 56.8,
+        "interior_defense": 53.9,
+        "rebounding": 56.3,
+        "speed": 51.4,
+        "strength": 55.5,
+        "stamina": 57.6
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_04",
+      "first_name": "Liam",
+      "last_name": "Harrison",
+      "jersey": 16,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 190
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 50.2,
+        "finishing": 53.5,
+        "ball_handling": 63.6,
+        "passing": 63.0,
+        "perimeter_defense": 47.7,
+        "interior_defense": 60.0,
+        "rebounding": 55.5,
+        "speed": 51.8,
+        "strength": 51.5,
+        "stamina": 49.0
+      },
+      "potential": 61.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_05",
+      "first_name": "Eli",
+      "last_name": "McDonald",
+      "jersey": 0,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.8,
+        "finishing": 61.2,
+        "ball_handling": 59.7,
+        "passing": 54.4,
+        "perimeter_defense": 67.0,
+        "interior_defense": 64.5,
+        "rebounding": 61.0,
+        "speed": 56.3,
+        "strength": 44.7,
+        "stamina": 65.8
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_06",
+      "first_name": "Tariq",
+      "last_name": "Perry",
+      "jersey": 22,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 56.6,
+        "finishing": 48.5,
+        "ball_handling": 55.5,
+        "passing": 47.9,
+        "perimeter_defense": 58.4,
+        "interior_defense": 72.4,
+        "rebounding": 63.1,
+        "speed": 51.4,
+        "strength": 47.1,
+        "stamina": 45.4
+      },
+      "potential": 58.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_07",
+      "first_name": "Jake",
+      "last_name": "Moreno",
+      "jersey": 32,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.6,
+        "finishing": 61.9,
+        "ball_handling": 71.2,
+        "passing": 68.8,
+        "perimeter_defense": 66.3,
+        "interior_defense": 77.6,
+        "rebounding": 62.7,
+        "speed": 66.5,
+        "strength": 68.7,
+        "stamina": 68.1
+      },
+      "potential": 77.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_08",
+      "first_name": "Quinn",
+      "last_name": "Castillo",
+      "jersey": 23,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 78.8,
+        "finishing": 64.2,
+        "ball_handling": 55.0,
+        "passing": 64.3,
+        "perimeter_defense": 60.6,
+        "interior_defense": 60.6,
+        "rebounding": 53.4,
+        "speed": 59.4,
+        "strength": 54.7,
+        "stamina": 58.2
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_09",
+      "first_name": "Gavin",
+      "last_name": "Thompson",
+      "jersey": 26,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 78.9,
+        "finishing": 76.7,
+        "ball_handling": 64.3,
+        "passing": 73.2,
+        "perimeter_defense": 63.1,
+        "interior_defense": 61.0,
+        "rebounding": 68.4,
+        "speed": 68.9,
+        "strength": 65.1,
+        "stamina": 65.4
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_10",
+      "first_name": "Mekhi",
+      "last_name": "Cox",
+      "jersey": 29,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.2,
+        "finishing": 73.0,
+        "ball_handling": 65.3,
+        "passing": 66.2,
+        "perimeter_defense": 56.7,
+        "interior_defense": 66.3,
+        "rebounding": 62.4,
+        "speed": 69.0,
+        "strength": 52.8,
+        "stamina": 60.2
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_11",
+      "first_name": "Trey",
+      "last_name": "Mensah",
+      "jersey": 27,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 201
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.4,
+        "finishing": 54.6,
+        "ball_handling": 61.6,
+        "passing": 64.5,
+        "perimeter_defense": 78.8,
+        "interior_defense": 58.6,
+        "rebounding": 60.5,
+        "speed": 56.7,
+        "strength": 57.2,
+        "stamina": 62.1
+      },
+      "potential": 70.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_12",
+      "first_name": "Jack",
+      "last_name": "Burns",
+      "jersey": 5,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 49.7,
+        "finishing": 66.2,
+        "ball_handling": 52.8,
+        "passing": 56.8,
+        "perimeter_defense": 52.0,
+        "interior_defense": 51.9,
+        "rebounding": 52.1,
+        "speed": 56.5,
+        "strength": 50.7,
+        "stamina": 56.4
+      },
+      "potential": 63.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "brooklyn_2025_13",
+      "first_name": "Michael",
+      "last_name": "Castro",
+      "jersey": 14,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 64.1,
+        "ball_handling": 67.5,
+        "passing": 77.0,
+        "perimeter_defense": 62.5,
+        "interior_defense": 64.5,
+        "rebounding": 58.8,
+        "speed": 71.9,
+        "strength": 69.9,
+        "stamina": 71.3
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

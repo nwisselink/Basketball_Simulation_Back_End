@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "westchester_jesuit",
+  "season": "2025-26",
+  "program_talent": 62.2,
+  "coach": {
+    "id": "coach_westchester_jesuit",
+    "name": "Westchester Jesuit Head Coach",
+    "tendencies": {
+      "pace": 0.46,
+      "three_point_emphasis": 0.33
+    }
+  },
+  "players": [
+    {
+      "id": "westchester_jesuit_2025_01",
+      "first_name": "Collin",
+      "last_name": "Gray",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.6,
+        "finishing": 56.9,
+        "ball_handling": 55.0,
+        "passing": 64.5,
+        "perimeter_defense": 62.9,
+        "interior_defense": 52.1,
+        "rebounding": 58.4,
+        "speed": 59.1,
+        "strength": 67.4,
+        "stamina": 60.1
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_02",
+      "first_name": "Cedric",
+      "last_name": "Pierce",
+      "jersey": 4,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.4,
+        "finishing": 50.3,
+        "ball_handling": 51.0,
+        "passing": 49.2,
+        "perimeter_defense": 62.8,
+        "interior_defense": 52.0,
+        "rebounding": 44.8,
+        "speed": 44.8,
+        "strength": 44.3,
+        "stamina": 53.9
+      },
+      "potential": 56.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_03",
+      "first_name": "Paolo",
+      "last_name": "Parker",
+      "jersey": 15,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 59.2,
+        "finishing": 62.1,
+        "ball_handling": 60.8,
+        "passing": 57.5,
+        "perimeter_defense": 59.0,
+        "interior_defense": 51.7,
+        "rebounding": 52.3,
+        "speed": 57.6,
+        "strength": 64.5,
+        "stamina": 60.1
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_04",
+      "first_name": "Xavier",
+      "last_name": "Powell",
+      "jersey": 21,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 66.8,
+        "ball_handling": 64.4,
+        "passing": 59.5,
+        "perimeter_defense": 77.5,
+        "interior_defense": 72.5,
+        "rebounding": 61.8,
+        "speed": 61.9,
+        "strength": 67.7,
+        "stamina": 64.7
+      },
+      "potential": 74.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_05",
+      "first_name": "Trey",
+      "last_name": "Hansen",
+      "jersey": 11,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 185
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.7,
+        "finishing": 87.9,
+        "ball_handling": 69.9,
+        "passing": 65.0,
+        "perimeter_defense": 64.9,
+        "interior_defense": 67.1,
+        "rebounding": 67.6,
+        "speed": 77.8,
+        "strength": 64.3,
+        "stamina": 66.3
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_06",
+      "first_name": "Sekou",
+      "last_name": "Warren",
+      "jersey": 32,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.6,
+        "finishing": 66.4,
+        "ball_handling": 77.6,
+        "passing": 77.2,
+        "perimeter_defense": 67.0,
+        "interior_defense": 67.4,
+        "rebounding": 63.0,
+        "speed": 57.2,
+        "strength": 75.0,
+        "stamina": 58.7
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_07",
+      "first_name": "Tobias",
+      "last_name": "Ross",
+      "jersey": 19,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.5,
+        "finishing": 69.8,
+        "ball_handling": 50.1,
+        "passing": 59.5,
+        "perimeter_defense": 63.9,
+        "interior_defense": 54.8,
+        "rebounding": 61.0,
+        "speed": 60.4,
+        "strength": 77.2,
+        "stamina": 69.9
+      },
+      "potential": 76.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_08",
+      "first_name": "Preston",
+      "last_name": "Roberts",
+      "jersey": 30,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 184
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 77.2,
+        "finishing": 86.7,
+        "ball_handling": 76.0,
+        "passing": 82.7,
+        "perimeter_defense": 82.0,
+        "interior_defense": 73.0,
+        "rebounding": 78.9,
+        "speed": 73.1,
+        "strength": 89.6,
+        "stamina": 72.1
+      },
+      "potential": 93.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_09",
+      "first_name": "Cedric",
+      "last_name": "Porter",
+      "jersey": 27,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 179
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 72.8,
+        "finishing": 78.2,
+        "ball_handling": 70.9,
+        "passing": 66.8,
+        "perimeter_defense": 67.4,
+        "interior_defense": 80.0,
+        "rebounding": 75.4,
+        "speed": 66.1,
+        "strength": 73.4,
+        "stamina": 60.5
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_10",
+      "first_name": "Ivan",
+      "last_name": "Wagner",
+      "jersey": 16,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 68.5,
+        "ball_handling": 69.0,
+        "passing": 62.1,
+        "perimeter_defense": 80.0,
+        "interior_defense": 64.0,
+        "rebounding": 71.3,
+        "speed": 67.9,
+        "strength": 62.8,
+        "stamina": 69.1
+      },
+      "potential": 76.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_11",
+      "first_name": "Blake",
+      "last_name": "Stevens",
+      "jersey": 25,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 83.7,
+        "finishing": 67.5,
+        "ball_handling": 72.9,
+        "passing": 76.0,
+        "perimeter_defense": 68.4,
+        "interior_defense": 64.8,
+        "rebounding": 57.6,
+        "speed": 67.5,
+        "strength": 64.7,
+        "stamina": 78.2
+      },
+      "potential": 79.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_12",
+      "first_name": "Hassan",
+      "last_name": "Romero",
+      "jersey": 17,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 192
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 70.5,
+        "finishing": 76.8,
+        "ball_handling": 71.6,
+        "passing": 62.9,
+        "perimeter_defense": 63.6,
+        "interior_defense": 65.0,
+        "rebounding": 63.1,
+        "speed": 75.1,
+        "strength": 70.4,
+        "stamina": 67.5
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "westchester_jesuit_2025_13",
+      "first_name": "Felix",
+      "last_name": "Bell",
+      "jersey": 10,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.2,
+        "finishing": 60.7,
+        "ball_handling": 69.0,
+        "passing": 64.4,
+        "perimeter_defense": 68.0,
+        "interior_defense": 72.4,
+        "rebounding": 76.0,
+        "speed": 67.6,
+        "strength": 61.8,
+        "stamina": 58.1
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

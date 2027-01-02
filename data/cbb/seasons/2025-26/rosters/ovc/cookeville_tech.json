@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "cookeville_tech",
+  "season": "2025-26",
+  "program_talent": 60.2,
+  "coach": {
+    "id": "coach_cookeville_tech",
+    "name": "Cookeville Tech Head Coach",
+    "tendencies": {
+      "pace": 0.58,
+      "three_point_emphasis": 0.63
+    }
+  },
+  "players": [
+    {
+      "id": "cookeville_tech_2025_01",
+      "first_name": "Ryan",
+      "last_name": "Jimenez",
+      "jersey": 34,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 200
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 55.9,
+        "ball_handling": 69.1,
+        "passing": 69.7,
+        "perimeter_defense": 71.3,
+        "interior_defense": 66.8,
+        "rebounding": 67.1,
+        "speed": 57.4,
+        "strength": 57.2,
+        "stamina": 58.5
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_02",
+      "first_name": "Trey",
+      "last_name": "Meyer",
+      "jersey": 30,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 181
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 70.0,
+        "ball_handling": 56.4,
+        "passing": 54.1,
+        "perimeter_defense": 61.3,
+        "interior_defense": 56.7,
+        "rebounding": 57.6,
+        "speed": 67.1,
+        "strength": 58.7,
+        "stamina": 54.9
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_03",
+      "first_name": "Reggie",
+      "last_name": "Myers",
+      "jersey": 14,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 189
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 79.0,
+        "ball_handling": 64.7,
+        "passing": 61.0,
+        "perimeter_defense": 65.3,
+        "interior_defense": 71.0,
+        "rebounding": 60.3,
+        "speed": 80.9,
+        "strength": 66.1,
+        "stamina": 70.5
+      },
+      "potential": 80.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_04",
+      "first_name": "Rodney",
+      "last_name": "Baker",
+      "jersey": 5,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.8,
+        "finishing": 60.7,
+        "ball_handling": 52.8,
+        "passing": 62.6,
+        "perimeter_defense": 60.2,
+        "interior_defense": 61.5,
+        "rebounding": 66.4,
+        "speed": 56.7,
+        "strength": 58.1,
+        "stamina": 53.2
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_05",
+      "first_name": "Mekhi",
+      "last_name": "Simmons",
+      "jersey": 27,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 63.2,
+        "ball_handling": 58.0,
+        "passing": 54.2,
+        "perimeter_defense": 56.7,
+        "interior_defense": 53.3,
+        "rebounding": 46.1,
+        "speed": 62.4,
+        "strength": 54.5,
+        "stamina": 54.3
+      },
+      "potential": 57.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_06",
+      "first_name": "Marcus",
+      "last_name": "Reynolds",
+      "jersey": 16,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 74.4,
+        "finishing": 59.1,
+        "ball_handling": 66.7,
+        "passing": 52.0,
+        "perimeter_defense": 60.7,
+        "interior_defense": 73.2,
+        "rebounding": 62.0,
+        "speed": 63.8,
+        "strength": 58.4,
+        "stamina": 59.3
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_07",
+      "first_name": "Femi",
+      "last_name": "Jordan",
+      "jersey": 24,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 194
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 67.0,
+        "ball_handling": 66.5,
+        "passing": 59.8,
+        "perimeter_defense": 71.1,
+        "interior_defense": 49.8,
+        "rebounding": 44.3,
+        "speed": 68.9,
+        "strength": 73.9,
+        "stamina": 61.3
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_08",
+      "first_name": "Jaylen",
+      "last_name": "Bamba",
+      "jersey": 10,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 70.6,
+        "finishing": 82.0,
+        "ball_handling": 73.5,
+        "passing": 60.1,
+        "perimeter_defense": 62.3,
+        "interior_defense": 63.2,
+        "rebounding": 69.4,
+        "speed": 69.3,
+        "strength": 66.4,
+        "stamina": 69.5
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_09",
+      "first_name": "DeShawn",
+      "last_name": "Warren",
+      "jersey": 4,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.6,
+        "finishing": 53.1,
+        "ball_handling": 65.5,
+        "passing": 73.4,
+        "perimeter_defense": 46.2,
+        "interior_defense": 53.5,
+        "rebounding": 62.4,
+        "speed": 55.8,
+        "strength": 59.9,
+        "stamina": 64.4
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_10",
+      "first_name": "Chase",
+      "last_name": "Gutierrez",
+      "jersey": 23,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 188
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 53.4,
+        "finishing": 67.4,
+        "ball_handling": 66.0,
+        "passing": 55.6,
+        "perimeter_defense": 76.8,
+        "interior_defense": 61.7,
+        "rebounding": 65.2,
+        "speed": 67.4,
+        "strength": 69.6,
+        "stamina": 64.9
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_11",
+      "first_name": "Reggie",
+      "last_name": "Patel",
+      "jersey": 0,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.7,
+        "finishing": 74.8,
+        "ball_handling": 61.7,
+        "passing": 62.7,
+        "perimeter_defense": 71.2,
+        "interior_defense": 64.2,
+        "rebounding": 60.4,
+        "speed": 66.6,
+        "strength": 61.8,
+        "stamina": 66.2
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_12",
+      "first_name": "Brandon",
+      "last_name": "Allen",
+      "jersey": 11,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 194
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 64.2,
+        "ball_handling": 75.4,
+        "passing": 83.2,
+        "perimeter_defense": 61.0,
+        "interior_defense": 63.6,
+        "rebounding": 58.3,
+        "speed": 64.4,
+        "strength": 61.8,
+        "stamina": 62.6
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "cookeville_tech_2025_13",
+      "first_name": "Sam",
+      "last_name": "Mendoza",
+      "jersey": 25,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 185
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 59.4,
+        "ball_handling": 67.7,
+        "passing": 78.3,
+        "perimeter_defense": 57.9,
+        "interior_defense": 60.6,
+        "rebounding": 64.1,
+        "speed": 64.9,
+        "strength": 66.5,
+        "stamina": 60.4
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

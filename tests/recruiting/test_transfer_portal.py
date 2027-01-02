@@ -52,13 +52,13 @@ def test_rotation_average():
 
 
 def test_mark_entrant():
-    p = tp.mark_entrant(player(), "duke", "NC", "playing_time")
-    assert p["recruiting"]["transfer_from"] == "duke"
+    p = tp.mark_entrant(player(), "durham", "NC", "playing_time")
+    assert p["recruiting"]["transfer_from"] == "durham"
     assert p["recruiting"]["hometown"] == "NC"
-    assert p["recruiting"]["transfers"] == ["duke"]
-    assert p["portal"] == {"from": "duke", "reason": "playing_time"}
-    tp.mark_entrant(p, "kansas", "KS", "move_up")
-    assert p["recruiting"]["transfers"] == ["duke", "kansas"]
+    assert p["recruiting"]["transfers"] == ["durham"]
+    assert p["portal"] == {"from": "durham", "reason": "playing_time"}
+    tp.mark_entrant(p, "lawrence", "KS", "move_up")
+    assert p["recruiting"]["transfers"] == ["durham", "lawrence"]
     assert p["recruiting"]["hometown"] == "NC"  # keeps the original hometown
 
 
@@ -66,7 +66,7 @@ def test_transfer_rankings():
     a = tp.mark_entrant(player(75, pid="a"), "x", "NC", "move_up")
     b = tp.mark_entrant(player(60, pid="b"), "y", "NC", "playing_time")
     c = tp.mark_entrant(player(70, pid="c"), "z", "NC", "playing_time")
-    ranks = tp.transfer_rankings([a, b, c], {"a": "duke", "b": "duke", "c": None})
+    ranks = tp.transfer_rankings([a, b, c], {"a": "durham", "b": "durham", "c": None})
     assert len(ranks) == 1
-    assert ranks[0]["team"] == "duke" and ranks[0]["transfers"] == 2
+    assert ranks[0]["team"] == "durham" and ranks[0]["transfers"] == 2
     assert ranks[0]["talent_added"] == pytest.approx(20 + 5)

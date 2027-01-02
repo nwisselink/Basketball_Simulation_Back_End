@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "durham",
+  "season": "2025-26",
+  "program_talent": 64.0,
+  "coach": {
+    "id": "coach_durham",
+    "name": "Durham Head Coach",
+    "tendencies": {
+      "pace": 0.4,
+      "three_point_emphasis": 0.25
+    }
+  },
+  "players": [
+    {
+      "id": "durham_2025_01",
+      "first_name": "Ryan",
+      "last_name": "Vasquez",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 67.0,
+        "finishing": 55.1,
+        "ball_handling": 57.8,
+        "passing": 52.1,
+        "perimeter_defense": 67.2,
+        "interior_defense": 60.9,
+        "rebounding": 55.9,
+        "speed": 55.9,
+        "strength": 55.5,
+        "stamina": 63.4
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_02",
+      "first_name": "Grant",
+      "last_name": "Cole",
+      "jersey": 3,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.9,
+        "finishing": 57.1,
+        "ball_handling": 66.3,
+        "passing": 53.1,
+        "perimeter_defense": 52.9,
+        "interior_defense": 67.4,
+        "rebounding": 62.7,
+        "speed": 66.9,
+        "strength": 61.8,
+        "stamina": 58.9
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_03",
+      "first_name": "Tanner",
+      "last_name": "Henderson",
+      "jersey": 34,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 72.7,
+        "ball_handling": 63.6,
+        "passing": 52.1,
+        "perimeter_defense": 60.8,
+        "interior_defense": 57.5,
+        "rebounding": 62.0,
+        "speed": 71.7,
+        "strength": 58.7,
+        "stamina": 63.5
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_04",
+      "first_name": "Mekhi",
+      "last_name": "Meyer",
+      "jersey": 15,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 51.5,
+        "ball_handling": 60.4,
+        "passing": 57.3,
+        "perimeter_defense": 69.5,
+        "interior_defense": 47.6,
+        "rebounding": 59.3,
+        "speed": 53.9,
+        "strength": 54.6,
+        "stamina": 46.6
+      },
+      "potential": 63.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_05",
+      "first_name": "Chase",
+      "last_name": "Patterson",
+      "jersey": 29,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 177
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.7,
+        "finishing": 59.2,
+        "ball_handling": 66.7,
+        "passing": 61.9,
+        "perimeter_defense": 61.5,
+        "interior_defense": 78.5,
+        "rebounding": 66.2,
+        "speed": 58.6,
+        "strength": 60.8,
+        "stamina": 66.9
+      },
+      "potential": 77.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_06",
+      "first_name": "Ethan",
+      "last_name": "Evans",
+      "jersey": 17,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 191
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 91.7,
+        "finishing": 77.5,
+        "ball_handling": 86.7,
+        "passing": 74.5,
+        "perimeter_defense": 72.5,
+        "interior_defense": 77.4,
+        "rebounding": 78.7,
+        "speed": 73.3,
+        "strength": 70.9,
+        "stamina": 72.8
+      },
+      "potential": 89.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_07",
+      "first_name": "Cameron",
+      "last_name": "Hughes",
+      "jersey": 31,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 85.3,
+        "finishing": 68.9,
+        "ball_handling": 67.2,
+        "passing": 70.3,
+        "perimeter_defense": 78.6,
+        "interior_defense": 62.7,
+        "rebounding": 72.5,
+        "speed": 74.6,
+        "strength": 75.0,
+        "stamina": 66.4
+      },
+      "potential": 82.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_08",
+      "first_name": "Darius",
+      "last_name": "Warren",
+      "jersey": 28,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 192
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 67.4,
+        "ball_handling": 59.1,
+        "passing": 74.8,
+        "perimeter_defense": 76.3,
+        "interior_defense": 67.8,
+        "rebounding": 71.1,
+        "speed": 59.7,
+        "strength": 63.6,
+        "stamina": 65.8
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_09",
+      "first_name": "Shawn",
+      "last_name": "Powell",
+      "jersey": 26,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 65.1,
+        "finishing": 77.0,
+        "ball_handling": 60.9,
+        "passing": 62.0,
+        "perimeter_defense": 62.3,
+        "interior_defense": 80.8,
+        "rebounding": 76.7,
+        "speed": 74.4,
+        "strength": 62.3,
+        "stamina": 69.7
+      },
+      "potential": 76.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_10",
+      "first_name": "Ian",
+      "last_name": "Morgan",
+      "jersey": 0,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.2,
+        "finishing": 64.1,
+        "ball_handling": 71.0,
+        "passing": 72.1,
+        "perimeter_defense": 70.0,
+        "interior_defense": 76.5,
+        "rebounding": 69.8,
+        "speed": 64.3,
+        "strength": 64.3,
+        "stamina": 72.3
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_11",
+      "first_name": "Lucas",
+      "last_name": "James",
+      "jersey": 10,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 66.1,
+        "ball_handling": 65.0,
+        "passing": 61.2,
+        "perimeter_defense": 72.2,
+        "interior_defense": 57.5,
+        "rebounding": 65.1,
+        "speed": 67.2,
+        "strength": 66.7,
+        "stamina": 69.7
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_12",
+      "first_name": "Riley",
+      "last_name": "Stone",
+      "jersey": 4,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 67.5,
+        "finishing": 58.1,
+        "ball_handling": 60.7,
+        "passing": 69.2,
+        "perimeter_defense": 78.5,
+        "interior_defense": 76.4,
+        "rebounding": 69.9,
+        "speed": 67.4,
+        "strength": 67.5,
+        "stamina": 74.6
+      },
+      "potential": 77.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "durham_2025_13",
+      "first_name": "Wesley",
+      "last_name": "Rice",
+      "jersey": 25,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 69.7,
+        "finishing": 60.8,
+        "ball_handling": 62.8,
+        "passing": 62.0,
+        "perimeter_defense": 53.8,
+        "interior_defense": 65.2,
+        "rebounding": 59.6,
+        "speed": 60.3,
+        "strength": 52.9,
+        "stamina": 44.2
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

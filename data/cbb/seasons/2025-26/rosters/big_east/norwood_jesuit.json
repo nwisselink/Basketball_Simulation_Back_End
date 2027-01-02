@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "norwood_jesuit",
+  "season": "2025-26",
+  "program_talent": 63.7,
+  "coach": {
+    "id": "coach_norwood_jesuit",
+    "name": "Norwood Jesuit Head Coach",
+    "tendencies": {
+      "pace": 0.42,
+      "three_point_emphasis": 0.44
+    }
+  },
+  "players": [
+    {
+      "id": "norwood_jesuit_2025_01",
+      "first_name": "Jaylen",
+      "last_name": "Jimenez",
+      "jersey": 27,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 60.5,
+        "ball_handling": 52.3,
+        "passing": 71.7,
+        "perimeter_defense": 68.4,
+        "interior_defense": 69.4,
+        "rebounding": 64.4,
+        "speed": 65.1,
+        "strength": 74.9,
+        "stamina": 73.9
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_02",
+      "first_name": "Keegan",
+      "last_name": "Collins",
+      "jersey": 25,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.7,
+        "finishing": 59.7,
+        "ball_handling": 52.6,
+        "passing": 58.1,
+        "perimeter_defense": 58.6,
+        "interior_defense": 54.2,
+        "rebounding": 44.4,
+        "speed": 52.2,
+        "strength": 59.6,
+        "stamina": 60.6
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_03",
+      "first_name": "Chase",
+      "last_name": "Weaver",
+      "jersey": 26,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 85.7,
+        "finishing": 59.6,
+        "ball_handling": 67.9,
+        "passing": 58.4,
+        "perimeter_defense": 73.5,
+        "interior_defense": 64.8,
+        "rebounding": 64.6,
+        "speed": 61.4,
+        "strength": 67.2,
+        "stamina": 71.7
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_04",
+      "first_name": "Damian",
+      "last_name": "Butler",
+      "jersey": 15,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 78.4,
+        "ball_handling": 64.4,
+        "passing": 58.8,
+        "perimeter_defense": 59.0,
+        "interior_defense": 62.6,
+        "rebounding": 60.1,
+        "speed": 69.4,
+        "strength": 64.2,
+        "stamina": 72.6
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_05",
+      "first_name": "Mekhi",
+      "last_name": "Diaz",
+      "jersey": 13,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.1,
+        "finishing": 62.9,
+        "ball_handling": 54.7,
+        "passing": 57.1,
+        "perimeter_defense": 57.4,
+        "interior_defense": 78.6,
+        "rebounding": 66.4,
+        "speed": 61.1,
+        "strength": 62.9,
+        "stamina": 62.5
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_06",
+      "first_name": "Blake",
+      "last_name": "Jackson",
+      "jersey": 29,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 80.4,
+        "finishing": 64.2,
+        "ball_handling": 67.4,
+        "passing": 64.6,
+        "perimeter_defense": 60.9,
+        "interior_defense": 58.9,
+        "rebounding": 55.6,
+        "speed": 59.7,
+        "strength": 68.7,
+        "stamina": 58.2
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_07",
+      "first_name": "Noah",
+      "last_name": "Williams",
+      "jersey": 10,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.8,
+        "finishing": 63.8,
+        "ball_handling": 59.6,
+        "passing": 59.6,
+        "perimeter_defense": 58.2,
+        "interior_defense": 56.2,
+        "rebounding": 63.1,
+        "speed": 63.1,
+        "strength": 65.3,
+        "stamina": 61.2
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_08",
+      "first_name": "Tariq",
+      "last_name": "Cole",
+      "jersey": 3,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 65.9,
+        "finishing": 69.6,
+        "ball_handling": 64.1,
+        "passing": 65.8,
+        "perimeter_defense": 69.6,
+        "interior_defense": 79.1,
+        "rebounding": 77.0,
+        "speed": 61.6,
+        "strength": 71.6,
+        "stamina": 69.9
+      },
+      "potential": 80.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_09",
+      "first_name": "Vince",
+      "last_name": "Castillo",
+      "jersey": 17,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 70.8,
+        "ball_handling": 89.2,
+        "passing": 89.4,
+        "perimeter_defense": 75.8,
+        "interior_defense": 64.5,
+        "rebounding": 71.3,
+        "speed": 61.1,
+        "strength": 73.9,
+        "stamina": 68.2
+      },
+      "potential": 85.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_10",
+      "first_name": "Cole",
+      "last_name": "Ortiz",
+      "jersey": 19,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 89.1,
+        "finishing": 68.1,
+        "ball_handling": 69.9,
+        "passing": 85.3,
+        "perimeter_defense": 68.6,
+        "interior_defense": 69.9,
+        "rebounding": 75.5,
+        "speed": 73.5,
+        "strength": 74.6,
+        "stamina": 77.0
+      },
+      "potential": 83.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_11",
+      "first_name": "Cormac",
+      "last_name": "Diallo",
+      "jersey": 1,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 67.5,
+        "ball_handling": 63.6,
+        "passing": 75.9,
+        "perimeter_defense": 76.8,
+        "interior_defense": 71.1,
+        "rebounding": 64.0,
+        "speed": 72.7,
+        "strength": 72.0,
+        "stamina": 80.6
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_12",
+      "first_name": "Miles",
+      "last_name": "Burns",
+      "jersey": 21,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.2,
+        "finishing": 64.1,
+        "ball_handling": 63.2,
+        "passing": 77.1,
+        "perimeter_defense": 61.6,
+        "interior_defense": 70.0,
+        "rebounding": 67.0,
+        "speed": 59.6,
+        "strength": 64.6,
+        "stamina": 65.4
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "norwood_jesuit_2025_13",
+      "first_name": "Quinn",
+      "last_name": "Russell",
+      "jersey": 34,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.0,
+        "finishing": 69.2,
+        "ball_handling": 62.9,
+        "passing": 77.9,
+        "perimeter_defense": 69.0,
+        "interior_defense": 72.0,
+        "rebounding": 66.2,
+        "speed": 66.8,
+        "strength": 65.4,
+        "stamina": 72.0
+      },
+      "potential": 72.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

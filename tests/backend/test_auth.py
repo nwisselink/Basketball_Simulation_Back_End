@@ -12,7 +12,7 @@ from cryptography.hazmat.primitives import serialization
 from cryptography.hazmat.primitives.asymmetric import ec
 from fastapi.testclient import TestClient
 
-from backend import auth, career_routes, league, main
+from backend import auth, career_routes, league, limits, main
 from backend.auth import Key, Login
 from basketball_sim import storage
 from basketball_sim.simulation.career import Career
@@ -69,6 +69,13 @@ def api(login, real_teams, isolated_data, monkeypatch):
     monkeypatch.setattr(career_routes, "careers", career_routes.Careers())
     monkeypatch.setattr(career_routes, "datasets", career_routes.lab_views.Datasets())
     return TestClient(main.app)
+
+
+def test_the_limit_on_games_is_for_each_user(api, monkeypatch):
+    monkeypatch.setattr(limits, "one_game", limits.Limit(1, 60, "A lot of games."))
+    home, away = list(league.overview()["teams"])[:2]
+    match = {"home": home["id"], "away": away["id"], "engine": "simple"}
+    assert [user(api, w).post("/api/games", json=match).status_code for w in (ANN, ANN, BEN)] == [200, 429, 200]
 
 
 def user(api, who):
@@ -170,15 +177,15 @@ def test_the_app_may_send_its_token(monkeypatch):
 
 def test_nobody_gets_at_somebody_elses_things(api):
     ann, ben = user(api, ANN), user(api, BEN)
-    body = {"name": "Mine", "team": "duke", "season": MINI_SEASON, "seed": 5}
+    body = {"name": "Mine", "team": "durham", "season": MINI_SEASON, "seed": 5}
     started = ann.post("/api/careers", json=body).json()
     assert ben.get(f"/api/jobs/{started['job']}").status_code == 404
     finish(ann, started)
-    names = {"schema": "cbb.league_names/v1", "title": "Ann's names", "teams": {"duke": {"name": "Annville"}}}
+    names = {"schema": "cbb.league_names/v1", "title": "Ann's names", "teams": {"durham": {"name": "Annville"}}}
     pack = ann.post("/api/names", content=json.dumps(names)).json()["key"]
     data = ann.post("/api/lab/datasets", json={"name": "Mine"}).json()["slug"]
     ann.post(f"/api/lab/datasets/{data}/files?name=g.csv", content=b"home,away,home score,away score\nA,B,70,60\n")
-    live = ann.post("/api/live", json={"home": "duke", "away": "kansas"})
+    live = ann.post("/api/live", json={"home": "durham", "away": "lawrence"})
     assert live.status_code == 201, live.text
     live = live.json()["id"]
     store = storage.career("mine", ANN)
@@ -189,8 +196,8 @@ def test_nobody_gets_at_somebody_elses_things(api):
         if "{slug}" not in path and "{game_id}" not in path:
             continue
         at = path.replace("{slug}", data if "/datasets/" in path else "mine").replace("{game_id}", live)
-        for part, value in {"{team}": "duke", "{opponent}": "kansas", "{index}": "0", "{stat}": "PTS", "{name}": "games", "{tab}": "overview",
-                            "{who}": "kansas", "{recruit}": "r1", "{file_id}": "x"}.items():
+        for part, value in {"{team}": "durham", "{opponent}": "lawrence", "{index}": "0", "{stat}": "PTS", "{name}": "games", "{tab}": "overview",
+                            "{who}": "lawrence", "{recruit}": "r1", "{file_id}": "x"}.items():
             at = at.replace(part, value)
         r = ben.request(method, at, json=None if method in ("GET", "DELETE") else {})
         assert r.status_code == 404 or r.status_code == 422 and method not in ("GET", "DELETE"), f"{method} {at}: {r.status_code}"
@@ -208,20 +215,20 @@ def test_nobody_gets_at_somebody_elses_things(api):
 
 def test_two_people_can_use_the_same_name(api, monkeypatch):
     clients = {who: user(api, who) for who in (ANN, BEN)}
-    for (who, client), team in zip(clients.items(), ("duke", "kansas")):
+    for (who, client), team in zip(clients.items(), ("durham", "lawrence")):
         finish(client, client.post("/api/careers", json={"name": "Mine", "team": team, "season": MINI_SEASON, "seed": 5}).json())
-    for who, team in ((ANN, "duke"), (BEN, "kansas"), (ANN, "duke")):
+    for who, team in ((ANN, "durham"), (BEN, "lawrence"), (ANN, "durham")):
         assert clients[who].get("/api/careers/mine").json()["team"]["id"] == team
         assert Career.load(storage.career("mine", who)).team_id == team
 
     # One career each, unless it is replaced or deleted
     ann = clients[ANN]
-    other = {"name": "Second", "team": "duke", "season": MINI_SEASON, "seed": 5}
+    other = {"name": "Second", "team": "durham", "season": MINI_SEASON, "seed": 5}
     assert ann.get("/api/new-career").json()["most"] == 1
     refused = ann.post("/api/careers", json=other)
     assert refused.status_code == 409 and "1 career" in refused.json()["detail"]
     assert ann.delete("/api/careers/mine").json() == [] and ann.get("/api/careers/mine").status_code == 404
-    assert clients[BEN].get("/api/careers/mine").json()["team"]["id"] == "kansas"
+    assert clients[BEN].get("/api/careers/mine").json()["team"]["id"] == "lawrence"
     assert finish(ann, ann.post("/api/careers", json=other).json())["slug"] == "second"
     finish(ann, ann.post("/api/careers", json={**other, "overwrite": True}).json())
 
@@ -244,7 +251,7 @@ def test_uploads_have_a_limit_for_each_user(api, monkeypatch):
 def test_deleting_a_career_waits_for_its_job(api):
     from threading import Event
     ann, wait = user(api, ANN), Event()
-    finish(ann, ann.post("/api/careers", json={"name": "Mine", "team": "duke", "season": MINI_SEASON, "seed": 5}).json())
+    finish(ann, ann.post("/api/careers", json={"name": "Mine", "team": "durham", "season": MINI_SEASON, "seed": 5}).json())
     job = career_routes.careers.start(Key(ANN, "mine"), "Playing", lambda c, job: wait.wait(20))
     assert ann.delete("/api/careers/mine").status_code == 409
     wait.set()
@@ -263,7 +270,7 @@ def test_two_new_careers_at_once_are_still_one(api):
     ann = user(api, ANN)
     ann.get("/api/careers")
     with ThreadPoolExecutor(6) as pool:
-        said = list(pool.map(lambda i: ann.post("/api/careers", json={"name": f"Career {i}", "team": "duke", "season": MINI_SEASON, "seed": 5}), range(6)))
+        said = list(pool.map(lambda i: ann.post("/api/careers", json={"name": f"Career {i}", "team": "durham", "season": MINI_SEASON, "seed": 5}), range(6)))
     started = [r for r in said if r.status_code != 409]
     assert len(started) == 1, [r.text for r in said]
     finish(ann, started[0].json())

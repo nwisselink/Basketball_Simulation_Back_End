@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "summit_avenue",
+  "season": "2025-26",
+  "program_talent": 58.9,
+  "coach": {
+    "id": "coach_summit_avenue",
+    "name": "Summit Avenue Head Coach",
+    "tendencies": {
+      "pace": 0.68,
+      "three_point_emphasis": 0.24
+    }
+  },
+  "players": [
+    {
+      "id": "summit_avenue_2025_01",
+      "first_name": "Ian",
+      "last_name": "Elliott",
+      "jersey": 34,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 72.5,
+        "ball_handling": 52.8,
+        "passing": 51.2,
+        "perimeter_defense": 50.8,
+        "interior_defense": 54.8,
+        "rebounding": 52.8,
+        "speed": 63.0,
+        "strength": 68.1,
+        "stamina": 50.1
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_02",
+      "first_name": "Gavin",
+      "last_name": "Hill",
+      "jersey": 2,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 201
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 41.8,
+        "ball_handling": 43.0,
+        "passing": 45.9,
+        "perimeter_defense": 54.8,
+        "interior_defense": 48.7,
+        "rebounding": 55.2,
+        "speed": 40.8,
+        "strength": 47.4,
+        "stamina": 46.2
+      },
+      "potential": 58.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_03",
+      "first_name": "Sekou",
+      "last_name": "Turner",
+      "jersey": 30,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 198
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 58.6,
+        "finishing": 70.5,
+        "ball_handling": 58.4,
+        "passing": 66.5,
+        "perimeter_defense": 58.8,
+        "interior_defense": 56.0,
+        "rebounding": 61.1,
+        "speed": 75.4,
+        "strength": 58.0,
+        "stamina": 62.1
+      },
+      "potential": 76.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_04",
+      "first_name": "Evan",
+      "last_name": "Holmes",
+      "jersey": 1,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.1,
+        "finishing": 55.3,
+        "ball_handling": 67.0,
+        "passing": 76.3,
+        "perimeter_defense": 58.7,
+        "interior_defense": 51.5,
+        "rebounding": 53.3,
+        "speed": 50.0,
+        "strength": 66.4,
+        "stamina": 50.0
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_05",
+      "first_name": "Jalen",
+      "last_name": "Foster",
+      "jersey": 19,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 59.7,
+        "finishing": 48.1,
+        "ball_handling": 52.8,
+        "passing": 42.7,
+        "perimeter_defense": 50.9,
+        "interior_defense": 67.9,
+        "rebounding": 62.8,
+        "speed": 54.1,
+        "strength": 44.4,
+        "stamina": 56.0
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_06",
+      "first_name": "Bronny",
+      "last_name": "Hoffman",
+      "jersey": 29,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 193
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 51.6,
+        "finishing": 67.6,
+        "ball_handling": 56.8,
+        "passing": 49.6,
+        "perimeter_defense": 72.3,
+        "interior_defense": 61.7,
+        "rebounding": 67.1,
+        "speed": 53.8,
+        "strength": 62.4,
+        "stamina": 57.8
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_07",
+      "first_name": "Sekou",
+      "last_name": "Kelly",
+      "jersey": 25,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 71.9,
+        "finishing": 73.5,
+        "ball_handling": 65.7,
+        "passing": 61.0,
+        "perimeter_defense": 63.2,
+        "interior_defense": 61.8,
+        "rebounding": 62.8,
+        "speed": 48.0,
+        "strength": 66.9,
+        "stamina": 61.1
+      },
+      "potential": 72.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_08",
+      "first_name": "Rashad",
+      "last_name": "Robinson",
+      "jersey": 31,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 179
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 52.4,
+        "ball_handling": 48.0,
+        "passing": 52.2,
+        "perimeter_defense": 55.6,
+        "interior_defense": 54.7,
+        "rebounding": 53.6,
+        "speed": 54.0,
+        "strength": 54.6,
+        "stamina": 49.5
+      },
+      "potential": 59.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_09",
+      "first_name": "Vince",
+      "last_name": "Ryan",
+      "jersey": 20,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 84.8,
+        "finishing": 62.9,
+        "ball_handling": 61.9,
+        "passing": 63.8,
+        "perimeter_defense": 63.7,
+        "interior_defense": 74.6,
+        "rebounding": 62.4,
+        "speed": 59.2,
+        "strength": 57.1,
+        "stamina": 58.7
+      },
+      "potential": 73.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_10",
+      "first_name": "Ethan",
+      "last_name": "Webb",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 62.5,
+        "ball_handling": 61.9,
+        "passing": 67.1,
+        "perimeter_defense": 65.6,
+        "interior_defense": 60.6,
+        "rebounding": 55.3,
+        "speed": 62.3,
+        "strength": 69.1,
+        "stamina": 65.1
+      },
+      "potential": 65.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_11",
+      "first_name": "Evan",
+      "last_name": "Holmes",
+      "jersey": 15,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 54.5,
+        "ball_handling": 62.2,
+        "passing": 66.8,
+        "perimeter_defense": 60.7,
+        "interior_defense": 53.0,
+        "rebounding": 60.6,
+        "speed": 53.1,
+        "strength": 56.8,
+        "stamina": 62.4
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_12",
+      "first_name": "Malik",
+      "last_name": "Brooks",
+      "jersey": 21,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 54.8,
+        "finishing": 62.6,
+        "ball_handling": 66.0,
+        "passing": 52.6,
+        "perimeter_defense": 52.1,
+        "interior_defense": 67.9,
+        "rebounding": 68.2,
+        "speed": 58.2,
+        "strength": 52.5,
+        "stamina": 61.3
+      },
+      "potential": 64.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "summit_avenue_2025_13",
+      "first_name": "Tyrese",
+      "last_name": "Scott",
+      "jersey": 22,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 183
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 54.0,
+        "finishing": 50.0,
+        "ball_handling": 60.1,
+        "passing": 56.0,
+        "perimeter_defense": 48.1,
+        "interior_defense": 54.1,
+        "rebounding": 50.8,
+        "speed": 53.1,
+        "strength": 51.1,
+        "stamina": 51.6
+      },
+      "potential": 64.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

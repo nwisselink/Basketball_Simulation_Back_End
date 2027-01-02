@@ -77,11 +77,12 @@ class PlayMixin:
     def play_until_next_game(self):
         """Play dates until the user's team has played (or the regular season ends)."""
         self._require("regular_season")
-        while self.phase == "regular_season":
-            mine = self.play_next_round()
-            if mine:
-                return mine
-        return []
+        mine = []
+        while self.phase == "regular_season" and not mine:
+            mine = self.user_games(self._play_round())
+        self.season.compute_srs()
+        self.save()
+        return mine
 
     def sim_regular_season(self):
         self._require("regular_season")
@@ -176,9 +177,11 @@ class PlayMixin:
                 self.save()
                 return self.live
             if phase == "regular_season":
-                self.play_next_round()
+                self._play_round()
+                season.compute_srs()
             else:
                 self.play_next_postseason_day()
+        self.save()
         return None
 
     def _opponent_plan(self, opp, matchup):
