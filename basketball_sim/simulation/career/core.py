@@ -313,6 +313,10 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
     def league_name(self):
         return self.season.league_name
 
+    def tournament_name(self, conference=None):
+        """What the tournament of a conference is called, or the national one."""
+        return league_names.tournament(self.season.conferences[conference] if conference else self.names["league"])
+
     def team_name(self, team_id):
         return self.season.teams_meta[team_id]["name"]
 

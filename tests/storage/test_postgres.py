@@ -138,3 +138,7 @@ def test_owners_do_not_see_each_other():
     storage.lab(me).write("data", {"files": []})
     storage.names(me).write("mine", {"title": "Mine"})
     assert not storage.lab(you).exists("data") and storage.names(you).titles() == {} and storage.names(me).titles() == {"mine": "Mine"}
+    storage.names(you).remove("mine")
+    assert storage.names(me).titles() == {"mine": "Mine"}
+    storage.names(me).remove("mine")
+    assert storage.names(me).titles() == {}

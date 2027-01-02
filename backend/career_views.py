@@ -70,9 +70,10 @@ def shell(c):
     live = c.live and {"home": c.live.game.home.name, "away": c.live.game.away.name, "score": c.live.game.score}
     return {
         "slug": c.slug, "name": c.name, "team": {**label(c, c.team_id), "conference": c.conference}, "phase": c.phase,
-        "summary": c.summary(), "league": c.league_name, "options": c.options, "mode": c.mode, "hide_ratings": c.hide_ratings,
+        "summary": c.summary(), "league": c.league_name, "tournament": c.tournament_name(), "options": c.options, "mode": c.mode, "hide_ratings": c.hide_ratings,
         "plays": c.engine_mode != "simple", "nil": bool(c.nil), "live": live or None, "has_games": bool(season.games),
-        "conferences": sorted(({"id": i, "name": season.conferences[i]["name"], "short_name": season.conferences[i]["short_name"]}
+        "conferences": sorted(({"id": i, "name": season.conferences[i]["name"], "short_name": season.conferences[i]["short_name"],
+                                "tournament": c.tournament_name(i)}
                                for i in season.membership), key=lambda x: x["short_name"]),
         "teams": sorted(({**label(c, t), "conference": season.team_conf[t]} for t in season.teams), key=lambda t: t["name"]),
         "file": str(c.store),
@@ -145,7 +146,8 @@ def live(c):
     for side in out["teams"].values():
         side["players"] = hide(c, side["players"])
     names = game.team.name, game.other.name
-    event = f"{c.league_name} Tournament" if info["type"] == "ncaa" else info["type"].replace("_", " ").capitalize()
+    event = (c.tournament_name() if info["type"] == "ncaa" else c.tournament_name(c.conference)
+             if info["type"] == "conference_tournament" else info["type"].replace("_", " ").capitalize())
     return {**out, "date": info["date"], "event": event, "round": ROUND_LABELS.get(info["round"]),
             "compare": [[r["stat"], r[names[0]], r[names[1]]] for r in game.team_rows()]}
 

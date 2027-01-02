@@ -100,6 +100,18 @@ def names_file():
     return download(json.dumps(league_names.load(), indent=1, ensure_ascii=False).encode(), "league_names.json", "application/json")
 
 
+@router.get("/names/uploaded")
+def uploaded_names(owner: Owner):
+    """The names to choose from: {key: title}."""
+    return reply(league_names.packs(owner))
+
+
+@router.delete("/names/{key}")
+def delete_names(key: str, owner: Owner):
+    league_names.remove_upload(key, owner)
+    return reply(league_names.packs(owner))
+
+
 @router.post("/names")
 async def upload_names(request: Request, owner: Owner):
     key = await run_in_threadpool(league_names.save_upload, await upload(request), owner)

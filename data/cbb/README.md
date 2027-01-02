@@ -44,9 +44,11 @@ data/cbb/
 
 ## School and conference names
 
-By default every school, conference and the league itself has a made-up name that resembles the real one. `league_names/default.json` holds them, with a mascot, abbreviation and two colors for each school. `league_names/real.json` has the real ones in the same format. The app doesn't offer it; it is there for careers from before names could be changed.
+By default every school, conference and the league itself has a made-up name that resembles the real one. `league_names/default.json` holds them, with a mascot, abbreviation and two colors for each school. `league_names/real.json` has the real ones in the same format. The app doesn't offer it; it is there for careers from before names could be changed. `name_packs/real_teams.json`, at the top of the repository, is a copy to upload under **Preferences** (a test checks that they stay the same).
 
-Pick a file under **Team names** when starting a career, or in **Settings** at any time. Upload your own there too: download the default file, change the values, keep the ids. A file can leave teams out; those keep their default names. A career stores its names, so it doesn't need the file afterwards. Careers from before this existed keep the real names.
+`tournament_name` in the league and in each conference is what its tournament is called. Without one it is the short name and "Tournament".
+
+Pick a file under **Team names** in **Preferences**, when starting a career, or in **Settings** at any time. Upload your own there too: download the default file, change the values, keep the ids. A file can leave teams out; those keep their default names. A career stores its names, so it doesn't need the file afterwards. Careers from before this existed keep the real names.
 
 Names are only for show. Ratings, prestige, rosters and schedules are stored under the team ids, which don't change, so the league is equally strong whatever it is called. The ids themselves (also in file names and in `player_id` and `game_id`) still resemble the real schools. The code is `simulation/league/names.py`. Batch sims take `--names <file>`.
 

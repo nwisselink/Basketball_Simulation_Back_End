@@ -410,3 +410,7 @@ class PostgresNames:
         with pool().connection() as db:
             db.execute("insert into sim.league_names values (%s, %s, %s) on conflict (owner_id, key) do update set data = excluded.data",
                        [self.owner, key, json.dumps(data, ensure_ascii=False)])
+
+    def remove(self, key):
+        with pool().connection() as db:
+            db.execute("delete from sim.league_names where owner_id = %s and key = %s", [self.owner, key])
