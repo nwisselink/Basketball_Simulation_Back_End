@@ -137,11 +137,10 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
             self.store.write(season_id, name, base.read(season_id, name))
         if not regenerate:
             rosters = base.rosters(season_id)
-            for roster in rosters.values():
-                cbb_rosters.fill_positions(roster, self.settings["recruiting"]["position_minimums"])
             success = dl.load_current_success()
             if rosters and success.get("season") == season_id:  # later seasons have a history of their own
                 apply_current_success(rosters, success, self.settings["roster_generation"], current_success)
+            cbb_rosters.set_sizes(rosters, dl.load_cbb_season_conferences(season_id), self.settings)
             self.store.write_rosters(season_id, rosters)
             if base.has(season_id, "programs"):
                 self.store.write(season_id, "programs", base.read(season_id, "programs"))

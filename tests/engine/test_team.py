@@ -90,3 +90,27 @@ def test_add_and_drop_player(team_factory, player_factory):
     team.drop_player(newcomer.name)
     assert newcomer not in team.roster
     assert sum(p.minutes for p in team.roster) == pytest.approx(200, abs=0.5)
+
+
+def test_a_center_who_is_close_starts(player_factory, settings):
+    def team(center, **more):
+        roster = [player_factory(70 - i, pid=f"p{i}", pos="SG") for i in range(9)] + [player_factory(center, pid="big", pos="C")]
+        return Team("Small U", roster, minutes_template=settings["roster_generation"]["rotation_minutes"], **{"center_within": 3, **more})
+
+    def starters(t):
+        return {p.id for p in t.starting_five()}
+
+    small = {"p0", "p1", "p2", "p3", "p4"}
+    close = team(63)  # the fifth best has 66
+    assert starters(close) == small - {"p4"} | {"big"}
+    minutes = {p.id: p.minutes for p in close.roster}
+    assert minutes["p3"] > minutes["big"] > minutes["p4"] > minutes["p5"] and sum(minutes.values()) == pytest.approx(200, abs=.5)
+    assert starters(team(62.9)) == starters(team(63, center_within=None)) == small
+
+    # The coach decides, and going back to automatic brings the rule back
+    close.set_rotation(None, ["p4", "p5"])
+    assert starters(close) == {"p4", "p5", "p0", "p1", "p2"}
+    close.set_rotation({f"p{i}": 20 for i in range(9)} | {"p8": 40}, None)
+    assert "big" not in starters(close)
+    close.set_rotation()
+    assert "big" in starters(close)

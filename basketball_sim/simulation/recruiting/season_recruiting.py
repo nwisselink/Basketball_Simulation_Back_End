@@ -112,7 +112,8 @@ class SeasonRecruiting:
             coach.setdefault("recruiting", round(min(1.0, max(0.0, self.rng.gauss(0.5, 0.15))), 2))
             staying = [p for p in roster["players"] if p.get("eligibility_remaining", 1) > 1 + self.years_out]
             needs = recruiting.team_needs(staying, size, self.cfg["position_targets"],
-                                          self.cfg.get("position_minimums"))
+                                          self.cfg.get("position_minimums"),
+                                          center=not self.years_out and tiers.get(t) in self.cfg["starting_center"]["tiers"])
             if self.years_out:  # classes in between take the other scholarships
                 needs["open"] = sum(1 for p in roster["players"]
                                     if p.get("eligibility_remaining", 1) == 1 + self.years_out)
@@ -418,7 +419,7 @@ class SeasonRecruiting:
         if not self.years_out or self.commits.get(pid) != self.user_team:
             raise ValueError("Only verbal commitments from later classes can be dropped.")
         del self.commits[pid], self.commit_week[pid]
-        recruiting.sign(self.schools[self.user_team]["needs"], self.by_id[pid]["position"], self.cfg, -1)
+        recruiting.sign(self.schools[self.user_team]["needs"], self.by_id[pid], self.cfg, -1)
 
     def staff_nil(self):
         """The staff's NIL offers for the recruits on the plan. Offers the user set stay as they are."""
@@ -541,7 +542,7 @@ class SeasonRecruiting:
         offer = self.nil_offers.pop(pid, None)
         if offer and team == self.user_team:
             self.nil_deals[pid] = offer
-        recruiting.sign(self.schools[team]["needs"], r["position"], self.cfg)
+        recruiting.sign(self.schools[team]["needs"], r, self.cfg)
 
     def _report(self, r, team, kind):
         """kind: signed (with the user), lost (a target went elsewhere), other or decommit."""

@@ -4,7 +4,7 @@ from pathlib import Path
 from basketball_sim.entities.data_loader import _read, write_json
 from basketball_sim.entities.player import Player, PlayerGenerator
 from basketball_sim.entities.team import Team
-from basketball_sim.simulation.helpers import POSITION_HEIGHTS, POSITIONS, missing_positions, pick_position, position_for_height
+from basketball_sim.simulation.helpers import POSITION_HEIGHTS, POSITIONS, mean_rating, missing_positions, pick_position, position_for_height
 from basketball_sim.simulation.league.tiers import conference_tier, tier_value
 
 
@@ -108,6 +108,61 @@ def fill_positions(roster, minimums):
         changed += 1
 
 
+INSIDE = ("interior_defense", "rebounding", "strength", "finishing")
+OUTSIDE = ("ball_handling", "passing", "shooting", "perimeter_defense")
+
+
+def _inside(p):
+    """How much better he is near the rim than away from it: who should be the big man."""
+    return sum(p["ratings"][k] for k in INSIDE) - sum(p["ratings"][k] for k in OUTSIDE)
+
+
+def spread_sizes(roster, rules):
+    """Give the best players a mix of sizes. Two players trade bodies (height, weight and position), so nobody's ratings change
+    and the roster stays as tall as it was. Returns how many trades.
+    rules: [{"best": n, "positions": [...], "at_least": k}]: k of the n best players play one of these positions."""
+    players, trades = sorted(roster["players"], key=lambda p: -round(mean_rating(p["ratings"]), 1)), 0
+
+    def short(rule):
+        return rule["at_least"] - sum(p["position"] in rule["positions"] for p in players[:rule["best"]])
+
+    def trade(a, b):
+        for k in ("position", "measurables"):
+            a[k], b[k] = b[k], a[k]
+
+    def lost(a, b):
+        """How much further from the rules, and how badly it fits, if these two trade."""
+        before, taller = [max(0, short(r)) for r in rules], b["measurables"]["height_in"] > a["measurables"]["height_in"]
+        trade(a, b)
+        after = [max(0, short(r)) for r in rules]
+        trade(a, b)
+        fit = _inside(b) - _inside(a)
+        return any(y > x for x, y in zip(before, after)), fit if taller else -fit, a["id"], b["id"]
+
+    for rule in rules:
+        while short(rule) > 0:
+            pairs = [(a, b) for a in players[:rule["best"]] if a["position"] not in rule["positions"]
+                     for b in players[rule["best"]:] if b["position"] in rule["positions"]]
+            best = min(pairs, key=lambda pair: lost(*pair), default=None)
+            if best is None or lost(*best)[0]:
+                break
+            trade(*best)
+            trades += 1
+    return trades
+
+
+def set_sizes(rosters, membership, settings):
+    """New teams: enough players at every position, and a mix of sizes among the best ones.
+    Call it when the ratings are final. membership: {conference: [team ids]}."""
+    rules, minimums = settings["roster_generation"].get("sizes") or {}, settings["recruiting"].get("position_minimums") or {}
+    for conf, members in membership.items():
+        tier = conference_tier(conf, settings)
+        for t in members:
+            if t in rosters:
+                fill_positions(rosters[t], minimums)
+                spread_sizes(rosters[t], rules.get(tier, rules.get("default", [])))
+
+
 # ---------------------------
 # Files: rosters/<conference>/<team>.json, or rosters/<team>.json in older saves
 # ---------------------------
@@ -147,7 +202,8 @@ def player_from_dict(d):
     )
 
 
-def build_team(team_meta, roster, rules, cfg):
+def build_team(team_meta, roster, rules, cfg, tier=None):
+    """cfg: settings["roster_generation"]. tier: the program's, see tiers.py."""
     players = [player_from_dict(p) for p in roster["players"] if p.get("status", "active") == "active"]
     team = Team(
         team_meta["name"],
@@ -159,6 +215,7 @@ def build_team(team_meta, roster, rules, cfg):
         coach=roster.get("coach", {}).get("tendencies", {}),
         minutes_override=(roster.get("rotation") or {}).get("minutes"),
         starters=(roster.get("rotation") or {}).get("starters"),
+        center_within=cfg.get("start_center_within", {}).get(tier),
     )
     team.abbreviation = team_meta["abbreviation"]
     return team

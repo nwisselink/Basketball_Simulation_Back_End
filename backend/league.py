@@ -12,6 +12,7 @@ from basketball_sim.engine.intermediate import IntermediateGame
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.league import cbb_rosters
 from basketball_sim.simulation.league import names as league_names
+from basketball_sim.simulation.league.tiers import conference_tier
 
 SEASON = "2025-26"
 ENGINES = {g.model: g for g in (Game, IntermediateGame, AdvancedGame)}
@@ -41,6 +42,7 @@ def _league():
     membership = dl.load_cbb_season_conferences(SEASON)
     ids = [t for members in membership.values() for t in members]
     rosters = cbb_rosters.load_existing(dl.cbb_season_dir(SEASON) / "rosters", ids)
+    cbb_rosters.set_sizes(rosters, membership, settings())
     conferences = {c: {"id": c, **names["conferences"][c]} for c in membership}
     metas = {}
     for conf, members in membership.items():
@@ -59,7 +61,8 @@ def _meta(team_id):
 
 def team(team_id):
     """A new Team, ready for one game."""
-    return cbb_rosters.build_team(_meta(team_id), _league()[3][team_id], rules(), settings()["roster_generation"])
+    meta = _meta(team_id)
+    return cbb_rosters.build_team(meta, _league()[3][team_id], rules(), settings()["roster_generation"], conference_tier(meta["conference"], settings()))
 
 
 def strength(t):

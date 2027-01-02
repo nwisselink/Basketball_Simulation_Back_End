@@ -74,20 +74,30 @@ def generate_pool(size, year, gen, cfg, home_states):
     return pool
 
 
-def team_needs(roster_players, roster_size, targets, minimums=None):
-    """targets: {group: players wanted}. minimums: {position: fewest players}."""
+def team_needs(roster_players, roster_size, targets, minimums=None, center=False):
+    """targets: {group: players wanted}. minimums: {position: fewest players}. center: this program wants a center who starts."""
     groups = {"G": 0, "F": 0, "C": 0}
     for p in roster_players:
         groups[position_group(p["position"])] += 1
     ovrs = sorted((mean_rating(p["ratings"]) for p in roster_players), reverse=True)
     ninth = ovrs[8] if len(ovrs) > 8 else (ovrs[-1] - 5 if ovrs else 40.0)
+    best = [(mean_rating(p["ratings"]), p["position"]) for p in roster_players] if center else None
     return {
         "open": max(0, roster_size - len(roster_players)),
         "groups": groups,
         "short": {g: groups[g] < targets[g] for g in groups},
         "ninth_man": ninth,
+        "players": best,
+        "center_level": center_level(best),
         **count_positions(roster_players, minimums),
     }
+
+
+def center_level(players):
+    """How good a center has to be to start here: as good as the fifth best player. None if one already would,
+    or if the program doesn't look for one. players: [(overall, position)] or None."""
+    best = sorted(players or (), reverse=True)[:5]
+    return best[-1][0] if best and all(position != "C" for _, position in best) else None
 
 
 def count_positions(players, minimums):
@@ -104,8 +114,16 @@ def has_room(needs, position):
     return needs["open"] > 0 and (position in missing or needs["open"] > sum(missing.values()))
 
 
-def sign(needs, position, cfg, n=1):
+def sign(needs, player, cfg, n=1):
     """Update a school's needs for a signee (n=-1: he is gone again)."""
+    position = player["position"]
+    if needs.get("players") is not None:
+        line = (mean_rating(player["ratings"]), position)
+        if n > 0:
+            needs["players"].append(line)
+        elif line in needs["players"]:
+            needs["players"].remove(line)
+        needs["center_level"] = center_level(needs["players"])
     group = position_group(position)
     needs["open"] -= n
     needs["groups"][group] += n
@@ -124,6 +142,8 @@ def pick_for_need(candidates, needs, n, cfg):
 
     def value(c):
         worth, _, position, _ = c
+        if position == "C" and needs.get("center_level") is not None and not any(p[2] == "C" for p in picks):
+            return worth * weight["minimum"]
         short = minimums[position] - counts[position]
         if short > 0:
             return worth * (1 + (weight["minimum"] - 1) * min(1.0, short))
@@ -220,7 +240,7 @@ def run_recruiting(pool, schools, cfg, rng, transfer_pt_multiplier=1.0, offers=N
                 best, best_score = t, score
 
         commits[r["id"]] = best
-        sign(schools[best]["needs"], r["position"], cfg)
+        sign(schools[best]["needs"], r, cfg)
     return commits
 
 
