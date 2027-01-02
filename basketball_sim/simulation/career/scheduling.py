@@ -33,7 +33,7 @@ class SchedulingMixin:
     # -----------------------
     @property
     def _events(self):
-        return self.settings["nonconference_scheduling"].get("events") or []
+        return self.season.events()
 
     def _plan_events(self, membership, games, seed):
         """Who is in which event, with the user only where his program always is. games: the ones that are agreed on."""

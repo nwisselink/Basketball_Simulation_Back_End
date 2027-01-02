@@ -46,7 +46,7 @@ data/cbb/
 
 By default every school, conference and the league itself has a made-up name that resembles the real one. `league_names/default.json` holds them, with a mascot, abbreviation and two colors for each school. `league_names/real.json` has the real ones in the same format. The app doesn't offer it; it is there for careers from before names could be changed. `name_packs/real_teams.json`, at the top of the repository, is a copy to upload under **Preferences** (a test checks that they stay the same).
 
-`tournament_name` in the league and in each conference is what its tournament is called. Without one it is the short name and "Tournament".
+`tournament_name` in the league and in each conference is what its tournament is called. Without one it is the short name and "Tournament". `events` names the in-season tournaments, showcases and conference challenges, each with a line `about` it. When they are played and who is in them is in `rules/sim_settings.json`.
 
 Pick a file under **Team names** in **Preferences**, when starting a career, or in **Settings** at any time. Upload your own there too: download the default file, change the values, keep the ids. A file can leave teams out; those keep their default names. A career stores its names, so it doesn't need the file afterwards. Careers from before this existed keep the real names.
 

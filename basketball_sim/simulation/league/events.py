@@ -127,7 +127,7 @@ def games(events, fields, membership, strength, start, room, rng, taken=()):
     def add(event, day, home, away, rnd=None, neutral=True, feeders=None):
         n = sum(g["event"] == event["id"] for g in out)
         out.append({"date": day.isoformat(), "home": home, "away": away, "neutral_site": neutral, "event": event["id"],
-                    "event_name": event["name"], "event_kind": event["kind"], "event_round": rnd,
+                    "event_name": event.get("name", event["id"]), "event_kind": event["kind"], "event_round": rnd,
                     "key": f"{event['id']}-{n}", "feeders": feeders})
 
     for e in events:

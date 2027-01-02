@@ -241,7 +241,7 @@ def standings(c, conference=None):
 def events(c):
     """This season's tournaments, showcases and challenges between conferences."""
     season, out = c.season, {}
-    about = {e["id"]: e["about"] for e in c.settings["nonconference_scheduling"].get("events") or []}
+    about = {e["id"]: e["about"] for e in season.events()}
     seeds = {}  # {event: {team: its seed in the bracket}}
     for n, g in enumerate(season.schedule or []):
         if not g.get("event"):

@@ -36,6 +36,18 @@
     "patriot": {"name": "Patriot League", "short_name": "Patriot", "tournament_name": "Patriot League Tournament"},
     "ivy": {"name": "Ivy League", "short_name": "Ivy", "tournament_name": "Ivy Madness"}
   },
+  "events": {
+    "old_guard_classic": {"name": "Old Guard Classic", "about": "The same four programs on one night, every November."},
+    "coral_island_classic": {"name": "Coral Island Classic", "about": "Eight teams and three games in three days on an island, over Thanksgiving."},
+    "lava_coast_invitational": {"name": "Lava Coast Invitational", "about": "A tiny gym by the ocean, and one of the strongest fields of November."},
+    "neon_desert_invitational": {"name": "Neon Desert Invitational", "about": "Three days in the desert in Thanksgiving week."},
+    "palm_row_shootout": {"name": "Palm Row Shootout", "about": "The first tournament of the season."},
+    "sunset_bay_tipoff": {"name": "Sunset Bay Tip-Off", "about": "Thanksgiving weekend, with a field that is open to anybody."},
+    "shore_lakes_challenge": {"name": "Shore-Lakes Challenge", "about": "One game for every team, one conference against the other."},
+    "heartland_challenge": {"name": "Heartland Challenge", "about": "One game for every team, one conference against the other."},
+    "bright_lights_classic": {"name": "Bright Lights Classic", "about": "Two games between big names in the biggest arena in the country."},
+    "holiday_hardwood_classic": {"name": "Holiday Hardwood Classic", "about": "A doubleheader on the last Saturday before Christmas."}
+  },
   "teams": {
     "abilene_plains": {"name": "Abilene Christian", "mascot": "Wildcats", "abbreviation": "ACU", "school": "Abilene Christian University", "colors": ["#4F2170", "#FFFFFF"]},
     "rampart_air_academy": {"name": "Air Force", "mascot": "Falcons", "abbreviation": "AF", "school": "United States Air Force Academy", "colors": ["#003594", "#8A8D8F"]},

@@ -1,7 +1,7 @@
 {
   "schema": "cbb.league_names/v1",
   "title": "Fictional teams",
-  "description": "What every school, conference and the league is called, and team colors. The keys are fixed ids that ratings, prestige and rosters are stored under: change the values, never the keys.",
+  "description": "What every school, conference, in-season tournament and the league is called, and team colors. The keys are fixed ids that ratings, prestige and rosters are stored under: change the values, never the keys.",
   "league": {"name": "National Collegiate Hoops Association", "short_name": "NCHA"},
   "conferences": {
     "acc": {"name": "Atlantic Shore Conference", "short_name": "ASC"},
@@ -35,6 +35,18 @@
     "maac": {"name": "Metro Hudson Athletic Conference", "short_name": "MHAC"},
     "patriot": {"name": "Minuteman League", "short_name": "Minuteman"},
     "ivy": {"name": "Old Stone League", "short_name": "Old Stone"}
+  },
+  "events": {
+    "old_guard_classic": {"name": "Old Guard Classic", "about": "The same four programs on one night, every November."},
+    "coral_island_classic": {"name": "Coral Island Classic", "about": "Eight teams and three games in three days on an island, over Thanksgiving."},
+    "lava_coast_invitational": {"name": "Lava Coast Invitational", "about": "A tiny gym by the ocean, and one of the strongest fields of November."},
+    "neon_desert_invitational": {"name": "Neon Desert Invitational", "about": "Three days in the desert in Thanksgiving week."},
+    "palm_row_shootout": {"name": "Palm Row Shootout", "about": "The first tournament of the season."},
+    "sunset_bay_tipoff": {"name": "Sunset Bay Tip-Off", "about": "Thanksgiving weekend, with a field that is open to anybody."},
+    "shore_lakes_challenge": {"name": "Shore-Lakes Challenge", "about": "One game for every team, one conference against the other."},
+    "heartland_challenge": {"name": "Heartland Challenge", "about": "One game for every team, one conference against the other."},
+    "bright_lights_classic": {"name": "Bright Lights Classic", "about": "Two games between big names in the biggest arena in the country."},
+    "holiday_hardwood_classic": {"name": "Holiday Hardwood Classic", "about": "A doubleheader on the last Saturday before Christmas."}
   },
   "teams": {
     "abilene_plains": {"name": "Abilene Plains", "mascot": "Bobcats", "abbreviation": "ABPL", "school": "Abilene Plains University", "colors": ["#6B2784", "#FFFFFF"]},
