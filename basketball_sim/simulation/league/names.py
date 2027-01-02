@@ -1,12 +1,14 @@
-"""What the schools, the conferences and the league are called, and team colors.
+"""What the schools, the conferences, their tournaments and the league are called, and team colors.
 
 Names come from one swappable file, data/cbb/league_names/<key>.json. "default" is made up,
 uploads are kept by storage.names(). "real" has the real ones: careers from before
-names could be changed use it, but it isn't offered as a choice. Teams and conferences keep the
+names could be changed use it, but it isn't offered as a choice. name_packs/real_teams.json is a
+copy of it to upload. Teams and conferences keep the
 same ids whatever they are called, and ratings, prestige, rosters and schedules are stored under
 the ids, so changing names never changes how good anybody is.
 
-A file may name only some teams or conferences; the default file has the rest.
+A file may name only some teams or conferences; the default file has the rest. A tournament without
+a name of its own is called after its league or conference: "ACC Tournament".
 """
 import json
 import re
@@ -32,13 +34,19 @@ def packs(owner=storage.EVERYBODY):
     return {k: found[k] for k in sorted(found, key=lambda k: (k != DEFAULT, found[k])) if k != REAL}
 
 
+def tournament(part):
+    """What the tournament of a league or conference is called. Names saved in older careers don't say."""
+    return part.get("tournament_name") or f"{part['short_name']} Tournament"
+
+
 def base():
     """The names in teams.json, conferences.json and colors.json."""
     colors = dl.load_cbb_colors()
     return {
         "schema": SCHEMA, "title": "Real teams",
-        "league": {"name": "National Collegiate Athletic Association", "short_name": "NCAA"},
-        "conferences": {i: {k: c[k] for k in ("name", "short_name")} for i, c in dl.load_cbb_conferences().items()},
+        "league": {"name": "National Collegiate Athletic Association", "short_name": "NCAA", "tournament_name": "NCAA Tournament"},
+        "conferences": {i: {"name": c["name"], "short_name": c["short_name"], "tournament_name": tournament(c)}
+                        for i, c in dl.load_cbb_conferences().items()},
         "teams": {t["id"]: {**{k: t[k] for k in TEAM_KEYS}, "colors": colors.get(t["id"], ["#444444", "#FFFFFF"])}
                   for t in dl.load_cbb_teams()},
     }
@@ -71,6 +79,13 @@ def _part(data, key):
     return part
 
 
+def _named(new, old, where):
+    """A league or conference. One with another short name and no tournament name doesn't keep the old tournament's."""
+    out = {k: _text(new.get(k, old[k]), f"{where} {k}") for k in ("name", "short_name")}
+    called = new.get("tournament_name", old["tournament_name"] if out["short_name"] == old["short_name"] else None)
+    return {**out, "tournament_name": tournament(out)[:MAX_LENGTH] if called is None else _text(called, f"{where} tournament_name")}
+
+
 def check(data, fallback=None):
     """The complete set of names in this file, or a ValueError saying what is wrong with it."""
     fallback = fallback or base()
@@ -85,9 +100,8 @@ def check(data, fallback=None):
     if not (league or conferences or teams):
         raise ValueError("The file doesn't name anything.")
     out = {"schema": SCHEMA, "title": _text(data.get("title", "My teams"), "The title"),
-           "league": {k: _text(league.get(k, v), f"League {k}") for k, v in fallback["league"].items()},
-           "conferences": {i: {k: _text(conferences.get(i, {}).get(k, v), f"{i} {k}") for k, v in old.items()}
-                           for i, old in fallback["conferences"].items()},
+           "league": _named(league, fallback["league"], "League"),
+           "conferences": {i: _named(conferences.get(i, {}), old, i) for i, old in fallback["conferences"].items()},
            "teams": {}}
     for i, old in fallback["teams"].items():
         new = teams.get(i, {})
@@ -113,7 +127,7 @@ def save_upload(raw, owner=storage.EVERYBODY):
     except (UnicodeDecodeError, ValueError) as e:
         raise ValueError(f"The file isn't valid JSON: {e}") from None
     names = check(data, load(DEFAULT))
-    if names["title"] in (load(DEFAULT)["title"], load(REAL)["title"]):  # tell it from the built-in one
+    if names["title"] == load(DEFAULT)["title"]:  # tell it from the built-in one
         names["title"] += " (uploaded)"
     key = re.sub(r"[^a-z0-9]+", "_", names["title"].lower()).strip("_") or "uploaded"
     if key in (DEFAULT, REAL):
@@ -126,6 +140,13 @@ def save_upload(raw, owner=storage.EVERYBODY):
     return key
 
 
+def remove_upload(key, owner=storage.EVERYBODY):
+    """Forget names that were uploaded. Careers that use them keep them."""
+    if key in (DEFAULT, REAL) or key not in storage.names(owner).titles():
+        raise ValueError("You have no uploaded names called that.")
+    storage.names(owner).remove(key)
+
+
 def apply(season, names):
     """Rename everything in a season."""
     for i, meta in season.teams_meta.items():
@@ -133,7 +154,9 @@ def apply(season, names):
         if new:
             meta.update(new, full_name=f"{new['name']} {new['mascot']}")
     for i, conf in season.conferences.items():
-        conf.update(names["conferences"].get(i, {}))
+        new = names["conferences"].get(i)
+        if new:
+            conf.update(new, tournament_name=tournament(new))
     season.league_name = names["league"]["short_name"]
     for i, team in getattr(season, "teams", {}).items():
         team.name, team.abbreviation = season.teams_meta[i]["name"], season.teams_meta[i]["abbreviation"]

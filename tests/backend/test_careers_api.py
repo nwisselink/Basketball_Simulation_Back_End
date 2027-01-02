@@ -299,7 +299,11 @@ def test_settings(fresh):
     key = fresh.post("/api/names", content=json.dumps(names).encode()).json()["key"]
     api("PUT", "/settings/names", {"names": key})
     assert api.get("")["team"]["name"] == "Bull City"
+    assert api.get("")["tournament"] == "NCHA Tournament" and all(x["tournament"] for x in api.get("")["conferences"])
     assert fresh.post("/api/names", content=b"nonsense").status_code == 422
+    assert set(fresh.get("/api/names/uploaded").json()) == {"default", key}
+    assert set(fresh.delete(f"/api/names/{key}").json()) == {"default"} and fresh.delete("/api/names/default").status_code == 422
+    assert api.get("")["team"]["name"] == "Bull City"  # the career has its own copy
     r = fresh.delete(f"/api/careers/{api.slug}/settings/opponents", headers={"sec-fetch-site": "cross-site"})
     assert r.status_code == 403  # another website
 

@@ -1,6 +1,7 @@
 """Made-up names by default, other names from a file, the same teams either way."""
 import json
 import re
+from pathlib import Path
 
 import pytest
 
@@ -41,6 +42,42 @@ def test_default_names_every_team_and_uses_no_real_name():
 
 def test_real_file_matches_the_base_data():
     assert league_names.load("real") == league_names.base()
+
+
+def test_the_package_to_upload_has_the_real_names(isolated_data):
+    package = Path(__file__).parents[2] / "name_packs" / "real_teams.json"
+    key = league_names.save_upload(package.read_bytes())
+    assert league_names.packs()[key] == "Real teams" and league_names.load(key) == league_names.base()
+    c = start(league_names.load(key))
+    assert (c.tournament_name(), c.tournament_name("acc"), c.tournament_name("mvc")) == ("NCAA Tournament", "ACC Tournament", "Arch Madness")
+
+
+def test_tournament_names(isolated_data):
+    default = league_names.load()
+    assert default["league"]["tournament_name"] == "NCHA Tournament" and default["conferences"]["acc"]["tournament_name"] == "ASC Tournament"
+    names = league_names.load(league_names.save_upload(as_file(
+        league={"tournament_name": "The Dance"}, conferences={"acc": {"short_name": "My Conf"}, "sec": {"tournament_name": "Southern Showdown"}})))
+    assert names["league"] == {**default["league"], "tournament_name": "The Dance"}
+    assert names["conferences"]["acc"]["tournament_name"] == "My Conf Tournament"  # follows the new short name
+    assert names["conferences"]["sec"]["tournament_name"] == "Southern Showdown"
+    c = start(names)
+    assert c.tournament_name() == "The Dance" and c.tournament_name("sec") == "Southern Showdown"
+    # Names kept in a career from before tournaments had any
+    for part in (names["league"], *names["conferences"].values()):
+        del part["tournament_name"]
+    c.season.conferences["mvc"]["tournament_name"] = "Arch Madness"  # as in conferences.json, for a new season
+    c.set_names(names)
+    assert c.tournament_name() == "NCHA Tournament" and c.tournament_name("mvc") == "GRC Tournament"
+
+
+def test_remove_an_upload(isolated_data):
+    key = league_names.save_upload(as_file(teams={"duke": {"name": "Dookies"}}))
+    league_names.remove_upload(key)
+    assert set(league_names.packs()) == {"default"}
+    for other in (key, "default", "real", "../default"):
+        with pytest.raises(ValueError, match="no uploaded names"):
+            league_names.remove_upload(other)
+    assert league_names.load("default") and league_names.load("real")
 
 
 def test_names_change_nothing_else(isolated_data):

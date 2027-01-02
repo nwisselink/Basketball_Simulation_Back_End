@@ -210,6 +210,10 @@ class NamesFiles:
     def write(self, key, data):
         dl.write_json(self.root / f"{key}.json", data)
 
+    def remove(self, key):
+        if re.fullmatch(r"[a-z0-9_]+", key):
+            (self.root / f"{key}.json").unlink(missing_ok=True)
+
 
 def _retry(fn, *args, attempts=20):
     """Run fn, retrying on PermissionError (OneDrive / antivirus / indexer locks on Windows)."""

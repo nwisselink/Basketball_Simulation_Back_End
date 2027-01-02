@@ -18,7 +18,7 @@ python -m uvicorn backend.main:app               # http://127.0.0.1:8000, API do
 
 [backend/README.md](backend/README.md) says how to host the API on Render.
 
-Schools and conferences have made-up names by default. Pick another set, or upload your own, when you start a career or in Settings.
+Schools and conferences have made-up names by default. Pick another set, or upload your own, under Preferences, when you start a career or in Settings. `name_packs/real_teams.json` has the real schools, conferences and tournaments, ready to upload.
 
 See [data/cbb/README.md](data/cbb/README.md) for the data layout, the stats CSVs and tests.
 

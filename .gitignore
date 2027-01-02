@@ -24,7 +24,12 @@ data/cbb/careers/
 # Data you uploaded to the Analytics Lab
 data/cbb/lab/
 
-# The same, of people who logged in
+# Team names you uploaded
+data/cbb/league_names/*
+!data/cbb/league_names/default.json
+!data/cbb/league_names/real.json
+
+# All of it, for people who logged in
 data/cbb/users/
 
 # Written by batch sims (scripts/run_season.py makes them again). The starting season's rosters stay in.

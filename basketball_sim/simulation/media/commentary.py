@@ -301,7 +301,7 @@ class _Day:
             if not game:
                 continue
             big = t in self.before["ranks"] or conf == self.c.conference
-            self.add((55 if big else 24) + 25 * (t in thieves), "title", f"{self.name(t)} wins the {short(conf)} tournament",
+            self.add((55 if big else 24) + 25 * (t in thieves), "title", f"{self.name(t)} is the {self.c.tournament_name(conf)} champion",
                      f"{self.name(t, False)} beat {self.name(game['l'])}, {self.score(game)}. {self.star_text(t)}"
                      + (" No expert had them in the field, so somebody on the bubble just lost a seat." if t in thieves else ""),
                      t, game["l"], a=t, b=game["l"])
