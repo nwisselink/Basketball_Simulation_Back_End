@@ -22,6 +22,8 @@ def bundle():
     root, out = Path(__file__).resolve().parents[1], io.BytesIO()
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for path in [*(root / "backend" / f"{name}.py" for name in CODE), *sorted((root / "basketball_sim").rglob("*.py"))]:
+            if path.name == "postgres.py":
+                continue  # the browser has no database, and needn't see how ours works
             z.write(path, path.relative_to(root).as_posix())
         for pattern in DATA:
             for path in sorted(dl.CBB_DIR.glob(pattern)):

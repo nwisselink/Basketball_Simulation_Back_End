@@ -3,8 +3,7 @@
     python -m uvicorn backend.main:app          # http://127.0.0.1:8000, the API's own docs at /docs
 
 Set FRONTEND_ORIGINS when the app is hosted somewhere else (Vercel): the addresses of the sites that may use this API, separated by
-commas, such as https://my-app.vercel.app. Set SUPABASE_URL to make everybody log in (auth.py). Without it, whoever knows the address of a
-public backend can use it.
+commas, such as https://my-app.vercel.app. Set SUPABASE_URL to make everybody log in (auth.py). Online it has to be set.
 
 It also serves the built app (frontend/dist) when there is one. Careers are in
 career_routes.py. Run one worker: single live games, open careers and jobs
@@ -18,7 +17,7 @@ from pathlib import Path
 import psycopg
 from fastapi import APIRouter, Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 from backend import auth, career_routes, device, games, league
@@ -33,7 +32,7 @@ DIST = Path(__file__).resolve().parents[1] / "frontend" / "dist"
 
 @asynccontextmanager
 async def running(app):
-    auth.warn()
+    auth.check()
     storage.prepare()  # a server that can't reach its database doesn't start, so a bad deploy never replaces a good one
     yield
     career_routes.careers.close()
@@ -43,6 +42,10 @@ async def running(app):
 app = FastAPI(title="Basketball Simulation", lifespan=running)
 ORIGINS = frozenset(o.strip().rstrip("/") for o in os.environ.get("FRONTEND_ORIGINS", "").split(",") if o.strip())
 live_games = games.LiveGames()
+HEADERS = {
+    "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Content-Security-Policy": "frame-ancestors 'none'",
+    "Referrer-Policy": "strict-origin-when-cross-origin", "Strict-Transport-Security": "max-age=63072000",  # browsers ignore it without https
+}
 
 
 @app.middleware("http")
@@ -50,8 +53,14 @@ async def only_from_here(request: Request, call_next):
     """Other websites may not change anything through the user's browser, except our own (ORIGINS)."""
     if request.method not in ("GET", "HEAD", "OPTIONS") and request.headers.get("sec-fetch-site") == "cross-site" \
             and request.headers.get("origin") not in ORIGINS:
-        return JSONResponse({"detail": "Requests from other sites aren't allowed."}, 403)
-    return await call_next(request)
+        response = JSONResponse({"detail": "Requests from other sites aren't allowed."}, 403)
+    else:
+        response = await call_next(request)
+    for name, value in HEADERS.items():
+        response.headers.setdefault(name, value)
+    if request.url.path.startswith("/api/"):
+        response.headers.setdefault("Cache-Control", "no-store")  # somebody's own careers: not for a shared computer's cache
+    return response
 
 
 # Added last, so it comes first: a refusal needs these headers too, or the app can't read why
@@ -182,6 +191,13 @@ def unknown_endpoint(path: str):
 
 
 app.mount("/assets", StaticFiles(directory=DIST / "assets", check_dir=False), name="assets")
+
+
+@app.get("/robots.txt", include_in_schema=False)
+def robots():
+    """The app's own, or for only an API: nothing here for search engines."""
+    own = DIST / "robots.txt"
+    return FileResponse(own) if own.exists() else PlainTextResponse("User-agent: *\nDisallow: /\n")
 
 
 @app.get("/{path:path}", include_in_schema=False)

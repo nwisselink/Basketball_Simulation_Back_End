@@ -5,6 +5,7 @@ completely or not at all, and until then everybody else sees the career as it wa
 session pooler (IPv4), its transaction pooler or a direct one.
 """
 import json
+import logging
 import os
 import zlib
 from contextlib import contextmanager
@@ -31,6 +32,7 @@ STATS = {  # table: (columns, order)
     "awards": (stats_export.AWARD_COLS, "season, place"),
 }
 _pool, _lock = None, Lock()
+log = logging.getLogger("uvicorn.error")
 
 
 # ---------------------------
@@ -72,6 +74,16 @@ def migrate():
             if path.stem not in done:
                 db.execute(path.read_text(encoding="utf-8"))
                 db.execute("insert into sim.migrations (name) values (%s)", [path.stem])
+        _lock_tables(db)
+
+
+def _lock_tables(db):
+    """Row level security on every table, also one where a migration forgot it or somebody turned it off. Nothing here has policies, so
+    it keeps everybody out but the owner of the tables: this server."""
+    for table, in db.execute("select relname from pg_class where relnamespace = 'sim'::regnamespace and relkind in ('r', 'p') "
+                             "and not relrowsecurity order by relname").fetchall():
+        log.warning("Row level security was off for sim.%s. It is on now.", table)
+        db.execute(sql.SQL("alter table sim.{} enable row level security").format(sql.Identifier(table)))
 
 
 def _pack(data):
