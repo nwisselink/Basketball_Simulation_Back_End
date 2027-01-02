@@ -110,7 +110,8 @@ def project_bracket(season, rating):
     others = sorted((t for t in season.teams if t not in autos), key=lambda t: -rating[t])
     n = season.ncaa_cfg["field_size"] - len(autos)
     at_large, out = others[:n], others[n:]
-    regions, first_four = seed_ncaa_field(autos, at_large, rating, season.ncaa_cfg["regions"])
+    regions, first_four = seed_ncaa_field(autos, at_large, rating, season.ncaa_cfg["regions"],
+                                          season.team_conf, season.ncaa_cfg["first_round_matchups"])
     bracket = {r: {s: ([t] if isinstance(t, str) else list(first_four[t[1]]["teams"])) for s, t in by_seed.items()}
                for r, by_seed in regions.items()}
     return {
@@ -118,6 +119,7 @@ def project_bracket(season, rating):
         "seeds": {t: s for by_seed in bracket.values() for s, teams in by_seed.items() for t in teams},
         "auto_bids": autos, "last_four_in": at_large[-4:],
         "first_four_out": out[:4], "next_four_out": out[4:8],
+        "ratings": {t: rating[t] for t in autos + at_large},  # who the expert would pick in every game
     }
 
 

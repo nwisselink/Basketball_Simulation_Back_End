@@ -207,6 +207,11 @@ class Offers(Body):
     nil: dict[str, Amount] = {}
 
 
+class GameRequest(Body):
+    """H: at home, A: on their floor, N: on a neutral floor."""
+    site: Literal["H", "A", "N"]
+
+
 class Scout(Body):
     years_out: int = Field(0, ge=0, le=2)
     ovr: list[str] = []

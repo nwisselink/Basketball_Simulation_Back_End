@@ -43,6 +43,7 @@ from basketball_sim.simulation.career.recruiting import RecruitingMixin
 from basketball_sim.simulation.career.saves import (
     _add_missing, read_pickle, slugify,
 )
+from basketball_sim.simulation.career.scheduling import SchedulingMixin
 from basketball_sim.simulation.career.team import CALLING, TeamMixin
 from basketball_sim.simulation.career.training import TrainingMixin
 from basketball_sim.simulation.career.views import ViewsMixin
@@ -61,7 +62,7 @@ from basketball_sim.simulation.recruiting.season_recruiting import SeasonRecruit
 
 
 class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin, NilMixin, OffseasonMixin, DraftMixin,
-             ViewsMixin):
+             SchedulingMixin, ViewsMixin):
     store = None  # where it is kept. Not part of the save
     # Defaults for saves from before these existed
     live = None  # LiveGame in progress
@@ -155,7 +156,7 @@ class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin,
         self.season.volatility = self.volatility
         self.season.keep_logs = True
         self._link_opponents()
-        self.season.build_schedule()
+        self.season.build_schedule(self._agreed_games())
         self.prestige = load_or_init_prestige(self.season, self.settings, reset=reset_prestige)
         self.phase = "regular_season"
         self.live = None

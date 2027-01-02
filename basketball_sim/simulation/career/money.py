@@ -15,6 +15,7 @@ class NilMixin:
     def _open_nil_market(self):
         """Turn NIL on: budgets, market values, and rivals who pay too."""
         self.nil = NilMarket(self.season.membership, self.prestige, self.settings, seed=self.season.seed)
+        self.nil.budgets[self.team_id] += sum((self.guarantees or {}).values())
         self.retention, self.nil_offers = {}, {}
         self._interest_cache = {}
         if self.recruits:
@@ -166,7 +167,8 @@ class NilMixin:
         offers, spots = (self.nil_offers, self.open_spots) if in_spring else \
             (rec.nil_offers, rec.spots) if rec and self.phase != "season_complete" else ({}, 0)
         out = {"budget": self.nil_budget, "retention": sum(self.retention.values()),
-               "signed": sum(self._recruit_deals.values()), "offers": largest(offers.values(), spots)}
+               "signed": sum(self._recruit_deals.values()), "offers": largest(offers.values(), spots),
+               "guarantees": sum((self.guarantees or {}).values())}
         out["left"] = out["budget"] - out["retention"] - out["signed"] - out["offers"]
         return out
 

@@ -4,7 +4,7 @@ from collections import Counter
 import pytest
 
 from basketball_sim.simulation.league.tournament import (
-    bracket_order, conference_round_names, seed_ncaa_field, single_elimination,
+    bracket_order, conference_round_names, seed_lines, seed_ncaa_field, single_elimination,
 )
 
 
@@ -105,3 +105,67 @@ def test_ncaa_best_team_is_a_one_seed(ncaa_field):
     *_, regions, (bracket, _) = ncaa_field
     one_seeds = {bracket[r][1] for r in regions}
     assert "al0" in one_seeds
+
+
+# ---------------------------
+# Teams of one conference
+# ---------------------------
+
+MATCHUPS = [(1, 16), (8, 9), (5, 12), (4, 13), (6, 11), (3, 14), (7, 10), (2, 15)]
+
+
+def meetings(bracket, first_four, conference):
+    """{round: how many pairs of one conference would first meet there}"""
+    at, out = {s: i for i, pair in enumerate(MATCHUPS) for s in pair}, Counter()
+    for by_seed in bracket.values():
+        sides = [(s, {conference[x] for x in ([t] if isinstance(t, str) else first_four[t[1]]["teams"])}) for s, t in by_seed.items()]
+        for i, (s, a) in enumerate(sides):
+            for other, b in sides[i + 1:]:
+                if a & b:
+                    out["r64" if at[s] == at[other] else "r32" if at[s] // 2 == at[other] // 2 else "s16" if at[s] // 4 == at[other] // 4 else "e8"] += 1
+    return out
+
+
+def field_with(rng, big):
+    """A random field in which some conferences have many teams. big: how many, for each of them."""
+    autos, at_large = [f"auto{i}" for i in range(31)], [f"al{i}" for i in range(37)]
+    conference = {t: f"c{i}" for i, t in enumerate(autos)}
+    members = [f"c{i}" for i, n in enumerate(big) for _ in range(n - 1)]
+    members += [f"c{i}" for i in range(len(big), len(big) + 37 - len(members))]
+    rng.shuffle(members)
+    conference.update(zip(at_large, members))
+    rating = {t: rng.gauss(14, 5) for t in at_large}
+    rating.update({t: rng.gauss(14 if i < len(big) else 2, 5) for i, t in enumerate(autos)})
+    return autos, at_large, rating, conference
+
+
+@pytest.mark.parametrize("seed", range(12))
+def test_conference_teams_stay_apart(seed):
+    autos, at_large, rating, conference = field_with(random.Random(seed), (10, 9, 8, 7, 4))
+    regions = ["East", "West", "South", "Midwest"]
+    args = autos, at_large, rating, regions
+    bracket, first_four = seed_ncaa_field(*args, conference, MATCHUPS)
+    found, plain = meetings(bracket, first_four, conference), meetings(*seed_ncaa_field(*args), conference)
+    assert not found["r64"] and not found["r32"]
+    assert found["s16"] < plain["s16"]
+    placed = [t for r in regions for t in bracket[r].values() if isinstance(t, str)] + [t for ff in first_four for t in ff["teams"]]
+    assert Counter(placed) == Counter(autos + at_large)
+    assert all(list(bracket[r]) == list(range(1, 17)) for r in regions)
+    lines = seed_lines(autos, at_large, rating)
+    seeds = {t: s for r in regions for s, t in bracket[r].items() if isinstance(t, str)}
+    assert {t for t, s in seeds.items() if s == 1} == {t for t, s in lines.items() if s == 1}
+    assert sum(lines[t] != s for t, s in seeds.items()) <= 12  # hardly anybody leaves his line
+    assert seed_ncaa_field(*args, conference, MATCHUPS) == (bracket, first_four)  # the same every time
+
+
+def test_four_teams_of_a_conference_get_a_region_each():
+    autos, at_large, rating, conference = field_with(random.Random(1), (4, 4, 4))
+    bracket, first_four = seed_ncaa_field(autos, at_large, rating, ["East", "West", "South", "Midwest"], conference, MATCHUPS)
+    assert not meetings(bracket, first_four, conference)
+
+
+def test_unavoidable_meetings_still_give_a_full_bracket():
+    autos, at_large, rating, _ = field_with(random.Random(2), (4,))
+    conference = dict.fromkeys(autos + at_large, "only one")
+    bracket, first_four = seed_ncaa_field(autos, at_large, rating, ["East", "West", "South", "Midwest"], conference, MATCHUPS)
+    assert sum(len(b) for b in bracket.values()) == 64 and len(first_four) == 4

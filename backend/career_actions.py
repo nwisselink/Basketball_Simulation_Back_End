@@ -6,6 +6,7 @@ ValueError or RuntimeError with the reason (from Career itself).
 from backend import career_views
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.career import Career, list_careers, slugify
+from basketball_sim.simulation.career.scheduling import WHERE
 from basketball_sim.simulation.league import names as league_names
 from basketball_sim.storage import EVERYBODY
 from basketball_sim.simulation.league.success import margins
@@ -150,6 +151,23 @@ def finish_offseason(c):
     late = sum(x["when"] == "offseason" for x in report["signed"])
     return say(f"{len(report['signed']) - late} recruits signed in season, {late} of {late + len(report['missed'])} offseason offers. "
                f"Welcome to {report['season']}.")
+
+
+# ---------------------------
+# Next season's schedule
+# ---------------------------
+
+def ask_for_game(c, team, site):
+    yes, name = c.ask_for_game(team, site), c.team_name_or_id(team)
+    if not yes:
+        return say(f"{name} said no. They won't answer again before next season.", "warning")
+    pay = c.next_games[team]["pay"]
+    return say(f"{name} said yes! You play them {WHERE[site]} next season." + (f" That adds {money(pay)} to next season's NIL budget." if pay else ""))
+
+
+def call_off_game(c, team):
+    c.call_off_game(team)
+    return say(f"The game with {c.team_name_or_id(team)} is off.")
 
 
 # ---------------------------

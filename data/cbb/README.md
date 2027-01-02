@@ -152,6 +152,9 @@ Bigger tiers get:
 - Non-conference scheduling (`nonconference_scheduling`):
   - Power and high-major teams first play `marquee_games` against each other. These are early-season events, about 40% on neutral courts.
   - The rest of the schedule is drawn with `opponent_weights[my tier][their tier]`, so about 70% of a power team's non-conference games are against mid and low majors.
+  - In a career you can ask programs outside your conference for a game next season, until signing day (`league/slate.py`, `early`). About 60% of the other programs' games are set a year ahead, and they get picky when their schedule is nearly full or already has enough games against teams like yours. Everybody answers once, and never yes for certain (`most`). Agreed games go on the schedule first, the rest is filled as usual, and conference games stay as they are. A bigger program pays you NIL money to play on its floor (`nil.guarantee`), at most a fifth of a season's budget.
+- NCAA bracket (`league/tournament.py`): teams are seeded by SRS. Teams of one conference are then spread over the regions so they meet as late as possible. Seeds only change, mostly by one line, when conference teams would otherwise meet in the first two rounds. In the First Four they can still meet if three of the last four teams in are from one conference.
+- Conference tournament stakes (`league/stakes.py`): the chance of a bid and the seeds after a win or a loss, from playing out all conference tournaments 150 times.
   - The higher tier hosts those games `higher_tier_hosts` (92%) of the time: these are buy games.
 
 

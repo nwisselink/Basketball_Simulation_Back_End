@@ -7,6 +7,8 @@ import csv
 import io
 
 from backend import games
+from backend import auth
+from backend.career_moments import ROUND_LABELS, moment, stakes, steps
 from backend.common import NotFound
 from basketball_sim.engine.boxscore import display_name
 from basketball_sim.engine import designs, library, looks
@@ -16,10 +18,6 @@ from basketball_sim.simulation.media import awards, ratings
 from basketball_sim.simulation.media.experts import EXPERTS
 from basketball_sim.simulation.recruiting.development import INTENSITY, MAX_PRIORITY, PROGRAMS
 
-ROUND_LABELS = {"first_four": "First Four", "r64": "Round of 64", "r32": "Round of 32", "s16": "Sweet 16",
-                "e8": "Elite Eight", "f4": "Final Four", "final": "Championship", "champion": "National champion",
-                "round_1": "First round", "round_2": "Second round", "quarterfinal": "Quarterfinal",
-                "semifinal": "Semifinal"}
 HIDDEN = {"ovr", "potential", "OVR", "POT", "peak_ovr", "archetype", "scouting", *RATING_KEYS}
 STAT_SORTS = ("PPG", "RPG", "APG", "SPG", "BPG", "MPG", "TS_PCT", "3P_PCT", "ovr")
 LEADER_STATS = ("PTS", "REB", "AST", "STL", "BLK", "3PM", "FTM")
@@ -76,7 +74,8 @@ def shell(c):
                                 "tournament": c.tournament_name(i)}
                                for i in season.membership), key=lambda x: x["short_name"]),
         "teams": sorted(({**label(c, t), "conference": season.team_conf[t]} for t in season.teams), key=lambda t: t["name"]),
-        "file": str(c.store),
+        "file": str(c.store) if auth.login is None else None,  # where it is on the server is nobody's business
+        "steps": steps(c), "moment": moment(c),
     }
 
 
@@ -104,7 +103,7 @@ def _column(column):
 
 
 def home(c):
-    out = {"recruiting": None, "postseason": None, "finished": None, "open_spots": None, "signing": None}
+    out = {"recruiting": None, "postseason": None, "stakes": None, "finished": None, "open_spots": None, "signing": None}
     rec = c.recruits
     if rec and c.phase in ("regular_season", "postseason"):
         used = sum(sum(r.plan.values()) for r in c.classes)
@@ -112,7 +111,7 @@ def home(c):
                              "total": rec.ic["weekly_hours"], "targets": sum(len(r.plan) for r in c.classes), "auto": c.auto_recruiting,
                              "idle": bool(not c.auto_recruiting and rec.spots and used < rec.ic["weekly_hours"] * 0.6)}
     if c.phase == "postseason":
-        out["postseason"] = postseason_state(c)
+        out["postseason"], out["stakes"] = postseason_state(c), stakes(c)
     if c.phase == "season_complete":
         result = c.history[-1].get("user_ncaa") if c.history else None
         out["finished"] = {
@@ -239,6 +238,22 @@ def standings(c, conference=None):
     return c.standings(check_conference(c, conference))
 
 
+def next_schedule(c):
+    """Who could be on next season's schedule, and what they would say."""
+    page, conferences = c.next_schedule(), c.season.conferences
+    out = {**page, "rows": [{**r, "team": c.team_name(r["team"]), "team_id": r["team"], "conference": conferences[r["conference"]]["short_name"]}
+                            for r in page["rows"]], "nil": bool(c.nil), "league": c.league_name}
+    out["games"] = [r for r in out["rows"] if r["agreed"]]
+    out["asked"] = len(c.turned_down or {}) + len(out["games"])
+    out["pay"] = sum(r["agreed"]["pay"] for r in out["games"])
+    return out
+
+
+def next_opponents(c, team):
+    """What another program has on its schedule for next season."""
+    return [{"team_id": t, "team": c.team_name_or_id(t), "site": site} for t, site in c.next_opponents(check_team(c, team))]
+
+
 def polls(c):
     out = []
     for p in c.media.polls[::-1]:
@@ -282,6 +297,39 @@ def picks(c, conference=None):
          "bracket": mark(chosen["bracket"]["tournament"][e["id"]], winner) if "bracket" in chosen else None} for e in EXPERTS]}
 
 
+def _projected_games(c, proj, autos):
+    """An expert's whole bracket, in the same form as the games of postseason(). The team the expert rates higher wins
+    every game. Projections in older saves don't have those ratings, and only fill the first round."""
+    cfg, rating, games = c.season.ncaa_cfg, proj.get("ratings") or {}, []
+
+    def side(seed, teams):
+        return {"id": teams[0] if len(teams) == 1 else None, "name": " / ".join(c.team_name(t) for t in teams), "seed": seed,
+                "short": " / ".join(c.season.teams_meta[t]["abbreviation"] for t in teams), "auto": teams[0] in autos,
+                "you": c.team_id in teams, "teams": teams}
+
+    def add(rnd, region, sides, feeders=()):
+        games.append({"id": len(games), "round": ROUND_LABELS[rnd], "region": region, "next": None, "slot": None, "teams": sides})
+        for slot, f in enumerate(feeders):
+            games[f]["next"], games[f]["slot"] = len(games) - 1, slot
+        known = all(sides) and rating
+        win = max(sides, key=lambda s: max(rating[t] for t in s["teams"])) if known else None
+        for s in sides if known else ():
+            s["won"] = s is win
+        return len(games) - 1, win and {k: v for k, v in win.items() if k != "won"}
+
+    def play(rnd, region, pair):
+        return add(rnd, region, [pair[0][1], pair[1][1]], [pair[0][0], pair[1][0]])
+
+    winners = {}
+    for region, seeds in proj["bracket"].items():
+        now = [add("r64", region, [side(a, seeds[a]), side(b, seeds[b])]) for a, b in cfg["first_round_matchups"]]
+        for rnd in ("r32", "s16", "e8"):
+            now = [play(rnd, region, pair) for pair in zip(now[0::2], now[1::2])]
+        winners[region] = now[0]
+    play("final", "Final Four", [play("f4", "Final Four", (winners[a], winners[b])) for a, b in cfg["final_four_pairings"]])
+    return games
+
+
 def brackets(c):
     media, season = c.media, c.season
     projections = {}
@@ -289,14 +337,9 @@ def brackets(c):
         proj = media.projections[e["id"]]
         autos = set(proj["auto_bids"])
 
-        def side(seed, seeds, autos=autos):
-            return {"seed": seed, "teams": [{"name": c.team_name(t), "auto": t in autos} for t in seeds[seed]]}
-
         projections[e["id"]] = {
             "seed": proj["seeds"].get(c.team_id),
-            "regions": [{"name": region, "games": [{"high": side(a, seeds), "low": side(b, seeds), "you": c.team_id in seeds[a] + seeds[b]}
-                                                   for a, b in season.ncaa_cfg["first_round_matchups"]]}
-                        for region, seeds in proj["bracket"].items()],
+            "games": _projected_games(c, proj, autos),
             **{k: [c.team_name(t) for t in proj[k]] for k in ("last_four_in", "first_four_out", "next_four_out")}}
     return {"date": media.projections_date, "projections": projections, "selected": c.field_selected,
             "scorecard": media.scorecard(season) if c.field_selected else [],
@@ -315,23 +358,30 @@ def postseason(c):
     if not season.conf_tourney:
         return None
     seeds, n = season.ncaa.get("seeds", {}), season.ncaa
+    games, feeds = season.postseason_games, {(g["next"], g["slot"]): g for g in season.postseason_games if g["next"] is not None}
     scores = {(g["date"], frozenset((g["home"], g["away"]))): {g["home"]: g["home_score"], g["away"]: g["away_score"]}
               for g in season.games if g["type"] in ("ncaa", "conference_tournament")}
 
-    def side(g, t):
-        if t is None:
-            return {"name": "TBD", "seed": None, "score": None, "won": False}
+    def side(i, g, slot):
+        t = g["teams"][slot]
+        if t is None:  # the winner of a First Four game is one of two teams
+            before = feeds.get((i, slot))
+            two = before["teams"] if before and before["round"] == "first_four" else None
+            return {"name": " / ".join(c.team_name(x) for x in two) if two else "TBD", "score": None, "won": False,
+                    "short": " / ".join(season.teams_meta[x]["abbreviation"] for x in two) if two else "TBD", "seed": before["seed"] if two else None}
         score = scores.get((g["date"], frozenset(g["teams"]))) if g["winner"] else None
-        return {"id": t, "name": c.team_name(t), "seed": seeds[t]["seed"] if g["stage"] == "ncaa" else None,
-                "score": score and score[t], "won": g["winner"] == t}
+        return {"id": t, "name": c.team_name(t), "short": season.teams_meta[t]["abbreviation"],
+                "seed": seeds[t]["seed"] if g["stage"] == "ncaa" else season.conf_tourney[g["conference"]]["field"].index(t) + 1,
+                "you": t == c.team_id, "score": score and score[t], "won": g["winner"] == t}
 
     return {
         "state": postseason_state(c) if c.phase == "postseason" else None, "selected": c.field_selected,
         "champion": c.team_name(n["champion"]) if n.get("champion") else None,
         "seed": seeds.get(c.team_id) and pick(seeds[c.team_id], "seed", "region"), "regions": season.ncaa_cfg["regions"] + ["Final Four"],
-        "games": [{"date": g["date"], "stage": g["stage"], "region": g["region"], "conference": g["conference"],
-                   "round": ROUND_LABELS.get(g["round"], g["round"]), "teams": [side(g, t) for t in g["teams"]],
-                   "played": bool(g["winner"]), "you": c.team_id in g["teams"]} for g in season.postseason_games],
+        "stakes": stakes(c),
+        "games": [{"id": i, "next": g["next"], "slot": g["slot"], "date": g["date"], "stage": g["stage"], "region": g["region"],
+                   "conference": g["conference"], "round": ROUND_LABELS.get(g["round"], g["round"]), "teams": [side(i, g, slot) for slot in (0, 1)],
+                   "played": bool(g["winner"]), "you": c.team_id in g["teams"]} for i, g in enumerate(games)],
         "conferences": [{"id": k, "conference": season.conferences[k]["short_name"],
                          "champion": c.team_name(v["champion"]) if v["champion"] else None,
                          "regular": c.team_name(v["regular_season_champion"]), "field": len(v["field"])}

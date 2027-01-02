@@ -15,7 +15,7 @@ from tests.conftest import MINI_SEASON, _build_data_dir
 
 ME = "duke"
 PAGES = ["", "/home", "/news", "/live", "/roster", "/development", "/gameplans", "/gameplans/kansas", "/schedule", "/teams/duke",
-         "/teams/kansas", "/standings", "/standings?conference=sec", "/polls", "/brackets", "/conference-polls", "/picks", "/computer",
+         "/teams/kansas", "/standings", "/standings?conference=sec", "/polls", "/brackets", "/conference-polls", "/picks", "/computer", "/next-schedule", "/next-schedule/kansas",
          "/computer?conference=acc", "/postseason", "/team-stats", "/draft", "/history", "/awards", "/players", "/players?team=duke",
          "/leaders/BLK", "/tables/player_seasons", "/tables/games?mine=false", "/tables/team_all_time", "/recruiting", "/settings"]
 LAB = ["overview", "possessions", "floor", "gravity", "advanced", "playbook", "lineups", "matchups", "opponent"]
@@ -497,3 +497,21 @@ def test_saves_can_be_kept_somewhere_else(only_files, fresh, isolated_data, tmp_
     assert sorted(p for p in root.rglob("*") if p.is_file()) == before
     monkeypatch.setattr(career_routes, "careers", career_routes.Careers())  # the server starts again
     assert [c["slug"] for c in fresh.get("/api/careers").json()] == [api.slug] and api.get("/roster")
+
+
+def test_scheduling_next_season(fresh):
+    api = new(fresh, options={"nil": "off"})
+    page = api.get("/next-schedule")
+    assert page["room"] == 6 and not page["games"] and "team" in page["rows"][0]
+    said = {}
+    for r in page["rows"][:12]:
+        if not r["closed"] and len([x for x in said.values() if x == "success"]) < 2:
+            said[r["team_id"]] = api("POST", f"/next-schedule/{r['team_id']}", {"site": "A"})["kind"]
+    yes = next(t for t, kind in said.items() if kind == "success")
+    assert "already" in api("POST", f"/next-schedule/{yes}", {"site": "A"}, 422)["detail"]
+    assert {g["team_id"] for g in api.get("/next-schedule")["games"]} == {t for t, kind in said.items() if kind == "success"}
+    assert ME in {x["team_id"] for x in api.get(f"/next-schedule/{yes}")}
+    api("DELETE", f"/next-schedule/{yes}")
+    assert yes not in {g["team_id"] for g in api.get("/next-schedule")["games"]}
+    api("POST", f"/next-schedule/{yes}", {"site": "Z"}, 422)
+    api("GET", "/next-schedule/nobody", status=404)
