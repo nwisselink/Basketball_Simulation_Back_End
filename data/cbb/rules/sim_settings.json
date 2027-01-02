@@ -47,6 +47,24 @@
       "margin_per_rating": 3.8
     },
     "player_talent_std": 5.0,
+    "sizes": {
+      "_doc": "Sizes of the best players on new teams: at least so many of the n best (5: the starters, 9: the rotation) play one of these positions. By program tier, default for the others. Positions are heights: PG up to 6-3, SG 6-5, SF 6-7, PF 6-9, C 6-10 and up.",
+      "power": [
+        {"best": 5, "positions": ["C"], "at_least": 1},
+        {"best": 5, "positions": ["PF", "C"], "at_least": 2},
+        {"best": 5, "positions": ["PG", "SG"], "at_least": 1},
+        {"best": 5, "positions": ["PG", "SG", "SF", "PF"], "at_least": 3},
+        {"best": 9, "positions": ["PF", "C"], "at_least": 3},
+        {"best": 9, "positions": ["PG", "SG"], "at_least": 3}
+      ],
+      "default": [
+        {"best": 5, "positions": ["PF", "C"], "at_least": 1},
+        {"best": 5, "positions": ["PG", "SG"], "at_least": 1},
+        {"best": 5, "positions": ["PG", "SG", "SF", "PF"], "at_least": 3},
+        {"best": 9, "positions": ["PF", "C"], "at_least": 3},
+        {"best": 9, "positions": ["PG", "SG"], "at_least": 3}
+      ]
+    },
     "rotation_minutes": [
       34,
       32,
@@ -179,6 +197,12 @@
       "list_noise": 0.6
     },
     "decision_randomness": 0.6,
+    "starting_center": {
+      "_doc": "Programs of these tiers want a center among their five best players. While they have none, a center as good as their fifth best player likes them by weight more, fading to nothing at close points below that.",
+      "tiers": ["power"],
+      "weight": 3.0,
+      "close": 5.0
+    },
     "position_targets": {
       "G": 5,
       "F": 5,

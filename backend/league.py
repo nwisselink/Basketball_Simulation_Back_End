@@ -41,6 +41,7 @@ def _league():
     membership = dl.load_cbb_season_conferences(SEASON)
     ids = [t for members in membership.values() for t in members]
     rosters = cbb_rosters.load_existing(dl.cbb_season_dir(SEASON) / "rosters", ids)
+    cbb_rosters.set_sizes(rosters, membership, settings())
     conferences = {c: {"id": c, **names["conferences"][c]} for c in membership}
     metas = {}
     for conf, members in membership.items():

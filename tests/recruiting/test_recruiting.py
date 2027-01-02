@@ -169,10 +169,10 @@ def test_last_scholarships_are_held_for_positions_of_need(rec_cfg):
     needs = recruiting.team_needs(players, 13, rec_cfg["position_targets"], {p: 2 for p in ("PG", "SG", "SF", "PF", "C")})
     assert needs["missing"] == {"PG": 2} and needs["open"] == 3
     assert recruiting.has_room(needs, "C")
-    recruiting.sign(needs, "C", rec_cfg)
+    recruiting.sign(needs, {"position": "C"}, rec_cfg)
     assert not recruiting.has_room(needs, "C") and recruiting.has_room(needs, "PG")
-    recruiting.sign(needs, "PG", rec_cfg)
-    recruiting.sign(needs, "PG", rec_cfg)
+    recruiting.sign(needs, {"position": "PG"}, rec_cfg)
+    recruiting.sign(needs, {"position": "PG"}, rec_cfg)
     assert not needs["missing"] and needs["open"] == 0
 
 
@@ -199,3 +199,76 @@ def test_fill_positions(settings):
     counts = [p["position"] for p in roster["players"]]
     assert all(counts.count(p) >= 2 for p in ("PG", "SG", "SF", "PF", "C"))
     assert fill_positions(roster, minimums) == 0
+
+
+def test_new_teams_have_a_mix_of_sizes(settings):
+    from basketball_sim.entities import data_loader as dl
+    from basketball_sim.simulation.helpers import mean_rating
+    from basketball_sim.simulation.league.cbb_rosters import build_team, generate_roster, set_sizes
+    cfg, rules, conferences = settings["roster_generation"], dl.load_cbb_rules(), dl.load_cbb_conferences()
+    gen = PlayerGenerator(seed=4)
+    for conf, tier in (("big_ten", "power"), ("mvc", "default")):
+        for i in range(60):
+            meta = {"id": f"t{i}", "name": "Test", "abbreviation": "TST"}
+            roster = generate_roster(meta, conferences[conf], "2030-31", gen, cfg, mix=settings["recruiting"]["position_mix"])
+            before = {p["id"]: dict(p["ratings"]) for p in roster["players"]}
+            set_sizes({meta["id"]: roster}, {conf: [meta["id"]]}, settings)
+            assert {p["id"]: p["ratings"] for p in roster["players"]} == before
+            assert all(recruiting.position_for_height(p["measurables"]["height_in"]) == p["position"] for p in roster["players"])
+            best = sorted(roster["players"], key=lambda p: -round(mean_rating(p["ratings"]), 1))
+            for rule in cfg["sizes"][tier]:
+                assert sum(p["position"] in rule["positions"] for p in best[:rule["best"]]) >= rule["at_least"], (conf, i, rule)
+            starters = {p.position for p in build_team(meta, roster, rules, cfg).starting_five()}
+            assert "C" in starters if tier == "power" else starters & {"PF", "C"}
+
+
+def test_trading_sizes_keeps_the_bodies_and_picks_who_fits(settings):
+    from basketball_sim.simulation.league.cbb_rosters import INSIDE, spread_sizes
+    heights = [74, 75, 76, 77, 78, 82, 84, 80, 81, 79, 78, 76, 73]
+    roster = {"players": [{"id": f"p{i:02d}", "position": recruiting.position_for_height(h), "measurables": {"height_in": h, "weight_lb": 2 * h},
+                           "ratings": {k: 80.0 - i + (5 if i == 2 and k in INSIDE else 0)
+                                       for k in (*INSIDE, "ball_handling", "passing", "shooting", "perimeter_defense")}} for i, h in enumerate(heights)]}
+    rules = [{"best": 5, "positions": ["C"], "at_least": 1}]
+    assert spread_sizes(roster, rules) == 1 and spread_sizes(roster, rules) == 0
+    assert [p["id"] for p in roster["players"] if p["position"] == "C"][0] == "p02"  # the one who plays inside
+    assert sorted(p["measurables"]["height_in"] for p in roster["players"]) == sorted(heights)
+    assert all(p["measurables"]["weight_lb"] == 2 * p["measurables"]["height_in"] for p in roster["players"])
+    assert spread_sizes(roster, [{"best": 13, "positions": ["C"], "at_least": 5}]) == 0  # nobody left to trade with
+
+
+def test_programs_without_a_starting_center_attract_one(rec_cfg):
+    from basketball_sim.simulation.recruiting.interest import scorer
+
+    def player(position, ovr, pid="x"):
+        return {"id": pid, "position": position, "ratings": {"all": ovr}, "recruiting": {"hometown": "TX"}}
+
+    def needs(center, *players):
+        return recruiting.team_needs(players, 13, rec_cfg["position_targets"], rec_cfg["position_minimums"], center=center)
+
+    small = [player("SG", 70 - i) for i in range(6)] + [player("C", 58)]
+    want, other = needs(True, *small), needs(False, *small)
+    assert want["center_level"] == 66 and other["center_level"] is None
+    assert needs(True, *small, player("C", 67))["center_level"] is None and needs(True)["center_level"] is None
+
+    def pull(prospect):
+        school = {"prestige": 50, "state": "TX", "coach_recruiting": .5}
+        score = scorer(prospect, rec_cfg)
+        return score({**school, "needs": want}) - score({**school, "needs": other})
+
+    cfg = rec_cfg["starting_center"]
+    assert pull(player("C", 70)) == pull(player("C", 66)) == pytest.approx(cfg["weight"])
+    assert pull(player("C", 66 - cfg["close"] / 2)) == pytest.approx(cfg["weight"] / 2)
+    assert pull(player("C", 66 - cfg["close"])) == pull(player("PF", 75)) == 0
+
+    # Their assistants go after one too, but only one
+    options = [(10.0, .5, "PG", "pg"), (8.0, .5, "C", "c1"), (7.9, .5, "C", "c2")]
+    want["positions"] = other["positions"] = dict.fromkeys(want["positions"], 3)
+    assert [c[3] for c in recruiting.pick_for_need(options, want, 2, rec_cfg)] == ["c1", "pg"]
+    assert recruiting.pick_for_need(options, other, 1, rec_cfg)[0][3] == "pg"
+
+    # Once he signs they have what they wanted, until he is gone again
+    signee = player("C", 68)
+    recruiting.sign(want, signee, rec_cfg)
+    assert want["center_level"] is None
+    recruiting.sign(want, signee, rec_cfg, -1)
+    assert want["center_level"] == 66

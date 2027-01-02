@@ -151,6 +151,7 @@ class CBBSeason:
             rosters.update(new)
             apply_current_success(rosters, dl.load_current_success(), self.settings["roster_generation"],
                                   current_success, only=new)
+            cbb_rosters.set_sizes(new, self.membership, self.settings)
             self.store.write_rosters(self.season, new)
         return rosters
 

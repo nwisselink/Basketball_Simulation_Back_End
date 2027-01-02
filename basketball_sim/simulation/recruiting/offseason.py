@@ -205,7 +205,8 @@ def begin_offseason(season, next_season_id, next_membership, prestige, settings,
             "tier": tiers_next.get(t),
             "tier_bonus": tier_value(settings, "recruiting_bonus", tiers_next.get(t)),
             "needs": recruiting.team_needs(roster["players"], roster_size, rec_cfg["position_targets"],
-                                           rec_cfg.get("position_minimums")),
+                                           rec_cfg.get("position_minimums"),
+                                           center=tiers_next.get(t) in rec_cfg["starting_center"]["tiers"]),
         }
     if pool is None:
         open_spots = sum(s["needs"]["open"] for s in schools.values())

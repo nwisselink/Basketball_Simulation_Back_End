@@ -7,6 +7,8 @@ Every recruit weighs the same things, but not the same way (priorities):
     playing_time   he is better than the school's 9th man
     position_need  the school is thin at his position group, and twice that below its minimum
 
+A center who would start also likes a big program without a starting center (recruiting.starting_center).
+
 On top of that come the head coach's recruiting skill, the size of the program (tier_bonus:
 facilities, TV) and taste: every recruit simply likes some schools more than others.
 He only considers 10 to 20 schools (shortlist), and the others can't sign him.
@@ -80,6 +82,7 @@ def scorer(prospect, cfg, transfer_pt_multiplier=1.0):
     group = {"PG": "G", "SG": "G", "C": "C"}.get(position, "F")
     home = prospect["recruiting"]["hometown"]
     history, location, need_weight = (w[k] * likes[k] for k in ("history", "location", "position_need"))
+    center = cfg.get("starting_center") if position == "C" else None
     playing_time = w["playing_time"] * likes["playing_time"] * (transfer_pt_multiplier if prospect.get("portal") else 1.0)
 
     def score(school):
@@ -87,6 +90,8 @@ def scorer(prospect, cfg, transfer_pt_multiplier=1.0):
         out = history * school["prestige"] / 100 + location * closeness(home, school["state"])
         out += playing_time * max(-1.0, min(1.0, (ovr - need["ninth_man"]) / 10))
         out += need_weight * (need["short"][group] + (position in (need.get("missing") or ())))
+        if center and need.get("center_level") is not None:  # all of it at the level of the starters, nothing `close` points below
+            out += center["weight"] * max(0.0, min(1.0, 1 + (ovr - need["center_level"]) / center["close"]))
         out += w["coach_recruiting"] * (school["coach_recruiting"] - 0.5)
         out += w["program_size"] * school.get("tier_bonus", 0.0)
         return out + (w["taste"] * _noise(pid, school["id"]) if "id" in school else 0.0)
