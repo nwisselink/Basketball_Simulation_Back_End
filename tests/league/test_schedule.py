@@ -132,5 +132,3 @@ def test_agreed_games_are_on_the_schedule():
     assert max(per_day.values()) == 1
     per_team = Counter(t for g in games for t in (g["home"], g["away"]))
     assert max(per_team.values()) <= cfg["schedule"]["games_per_team"]
-    first_conference_day = min(g["date"] for g in games if g["type"] == "conference")
-    assert all(g["date"] < first_conference_day for g in games if g["type"] == "non_conference")

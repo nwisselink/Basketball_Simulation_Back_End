@@ -1,6 +1,6 @@
 """Read-only tables about the season for the app."""
 from basketball_sim.simulation.helpers import mean_rating
-from basketball_sim.simulation.league import stats_export
+from basketball_sim.simulation.league import events, stats_export
 from basketball_sim.simulation.media import awards, ratings
 
 RATING_KEYS = ["shooting", "finishing", "ball_handling", "passing", "perimeter_defense",
@@ -108,7 +108,7 @@ class ViewsMixin:
             us, them = (g["home_score"], g["away_score"]) if home else (g["away_score"], g["home_score"])
             opp = g["away"] if home else g["home"]
             rows.append({
-                "date": g.get("date"), "type": g["type"], "round": g.get("round"),
+                "date": g.get("date"), "type": g["type"], "round": g.get("round") or g.get("event_round"), "event": g.get("event_name"),
                 "opponent": self.team_name(opp), "opponent_id": opp,
                 "site": "N" if g["neutral_site"] else ("H" if home else "A"),
                 "result": ("W" if us > them else "L") + (f" ({g['overtimes']}OT)" if g["overtimes"] else ""),
@@ -117,7 +117,7 @@ class ViewsMixin:
         for g in self.season.postseason_games:
             if g["winner"] is None and team in g["teams"]:
                 opp = next((t for t in g["teams"] if t != team), None)
-                rows.append({"date": g["date"], "type": g["stage"], "round": g["round"],
+                rows.append({"date": g["date"], "type": g["stage"], "round": g["round"], "event": None,
                              "opponent": self.team_name(opp) if opp else "TBD", "opponent_id": opp,
                              "site": "N", "result": "", "score": "", "game_index": None})
         if self.season.schedule is not None and not self.season.regular_season_done:
@@ -126,10 +126,14 @@ class ViewsMixin:
                 if g["round"] in remaining and team in (g["home"], g["away"]):
                     home = g["home"] == team
                     opp = g["away"] if home else g["home"]
-                    rows.append({"date": g["date"], "type": g["type"], "round": None,
+                    rows.append({"date": g["date"], "type": g["type"], "round": g.get("event_round"), "event": g.get("event_name"),
                                  "opponent": self.team_name(opp), "opponent_id": opp,
                                  "site": "N" if g["neutral_site"] else ("H" if home else "A"),
                                  "result": "", "score": "", "game_index": None})
+            for day, name in events.undecided(self.season.schedule, team):
+                rows.append({"date": day, "type": "non_conference", "round": None, "event": name, "opponent": "TBD", "opponent_id": None,
+                             "site": "N", "result": "", "score": "", "game_index": None})
+            rows.sort(key=lambda r: r["date"] or "")
         return rows
 
     def box_score(self, game_index):

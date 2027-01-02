@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "mile_high",
+  "season": "2025-26",
+  "program_talent": 59.5,
+  "coach": {
+    "id": "coach_mile_high",
+    "name": "Mile High Head Coach",
+    "tendencies": {
+      "pace": 0.27,
+      "three_point_emphasis": 0.37
+    }
+  },
+  "players": [
+    {
+      "id": "mile_high_2025_01",
+      "first_name": "Pierre",
+      "last_name": "Hamilton",
+      "jersey": 26,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 190
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 70.6,
+        "finishing": 59.6,
+        "ball_handling": 46.1,
+        "passing": 47.6,
+        "perimeter_defense": 82.4,
+        "interior_defense": 53.9,
+        "rebounding": 65.4,
+        "speed": 58.3,
+        "strength": 61.6,
+        "stamina": 55.8
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_02",
+      "first_name": "Stephon",
+      "last_name": "Thompson",
+      "jersey": 31,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 65.5,
+        "finishing": 70.3,
+        "ball_handling": 58.9,
+        "passing": 58.6,
+        "perimeter_defense": 62.4,
+        "interior_defense": 59.9,
+        "rebounding": 64.6,
+        "speed": 72.3,
+        "strength": 64.1,
+        "stamina": 67.3
+      },
+      "potential": 77.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_03",
+      "first_name": "Andre",
+      "last_name": "Alvarez",
+      "jersey": 3,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.0,
+        "finishing": 63.3,
+        "ball_handling": 56.1,
+        "passing": 53.4,
+        "perimeter_defense": 47.1,
+        "interior_defense": 43.6,
+        "rebounding": 61.5,
+        "speed": 58.6,
+        "strength": 53.2,
+        "stamina": 60.3
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_04",
+      "first_name": "Devin",
+      "last_name": "Hicks",
+      "jersey": 5,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.7,
+        "finishing": 60.0,
+        "ball_handling": 53.6,
+        "passing": 55.1,
+        "perimeter_defense": 54.8,
+        "interior_defense": 44.0,
+        "rebounding": 55.2,
+        "speed": 59.9,
+        "strength": 63.0,
+        "stamina": 58.6
+      },
+      "potential": 57.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_05",
+      "first_name": "Stephon",
+      "last_name": "Watson",
+      "jersey": 29,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 56.9,
+        "ball_handling": 53.8,
+        "passing": 62.1,
+        "perimeter_defense": 64.3,
+        "interior_defense": 52.9,
+        "rebounding": 55.9,
+        "speed": 59.7,
+        "strength": 57.6,
+        "stamina": 45.4
+      },
+      "potential": 62.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_06",
+      "first_name": "Gavin",
+      "last_name": "Williams",
+      "jersey": 16,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 67.5,
+        "ball_handling": 56.7,
+        "passing": 60.7,
+        "perimeter_defense": 74.6,
+        "interior_defense": 59.8,
+        "rebounding": 57.2,
+        "speed": 57.0,
+        "strength": 73.6,
+        "stamina": 55.5
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_07",
+      "first_name": "Jake",
+      "last_name": "Ferguson",
+      "jersey": 23,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 190
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 76.8,
+        "finishing": 69.2,
+        "ball_handling": 69.6,
+        "passing": 62.9,
+        "perimeter_defense": 71.2,
+        "interior_defense": 72.0,
+        "rebounding": 54.4,
+        "speed": 64.1,
+        "strength": 64.0,
+        "stamina": 63.0
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_08",
+      "first_name": "Parker",
+      "last_name": "Stevens",
+      "jersey": 27,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 68.9,
+        "ball_handling": 54.0,
+        "passing": 62.8,
+        "perimeter_defense": 60.4,
+        "interior_defense": 60.4,
+        "rebounding": 58.6,
+        "speed": 75.2,
+        "strength": 59.6,
+        "stamina": 63.1
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_09",
+      "first_name": "Blake",
+      "last_name": "Daniels",
+      "jersey": 28,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.7,
+        "finishing": 62.6,
+        "ball_handling": 64.1,
+        "passing": 54.6,
+        "perimeter_defense": 68.3,
+        "interior_defense": 70.7,
+        "rebounding": 72.9,
+        "speed": 70.7,
+        "strength": 62.3,
+        "stamina": 59.2
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_10",
+      "first_name": "Nate",
+      "last_name": "Elliott",
+      "jersey": 22,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.8,
+        "finishing": 67.9,
+        "ball_handling": 79.6,
+        "passing": 72.0,
+        "perimeter_defense": 67.8,
+        "interior_defense": 66.9,
+        "rebounding": 72.0,
+        "speed": 70.4,
+        "strength": 69.3,
+        "stamina": 67.7
+      },
+      "potential": 77.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_11",
+      "first_name": "Ulysses",
+      "last_name": "Ferguson",
+      "jersey": 15,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 71.1,
+        "finishing": 77.9,
+        "ball_handling": 68.4,
+        "passing": 62.5,
+        "perimeter_defense": 67.6,
+        "interior_defense": 64.8,
+        "rebounding": 66.0,
+        "speed": 75.2,
+        "strength": 77.7,
+        "stamina": 76.6
+      },
+      "potential": 79.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_12",
+      "first_name": "Elijah",
+      "last_name": "Wells",
+      "jersey": 24,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 185
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 78.1,
+        "finishing": 83.9,
+        "ball_handling": 71.2,
+        "passing": 68.3,
+        "perimeter_defense": 67.1,
+        "interior_defense": 74.8,
+        "rebounding": 72.6,
+        "speed": 67.7,
+        "strength": 74.2,
+        "stamina": 67.1
+      },
+      "potential": 80.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "mile_high_2025_13",
+      "first_name": "Michael",
+      "last_name": "Harris",
+      "jersey": 10,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 201
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 67.8,
+        "finishing": 63.4,
+        "ball_handling": 60.6,
+        "passing": 63.0,
+        "perimeter_defense": 61.2,
+        "interior_defense": 76.2,
+        "rebounding": 68.3,
+        "speed": 67.3,
+        "strength": 68.0,
+        "stamina": 69.1
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

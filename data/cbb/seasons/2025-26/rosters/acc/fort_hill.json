@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "fort_hill",
+  "season": "2025-26",
+  "program_talent": 65.1,
+  "coach": {
+    "id": "coach_fort_hill",
+    "name": "Fort Hill Head Coach",
+    "tendencies": {
+      "pace": 0.27,
+      "three_point_emphasis": 0.84
+    }
+  },
+  "players": [
+    {
+      "id": "fort_hill_2025_01",
+      "first_name": "Zaire",
+      "last_name": "Patterson",
+      "jersey": 5,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 73.2,
+        "ball_handling": 69.1,
+        "passing": 69.9,
+        "perimeter_defense": 69.4,
+        "interior_defense": 82.7,
+        "rebounding": 80.1,
+        "speed": 59.4,
+        "strength": 57.6,
+        "stamina": 65.1
+      },
+      "potential": 78.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_02",
+      "first_name": "Kendall",
+      "last_name": "Clark",
+      "jersey": 17,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 52.9,
+        "ball_handling": 53.3,
+        "passing": 57.1,
+        "perimeter_defense": 56.8,
+        "interior_defense": 52.1,
+        "rebounding": 60.8,
+        "speed": 53.5,
+        "strength": 53.7,
+        "stamina": 48.9
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_03",
+      "first_name": "Nolan",
+      "last_name": "Kelley",
+      "jersey": 11,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.2,
+        "finishing": 59.6,
+        "ball_handling": 61.5,
+        "passing": 54.3,
+        "perimeter_defense": 59.9,
+        "interior_defense": 63.1,
+        "rebounding": 60.1,
+        "speed": 56.6,
+        "strength": 45.6,
+        "stamina": 52.5
+      },
+      "potential": 64.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_04",
+      "first_name": "Lamar",
+      "last_name": "Gray",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.1,
+        "finishing": 60.8,
+        "ball_handling": 58.0,
+        "passing": 58.6,
+        "perimeter_defense": 51.5,
+        "interior_defense": 60.4,
+        "rebounding": 64.4,
+        "speed": 54.3,
+        "strength": 52.5,
+        "stamina": 65.0
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_05",
+      "first_name": "Jake",
+      "last_name": "Morris",
+      "jersey": 32,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 67.8,
+        "finishing": 74.0,
+        "ball_handling": 76.3,
+        "passing": 77.2,
+        "perimeter_defense": 79.5,
+        "interior_defense": 66.5,
+        "rebounding": 56.8,
+        "speed": 69.7,
+        "strength": 69.0,
+        "stamina": 74.5
+      },
+      "potential": 84.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_06",
+      "first_name": "Parker",
+      "last_name": "White",
+      "jersey": 18,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 184
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.9,
+        "finishing": 59.0,
+        "ball_handling": 66.8,
+        "passing": 60.7,
+        "perimeter_defense": 59.2,
+        "interior_defense": 64.3,
+        "rebounding": 57.6,
+        "speed": 63.2,
+        "strength": 57.2,
+        "stamina": 51.5
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_07",
+      "first_name": "Grant",
+      "last_name": "Morris",
+      "jersey": 28,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.6,
+        "finishing": 77.7,
+        "ball_handling": 82.7,
+        "passing": 88.0,
+        "perimeter_defense": 65.0,
+        "interior_defense": 70.7,
+        "rebounding": 68.2,
+        "speed": 72.5,
+        "strength": 73.6,
+        "stamina": 71.5
+      },
+      "potential": 76.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_08",
+      "first_name": "Miles",
+      "last_name": "Foster",
+      "jersey": 13,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 83.2,
+        "ball_handling": 70.3,
+        "passing": 71.1,
+        "perimeter_defense": 70.8,
+        "interior_defense": 54.6,
+        "rebounding": 60.7,
+        "speed": 65.7,
+        "strength": 77.3,
+        "stamina": 68.6
+      },
+      "potential": 81.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_09",
+      "first_name": "Jamal",
+      "last_name": "Owens",
+      "jersey": 31,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 185
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 60.0,
+        "ball_handling": 76.4,
+        "passing": 64.8,
+        "perimeter_defense": 60.7,
+        "interior_defense": 55.2,
+        "rebounding": 57.2,
+        "speed": 67.7,
+        "strength": 62.4,
+        "stamina": 65.3
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_10",
+      "first_name": "Gerald",
+      "last_name": "Ortiz",
+      "jersey": 29,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 198
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.0,
+        "finishing": 61.7,
+        "ball_handling": 65.6,
+        "passing": 89.4,
+        "perimeter_defense": 65.7,
+        "interior_defense": 63.2,
+        "rebounding": 58.6,
+        "speed": 67.7,
+        "strength": 62.0,
+        "stamina": 68.9
+      },
+      "potential": 85.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_11",
+      "first_name": "Hayden",
+      "last_name": "Knight",
+      "jersey": 22,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.6,
+        "finishing": 58.2,
+        "ball_handling": 59.3,
+        "passing": 69.8,
+        "perimeter_defense": 70.7,
+        "interior_defense": 64.5,
+        "rebounding": 63.5,
+        "speed": 59.3,
+        "strength": 60.9,
+        "stamina": 59.3
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_12",
+      "first_name": "Michael",
+      "last_name": "Nelson",
+      "jersey": 23,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 73.8,
+        "ball_handling": 58.5,
+        "passing": 66.6,
+        "perimeter_defense": 67.9,
+        "interior_defense": 67.0,
+        "rebounding": 60.7,
+        "speed": 70.1,
+        "strength": 59.7,
+        "stamina": 60.7
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "fort_hill_2025_13",
+      "first_name": "Victor",
+      "last_name": "Romero",
+      "jersey": 27,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 183
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 53.4,
+        "finishing": 61.0,
+        "ball_handling": 49.2,
+        "passing": 59.7,
+        "perimeter_defense": 54.9,
+        "interior_defense": 82.0,
+        "rebounding": 68.8,
+        "speed": 61.5,
+        "strength": 61.4,
+        "stamina": 48.6
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

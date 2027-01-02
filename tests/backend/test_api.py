@@ -6,7 +6,7 @@ from backend import games
 from backend import main
 from backend.schemas import NewLiveGame
 
-MATCHUP = {"home": "duke", "away": "kansas", "seed": 7}
+MATCHUP = {"home": "durham", "away": "lawrence", "seed": 7}
 ENGINES = ["simple", "intermediate", "advanced"]
 
 
@@ -27,7 +27,7 @@ def test_teams_use_the_made_up_names_and_have_rosters(client):
     assert [t["overall"] for t in league["teams"]] == sorted((t["overall"] for t in league["teams"]), reverse=True)
     conferences = {c["id"] for c in league["conferences"]}
     assert all(t["conference"] in conferences and len(t["colors"]) == 2 for t in league["teams"])
-    team = client.get("/api/teams/duke").json()
+    team = client.get("/api/teams/durham").json()
     assert team["name"] != "Duke" and len(team["players"]) >= 10
     assert sum(p["minutes"] for p in team["players"]) == pytest.approx(200, abs=2)
     assert client.get("/api/teams/nobody").status_code == 404
@@ -62,7 +62,7 @@ def test_a_series_counts_every_game(client):
 
 
 @pytest.mark.parametrize("path, change", [
-    ("games", {"away": "duke"}), ("games", {"engine": "magic"}), ("games", {"seed": -1}), ("games", {"nuetral": True}),
+    ("games", {"away": "durham"}), ("games", {"engine": "magic"}), ("games", {"seed": -1}), ("games", {"nuetral": True}),
     ("games", {"home_scheme": {"defense": "Sit down"}}), ("games", {"engine": "simple", "home_scheme": {"tempo": "Push"}}),
     ("series", {"games": 100000}), ("live", {"coach": "both"}),
 ])
@@ -142,7 +142,7 @@ def test_pages_come_from_the_build(client, tmp_path, monkeypatch):
     monkeypatch.setattr(main, "DIST", tmp_path)
     assert client.get("/teams").status_code == 404
     (tmp_path / "index.html").write_text("<p>app</p>")
-    assert client.get("/teams/duke").text == client.get("/").text == "<p>app</p>"
+    assert client.get("/teams/durham").text == client.get("/").text == "<p>app</p>"
     assert client.get("/api/nothing").status_code == 404
 
 

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "rogers_park_jesuit",
+  "season": "2025-26",
+  "program_talent": 58.3,
+  "coach": {
+    "id": "coach_rogers_park_jesuit",
+    "name": "Rogers Park Jesuit Head Coach",
+    "tendencies": {
+      "pace": 0.53,
+      "three_point_emphasis": 0.37
+    }
+  },
+  "players": [
+    {
+      "id": "rogers_park_jesuit_2025_01",
+      "first_name": "Zach",
+      "last_name": "Powell",
+      "jersey": 11,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 80.8,
+        "finishing": 77.1,
+        "ball_handling": 73.7,
+        "passing": 71.2,
+        "perimeter_defense": 61.1,
+        "interior_defense": 79.9,
+        "rebounding": 53.5,
+        "speed": 74.7,
+        "strength": 60.3,
+        "stamina": 62.3
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_02",
+      "first_name": "Tariq",
+      "last_name": "Tran",
+      "jersey": 25,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.2,
+        "finishing": 52.7,
+        "ball_handling": 66.2,
+        "passing": 63.0,
+        "perimeter_defense": 69.1,
+        "interior_defense": 54.8,
+        "rebounding": 58.0,
+        "speed": 55.4,
+        "strength": 55.0,
+        "stamina": 54.6
+      },
+      "potential": 74.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_03",
+      "first_name": "Andre",
+      "last_name": "Cole",
+      "jersey": 20,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 74.6,
+        "finishing": 69.7,
+        "ball_handling": 62.0,
+        "passing": 64.5,
+        "perimeter_defense": 59.6,
+        "interior_defense": 69.0,
+        "rebounding": 68.2,
+        "speed": 63.3,
+        "strength": 70.3,
+        "stamina": 61.0
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_04",
+      "first_name": "Sam",
+      "last_name": "Stephens",
+      "jersey": 24,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 46.5,
+        "finishing": 60.5,
+        "ball_handling": 50.3,
+        "passing": 56.3,
+        "perimeter_defense": 77.1,
+        "interior_defense": 57.5,
+        "rebounding": 57.7,
+        "speed": 46.4,
+        "strength": 63.0,
+        "stamina": 51.5
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_05",
+      "first_name": "Garrett",
+      "last_name": "Ndiaye",
+      "jersey": 28,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.5,
+        "finishing": 49.3,
+        "ball_handling": 72.2,
+        "passing": 73.0,
+        "perimeter_defense": 52.3,
+        "interior_defense": 53.1,
+        "rebounding": 49.8,
+        "speed": 39.5,
+        "strength": 65.0,
+        "stamina": 61.8
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_06",
+      "first_name": "Hakeem",
+      "last_name": "Schmidt",
+      "jersey": 31,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 179
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 59.6,
+        "ball_handling": 61.5,
+        "passing": 52.1,
+        "perimeter_defense": 55.4,
+        "interior_defense": 69.8,
+        "rebounding": 61.5,
+        "speed": 50.3,
+        "strength": 57.7,
+        "stamina": 55.8
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_07",
+      "first_name": "Chase",
+      "last_name": "Dixon",
+      "jersey": 34,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 184
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 62.1,
+        "ball_handling": 77.5,
+        "passing": 79.9,
+        "perimeter_defense": 68.1,
+        "interior_defense": 62.2,
+        "rebounding": 68.3,
+        "speed": 55.8,
+        "strength": 62.0,
+        "stamina": 58.9
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_08",
+      "first_name": "Dylan",
+      "last_name": "Evans",
+      "jersey": 12,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 45.6,
+        "finishing": 59.4,
+        "ball_handling": 58.5,
+        "passing": 47.4,
+        "perimeter_defense": 67.7,
+        "interior_defense": 50.0,
+        "rebounding": 53.6,
+        "speed": 53.5,
+        "strength": 53.4,
+        "stamina": 61.2
+      },
+      "potential": 65.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_09",
+      "first_name": "Elijah",
+      "last_name": "Achiuwa",
+      "jersey": 13,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 43.1,
+        "finishing": 51.7,
+        "ball_handling": 49.3,
+        "passing": 51.0,
+        "perimeter_defense": 51.5,
+        "interior_defense": 45.8,
+        "rebounding": 49.1,
+        "speed": 59.3,
+        "strength": 40.1,
+        "stamina": 41.8
+      },
+      "potential": 60.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_10",
+      "first_name": "Blake",
+      "last_name": "King",
+      "jersey": 3,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 54.7,
+        "finishing": 70.9,
+        "ball_handling": 53.7,
+        "passing": 57.8,
+        "perimeter_defense": 53.7,
+        "interior_defense": 60.1,
+        "rebounding": 55.8,
+        "speed": 54.8,
+        "strength": 73.6,
+        "stamina": 51.9
+      },
+      "potential": 66.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_11",
+      "first_name": "Kobe",
+      "last_name": "Powell",
+      "jersey": 15,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 190
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.4,
+        "finishing": 64.9,
+        "ball_handling": 68.1,
+        "passing": 63.1,
+        "perimeter_defense": 67.7,
+        "interior_defense": 64.3,
+        "rebounding": 58.9,
+        "speed": 71.2,
+        "strength": 66.1,
+        "stamina": 71.4
+      },
+      "potential": 77.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_12",
+      "first_name": "Jake",
+      "last_name": "Herrera",
+      "jersey": 23,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 191
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 54.7,
+        "ball_handling": 52.6,
+        "passing": 53.0,
+        "perimeter_defense": 78.5,
+        "interior_defense": 56.6,
+        "rebounding": 65.2,
+        "speed": 63.6,
+        "strength": 62.5,
+        "stamina": 52.2
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rogers_park_jesuit_2025_13",
+      "first_name": "Jalen",
+      "last_name": "Moore",
+      "jersey": 16,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 49.4,
+        "finishing": 70.5,
+        "ball_handling": 59.4,
+        "passing": 57.2,
+        "perimeter_defense": 58.8,
+        "interior_defense": 61.7,
+        "rebounding": 59.5,
+        "speed": 65.3,
+        "strength": 58.6,
+        "stamina": 60.1
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

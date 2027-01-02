@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "morgantown",
+  "season": "2025-26",
+  "program_talent": 63.7,
+  "coach": {
+    "id": "coach_morgantown",
+    "name": "Morgantown Head Coach",
+    "tendencies": {
+      "pace": 0.61,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "morgantown_2025_01",
+      "first_name": "Stephon",
+      "last_name": "Sanders",
+      "jersey": 12,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 78.1,
+        "finishing": 56.3,
+        "ball_handling": 66.9,
+        "passing": 71.3,
+        "perimeter_defense": 54.5,
+        "interior_defense": 56.8,
+        "rebounding": 71.1,
+        "speed": 59.7,
+        "strength": 67.1,
+        "stamina": 64.3
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_02",
+      "first_name": "Marcus",
+      "last_name": "Kennedy",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 86.5,
+        "finishing": 64.3,
+        "ball_handling": 58.7,
+        "passing": 55.4,
+        "perimeter_defense": 69.3,
+        "interior_defense": 68.3,
+        "rebounding": 61.6,
+        "speed": 58.9,
+        "strength": 66.1,
+        "stamina": 62.7
+      },
+      "potential": 73.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_03",
+      "first_name": "Caleb",
+      "last_name": "Stevens",
+      "jersey": 2,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 67.6,
+        "ball_handling": 65.0,
+        "passing": 62.3,
+        "perimeter_defense": 79.6,
+        "interior_defense": 71.1,
+        "rebounding": 57.5,
+        "speed": 60.3,
+        "strength": 56.9,
+        "stamina": 63.8
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_04",
+      "first_name": "Miles",
+      "last_name": "Mitchell",
+      "jersey": 15,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 194
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 79.0,
+        "finishing": 86.3,
+        "ball_handling": 71.5,
+        "passing": 67.4,
+        "perimeter_defense": 84.7,
+        "interior_defense": 72.1,
+        "rebounding": 71.5,
+        "speed": 66.1,
+        "strength": 70.7,
+        "stamina": 74.0
+      },
+      "potential": 81.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_05",
+      "first_name": "Brandon",
+      "last_name": "Russell",
+      "jersey": 11,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 180
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 53.4,
+        "finishing": 65.2,
+        "ball_handling": 62.4,
+        "passing": 58.7,
+        "perimeter_defense": 55.3,
+        "interior_defense": 63.4,
+        "rebounding": 56.3,
+        "speed": 68.2,
+        "strength": 52.1,
+        "stamina": 61.2
+      },
+      "potential": 72.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_06",
+      "first_name": "Oliver",
+      "last_name": "Gordon",
+      "jersey": 27,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 74.1,
+        "finishing": 61.7,
+        "ball_handling": 49.2,
+        "passing": 50.0,
+        "perimeter_defense": 54.7,
+        "interior_defense": 60.2,
+        "rebounding": 59.8,
+        "speed": 50.6,
+        "strength": 47.0,
+        "stamina": 51.6
+      },
+      "potential": 56.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_07",
+      "first_name": "Isaiah",
+      "last_name": "Payne",
+      "jersey": 14,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.9,
+        "finishing": 64.1,
+        "ball_handling": 59.9,
+        "passing": 65.3,
+        "perimeter_defense": 73.6,
+        "interior_defense": 68.7,
+        "rebounding": 72.1,
+        "speed": 71.5,
+        "strength": 75.3,
+        "stamina": 58.5
+      },
+      "potential": 77.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_08",
+      "first_name": "Luke",
+      "last_name": "Woods",
+      "jersey": 16,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 64.8,
+        "ball_handling": 64.3,
+        "passing": 71.4,
+        "perimeter_defense": 73.2,
+        "interior_defense": 66.3,
+        "rebounding": 58.6,
+        "speed": 64.6,
+        "strength": 67.7,
+        "stamina": 64.4
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_09",
+      "first_name": "Ethan",
+      "last_name": "Alvarez",
+      "jersey": 13,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 191
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 77.1,
+        "ball_handling": 77.9,
+        "passing": 84.2,
+        "perimeter_defense": 72.5,
+        "interior_defense": 70.5,
+        "rebounding": 78.2,
+        "speed": 81.2,
+        "strength": 74.9,
+        "stamina": 89.9
+      },
+      "potential": 83.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_10",
+      "first_name": "Jamal",
+      "last_name": "Miller",
+      "jersey": 0,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 201
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 77.4,
+        "finishing": 64.8,
+        "ball_handling": 80.3,
+        "passing": 84.2,
+        "perimeter_defense": 68.3,
+        "interior_defense": 67.4,
+        "rebounding": 71.4,
+        "speed": 64.6,
+        "strength": 63.3,
+        "stamina": 65.3
+      },
+      "potential": 81.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_11",
+      "first_name": "Bennett",
+      "last_name": "Murray",
+      "jersey": 29,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 82.3,
+        "ball_handling": 66.5,
+        "passing": 63.7,
+        "perimeter_defense": 65.0,
+        "interior_defense": 67.5,
+        "rebounding": 69.9,
+        "speed": 84.0,
+        "strength": 60.8,
+        "stamina": 64.2
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_12",
+      "first_name": "Jamal",
+      "last_name": "Cunningham",
+      "jersey": 21,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 192
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.7,
+        "finishing": 79.0,
+        "ball_handling": 66.7,
+        "passing": 65.2,
+        "perimeter_defense": 67.3,
+        "interior_defense": 62.6,
+        "rebounding": 62.3,
+        "speed": 70.0,
+        "strength": 55.9,
+        "stamina": 77.2
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morgantown_2025_13",
+      "first_name": "Femi",
+      "last_name": "Mbaye",
+      "jersey": 25,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 74.4,
+        "finishing": 73.4,
+        "ball_handling": 86.2,
+        "passing": 82.4,
+        "perimeter_defense": 78.1,
+        "interior_defense": 76.5,
+        "rebounding": 68.3,
+        "speed": 75.3,
+        "strength": 80.9,
+        "stamina": 81.6
+      },
+      "potential": 88.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

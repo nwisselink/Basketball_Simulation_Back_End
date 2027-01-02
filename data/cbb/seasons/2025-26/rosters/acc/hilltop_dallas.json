@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "hilltop_dallas",
+  "season": "2025-26",
+  "program_talent": 65.9,
+  "coach": {
+    "id": "coach_hilltop_dallas",
+    "name": "Hilltop Dallas Head Coach",
+    "tendencies": {
+      "pace": 0.54,
+      "three_point_emphasis": 0.62
+    }
+  },
+  "players": [
+    {
+      "id": "hilltop_dallas_2025_01",
+      "first_name": "Jordan",
+      "last_name": "Mason",
+      "jersey": 24,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 190
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 70.6,
+        "finishing": 75.2,
+        "ball_handling": 69.1,
+        "passing": 74.9,
+        "perimeter_defense": 63.6,
+        "interior_defense": 71.5,
+        "rebounding": 66.3,
+        "speed": 69.7,
+        "strength": 74.7,
+        "stamina": 81.9
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_02",
+      "first_name": "Amari",
+      "last_name": "Pierce",
+      "jersey": 27,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 190
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 70.8,
+        "ball_handling": 62.9,
+        "passing": 59.6,
+        "perimeter_defense": 58.7,
+        "interior_defense": 54.5,
+        "rebounding": 55.7,
+        "speed": 59.0,
+        "strength": 56.6,
+        "stamina": 68.2
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_03",
+      "first_name": "Isaiah",
+      "last_name": "Ruiz",
+      "jersey": 18,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 189
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 83.5,
+        "finishing": 74.7,
+        "ball_handling": 64.6,
+        "passing": 59.1,
+        "perimeter_defense": 61.9,
+        "interior_defense": 77.9,
+        "rebounding": 61.0,
+        "speed": 61.6,
+        "strength": 59.1,
+        "stamina": 54.3
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_04",
+      "first_name": "Caleb",
+      "last_name": "Ford",
+      "jersey": 22,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 192
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 80.9,
+        "ball_handling": 69.3,
+        "passing": 67.0,
+        "perimeter_defense": 65.8,
+        "interior_defense": 71.8,
+        "rebounding": 68.6,
+        "speed": 56.7,
+        "strength": 75.5,
+        "stamina": 63.5
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_05",
+      "first_name": "Jabari",
+      "last_name": "Powell",
+      "jersey": 15,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.8,
+        "finishing": 70.6,
+        "ball_handling": 68.2,
+        "passing": 61.3,
+        "perimeter_defense": 71.1,
+        "interior_defense": 68.4,
+        "rebounding": 59.1,
+        "speed": 75.5,
+        "strength": 67.8,
+        "stamina": 59.8
+      },
+      "potential": 77.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_06",
+      "first_name": "Emeka",
+      "last_name": "Gutierrez",
+      "jersey": 26,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 56.4,
+        "finishing": 73.0,
+        "ball_handling": 64.8,
+        "passing": 67.2,
+        "perimeter_defense": 65.9,
+        "interior_defense": 64.0,
+        "rebounding": 69.0,
+        "speed": 79.8,
+        "strength": 65.5,
+        "stamina": 71.1
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_07",
+      "first_name": "Hayden",
+      "last_name": "Green",
+      "jersey": 12,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 63.7,
+        "ball_handling": 65.4,
+        "passing": 81.0,
+        "perimeter_defense": 55.2,
+        "interior_defense": 58.5,
+        "rebounding": 65.9,
+        "speed": 62.9,
+        "strength": 65.4,
+        "stamina": 62.6
+      },
+      "potential": 72.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_08",
+      "first_name": "Zach",
+      "last_name": "Foster",
+      "jersey": 20,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 64.3,
+        "ball_handling": 78.0,
+        "passing": 76.5,
+        "perimeter_defense": 69.3,
+        "interior_defense": 59.8,
+        "rebounding": 71.5,
+        "speed": 55.7,
+        "strength": 64.7,
+        "stamina": 61.2
+      },
+      "potential": 78.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_09",
+      "first_name": "Owen",
+      "last_name": "Ramos",
+      "jersey": 28,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 79.5,
+        "finishing": 81.6,
+        "ball_handling": 75.1,
+        "passing": 65.1,
+        "perimeter_defense": 69.7,
+        "interior_defense": 71.2,
+        "rebounding": 75.6,
+        "speed": 79.8,
+        "strength": 74.3,
+        "stamina": 76.5
+      },
+      "potential": 76.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_10",
+      "first_name": "Nico",
+      "last_name": "Gray",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 54.6,
+        "ball_handling": 60.3,
+        "passing": 54.0,
+        "perimeter_defense": 48.5,
+        "interior_defense": 58.9,
+        "rebounding": 56.8,
+        "speed": 55.6,
+        "strength": 64.5,
+        "stamina": 56.7
+      },
+      "potential": 67.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_11",
+      "first_name": "Anthony",
+      "last_name": "Brown",
+      "jersey": 4,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 200
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 72.5,
+        "finishing": 86.1,
+        "ball_handling": 71.3,
+        "passing": 73.6,
+        "perimeter_defense": 68.8,
+        "interior_defense": 78.8,
+        "rebounding": 65.7,
+        "speed": 91.8,
+        "strength": 62.6,
+        "stamina": 69.0
+      },
+      "potential": 88.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_12",
+      "first_name": "Mekhi",
+      "last_name": "Hoffman",
+      "jersey": 25,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 76.8,
+        "finishing": 74.6,
+        "ball_handling": 75.4,
+        "passing": 72.5,
+        "perimeter_defense": 61.8,
+        "interior_defense": 70.5,
+        "rebounding": 62.5,
+        "speed": 81.6,
+        "strength": 72.4,
+        "stamina": 74.6
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "hilltop_dallas_2025_13",
+      "first_name": "Yves",
+      "last_name": "Hart",
+      "jersey": 19,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 74.4,
+        "finishing": 83.3,
+        "ball_handling": 74.7,
+        "passing": 64.6,
+        "perimeter_defense": 61.1,
+        "interior_defense": 68.5,
+        "rebounding": 70.1,
+        "speed": 72.0,
+        "strength": 79.9,
+        "stamina": 63.0
+      },
+      "potential": 83.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

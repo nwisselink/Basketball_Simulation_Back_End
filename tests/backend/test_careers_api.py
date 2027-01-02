@@ -13,9 +13,9 @@ from basketball_sim.simulation.career import RATING_KEYS, Career
 from basketball_sim.simulation.league import names as league_names
 from tests.conftest import MINI_SEASON, _build_data_dir
 
-ME = "duke"
-PAGES = ["", "/home", "/news", "/live", "/roster", "/development", "/gameplans", "/gameplans/kansas", "/schedule", "/teams/duke",
-         "/teams/kansas", "/standings", "/standings?conference=sec", "/polls", "/brackets", "/conference-polls", "/picks", "/computer", "/next-schedule", "/next-schedule/kansas",
+ME = "durham"
+PAGES = ["", "/home", "/news", "/live", "/roster", "/development", "/gameplans", "/gameplans/lawrence", "/schedule", "/teams/durham",
+         "/teams/lawrence", "/standings", "/standings?conference=sec", "/polls", "/brackets", "/conference-polls", "/picks", "/computer", "/events", "/next-schedule", "/next-schedule/lawrence",
          "/computer?conference=acc", "/postseason", "/team-stats", "/draft", "/history", "/awards", "/players", "/players?team=duke",
          "/leaders/BLK", "/tables/player_seasons", "/tables/games?mine=false", "/tables/team_all_time", "/recruiting", "/settings"]
 LAB = ["overview", "possessions", "floor", "gravity", "advanced", "playbook", "lineups", "matchups", "opponent"]
@@ -73,7 +73,7 @@ def everything(api):
     if out[""]["has_games"]:
         for tab in LAB:
             for ours in (True, False):
-                out[f"{tab} {ours}"] = api("POST", f"/lab/{tab}", {"ours": ours, "opponent": "kansas"})
+                out[f"{tab} {ours}"] = api("POST", f"/lab/{tab}", {"ours": ours, "opponent": "lawrence"})
     return out
 
 
@@ -90,7 +90,7 @@ def keys_in(x):
 
 def test_starting_and_finding_careers(fresh):
     choices = fresh.get("/api/new-career", params={"season": MINI_SEASON}).json()
-    assert {t["id"] for t in choices["teams"]} >= {ME, "kansas"} and list(choices["modes"]) == ["Casual", "Standard", "Advanced", "Full coach"]
+    assert {t["id"] for t in choices["teams"]} >= {ME, "lawrence"} and list(choices["modes"]) == ["Casual", "Standard", "Advanced", "Full coach"]
     assert next(t for t in choices["teams"] if t["id"] == ME)["name"] != "Duke"
     assert fresh.get("/api/careers").json() == []
     api = new(fresh, options={"nil": "off"})
@@ -282,16 +282,16 @@ def test_settings(fresh):
     assert api.get("")["options"]["nil"] == "off" and api.get("")["options"]["development"] == "auto"
     api("GET", "/nil", status=422)
     api("PUT", "/settings/opponents", {"level": "Hard", "planning": 4, "recruiting": 10})
-    api("PUT", "/settings/opponents/kansas", {"planning": 1})
-    api("PUT", "/settings/opponents/duke", {"planning": 1}, 422)
+    api("PUT", "/settings/opponents/lawrence", {"planning": 1})
+    api("PUT", "/settings/opponents/durham", {"planning": 1}, 422)
     api("PUT", "/settings/opponents", {"level": "Hard", "planning": 40, "recruiting": 10}, 422)
     now = api.get("/settings")
-    assert (now["level"], now["now"]) == ("Hard", {"power": 0, "planning": 4, "recruiting": 10}) and now["extra"][0]["id"] == "kansas"
+    assert (now["level"], now["now"]) == ("Hard", {"power": 0, "planning": 4, "recruiting": 10}) and now["extra"][0]["id"] == "lawrence"
     api("DELETE", "/settings/opponents")
     assert not api.get("/settings")["extra"]
     for name, options in now["modes"].items():  # any time, in any order
         api("PATCH", "/settings/options", options)
-        assert api.get("")["mode"] == name and api.get("/teams/kansas")["prepares"] and not api.get("/teams/duke")["prepares"]
+        assert api.get("")["mode"] == name and api.get("/teams/lawrence")["prepares"] and not api.get("/teams/durham")["prepares"]
     api("PATCH", "/settings/options", now["modes"]["Casual"])
     assert api.get("")["mode"] == "Casual"
     names = fresh.get("/api/names").json()
@@ -499,10 +499,27 @@ def test_saves_can_be_kept_somewhere_else(only_files, fresh, isolated_data, tmp_
     assert [c["slug"] for c in fresh.get("/api/careers").json()] == [api.slug] and api.get("/roster")
 
 
+def test_events_and_invitations(fresh):
+    api = new(fresh, team="ann_arbor", options={"nil": "off"})
+    events = api.get("/events")
+    assert events[0]["you"] and {e["kind"] for e in events} == {"bracket", "showcase", "challenge"}
+    bracket = next(e for e in events if e["kind"] == "bracket")
+    assert len(bracket["games"]) == 12 and sum(g["next"] is not None for g in bracket["games"]) == 6
+    asked = [e for e in api.get("/next-schedule")["events"] if not e["set"] and e["kind"] == "bracket"]
+    first, second = asked[0]["id"], asked[1]["id"]
+    assert "You're in" in api("PUT", f"/invitations/{first}", {"yes": True})["text"]
+    assert "You're in" in api("PUT", f"/invitations/{second}", {"yes": True}, 422)["detail"]
+    api("PUT", f"/invitations/{first}", {"yes": False})
+    assert not any(e["answer"] for e in api.get("/next-schedule")["events"] if not e["set"])
+    api("PUT", "/invitations/nothing", {"yes": True}, 422)
+    api("PUT", f"/invitations/{first}", {}, 422)
+
+
 def test_scheduling_next_season(fresh):
     api = new(fresh, options={"nil": "off"})
     page = api.get("/next-schedule")
-    assert page["room"] == 6 and not page["games"] and "team" in page["rows"][0]
+    assert page["room"] == 6 - 2 and page["event_games"] == 2  # a challenge and the Old Guard Classic, every year
+    assert not page["games"] and "team" in page["rows"][0]
     said = {}
     for r in page["rows"][:12]:
         if not r["closed"] and len([x for x in said.values() if x == "success"]) < 2:

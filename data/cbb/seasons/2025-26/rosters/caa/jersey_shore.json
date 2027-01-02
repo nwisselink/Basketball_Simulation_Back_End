@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "jersey_shore",
+  "season": "2025-26",
+  "program_talent": 58.6,
+  "coach": {
+    "id": "coach_jersey_shore",
+    "name": "Jersey Shore Head Coach",
+    "tendencies": {
+      "pace": 0.57,
+      "three_point_emphasis": 0.72
+    }
+  },
+  "players": [
+    {
+      "id": "jersey_shore_2025_01",
+      "first_name": "Ulysses",
+      "last_name": "Ford",
+      "jersey": 10,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 186
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 59.4,
+        "finishing": 53.6,
+        "ball_handling": 52.2,
+        "passing": 53.7,
+        "perimeter_defense": 52.2,
+        "interior_defense": 58.2,
+        "rebounding": 49.4,
+        "speed": 66.1,
+        "strength": 46.0,
+        "stamina": 53.4
+      },
+      "potential": 59.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_02",
+      "first_name": "Yves",
+      "last_name": "Tucker",
+      "jersey": 1,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 186
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.4,
+        "finishing": 62.0,
+        "ball_handling": 47.3,
+        "passing": 48.3,
+        "perimeter_defense": 54.5,
+        "interior_defense": 49.8,
+        "rebounding": 61.8,
+        "speed": 57.6,
+        "strength": 60.3,
+        "stamina": 49.3
+      },
+      "potential": 57.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_03",
+      "first_name": "Ivan",
+      "last_name": "Dunn",
+      "jersey": 23,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 46.0,
+        "finishing": 42.4,
+        "ball_handling": 43.1,
+        "passing": 57.1,
+        "perimeter_defense": 44.2,
+        "interior_defense": 48.1,
+        "rebounding": 54.2,
+        "speed": 39.2,
+        "strength": 47.0,
+        "stamina": 64.6
+      },
+      "potential": 52.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_04",
+      "first_name": "Reid",
+      "last_name": "Sullivan",
+      "jersey": 27,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 68.0,
+        "ball_handling": 65.4,
+        "passing": 58.4,
+        "perimeter_defense": 55.8,
+        "interior_defense": 55.2,
+        "rebounding": 59.3,
+        "speed": 65.2,
+        "strength": 61.2,
+        "stamina": 59.4
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_05",
+      "first_name": "Ulysses",
+      "last_name": "Cooper",
+      "jersey": 22,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 192
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 45.6,
+        "finishing": 51.0,
+        "ball_handling": 52.4,
+        "passing": 51.6,
+        "perimeter_defense": 49.0,
+        "interior_defense": 65.8,
+        "rebounding": 61.1,
+        "speed": 55.2,
+        "strength": 55.7,
+        "stamina": 59.6
+      },
+      "potential": 64.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_06",
+      "first_name": "Cole",
+      "last_name": "Gordon",
+      "jersey": 25,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 68.5,
+        "ball_handling": 49.4,
+        "passing": 57.3,
+        "perimeter_defense": 61.1,
+        "interior_defense": 48.3,
+        "rebounding": 52.7,
+        "speed": 49.0,
+        "strength": 65.2,
+        "stamina": 54.1
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_07",
+      "first_name": "Dante",
+      "last_name": "Taylor",
+      "jersey": 14,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 190
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 47.9,
+        "finishing": 45.2,
+        "ball_handling": 66.0,
+        "passing": 80.4,
+        "perimeter_defense": 59.1,
+        "interior_defense": 53.5,
+        "rebounding": 51.3,
+        "speed": 52.9,
+        "strength": 52.2,
+        "stamina": 56.3
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_08",
+      "first_name": "Ugo",
+      "last_name": "Hicks",
+      "jersey": 15,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 53.2,
+        "finishing": 71.8,
+        "ball_handling": 57.2,
+        "passing": 60.5,
+        "perimeter_defense": 60.0,
+        "interior_defense": 68.5,
+        "rebounding": 50.3,
+        "speed": 74.0,
+        "strength": 56.9,
+        "stamina": 56.0
+      },
+      "potential": 62.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_09",
+      "first_name": "Nate",
+      "last_name": "Peterson",
+      "jersey": 30,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 57.1,
+        "ball_handling": 56.0,
+        "passing": 72.1,
+        "perimeter_defense": 59.1,
+        "interior_defense": 55.0,
+        "rebounding": 58.1,
+        "speed": 56.4,
+        "strength": 58.6,
+        "stamina": 67.7
+      },
+      "potential": 77.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_10",
+      "first_name": "Dante",
+      "last_name": "Henry",
+      "jersey": 19,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 189
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 63.4,
+        "ball_handling": 71.5,
+        "passing": 76.7,
+        "perimeter_defense": 69.4,
+        "interior_defense": 66.9,
+        "rebounding": 65.1,
+        "speed": 78.5,
+        "strength": 63.7,
+        "stamina": 83.4
+      },
+      "potential": 82.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_11",
+      "first_name": "Liam",
+      "last_name": "Meyer",
+      "jersey": 4,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 45.5,
+        "finishing": 71.5,
+        "ball_handling": 53.1,
+        "passing": 50.4,
+        "perimeter_defense": 56.0,
+        "interior_defense": 65.0,
+        "rebounding": 58.2,
+        "speed": 59.0,
+        "strength": 61.8,
+        "stamina": 52.5
+      },
+      "potential": 59.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_12",
+      "first_name": "Wendell",
+      "last_name": "Shaw",
+      "jersey": 29,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 67.0,
+        "ball_handling": 65.9,
+        "passing": 72.6,
+        "perimeter_defense": 94.5,
+        "interior_defense": 74.5,
+        "rebounding": 65.9,
+        "speed": 70.5,
+        "strength": 70.6,
+        "stamina": 74.5
+      },
+      "potential": 77.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_shore_2025_13",
+      "first_name": "Gerald",
+      "last_name": "Foster",
+      "jersey": 5,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 171
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 60.4,
+        "ball_handling": 66.3,
+        "passing": 74.8,
+        "perimeter_defense": 54.4,
+        "interior_defense": 66.9,
+        "rebounding": 55.5,
+        "speed": 66.7,
+        "strength": 61.0,
+        "stamina": 55.7
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "great_bay",
+  "season": "2025-26",
+  "program_talent": 56.3,
+  "coach": {
+    "id": "coach_great_bay",
+    "name": "Great Bay Head Coach",
+    "tendencies": {
+      "pace": 0.4,
+      "three_point_emphasis": 0.38
+    }
+  },
+  "players": [
+    {
+      "id": "great_bay_2025_01",
+      "first_name": "Paolo",
+      "last_name": "Spencer",
+      "jersey": 28,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 39.4,
+        "finishing": 56.1,
+        "ball_handling": 41.0,
+        "passing": 35.6,
+        "perimeter_defense": 38.5,
+        "interior_defense": 46.5,
+        "rebounding": 39.6,
+        "speed": 46.3,
+        "strength": 46.3,
+        "stamina": 40.0
+      },
+      "potential": 47.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_02",
+      "first_name": "Sekou",
+      "last_name": "Tran",
+      "jersey": 32,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 188
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 52.0,
+        "ball_handling": 48.3,
+        "passing": 55.7,
+        "perimeter_defense": 50.7,
+        "interior_defense": 57.0,
+        "rebounding": 56.0,
+        "speed": 55.6,
+        "strength": 49.2,
+        "stamina": 52.1
+      },
+      "potential": 60.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_03",
+      "first_name": "Evan",
+      "last_name": "Spencer",
+      "jersey": 1,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 53.4,
+        "finishing": 47.6,
+        "ball_handling": 59.2,
+        "passing": 62.4,
+        "perimeter_defense": 44.4,
+        "interior_defense": 47.8,
+        "rebounding": 44.4,
+        "speed": 53.5,
+        "strength": 39.7,
+        "stamina": 44.5
+      },
+      "potential": 55.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_04",
+      "first_name": "Gabe",
+      "last_name": "Lewis",
+      "jersey": 27,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 55.7,
+        "ball_handling": 45.7,
+        "passing": 53.8,
+        "perimeter_defense": 66.4,
+        "interior_defense": 43.8,
+        "rebounding": 51.7,
+        "speed": 50.2,
+        "strength": 48.4,
+        "stamina": 51.3
+      },
+      "potential": 58.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_05",
+      "first_name": "Cole",
+      "last_name": "Simmons",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 47.9,
+        "finishing": 56.8,
+        "ball_handling": 49.0,
+        "passing": 58.7,
+        "perimeter_defense": 48.6,
+        "interior_defense": 46.3,
+        "rebounding": 51.9,
+        "speed": 48.1,
+        "strength": 56.4,
+        "stamina": 46.5
+      },
+      "potential": 61.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_06",
+      "first_name": "Drew",
+      "last_name": "Gardner",
+      "jersey": 13,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 49.2,
+        "finishing": 46.1,
+        "ball_handling": 47.9,
+        "passing": 45.1,
+        "perimeter_defense": 48.9,
+        "interior_defense": 50.5,
+        "rebounding": 49.8,
+        "speed": 45.1,
+        "strength": 43.5,
+        "stamina": 36.6
+      },
+      "potential": 58.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_07",
+      "first_name": "Cole",
+      "last_name": "Holmes",
+      "jersey": 17,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 188
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.1,
+        "finishing": 59.4,
+        "ball_handling": 61.1,
+        "passing": 75.6,
+        "perimeter_defense": 66.7,
+        "interior_defense": 57.3,
+        "rebounding": 61.3,
+        "speed": 57.6,
+        "strength": 51.7,
+        "stamina": 67.5
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_08",
+      "first_name": "Evan",
+      "last_name": "Myers",
+      "jersey": 31,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 63.3,
+        "ball_handling": 53.7,
+        "passing": 55.3,
+        "perimeter_defense": 61.2,
+        "interior_defense": 63.2,
+        "rebounding": 44.8,
+        "speed": 54.3,
+        "strength": 61.9,
+        "stamina": 55.4
+      },
+      "potential": 59.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_09",
+      "first_name": "Omari",
+      "last_name": "Diaz",
+      "jersey": 33,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 65.9,
+        "finishing": 61.1,
+        "ball_handling": 55.1,
+        "passing": 70.6,
+        "perimeter_defense": 75.4,
+        "interior_defense": 60.7,
+        "rebounding": 49.1,
+        "speed": 51.5,
+        "strength": 64.0,
+        "stamina": 55.9
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_10",
+      "first_name": "Nico",
+      "last_name": "Mitchell",
+      "jersey": 19,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 55.8,
+        "ball_handling": 47.4,
+        "passing": 57.4,
+        "perimeter_defense": 55.3,
+        "interior_defense": 63.8,
+        "rebounding": 52.9,
+        "speed": 49.7,
+        "strength": 59.7,
+        "stamina": 56.7
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_11",
+      "first_name": "Preston",
+      "last_name": "Martin",
+      "jersey": 14,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 50.7,
+        "finishing": 68.1,
+        "ball_handling": 55.1,
+        "passing": 50.9,
+        "perimeter_defense": 54.9,
+        "interior_defense": 56.6,
+        "rebounding": 56.2,
+        "speed": 67.4,
+        "strength": 61.5,
+        "stamina": 68.7
+      },
+      "potential": 66.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_12",
+      "first_name": "Miles",
+      "last_name": "Turner",
+      "jersey": 29,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 70.0,
+        "ball_handling": 57.6,
+        "passing": 63.2,
+        "perimeter_defense": 57.8,
+        "interior_defense": 68.6,
+        "rebounding": 60.0,
+        "speed": 63.5,
+        "strength": 65.3,
+        "stamina": 55.5
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "great_bay_2025_13",
+      "first_name": "Devin",
+      "last_name": "Snyder",
+      "jersey": 0,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 68.1,
+        "ball_handling": 66.2,
+        "passing": 70.9,
+        "perimeter_defense": 53.4,
+        "interior_defense": 58.9,
+        "rebounding": 54.0,
+        "speed": 62.6,
+        "strength": 64.0,
+        "stamina": 66.3
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

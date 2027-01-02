@@ -91,7 +91,7 @@ def test_any_team_can_be_studied(played):
     c = Career.load(played.store)
     source = dynasty.open_career(c)
     assert source.own == c.team_id and set(source.teams) == set(c.season.teams)
-    for team in list(c.season.teams)[5:8]:
+    for team in [t for t, r in c.season.records.items() if r.games][5:8]:
         d = source.dynasty(team)
         games = d["seasons"][0]["games"]
         assert d["team"] == team and len(games) == len(c.season.records[team].games) == len(lab.tracked(d["seasons"]))

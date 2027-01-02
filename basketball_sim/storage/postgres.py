@@ -31,6 +31,8 @@ STATS = {  # table: (columns, order)
     "games": (stats_export.GAME_COLS, "season, coalesce(date, '9999') collate \"C\", game_id collate \"C\""),
     "awards": (stats_export.AWARD_COLS, "season, place"),
 }
+IDS = {"player_seasons": ("player_id", "team", "transfer_from"), "team_seasons": ("team",),  # columns with the id of a team in them
+       "games": ("game_id", "home", "away", "winner"), "awards": ("player_id", "name", "team")}
 _pool, _lock = None, Lock()
 log = logging.getLogger("uvicorn.error")
 
@@ -232,6 +234,28 @@ class PostgresCareer:
             self._id, self._tables = None, {}
             raise
         self._revision, = saved
+
+    def convert(self, rename, convert):
+        """Other team ids in everything but the save itself. See league/old_ids.py."""
+        with self._changing() as (db, career):
+            for season, kind, data in db.execute("select season, kind, data from sim.season_documents where career_id = %s", [career]).fetchall():
+                db.execute("update sim.season_documents set data = %s where career_id = %s and season = %s and kind = %s",
+                           [_pack(convert(_unpack(data))), career, season, kind])
+            for season, data in db.execute("select season, data from sim.league_seasons where career_id = %s", [career]).fetchall():
+                db.execute("update sim.league_seasons set data = %s where career_id = %s and season = %s", [_pack(convert(_unpack(data))), career, season])
+            games = db.execute("select season, place, home, away, data from sim.league_games where career_id = %s", [career]).fetchall()
+            db.cursor().executemany("update sim.league_games set home = %s, away = %s, data = %s where career_id = %s and season = %s and place = %s", [
+                (rename(home), rename(away), game_format.rename(data, rename), career, season, place) for season, place, home, away, data in games])
+            for table, columns in IDS.items():
+                for column in columns:
+                    names = {"table": sql.Identifier("sim", table), "column": sql.Identifier(column)}
+                    found = [x for x, in db.execute(sql.SQL("select distinct {column} from {table} where career_id = %s and {column} is not null").format(
+                        **names), [career])]
+                    changed = [(x, rename(x)) for x in found if rename(x) != x]
+                    if changed:
+                        db.execute(sql.SQL("update {table} set {column} = new from unnest(%s::text[], %s::text[]) as changed(old, new) "
+                                           "where career_id = %s and {column} = old").format(**names), [*map(list, zip(*changed)), career])
+        self._tables = {}
 
     # -----------------------
     # Seasons

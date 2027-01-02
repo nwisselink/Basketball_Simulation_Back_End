@@ -42,8 +42,8 @@ def test_weight(settings):
     assert [level(full, t) for t in order[::40]] == sorted((level(full, t) for t in order[::40]), reverse=True)
     assert average(full) == pytest.approx(average(base), abs=0.1)
     one = copy.deepcopy(base)
-    apply_current_success(one, data, cfg, weight=1, only=["duke"])
-    assert one["duke"] != base["duke"] and all(one[t] == base[t] for t in base if t != "duke")
+    apply_current_success(one, data, cfg, weight=1, only=["durham"])
+    assert one["durham"] != base["durham"] and all(one[t] == base[t] for t in base if t != "durham")
     with pytest.raises(ValueError):
         apply_current_success(one, data, cfg, weight=2)
 

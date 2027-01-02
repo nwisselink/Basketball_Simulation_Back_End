@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "lincoln_park",
+  "season": "2025-26",
+  "program_talent": 64.2,
+  "coach": {
+    "id": "coach_lincoln_park",
+    "name": "Lincoln Park Head Coach",
+    "tendencies": {
+      "pace": 0.37,
+      "three_point_emphasis": 0.49
+    }
+  },
+  "players": [
+    {
+      "id": "lincoln_park_2025_01",
+      "first_name": "Leon",
+      "last_name": "Patterson",
+      "jersey": 29,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 55.4,
+        "ball_handling": 59.0,
+        "passing": 74.0,
+        "perimeter_defense": 74.1,
+        "interior_defense": 81.7,
+        "rebounding": 68.5,
+        "speed": 73.9,
+        "strength": 61.9,
+        "stamina": 64.8
+      },
+      "potential": 80.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_02",
+      "first_name": "Zaire",
+      "last_name": "Chavez",
+      "jersey": 25,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 186
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 57.0,
+        "finishing": 59.0,
+        "ball_handling": 55.3,
+        "passing": 55.7,
+        "perimeter_defense": 63.6,
+        "interior_defense": 81.1,
+        "rebounding": 65.2,
+        "speed": 52.7,
+        "strength": 53.1,
+        "stamina": 53.6
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_03",
+      "first_name": "Paolo",
+      "last_name": "Collins",
+      "jersey": 0,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 186
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 76.0,
+        "ball_handling": 59.4,
+        "passing": 64.3,
+        "perimeter_defense": 62.3,
+        "interior_defense": 56.7,
+        "rebounding": 58.8,
+        "speed": 63.1,
+        "strength": 48.2,
+        "stamina": 57.0
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_04",
+      "first_name": "Garrett",
+      "last_name": "Walker",
+      "jersey": 21,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 65.9,
+        "finishing": 81.1,
+        "ball_handling": 67.0,
+        "passing": 69.7,
+        "perimeter_defense": 65.1,
+        "interior_defense": 64.4,
+        "rebounding": 64.3,
+        "speed": 70.1,
+        "strength": 69.3,
+        "stamina": 60.4
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_05",
+      "first_name": "Parker",
+      "last_name": "Tucker",
+      "jersey": 20,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 85.2,
+        "finishing": 70.0,
+        "ball_handling": 65.5,
+        "passing": 81.5,
+        "perimeter_defense": 77.6,
+        "interior_defense": 81.1,
+        "rebounding": 73.0,
+        "speed": 73.4,
+        "strength": 62.3,
+        "stamina": 68.5
+      },
+      "potential": 74.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_06",
+      "first_name": "Kobe",
+      "last_name": "Sullivan",
+      "jersey": 1,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 55.6,
+        "ball_handling": 66.3,
+        "passing": 68.8,
+        "perimeter_defense": 59.1,
+        "interior_defense": 57.7,
+        "rebounding": 63.1,
+        "speed": 58.8,
+        "strength": 57.2,
+        "stamina": 65.7
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_07",
+      "first_name": "Hassan",
+      "last_name": "Young",
+      "jersey": 15,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 68.9,
+        "ball_handling": 71.5,
+        "passing": 78.1,
+        "perimeter_defense": 61.9,
+        "interior_defense": 59.5,
+        "rebounding": 56.9,
+        "speed": 58.0,
+        "strength": 57.1,
+        "stamina": 66.0
+      },
+      "potential": 84.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_08",
+      "first_name": "Xavier",
+      "last_name": "Phillips",
+      "jersey": 18,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 52.9,
+        "ball_handling": 63.9,
+        "passing": 61.8,
+        "perimeter_defense": 56.4,
+        "interior_defense": 72.3,
+        "rebounding": 62.2,
+        "speed": 72.7,
+        "strength": 67.1,
+        "stamina": 69.2
+      },
+      "potential": 70.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_09",
+      "first_name": "Lucas",
+      "last_name": "Phillips",
+      "jersey": 4,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.5,
+        "finishing": 83.2,
+        "ball_handling": 58.4,
+        "passing": 65.8,
+        "perimeter_defense": 58.9,
+        "interior_defense": 73.2,
+        "rebounding": 65.3,
+        "speed": 65.7,
+        "strength": 73.3,
+        "stamina": 62.2
+      },
+      "potential": 82.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_10",
+      "first_name": "Nate",
+      "last_name": "Moore",
+      "jersey": 24,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 83.2,
+        "ball_handling": 63.8,
+        "passing": 70.9,
+        "perimeter_defense": 71.2,
+        "interior_defense": 66.8,
+        "rebounding": 72.9,
+        "speed": 71.9,
+        "strength": 85.8,
+        "stamina": 73.0
+      },
+      "potential": 80.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_11",
+      "first_name": "Tanner",
+      "last_name": "Arnold",
+      "jersey": 26,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 66.0,
+        "finishing": 60.9,
+        "ball_handling": 62.1,
+        "passing": 65.3,
+        "perimeter_defense": 60.1,
+        "interior_defense": 72.0,
+        "rebounding": 70.9,
+        "speed": 59.9,
+        "strength": 57.7,
+        "stamina": 63.3
+      },
+      "potential": 74.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_12",
+      "first_name": "Luke",
+      "last_name": "Ramos",
+      "jersey": 33,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 79.2,
+        "finishing": 87.8,
+        "ball_handling": 84.4,
+        "passing": 78.6,
+        "perimeter_defense": 77.1,
+        "interior_defense": 80.0,
+        "rebounding": 74.7,
+        "speed": 84.7,
+        "strength": 78.4,
+        "stamina": 80.7
+      },
+      "potential": 87.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_park_2025_13",
+      "first_name": "Parker",
+      "last_name": "Tran",
+      "jersey": 11,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 185
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.4,
+        "finishing": 62.1,
+        "ball_handling": 49.2,
+        "passing": 65.4,
+        "perimeter_defense": 66.5,
+        "interior_defense": 63.7,
+        "rebounding": 63.0,
+        "speed": 70.9,
+        "strength": 63.7,
+        "stamina": 66.5
+      },
+      "potential": 72.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

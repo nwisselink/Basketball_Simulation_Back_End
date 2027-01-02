@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "stephenville_state",
+  "season": "2025-26",
+  "program_talent": 59.7,
+  "coach": {
+    "id": "coach_stephenville_state",
+    "name": "Stephenville State Head Coach",
+    "tendencies": {
+      "pace": 0.32,
+      "three_point_emphasis": 0.59
+    }
+  },
+  "players": [
+    {
+      "id": "stephenville_state_2025_01",
+      "first_name": "Gabe",
+      "last_name": "Sanders",
+      "jersey": 31,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 199
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 53.8,
+        "finishing": 64.6,
+        "ball_handling": 51.6,
+        "passing": 61.2,
+        "perimeter_defense": 59.1,
+        "interior_defense": 61.5,
+        "rebounding": 56.0,
+        "speed": 70.4,
+        "strength": 66.2,
+        "stamina": 57.4
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_02",
+      "first_name": "Sam",
+      "last_name": "Tucker",
+      "jersey": 5,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 60.6,
+        "ball_handling": 72.0,
+        "passing": 69.7,
+        "perimeter_defense": 58.7,
+        "interior_defense": 57.7,
+        "rebounding": 49.8,
+        "speed": 54.2,
+        "strength": 54.2,
+        "stamina": 58.4
+      },
+      "potential": 63.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_03",
+      "first_name": "Carter",
+      "last_name": "Howard",
+      "jersey": 4,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 48.0,
+        "ball_handling": 42.8,
+        "passing": 43.1,
+        "perimeter_defense": 44.4,
+        "interior_defense": 48.4,
+        "rebounding": 56.8,
+        "speed": 47.4,
+        "strength": 44.8,
+        "stamina": 43.2
+      },
+      "potential": 55.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_04",
+      "first_name": "Kendall",
+      "last_name": "Price",
+      "jersey": 10,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 191
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.4,
+        "finishing": 59.3,
+        "ball_handling": 65.1,
+        "passing": 73.8,
+        "perimeter_defense": 57.9,
+        "interior_defense": 56.6,
+        "rebounding": 54.5,
+        "speed": 47.0,
+        "strength": 54.9,
+        "stamina": 63.2
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_05",
+      "first_name": "Tre",
+      "last_name": "Tucker",
+      "jersey": 21,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.5,
+        "finishing": 58.7,
+        "ball_handling": 61.7,
+        "passing": 75.7,
+        "perimeter_defense": 62.1,
+        "interior_defense": 65.0,
+        "rebounding": 66.1,
+        "speed": 64.3,
+        "strength": 65.3,
+        "stamina": 53.9
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_06",
+      "first_name": "Ivan",
+      "last_name": "Mason",
+      "jersey": 25,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 205
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 53.8,
+        "finishing": 51.1,
+        "ball_handling": 51.9,
+        "passing": 70.6,
+        "perimeter_defense": 54.8,
+        "interior_defense": 49.9,
+        "rebounding": 46.1,
+        "speed": 50.5,
+        "strength": 50.3,
+        "stamina": 57.2
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_07",
+      "first_name": "Ryan",
+      "last_name": "Fernandez",
+      "jersey": 26,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 64.0,
+        "ball_handling": 75.0,
+        "passing": 84.0,
+        "perimeter_defense": 58.8,
+        "interior_defense": 63.7,
+        "rebounding": 69.2,
+        "speed": 63.8,
+        "strength": 66.8,
+        "stamina": 71.7
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_08",
+      "first_name": "Ethan",
+      "last_name": "Cruz",
+      "jersey": 32,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 72.5,
+        "ball_handling": 68.8,
+        "passing": 55.5,
+        "perimeter_defense": 48.1,
+        "interior_defense": 61.2,
+        "rebounding": 54.7,
+        "speed": 68.8,
+        "strength": 54.7,
+        "stamina": 58.3
+      },
+      "potential": 62.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_09",
+      "first_name": "Jordan",
+      "last_name": "Warren",
+      "jersey": 3,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.0,
+        "finishing": 67.0,
+        "ball_handling": 65.7,
+        "passing": 83.6,
+        "perimeter_defense": 70.3,
+        "interior_defense": 64.8,
+        "rebounding": 66.7,
+        "speed": 63.7,
+        "strength": 68.4,
+        "stamina": 71.3
+      },
+      "potential": 81.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_10",
+      "first_name": "Ryan",
+      "last_name": "Okafor",
+      "jersey": 13,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.7,
+        "finishing": 65.3,
+        "ball_handling": 73.4,
+        "passing": 65.5,
+        "perimeter_defense": 59.8,
+        "interior_defense": 47.7,
+        "rebounding": 71.4,
+        "speed": 60.4,
+        "strength": 66.4,
+        "stamina": 68.0
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_11",
+      "first_name": "Wendell",
+      "last_name": "Hayes",
+      "jersey": 33,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.5,
+        "finishing": 62.4,
+        "ball_handling": 53.8,
+        "passing": 52.1,
+        "perimeter_defense": 65.2,
+        "interior_defense": 50.0,
+        "rebounding": 64.8,
+        "speed": 55.9,
+        "strength": 54.2,
+        "stamina": 55.2
+      },
+      "potential": 67.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_12",
+      "first_name": "Nolan",
+      "last_name": "Payne",
+      "jersey": 23,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 68.8,
+        "ball_handling": 64.2,
+        "passing": 55.2,
+        "perimeter_defense": 67.5,
+        "interior_defense": 63.0,
+        "rebounding": 71.0,
+        "speed": 56.1,
+        "strength": 55.9,
+        "stamina": 59.7
+      },
+      "potential": 67.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "stephenville_state_2025_13",
+      "first_name": "Mason",
+      "last_name": "Peters",
+      "jersey": 19,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.7,
+        "finishing": 59.0,
+        "ball_handling": 62.4,
+        "passing": 55.9,
+        "perimeter_defense": 57.5,
+        "interior_defense": 73.3,
+        "rebounding": 65.8,
+        "speed": 56.6,
+        "strength": 63.2,
+        "stamina": 58.3
+      },
+      "potential": 73.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

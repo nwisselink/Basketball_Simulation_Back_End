@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "lakefront",
+  "season": "2025-26",
+  "program_talent": 57.4,
+  "coach": {
+    "id": "coach_lakefront",
+    "name": "Lakefront Head Coach",
+    "tendencies": {
+      "pace": 0.2,
+      "three_point_emphasis": 0.78
+    }
+  },
+  "players": [
+    {
+      "id": "lakefront_2025_01",
+      "first_name": "Brandon",
+      "last_name": "Cole",
+      "jersey": 33,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 52.8,
+        "finishing": 49.2,
+        "ball_handling": 62.0,
+        "passing": 50.8,
+        "perimeter_defense": 60.3,
+        "interior_defense": 51.8,
+        "rebounding": 56.9,
+        "speed": 49.2,
+        "strength": 57.4,
+        "stamina": 46.2
+      },
+      "potential": 60.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_02",
+      "first_name": "Cedric",
+      "last_name": "Moore",
+      "jersey": 29,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 45.1,
+        "finishing": 56.9,
+        "ball_handling": 60.9,
+        "passing": 58.9,
+        "perimeter_defense": 78.1,
+        "interior_defense": 54.8,
+        "rebounding": 60.8,
+        "speed": 66.0,
+        "strength": 51.6,
+        "stamina": 58.0
+      },
+      "potential": 64.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_03",
+      "first_name": "Wendell",
+      "last_name": "Diaz",
+      "jersey": 3,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 204
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 80.3,
+        "finishing": 63.0,
+        "ball_handling": 70.4,
+        "passing": 61.7,
+        "perimeter_defense": 64.2,
+        "interior_defense": 73.7,
+        "rebounding": 70.8,
+        "speed": 66.6,
+        "strength": 62.2,
+        "stamina": 69.2
+      },
+      "potential": 79.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_04",
+      "first_name": "Wesley",
+      "last_name": "White",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 71.4,
+        "finishing": 56.2,
+        "ball_handling": 55.9,
+        "passing": 60.4,
+        "perimeter_defense": 58.8,
+        "interior_defense": 55.5,
+        "rebounding": 57.8,
+        "speed": 57.4,
+        "strength": 51.9,
+        "stamina": 45.9
+      },
+      "potential": 68.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_05",
+      "first_name": "Hakeem",
+      "last_name": "Owens",
+      "jersey": 11,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 43.7,
+        "finishing": 54.6,
+        "ball_handling": 48.4,
+        "passing": 55.5,
+        "perimeter_defense": 53.7,
+        "interior_defense": 52.3,
+        "rebounding": 52.8,
+        "speed": 61.6,
+        "strength": 56.3,
+        "stamina": 51.7
+      },
+      "potential": 60.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_06",
+      "first_name": "Wendell",
+      "last_name": "Holmes",
+      "jersey": 1,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 54.7,
+        "ball_handling": 53.1,
+        "passing": 48.0,
+        "perimeter_defense": 61.2,
+        "interior_defense": 49.2,
+        "rebounding": 48.1,
+        "speed": 52.3,
+        "strength": 48.8,
+        "stamina": 51.8
+      },
+      "potential": 65.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_07",
+      "first_name": "Walker",
+      "last_name": "Burns",
+      "jersey": 22,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 87.7,
+        "finishing": 64.2,
+        "ball_handling": 62.9,
+        "passing": 58.7,
+        "perimeter_defense": 57.0,
+        "interior_defense": 65.8,
+        "rebounding": 55.1,
+        "speed": 60.4,
+        "strength": 59.1,
+        "stamina": 62.4
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_08",
+      "first_name": "Jake",
+      "last_name": "Ellis",
+      "jersey": 5,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.5,
+        "finishing": 51.9,
+        "ball_handling": 52.6,
+        "passing": 61.8,
+        "perimeter_defense": 70.2,
+        "interior_defense": 57.2,
+        "rebounding": 58.5,
+        "speed": 55.8,
+        "strength": 52.8,
+        "stamina": 56.7
+      },
+      "potential": 63.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_09",
+      "first_name": "Dante",
+      "last_name": "Rice",
+      "jersey": 27,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.3,
+        "finishing": 65.1,
+        "ball_handling": 59.2,
+        "passing": 53.8,
+        "perimeter_defense": 55.9,
+        "interior_defense": 59.6,
+        "rebounding": 49.0,
+        "speed": 54.5,
+        "strength": 54.9,
+        "stamina": 53.7
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_10",
+      "first_name": "Rodney",
+      "last_name": "Bryant",
+      "jersey": 21,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 203
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 74.5,
+        "ball_handling": 65.6,
+        "passing": 52.5,
+        "perimeter_defense": 58.0,
+        "interior_defense": 60.1,
+        "rebounding": 60.6,
+        "speed": 70.6,
+        "strength": 61.1,
+        "stamina": 55.8
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_11",
+      "first_name": "Tyler",
+      "last_name": "Jackson",
+      "jersey": 32,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 74.3,
+        "ball_handling": 59.3,
+        "passing": 50.6,
+        "perimeter_defense": 53.1,
+        "interior_defense": 50.3,
+        "rebounding": 54.1,
+        "speed": 45.2,
+        "strength": 72.3,
+        "stamina": 55.4
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_12",
+      "first_name": "Reggie",
+      "last_name": "Green",
+      "jersey": 13,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 77.0,
+        "ball_handling": 75.4,
+        "passing": 92.1,
+        "perimeter_defense": 76.0,
+        "interior_defense": 66.7,
+        "rebounding": 66.1,
+        "speed": 68.1,
+        "strength": 67.5,
+        "stamina": 67.5
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lakefront_2025_13",
+      "first_name": "Noah",
+      "last_name": "Moreno",
+      "jersey": 30,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 81.9,
+        "ball_handling": 56.6,
+        "passing": 61.9,
+        "perimeter_defense": 65.5,
+        "interior_defense": 63.5,
+        "rebounding": 69.6,
+        "speed": 67.2,
+        "strength": 66.4,
+        "stamina": 70.0
+      },
+      "potential": 73.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -79,13 +79,31 @@ def test_starting_careers_is_limited(isolated_data, monkeypatch):
     monkeypatch.setattr(career_actions, "create", lambda body, owner: {"slug": body.name})
     client = TestClient(main.app)
 
-    def start(name, team="duke"):
+    def start(name, team="durham"):
         return client.post("/api/careers", json={"name": name, "team": team, "season": "2030-31"})
 
     assert start("wrong", "nobody").status_code == 422  # doesn't count
     assert [start(n).status_code for n in ("one", "two", "three")] == [200, 200, 429]
     r = start("four")
     assert "Try again in 60 minutes" in r.json()["detail"] and int(r.headers["retry-after"]) > 3500
+
+
+def test_simulating_is_limited(monkeypatch):
+    monkeypatch.setattr(limits, "one_game", Limit(2, 60, "A lot of games."))
+    monkeypatch.setattr(limits, "one_series", Limit(1, 60, "A lot of series."))
+    client = TestClient(main.app)
+    home, away = (t["id"] for t in client.get("/api/teams").json()["teams"][:2])
+    match = {"home": home, "away": away, "engine": "simple"}
+    assert client.post("/api/games", json={**match, "home": "nobody"}).status_code in (404, 422)  # doesn't count
+    assert client.post("/api/games", json={**match, "engine": "nothing"}).status_code == 422
+    assert client.post("/api/games", json=match).status_code == 200
+    assert client.post("/api/live", json=match).status_code == 201
+    for path in ("games", "live", "careers/mine/play", "careers/mine/live", "careers/mine/plays/practice", "careers/mine/defenses/practice",
+                 "careers/mine/gameplans/durham/test"):
+        r = client.post(f"/api/{path}", json=match)
+        assert r.status_code == 429 and "Try again in 1 minute." in r.json()["detail"], path
+    assert [client.post("/api/series", json={**match, "games": 2}).status_code for _ in range(2)] == [200, 429]
+    assert client.get("/api/teams").status_code == 200  # looking around goes on
 
 
 def test_the_server_only_does_so_much_at_once():

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "reno",
+  "season": "2025-26",
+  "program_talent": 59.3,
+  "coach": {
+    "id": "coach_reno",
+    "name": "Reno Head Coach",
+    "tendencies": {
+      "pace": 0.71,
+      "three_point_emphasis": 0.73
+    }
+  },
+  "players": [
+    {
+      "id": "reno_2025_01",
+      "first_name": "Hakeem",
+      "last_name": "Young",
+      "jersey": 16,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 69.3,
+        "finishing": 47.3,
+        "ball_handling": 63.2,
+        "passing": 43.4,
+        "perimeter_defense": 52.5,
+        "interior_defense": 48.4,
+        "rebounding": 54.3,
+        "speed": 56.0,
+        "strength": 52.3,
+        "stamina": 37.8
+      },
+      "potential": 61.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_02",
+      "first_name": "Nate",
+      "last_name": "Murphy",
+      "jersey": 15,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.3,
+        "finishing": 69.2,
+        "ball_handling": 61.9,
+        "passing": 55.6,
+        "perimeter_defense": 61.1,
+        "interior_defense": 63.8,
+        "rebounding": 59.3,
+        "speed": 70.1,
+        "strength": 60.5,
+        "stamina": 50.2
+      },
+      "potential": 68.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_03",
+      "first_name": "Tariq",
+      "last_name": "Morris",
+      "jersey": 17,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 71.7,
+        "finishing": 59.9,
+        "ball_handling": 62.0,
+        "passing": 56.0,
+        "perimeter_defense": 58.9,
+        "interior_defense": 65.6,
+        "rebounding": 50.1,
+        "speed": 54.6,
+        "strength": 47.4,
+        "stamina": 48.1
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_04",
+      "first_name": "Liam",
+      "last_name": "Grant",
+      "jersey": 27,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 200
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 59.7,
+        "finishing": 53.5,
+        "ball_handling": 70.5,
+        "passing": 68.6,
+        "perimeter_defense": 57.2,
+        "interior_defense": 55.7,
+        "rebounding": 54.4,
+        "speed": 64.2,
+        "strength": 52.9,
+        "stamina": 51.0
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_05",
+      "first_name": "Cameron",
+      "last_name": "Ryan",
+      "jersey": 0,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 189
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 51.1,
+        "finishing": 72.5,
+        "ball_handling": 61.3,
+        "passing": 51.0,
+        "perimeter_defense": 55.3,
+        "interior_defense": 51.6,
+        "rebounding": 51.2,
+        "speed": 58.6,
+        "strength": 52.9,
+        "stamina": 48.5
+      },
+      "potential": 63.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_06",
+      "first_name": "Terrence",
+      "last_name": "Hicks",
+      "jersey": 18,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 74.5,
+        "finishing": 66.0,
+        "ball_handling": 67.8,
+        "passing": 86.6,
+        "perimeter_defense": 73.9,
+        "interior_defense": 68.3,
+        "rebounding": 66.4,
+        "speed": 72.9,
+        "strength": 72.0,
+        "stamina": 67.2
+      },
+      "potential": 78.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_07",
+      "first_name": "Hassan",
+      "last_name": "Traore",
+      "jersey": 33,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 66.2,
+        "finishing": 79.4,
+        "ball_handling": 63.5,
+        "passing": 63.5,
+        "perimeter_defense": 66.2,
+        "interior_defense": 67.8,
+        "rebounding": 65.2,
+        "speed": 64.4,
+        "strength": 72.0,
+        "stamina": 74.8
+      },
+      "potential": 77.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_08",
+      "first_name": "Eli",
+      "last_name": "Knight",
+      "jersey": 21,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.9,
+        "finishing": 60.2,
+        "ball_handling": 58.6,
+        "passing": 49.3,
+        "perimeter_defense": 68.9,
+        "interior_defense": 62.0,
+        "rebounding": 64.6,
+        "speed": 55.6,
+        "strength": 53.8,
+        "stamina": 59.7
+      },
+      "potential": 67.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_09",
+      "first_name": "Miles",
+      "last_name": "Johnson",
+      "jersey": 31,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 78.7,
+        "ball_handling": 69.4,
+        "passing": 76.5,
+        "perimeter_defense": 60.8,
+        "interior_defense": 68.0,
+        "rebounding": 71.8,
+        "speed": 59.4,
+        "strength": 83.2,
+        "stamina": 68.6
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_10",
+      "first_name": "Logan",
+      "last_name": "Tucker",
+      "jersey": 3,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 183
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 74.1,
+        "ball_handling": 62.5,
+        "passing": 62.6,
+        "perimeter_defense": 51.3,
+        "interior_defense": 51.8,
+        "rebounding": 55.2,
+        "speed": 60.7,
+        "strength": 59.3,
+        "stamina": 50.4
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_11",
+      "first_name": "Dylan",
+      "last_name": "Gutierrez",
+      "jersey": 1,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 70.5,
+        "ball_handling": 83.0,
+        "passing": 83.8,
+        "perimeter_defense": 62.0,
+        "interior_defense": 58.3,
+        "rebounding": 63.8,
+        "speed": 63.1,
+        "strength": 57.7,
+        "stamina": 60.0
+      },
+      "potential": 79.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_12",
+      "first_name": "Omari",
+      "last_name": "King",
+      "jersey": 28,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 185
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 72.5,
+        "ball_handling": 68.5,
+        "passing": 62.7,
+        "perimeter_defense": 59.1,
+        "interior_defense": 63.4,
+        "rebounding": 70.1,
+        "speed": 75.8,
+        "strength": 73.8,
+        "stamina": 69.1
+      },
+      "potential": 77.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "reno_2025_13",
+      "first_name": "Tyler",
+      "last_name": "Parker",
+      "jersey": 26,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.0,
+        "finishing": 65.3,
+        "ball_handling": 69.5,
+        "passing": 79.3,
+        "perimeter_defense": 73.7,
+        "interior_defense": 71.9,
+        "rebounding": 69.7,
+        "speed": 64.1,
+        "strength": 62.6,
+        "stamina": 72.8
+      },
+      "potential": 80.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

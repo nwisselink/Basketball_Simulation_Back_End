@@ -1,4 +1,4 @@
-"""Training, better and worse developers, and the NBA Draft in a career."""
+"""Training, better and worse developers, and the Pro Basketball Draft in a career."""
 import statistics
 
 import pytest
@@ -94,7 +94,7 @@ def test_players_leave_for_the_draft(isolated_data):
     left = {p["id"] for r in st["rosters_next"].values() for p in r["players"]} | {p["id"] for p in st["entrants"]}
     assert not left & gone
     column = c.media.columns[-1]
-    assert column["title"].endswith("NBA Draft") and column["items"][0]["headline"].startswith(entry["picks"][0]["name"])
+    assert column["title"].endswith("Pro Basketball Draft") and column["items"][0]["headline"].startswith(entry["picks"][0]["name"])
     assert sum(r["picks"] for r in c.draft_table()) == 60
     ratings = dict(c.program_development)
     report = c.finish_offseason()

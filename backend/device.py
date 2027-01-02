@@ -20,6 +20,7 @@ DATA = ("conferences/conferences.json", "league_names/default.json", "rules/ncaa
 def bundle():
     """The zip file, as bytes."""
     root, out = Path(__file__).resolve().parents[1], io.BytesIO()
+    names = dl.load_default_names()  # the made-up ones, in every file
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for path in [*(root / "backend" / f"{name}.py" for name in CODE), *sorted((root / "basketball_sim").rglob("*.py"))]:
             if path.name == "postgres.py":
@@ -27,8 +28,13 @@ def bundle():
             z.write(path, path.relative_to(root).as_posix())
         for pattern in DATA:
             for path in sorted(dl.CBB_DIR.glob(pattern)):
+                data = json.loads(path.read_text("utf-8"))
+                if path.name in ("teams.json", "conferences.json") and path.parent.name == path.stem:
+                    for x in data[path.stem]:
+                        x.update(names[path.stem][x["id"]])
+                        x.pop("full_name", None)
                 z.writestr(f"data/cbb/{path.relative_to(dl.CBB_DIR).as_posix()}",
-                           json.dumps(json.loads(path.read_text("utf-8")), ensure_ascii=False, separators=(",", ":")))
+                           json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     return out.getvalue()
 
 

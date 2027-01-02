@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "pearl_river_state",
+  "season": "2025-26",
+  "program_talent": 55.5,
+  "coach": {
+    "id": "coach_pearl_river_state",
+    "name": "Pearl River State Head Coach",
+    "tendencies": {
+      "pace": 0.19,
+      "three_point_emphasis": 0.49
+    }
+  },
+  "players": [
+    {
+      "id": "pearl_river_state_2025_01",
+      "first_name": "Tre",
+      "last_name": "Dixon",
+      "jersey": 0,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 60.2,
+        "ball_handling": 73.3,
+        "passing": 86.0,
+        "perimeter_defense": 55.8,
+        "interior_defense": 50.9,
+        "rebounding": 53.3,
+        "speed": 64.6,
+        "strength": 59.6,
+        "stamina": 70.9
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_02",
+      "first_name": "Bryce",
+      "last_name": "Gutierrez",
+      "jersey": 16,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 42.5,
+        "finishing": 46.8,
+        "ball_handling": 48.1,
+        "passing": 52.6,
+        "perimeter_defense": 43.1,
+        "interior_defense": 44.4,
+        "rebounding": 46.1,
+        "speed": 35.8,
+        "strength": 47.1,
+        "stamina": 49.3
+      },
+      "potential": 53.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_03",
+      "first_name": "Evan",
+      "last_name": "Murray",
+      "jersey": 34,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 185
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.4,
+        "finishing": 41.5,
+        "ball_handling": 56.2,
+        "passing": 52.0,
+        "perimeter_defense": 47.2,
+        "interior_defense": 44.6,
+        "rebounding": 53.7,
+        "speed": 47.0,
+        "strength": 52.2,
+        "stamina": 49.6
+      },
+      "potential": 57.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_04",
+      "first_name": "Josiah",
+      "last_name": "Spencer",
+      "jersey": 19,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 59.3,
+        "ball_handling": 60.7,
+        "passing": 64.1,
+        "perimeter_defense": 70.1,
+        "interior_defense": 55.8,
+        "rebounding": 57.6,
+        "speed": 58.0,
+        "strength": 71.3,
+        "stamina": 56.8
+      },
+      "potential": 74.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_05",
+      "first_name": "Garrett",
+      "last_name": "Grant",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 186
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.9,
+        "finishing": 54.9,
+        "ball_handling": 47.1,
+        "passing": 52.2,
+        "perimeter_defense": 61.6,
+        "interior_defense": 64.2,
+        "rebounding": 58.6,
+        "speed": 58.6,
+        "strength": 52.5,
+        "stamina": 55.5
+      },
+      "potential": 70.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_06",
+      "first_name": "Kobe",
+      "last_name": "Kim",
+      "jersey": 5,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 199
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 62.2,
+        "finishing": 55.5,
+        "ball_handling": 55.6,
+        "passing": 59.3,
+        "perimeter_defense": 67.5,
+        "interior_defense": 50.2,
+        "rebounding": 47.8,
+        "speed": 51.5,
+        "strength": 65.8,
+        "stamina": 59.5
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_07",
+      "first_name": "Bilal",
+      "last_name": "Simmons",
+      "jersey": 31,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 50.3,
+        "ball_handling": 60.3,
+        "passing": 53.2,
+        "perimeter_defense": 61.2,
+        "interior_defense": 57.9,
+        "rebounding": 51.2,
+        "speed": 58.3,
+        "strength": 47.8,
+        "stamina": 62.4
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_08",
+      "first_name": "Zion",
+      "last_name": "Brooks",
+      "jersey": 2,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 59.6,
+        "ball_handling": 40.8,
+        "passing": 47.5,
+        "perimeter_defense": 63.0,
+        "interior_defense": 51.1,
+        "rebounding": 51.4,
+        "speed": 53.1,
+        "strength": 45.4,
+        "stamina": 52.6
+      },
+      "potential": 61.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_09",
+      "first_name": "Gabe",
+      "last_name": "Clark",
+      "jersey": 26,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.7,
+        "finishing": 56.6,
+        "ball_handling": 48.8,
+        "passing": 65.8,
+        "perimeter_defense": 41.0,
+        "interior_defense": 44.8,
+        "rebounding": 58.2,
+        "speed": 61.7,
+        "strength": 44.4,
+        "stamina": 58.5
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_10",
+      "first_name": "Rashad",
+      "last_name": "Miller",
+      "jersey": 33,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 65.1,
+        "finishing": 49.0,
+        "ball_handling": 66.8,
+        "passing": 82.4,
+        "perimeter_defense": 58.0,
+        "interior_defense": 67.4,
+        "rebounding": 60.4,
+        "speed": 59.6,
+        "strength": 60.4,
+        "stamina": 60.0
+      },
+      "potential": 73.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_11",
+      "first_name": "Kendall",
+      "last_name": "Arnold",
+      "jersey": 12,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 183
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.9,
+        "finishing": 56.9,
+        "ball_handling": 58.0,
+        "passing": 58.8,
+        "perimeter_defense": 54.1,
+        "interior_defense": 51.8,
+        "rebounding": 50.6,
+        "speed": 51.3,
+        "strength": 54.6,
+        "stamina": 49.9
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_12",
+      "first_name": "Paolo",
+      "last_name": "Thompson",
+      "jersey": 25,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 61.6,
+        "finishing": 55.6,
+        "ball_handling": 61.7,
+        "passing": 69.6,
+        "perimeter_defense": 79.0,
+        "interior_defense": 58.6,
+        "rebounding": 64.4,
+        "speed": 57.8,
+        "strength": 64.2,
+        "stamina": 57.3
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pearl_river_state_2025_13",
+      "first_name": "Blake",
+      "last_name": "Tucker",
+      "jersey": 14,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 48.8,
+        "finishing": 68.3,
+        "ball_handling": 59.1,
+        "passing": 55.1,
+        "perimeter_defense": 63.4,
+        "interior_defense": 50.6,
+        "rebounding": 45.0,
+        "speed": 53.7,
+        "strength": 70.3,
+        "stamina": 58.9
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

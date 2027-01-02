@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "macomb",
+  "season": "2025-26",
+  "program_talent": 56.6,
+  "coach": {
+    "id": "coach_macomb",
+    "name": "Macomb Head Coach",
+    "tendencies": {
+      "pace": 0.51,
+      "three_point_emphasis": 0.44
+    }
+  },
+  "players": [
+    {
+      "id": "macomb_2025_01",
+      "first_name": "Jalen",
+      "last_name": "Okoro",
+      "jersey": 12,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 180
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.1,
+        "finishing": 56.3,
+        "ball_handling": 66.5,
+        "passing": 58.2,
+        "perimeter_defense": 58.1,
+        "interior_defense": 49.4,
+        "rebounding": 53.0,
+        "speed": 52.2,
+        "strength": 49.0,
+        "stamina": 57.2
+      },
+      "potential": 63.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_02",
+      "first_name": "Collin",
+      "last_name": "Traore",
+      "jersey": 10,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.7,
+        "finishing": 49.8,
+        "ball_handling": 80.1,
+        "passing": 78.3,
+        "perimeter_defense": 65.7,
+        "interior_defense": 64.8,
+        "rebounding": 62.0,
+        "speed": 70.2,
+        "strength": 57.4,
+        "stamina": 61.6
+      },
+      "potential": 77.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_03",
+      "first_name": "Rodney",
+      "last_name": "Mason",
+      "jersey": 1,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 50.3,
+        "finishing": 46.9,
+        "ball_handling": 56.3,
+        "passing": 56.7,
+        "perimeter_defense": 70.1,
+        "interior_defense": 41.5,
+        "rebounding": 51.0,
+        "speed": 51.5,
+        "strength": 49.1,
+        "stamina": 47.1
+      },
+      "potential": 63.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_04",
+      "first_name": "Riley",
+      "last_name": "Phillips",
+      "jersey": 18,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 46.3,
+        "finishing": 47.6,
+        "ball_handling": 61.1,
+        "passing": 69.8,
+        "perimeter_defense": 47.4,
+        "interior_defense": 47.3,
+        "rebounding": 43.8,
+        "speed": 49.7,
+        "strength": 47.8,
+        "stamina": 45.2
+      },
+      "potential": 55.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_05",
+      "first_name": "Hakeem",
+      "last_name": "Campbell",
+      "jersey": 34,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 78.7,
+        "finishing": 53.2,
+        "ball_handling": 51.8,
+        "passing": 69.9,
+        "perimeter_defense": 64.2,
+        "interior_defense": 70.1,
+        "rebounding": 62.0,
+        "speed": 66.2,
+        "strength": 61.7,
+        "stamina": 67.7
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_06",
+      "first_name": "Marcus",
+      "last_name": "Nichols",
+      "jersey": 0,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 74.9,
+        "ball_handling": 49.2,
+        "passing": 60.9,
+        "perimeter_defense": 53.2,
+        "interior_defense": 46.6,
+        "rebounding": 53.4,
+        "speed": 44.7,
+        "strength": 64.0,
+        "stamina": 51.1
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_07",
+      "first_name": "Jaden",
+      "last_name": "Ross",
+      "jersey": 28,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 192
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 77.2,
+        "ball_handling": 64.1,
+        "passing": 62.7,
+        "perimeter_defense": 55.3,
+        "interior_defense": 68.9,
+        "rebounding": 66.8,
+        "speed": 65.3,
+        "strength": 66.5,
+        "stamina": 57.8
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_08",
+      "first_name": "Kobe",
+      "last_name": "Castro",
+      "jersey": 3,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 51.2,
+        "finishing": 55.4,
+        "ball_handling": 72.4,
+        "passing": 72.2,
+        "perimeter_defense": 56.4,
+        "interior_defense": 53.6,
+        "rebounding": 47.3,
+        "speed": 45.3,
+        "strength": 59.0,
+        "stamina": 55.4
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_09",
+      "first_name": "Jamal",
+      "last_name": "Castillo",
+      "jersey": 4,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 199
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.6,
+        "finishing": 52.8,
+        "ball_handling": 47.8,
+        "passing": 70.6,
+        "perimeter_defense": 63.8,
+        "interior_defense": 68.8,
+        "rebounding": 53.4,
+        "speed": 62.3,
+        "strength": 72.7,
+        "stamina": 67.6
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_10",
+      "first_name": "Quinn",
+      "last_name": "Baker",
+      "jersey": 23,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 199
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 61.8,
+        "ball_handling": 62.0,
+        "passing": 74.4,
+        "perimeter_defense": 67.7,
+        "interior_defense": 61.1,
+        "rebounding": 65.6,
+        "speed": 56.7,
+        "strength": 57.8,
+        "stamina": 79.9
+      },
+      "potential": 71.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_11",
+      "first_name": "Tyrese",
+      "last_name": "Hayes",
+      "jersey": 11,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 52.4,
+        "finishing": 84.7,
+        "ball_handling": 70.5,
+        "passing": 63.1,
+        "perimeter_defense": 67.4,
+        "interior_defense": 64.7,
+        "rebounding": 59.5,
+        "speed": 64.3,
+        "strength": 75.1,
+        "stamina": 67.4
+      },
+      "potential": 74.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_12",
+      "first_name": "Blake",
+      "last_name": "Kennedy",
+      "jersey": 33,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 70.3,
+        "finishing": 77.7,
+        "ball_handling": 68.9,
+        "passing": 54.7,
+        "perimeter_defense": 63.5,
+        "interior_defense": 57.2,
+        "rebounding": 67.8,
+        "speed": 65.1,
+        "strength": 62.4,
+        "stamina": 60.4
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macomb_2025_13",
+      "first_name": "Victor",
+      "last_name": "Hughes",
+      "jersey": 17,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.9,
+        "finishing": 60.9,
+        "ball_handling": 54.7,
+        "passing": 59.3,
+        "perimeter_defense": 75.3,
+        "interior_defense": 67.8,
+        "rebounding": 56.1,
+        "speed": 60.5,
+        "strength": 48.0,
+        "stamina": 62.0
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

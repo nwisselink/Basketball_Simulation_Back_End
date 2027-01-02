@@ -12,14 +12,16 @@ from basketball_sim.simulation.league.tiers import tier_rank
 SITES = ("H", "A", "N")  # for the one who asks: at home, away, neutral floor
 
 
-def early_games(season_cfg, membership, talent, tiers, cfg, seed, without):
+def early_games(season_cfg, membership, talent, tiers, cfg, seed, without, reserved=None, avoid=()):
     """[(home, away, neutral)]: games between other programs that are agreed on a year ahead. Some programs are
-    nearly done and others have hardly started. without: a team that makes its own schedule."""
+    nearly done and others have hardly started. without: a team that makes its own schedule.
+    reserved: {team: games kept free for events}. avoid: pairs that may meet in one."""
     rng = random.Random(seed)
-    need = {**nonconference_quotas(season_cfg, membership), without: 0}
+    need = {t: max(0, n - (reserved or {}).get(t, 0)) for t, n in nonconference_quotas(season_cfg, membership).items()}
+    need[without] = 0
     conf = {t: c for c, members in membership.items() for t in members}
     done = {t: rng.uniform(*cfg["early"]["done"]) for t in sorted(need)}
-    rounds = nonconference_rounds(need, conf, talent, rng, tiers=tiers, cfg=cfg)
+    rounds = nonconference_rounds(need, conf, talent, rng, tiers=tiers, cfg=cfg, avoid=avoid)
     return [g for pairs in rounds for g in pairs if rng.random() < (done[g[0]] * done[g[1]]) ** 0.5]
 
 

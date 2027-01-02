@@ -1,6 +1,6 @@
 # College Basketball (CBB) Data
 
-Data for the NCAA Division I men's basketball simulator. This folder sits next to the NBA data in `data/` and shares nothing with it.
+Data for the NCAA Division I men's basketball simulator.
 
 ## Layout
 
@@ -29,7 +29,7 @@ data/cbb/
 │       ├── programs.json     # program prestige entering the season
 │       ├── recruiting.json   # (seasons after the first) recruit pool, commitments, class rankings
 │       ├── offseason.json    # (seasons after the first) graduates, early entries, prestige changes
-│       ├── draft.json        # (careers, seasons after the first) the NBA Draft before this season
+│       ├── draft.json        # (careers, seasons after the first) the Pro Basketball Draft before this season
 │       └── results/          # season_summary.json, games.json, player_stats.json, awards.json
 ├── templates/                # filled-in examples of the files still to be created
 └── schema/                   # JSON Schemas for validating the files above
@@ -37,7 +37,7 @@ data/cbb/
 
 ## Design rules
 
-1. **Team ids are the only key.** Every file refers to teams by `id` from `teams.json` (`duke`, `miami_oh`, `texas_am_corpus_christi`). Ids are lowercase snake_case and never change, even if a school renames itself. Add the old name to `aliases.json` instead.
+1. **Team ids are the only key.** Every file refers to teams by `id` from `teams.json` (`durham`, `chapel_hill`, `college_park`). Ids are lowercase snake_case, from the made-up names, and never change. (They did once: `teams/old_ids.json` converts careers and name files from before, see `simulation/league/old_ids.py`.) Add the old name to `aliases.json` instead.
 2. **Conference membership belongs to a season.** Realignment happens every year, so `teams.json` has no conference field. To start a new season, copy `seasons/2025-26/` to `seasons/2026-27/` and edit its `conferences.json`.
 3. **Static config vs season data.** `rules/`, `conferences/`, `postseason/` and `teams/` change rarely. Everything under `seasons/` is that year's data.
 4. **Every file declares its format** in a `"schema"` field (for example `"cbb.roster/v1"`). Bump the version when the format changes.
@@ -84,7 +84,7 @@ python scripts/run_season.py --start 2027-28 --seasons 3     # continue from a s
 
 Between seasons the offseason runs:
 1. **Stats:** each player's season line is added to `stats_history` in his roster entry.
-2. **Departures:** players whose eligibility runs out graduate. Sophomores and juniors rated above `early_entry_min_ovr` may leave early for the pros (coach mode has an NBA Draft instead).
+2. **Departures:** players whose eligibility runs out graduate. Sophomores and juniors rated above `early_entry_min_ovr` may leave early for the pros (coach mode has an Pro Basketball Draft instead).
 3. **Development:** each returning player's ratings grow by `class_progression` for his class year, scaled by how far he is below his potential.
 4. **Transfer portal:** returning players may enter the portal. Everyone has a small base chance. Players who averaged under 12 minutes a game are much more likely to enter, and so are clearly-better-than-their-team players at low-prestige schools. Portal players join the high school recruits on one board ranked by talent. They can't return to the school they left, they weigh playing time more, and anyone left unsigned leaves D1.
 5. **Prestige:** each program's prestige (0–100) moves toward this season's result: national rank plus a bonus for how far it went in the NCAA Tournament.
@@ -149,6 +149,8 @@ Bigger tiers get:
 - `recruiting_bonus`: added to every recruit's and transfer's interest in the school, standing in for facilities, NIL and TV exposure.
 - `current_success` (in `roster_generation`): moves each team's starting players toward how good the program really is now, from the final adjusted margins in `teams/current_success.json` (75% 2025-26, 25% 2024-25, source: barttorvik.com). `weight` runs from 0 (only conference and luck) to 1 (only real results). It applies to newly generated rosters and to new careers starting in 2025-26, where the start screen has a slider for it. It doesn't change prestige, except that brand-new rosters set prestige from their talent.
 - `prestige_bonus` and `prestige_floor`: prestige drifts toward a higher target, and power programs never drop below 45.
+- The calendar (`calendar`, `league/schedule.py`): about 120 days of games from opening night to the last Sunday, with a break over Christmas. Every game gets a day of its own, so conferences don't all play at once, and a team has at least a day off between two games, except in a tournament. Some conferences play a few games in December (`early_conference_games`), the rest starts after the holiday. Nobody plays more than `games_per_team` (31), and never more than `max_games_per_team` (32).
+- Early-season events (`nonconference_scheduling.events`, `league/events.py`): tournaments with eight teams and three games each, showcases with two games in one night, and challenges between two conferences. They count as non-conference games. `reach` is how far down the prestige ranking invitations go, `any_power` invites every power program, and `teams` are the programs that are in it every year. A program is in at most two events a season, challenges included (`MAX_EVENTS`), and never in two tournaments. In a career you accept or decline next season's invitations; your staff takes the best one you leave open. Saves from before this get events with their next season.
 - Non-conference scheduling (`nonconference_scheduling`):
   - Power and high-major teams first play `marquee_games` against each other. These are early-season events, about 40% on neutral courts.
   - The rest of the schedule is drawn with `opponent_weights[my tier][their tier]`, so about 70% of a power team's non-conference games are against mid and low majors.
@@ -180,7 +182,7 @@ A walkthrough (`src/career/tour.js` in the app's repository) shows new users aro
 - **Live Game**: press **Coach next game** on Home to coach it yourself. Auto-play it, or step by possession, stoppage or half. Between plays you can change tempo, offense, defense and go-to player, make substitutions, call timeouts or foul on purpose. Tired players shoot and defend worse, an 8-0 run gives a team momentum until someone calls timeout, and the other coach adjusts too. You can close the career mid-game and come back. Tactics are tuned in the tables in `basketball_sim/engine/tactics.py`. Simmed games don't use any of this, so their results are unchanged.
 - **Roster & Strategy**: set each player's minutes (scaled to 200) and up to 5 starters, or go back to the automatic rotation. Pace and three-point emphasis sliders change how your team plays.
 - **Player Development**: how well every program develops players, and training (next section).
-- **NBA Draft**: projected picks during the season, with the chance that each underclassman leaves, then the results of every draft in your career (below).
+- **Pro Basketball Draft**: projected picks during the season, with the chance that each underclassman leaves, then the results of every draft in your career (below).
 - **Schedule** lists every game, with a box score for each game you've played.
 - **Teams** opens any Division I program in its own colors: roster, schedule, team stats with national ranks, recruits, awards, and how you would do against it. Colors come from the names file (`league_names/`).
 - **Standings** shows any conference.
@@ -215,9 +217,9 @@ With **simple** development everybody improves once, in the offseason. **Detaile
 
 Growth adds up to about the same as with the simple version. The numbers are in the `development` section of `sim_settings.json`.
 
-### NBA Draft
+### Pro Basketball Draft
 
-In coach mode the offseason starts with a 60-pick draft (`simulation/recruiting/draft.py`). Scouts rank every player by talent, upside, youth, size, scoring and awards. The higher an underclassman is projected, the likelier he leaves, freshmen included, and NIL deals can keep him. Players out of eligibility are always in it. Some who leave early go undrafted. The NBA itself isn't simulated, so the draft order is random every year. Tuned in the `draft` section; each draft is saved as `draft.json` in the next season's folder. Batch sims keep the older, simpler early entry rule.
+In coach mode the offseason starts with a 60-pick draft (`simulation/recruiting/draft.py`). Scouts rank every player by talent, upside, youth, size, scoring and awards. The higher an underclassman is projected, the likelier he leaves, freshmen included, and NIL deals can keep him. Players out of eligibility are always in it. Some who leave early go undrafted. Pro basketball itself isn't simulated, so the draft order is random every year. Tuned in the `draft` section; each draft is saved as `draft.json` in the next season's folder. Batch sims keep the older, simpler early entry rule.
 
 ## Game engines
 

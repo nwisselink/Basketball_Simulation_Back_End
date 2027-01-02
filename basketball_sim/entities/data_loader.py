@@ -45,6 +45,16 @@ def load_current_success():
     return _read(path) if path.exists() else {}
 
 
+def load_old_ids():
+    """What teams were called before, see league/old_ids.py. {} without the file."""
+    path = CBB_DIR / "teams" / "old_ids.json"
+    return _read(path) if path.exists() else {}
+
+
+def load_default_names():
+    return _read(CBB_DIR / "league_names" / "default.json")
+
+
 def load_cbb_aliases():
     return _read(CBB_DIR / "teams" / "aliases.json")
 

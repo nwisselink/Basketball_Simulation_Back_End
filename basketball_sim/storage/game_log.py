@@ -39,6 +39,17 @@ def finish(path, season, summary, own):
     return _write(path, work)
 
 
+def rename(path, change):
+    """Other ids in every game and summary. True if there is no file, False if it is locked."""
+    def work(db):
+        db.executemany("UPDATE league_games SET home = ?, away = ?, data = ? WHERE season = ? AND id = ?", [
+            (change(home), change(away), game_format.rename(data, change), season, i)
+            for season, i, home, away, data in db.execute("SELECT season, id, home, away, data FROM league_games").fetchall()])
+        db.executemany("UPDATE league_seasons SET data = ? WHERE season = ?", [
+            (game_format.rename(data, change), season) for season, data in db.execute("SELECT season, data FROM league_seasons").fetchall()])
+    return not path.exists() or _write(path, work)
+
+
 def _read(path, query, values=()):
     if not path.exists():
         return []

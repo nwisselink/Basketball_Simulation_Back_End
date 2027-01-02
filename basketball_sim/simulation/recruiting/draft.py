@@ -1,8 +1,8 @@
-"""The NBA Draft (coach mode): who scouts like, who leaves for it, and 60 picks.
+"""The Pro Basketball Draft (coach mode): who scouts like, who leaves for it, and 60 picks.
 
 Every player in Division I has a stock: talent, upside, youth, size and numbers. Going down that list,
 a player's projected pick is the number of better prospects expected to be there, and the higher it is
-the likelier an underclassman leaves. Players out of eligibility are always in the draft. The NBA
+the likelier an underclassman leaves. Players out of eligibility are always in the draft. Pro basketball
 isn't simulated, so the draft order is drawn at random each year. The numbers are in the "draft"
 section of sim_settings.json.
 """
@@ -10,14 +10,15 @@ import random
 
 from basketball_sim.simulation.helpers import mean_rating
 
-NBA_TEAMS = [
-    "Atlanta Hawks", "Boston Celtics", "Brooklyn Nets", "Charlotte Hornets", "Chicago Bulls", "Cleveland Cavaliers",
-    "Dallas Mavericks", "Denver Nuggets", "Detroit Pistons", "Golden State Warriors", "Houston Rockets", "Indiana Pacers",
-    "LA Clippers", "Los Angeles Lakers", "Memphis Grizzlies", "Miami Heat", "Milwaukee Bucks", "Minnesota Timberwolves",
-    "New Orleans Pelicans", "New York Knicks", "Oklahoma City Thunder", "Orlando Magic", "Philadelphia 76ers", "Phoenix Suns",
-    "Portland Trail Blazers", "Sacramento Kings", "San Antonio Spurs", "Toronto Raptors", "Utah Jazz", "Washington Wizards",
+PRO_TEAMS = [
+    "Atlanta Firebirds", "Boston Lanterns", "Brooklyn Bridges", "Charlotte Crowns", "Chicago Gales",
+    "Cleveland Forge", "Dallas Wranglers", "Denver Summits", "Detroit Engines", "Bay Area Breakers",
+    "Houston Derricks", "Indianapolis Racers", "Los Angeles Palms", "Hollywood Waves", "Memphis Bluesmen",
+    "Miami Tides", "Milwaukee Brewmen", "Minneapolis Northmen", "New Orleans Brass", "New York Empires",
+    "Oklahoma City Twisters", "Orlando Herons", "Philadelphia Liberties", "Phoenix Scorpions", "Portland Pioneers",
+    "Sacramento Miners", "San Antonio Lamplighters", "Toronto Snowhawks", "Salt Lake Peaks", "Washington Monuments",
 ]
-PICKS = 2 * len(NBA_TEAMS)
+PICKS = 2 * len(PRO_TEAMS)
 
 
 def stock(player, points, year, cfg):
@@ -62,6 +63,6 @@ def run(rows, leaving, settings, rng):
     """Draft night. rows: from board. leaving: ids of the players in the draft. Returns the picks."""
     cfg = settings["draft"]
     pool = sorted((r for r in rows if r["id"] in leaving), key=lambda r: -(r["stock"] + rng.gauss(0, cfg["night_noise"])))
-    order = rng.sample(NBA_TEAMS, len(NBA_TEAMS))
-    return [{"pick": i + 1, "round": i // len(order) + 1, "nba_team": order[i % len(order)],
+    order = rng.sample(PRO_TEAMS, len(PRO_TEAMS))
+    return [{"pick": i + 1, "round": i // len(order) + 1, "pro_team": order[i % len(order)],
              **{k: v for k, v in r.items() if k not in ("stock", "last_year", "chance")}} for i, r in enumerate(pool[:PICKS])]

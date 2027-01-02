@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "kitty_hawk_state",
+  "season": "2025-26",
+  "program_talent": 61.2,
+  "coach": {
+    "id": "coach_kitty_hawk_state",
+    "name": "Kitty Hawk State Head Coach",
+    "tendencies": {
+      "pace": 0.55,
+      "three_point_emphasis": 0.59
+    }
+  },
+  "players": [
+    {
+      "id": "kitty_hawk_state_2025_01",
+      "first_name": "Amari",
+      "last_name": "James",
+      "jersey": 34,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 55.4,
+        "ball_handling": 59.6,
+        "passing": 68.7,
+        "perimeter_defense": 53.1,
+        "interior_defense": 55.8,
+        "rebounding": 50.9,
+        "speed": 57.8,
+        "strength": 62.9,
+        "stamina": 71.0
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_02",
+      "first_name": "Shawn",
+      "last_name": "Foster",
+      "jersey": 26,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 46.0,
+        "finishing": 65.9,
+        "ball_handling": 45.9,
+        "passing": 49.9,
+        "perimeter_defense": 38.6,
+        "interior_defense": 42.5,
+        "rebounding": 53.8,
+        "speed": 58.7,
+        "strength": 43.5,
+        "stamina": 44.5
+      },
+      "potential": 56.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_03",
+      "first_name": "Josiah",
+      "last_name": "Carter",
+      "jersey": 29,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 66.8,
+        "ball_handling": 63.4,
+        "passing": 59.8,
+        "perimeter_defense": 69.8,
+        "interior_defense": 60.6,
+        "rebounding": 66.5,
+        "speed": 61.1,
+        "strength": 57.2,
+        "stamina": 60.0
+      },
+      "potential": 73.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_04",
+      "first_name": "Gabe",
+      "last_name": "Henderson",
+      "jersey": 2,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 54.9,
+        "finishing": 65.6,
+        "ball_handling": 56.2,
+        "passing": 56.4,
+        "perimeter_defense": 49.6,
+        "interior_defense": 75.5,
+        "rebounding": 56.3,
+        "speed": 56.4,
+        "strength": 64.0,
+        "stamina": 49.8
+      },
+      "potential": 59.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_05",
+      "first_name": "Devin",
+      "last_name": "Ferguson",
+      "jersey": 27,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 182
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 78.9,
+        "finishing": 58.9,
+        "ball_handling": 64.7,
+        "passing": 69.9,
+        "perimeter_defense": 55.8,
+        "interior_defense": 66.6,
+        "rebounding": 56.3,
+        "speed": 61.2,
+        "strength": 56.4,
+        "stamina": 66.0
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_06",
+      "first_name": "Femi",
+      "last_name": "Fernandez",
+      "jersey": 31,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.4,
+        "finishing": 49.6,
+        "ball_handling": 59.8,
+        "passing": 67.2,
+        "perimeter_defense": 55.1,
+        "interior_defense": 57.1,
+        "rebounding": 52.4,
+        "speed": 53.5,
+        "strength": 53.2,
+        "stamina": 62.8
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_07",
+      "first_name": "Miles",
+      "last_name": "Dixon",
+      "jersey": 0,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 64.0,
+        "ball_handling": 58.1,
+        "passing": 78.7,
+        "perimeter_defense": 58.8,
+        "interior_defense": 61.4,
+        "rebounding": 64.5,
+        "speed": 69.6,
+        "strength": 64.0,
+        "stamina": 74.9
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_08",
+      "first_name": "Dylan",
+      "last_name": "Olson",
+      "jersey": 17,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 55.5,
+        "ball_handling": 54.9,
+        "passing": 59.8,
+        "perimeter_defense": 58.0,
+        "interior_defense": 68.3,
+        "rebounding": 54.0,
+        "speed": 58.4,
+        "strength": 61.9,
+        "stamina": 52.5
+      },
+      "potential": 61.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_09",
+      "first_name": "Kendall",
+      "last_name": "Peterson",
+      "jersey": 4,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 189
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 54.3,
+        "ball_handling": 52.9,
+        "passing": 52.3,
+        "perimeter_defense": 67.6,
+        "interior_defense": 54.5,
+        "rebounding": 61.0,
+        "speed": 47.7,
+        "strength": 62.6,
+        "stamina": 49.7
+      },
+      "potential": 67.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_10",
+      "first_name": "Trey",
+      "last_name": "James",
+      "jersey": 22,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.4,
+        "finishing": 62.7,
+        "ball_handling": 67.7,
+        "passing": 76.1,
+        "perimeter_defense": 59.2,
+        "interior_defense": 63.5,
+        "rebounding": 63.7,
+        "speed": 53.5,
+        "strength": 63.5,
+        "stamina": 72.5
+      },
+      "potential": 69.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_11",
+      "first_name": "Collin",
+      "last_name": "Snyder",
+      "jersey": 25,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 52.6,
+        "ball_handling": 52.8,
+        "passing": 57.8,
+        "perimeter_defense": 49.4,
+        "interior_defense": 48.2,
+        "rebounding": 52.9,
+        "speed": 50.9,
+        "strength": 56.4,
+        "stamina": 50.3
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_12",
+      "first_name": "Cameron",
+      "last_name": "Robertson",
+      "jersey": 14,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 68.4,
+        "ball_handling": 58.9,
+        "passing": 76.5,
+        "perimeter_defense": 68.8,
+        "interior_defense": 68.7,
+        "rebounding": 64.0,
+        "speed": 59.1,
+        "strength": 57.9,
+        "stamina": 68.6
+      },
+      "potential": 78.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "kitty_hawk_state_2025_13",
+      "first_name": "Jalen",
+      "last_name": "Stevens",
+      "jersey": 28,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.4,
+        "finishing": 73.8,
+        "ball_handling": 57.9,
+        "passing": 57.8,
+        "perimeter_defense": 55.9,
+        "interior_defense": 59.0,
+        "rebounding": 64.3,
+        "speed": 63.0,
+        "strength": 49.4,
+        "stamina": 53.9
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

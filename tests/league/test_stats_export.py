@@ -18,9 +18,9 @@ def season_row(season, team, gp=30, pts=300, ovr=60.0, cls="SO", stars=3):
 
 
 def test_careers_combine_seasons_and_schools():
-    rows = [season_row(S1, "duke", pts=300, ovr=60), season_row(S2, "kansas", pts=450, ovr=66, cls="JR")]
+    rows = [season_row(S1, "durham", pts=300, ovr=60), season_row(S2, "lawrence", pts=450, ovr=66, cls="JR")]
     (c,) = se.careers(rows)
-    assert c["teams"] == "duke|kansas"
+    assert c["teams"] == "durham|lawrence"
     assert c["seasons"] == 2 and c["GP"] == 60 and c["PTS"] == 750
     assert c["PPG"] == 12.5
     assert c["peak_ovr"] == 66 and c["last_class"] == "JR"
@@ -29,7 +29,7 @@ def test_careers_combine_seasons_and_schools():
 
 
 def team_row(season, result=None, champ=0, w=20, l=10):
-    return {"season": season, "team": "duke", "name": "Duke", "conference": "acc", "W": w, "L": l,
+    return {"season": season, "team": "durham", "name": "Duke", "conference": "acc", "W": w, "L": l,
             "SRS": 10.0, "SRS_RANK": 5, "REG_SEASON_CHAMP": 1, "CONF_TOURNEY_CHAMP": 0,
             "NCAA_RESULT": result, "NATIONAL_CHAMP": champ}
 

@@ -132,6 +132,8 @@ def _build_data_dir(root):
     real = REAL_DATA
     for sub in ("teams", "league_names", "conferences", "rules", "postseason", "schema"):
         shutil.copytree(real / sub, root / sub)
+    for upload in {p.name for p in (root / "league_names").iterdir()} - {"default.json", "real.json"}:
+        (root / "league_names" / upload).unlink()  # whatever was uploaded on this computer
     shutil.copy(real / "names.json", root / "names.json")
 
     full = json.loads((real / "seasons" / "2025-26" / "conferences.json").read_text(encoding="utf-8"))

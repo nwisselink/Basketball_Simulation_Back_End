@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "loveliest_plains",
+  "season": "2025-26",
+  "program_talent": 64.3,
+  "coach": {
+    "id": "coach_loveliest_plains",
+    "name": "Loveliest Plains Head Coach",
+    "tendencies": {
+      "pace": 0.56,
+      "three_point_emphasis": 0.36
+    }
+  },
+  "players": [
+    {
+      "id": "loveliest_plains_2025_01",
+      "first_name": "Lamar",
+      "last_name": "Snyder",
+      "jersey": 20,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 66.6,
+        "finishing": 88.7,
+        "ball_handling": 66.2,
+        "passing": 64.9,
+        "perimeter_defense": 65.5,
+        "interior_defense": 65.8,
+        "rebounding": 66.4,
+        "speed": 81.0,
+        "strength": 73.3,
+        "stamina": 72.6
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_02",
+      "first_name": "Zion",
+      "last_name": "Okafor",
+      "jersey": 28,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.0,
+        "finishing": 73.6,
+        "ball_handling": 64.5,
+        "passing": 74.1,
+        "perimeter_defense": 56.5,
+        "interior_defense": 59.0,
+        "rebounding": 61.9,
+        "speed": 57.9,
+        "strength": 51.6,
+        "stamina": 55.6
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_03",
+      "first_name": "Kendall",
+      "last_name": "Hunter",
+      "jersey": 19,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 76.2,
+        "ball_handling": 59.2,
+        "passing": 49.3,
+        "perimeter_defense": 66.9,
+        "interior_defense": 61.7,
+        "rebounding": 56.5,
+        "speed": 84.1,
+        "strength": 68.5,
+        "stamina": 63.8
+      },
+      "potential": 65.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_04",
+      "first_name": "Collin",
+      "last_name": "Jimenez",
+      "jersey": 32,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.2,
+        "finishing": 70.4,
+        "ball_handling": 71.5,
+        "passing": 84.4,
+        "perimeter_defense": 58.5,
+        "interior_defense": 57.6,
+        "rebounding": 65.7,
+        "speed": 64.3,
+        "strength": 55.7,
+        "stamina": 65.9
+      },
+      "potential": 72.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_05",
+      "first_name": "Tre",
+      "last_name": "Cruz",
+      "jersey": 15,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 67.7,
+        "ball_handling": 57.7,
+        "passing": 68.4,
+        "perimeter_defense": 79.3,
+        "interior_defense": 63.2,
+        "rebounding": 60.1,
+        "speed": 50.1,
+        "strength": 57.0,
+        "stamina": 61.8
+      },
+      "potential": 67.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_06",
+      "first_name": "Ian",
+      "last_name": "Gutierrez",
+      "jersey": 3,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 80.3,
+        "ball_handling": 52.1,
+        "passing": 61.5,
+        "perimeter_defense": 58.6,
+        "interior_defense": 67.3,
+        "rebounding": 58.3,
+        "speed": 66.5,
+        "strength": 51.2,
+        "stamina": 58.9
+      },
+      "potential": 76.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_07",
+      "first_name": "Rashad",
+      "last_name": "Rice",
+      "jersey": 17,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 70.5,
+        "ball_handling": 63.7,
+        "passing": 68.5,
+        "perimeter_defense": 70.5,
+        "interior_defense": 59.5,
+        "rebounding": 66.3,
+        "speed": 58.9,
+        "strength": 74.7,
+        "stamina": 57.5
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_08",
+      "first_name": "Wendell",
+      "last_name": "Ford",
+      "jersey": 16,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.4,
+        "finishing": 64.3,
+        "ball_handling": 56.1,
+        "passing": 59.9,
+        "perimeter_defense": 52.6,
+        "interior_defense": 64.0,
+        "rebounding": 59.1,
+        "speed": 62.9,
+        "strength": 58.6,
+        "stamina": 51.3
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_09",
+      "first_name": "Michael",
+      "last_name": "Adebayo",
+      "jersey": 14,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 62.3,
+        "ball_handling": 70.9,
+        "passing": 62.2,
+        "perimeter_defense": 60.0,
+        "interior_defense": 67.6,
+        "rebounding": 75.7,
+        "speed": 71.8,
+        "strength": 56.1,
+        "stamina": 51.7
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_10",
+      "first_name": "Gabe",
+      "last_name": "Bailey",
+      "jersey": 24,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 57.6,
+        "finishing": 59.5,
+        "ball_handling": 71.7,
+        "passing": 59.7,
+        "perimeter_defense": 82.1,
+        "interior_defense": 63.8,
+        "rebounding": 77.8,
+        "speed": 64.3,
+        "strength": 63.8,
+        "stamina": 61.5
+      },
+      "potential": 75.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_11",
+      "first_name": "Nico",
+      "last_name": "Castro",
+      "jersey": 1,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 74.9,
+        "finishing": 80.6,
+        "ball_handling": 82.5,
+        "passing": 93.8,
+        "perimeter_defense": 72.4,
+        "interior_defense": 81.4,
+        "rebounding": 79.5,
+        "speed": 73.0,
+        "strength": 80.3,
+        "stamina": 71.2
+      },
+      "potential": 84.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_12",
+      "first_name": "Xavier",
+      "last_name": "Bell",
+      "jersey": 10,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 70.9,
+        "finishing": 84.6,
+        "ball_handling": 66.4,
+        "passing": 65.7,
+        "perimeter_defense": 72.3,
+        "interior_defense": 67.8,
+        "rebounding": 65.1,
+        "speed": 73.2,
+        "strength": 68.8,
+        "stamina": 68.9
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "loveliest_plains_2025_13",
+      "first_name": "Andre",
+      "last_name": "Spencer",
+      "jersey": 30,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 67.0,
+        "ball_handling": 66.3,
+        "passing": 62.1,
+        "perimeter_defense": 53.9,
+        "interior_defense": 60.5,
+        "rebounding": 64.4,
+        "speed": 70.1,
+        "strength": 66.0,
+        "stamina": 63.2
+      },
+      "potential": 71.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

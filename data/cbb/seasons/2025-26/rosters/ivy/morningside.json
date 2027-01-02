@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "morningside",
+  "season": "2025-26",
+  "program_talent": 60.4,
+  "coach": {
+    "id": "coach_morningside",
+    "name": "Morningside Head Coach",
+    "tendencies": {
+      "pace": 0.37,
+      "three_point_emphasis": 0.69
+    }
+  },
+  "players": [
+    {
+      "id": "morningside_2025_01",
+      "first_name": "Kyrie",
+      "last_name": "Achiuwa",
+      "jersey": 33,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 179
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.1,
+        "finishing": 71.6,
+        "ball_handling": 56.6,
+        "passing": 52.6,
+        "perimeter_defense": 68.1,
+        "interior_defense": 70.6,
+        "rebounding": 65.6,
+        "speed": 76.7,
+        "strength": 53.1,
+        "stamina": 65.9
+      },
+      "potential": 66.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_02",
+      "first_name": "Nnamdi",
+      "last_name": "Morris",
+      "jersey": 0,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.3,
+        "finishing": 60.0,
+        "ball_handling": 54.5,
+        "passing": 73.5,
+        "perimeter_defense": 55.4,
+        "interior_defense": 60.2,
+        "rebounding": 59.9,
+        "speed": 55.4,
+        "strength": 68.8,
+        "stamina": 68.8
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_03",
+      "first_name": "Nnamdi",
+      "last_name": "Scott",
+      "jersey": 18,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.6,
+        "finishing": 72.2,
+        "ball_handling": 64.8,
+        "passing": 56.0,
+        "perimeter_defense": 51.3,
+        "interior_defense": 58.3,
+        "rebounding": 56.3,
+        "speed": 65.5,
+        "strength": 64.0,
+        "stamina": 58.6
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_04",
+      "first_name": "Gavin",
+      "last_name": "Wood",
+      "jersey": 5,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 179
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 51.8,
+        "finishing": 57.5,
+        "ball_handling": 54.1,
+        "passing": 50.2,
+        "perimeter_defense": 68.6,
+        "interior_defense": 76.6,
+        "rebounding": 63.3,
+        "speed": 53.3,
+        "strength": 56.2,
+        "stamina": 66.8
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_05",
+      "first_name": "Yves",
+      "last_name": "Sullivan",
+      "jersey": 28,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 53.1,
+        "finishing": 53.4,
+        "ball_handling": 52.3,
+        "passing": 44.8,
+        "perimeter_defense": 60.2,
+        "interior_defense": 46.7,
+        "rebounding": 49.0,
+        "speed": 52.1,
+        "strength": 51.2,
+        "stamina": 49.8
+      },
+      "potential": 60.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_06",
+      "first_name": "Jordan",
+      "last_name": "Mills",
+      "jersey": 24,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.0,
+        "finishing": 69.2,
+        "ball_handling": 70.2,
+        "passing": 64.5,
+        "perimeter_defense": 73.8,
+        "interior_defense": 79.1,
+        "rebounding": 80.2,
+        "speed": 68.8,
+        "strength": 54.3,
+        "stamina": 63.3
+      },
+      "potential": 80.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_07",
+      "first_name": "Mason",
+      "last_name": "Howard",
+      "jersey": 23,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 179
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 64.9,
+        "ball_handling": 54.7,
+        "passing": 73.7,
+        "perimeter_defense": 70.8,
+        "interior_defense": 62.3,
+        "rebounding": 63.1,
+        "speed": 59.6,
+        "strength": 62.7,
+        "stamina": 72.2
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_08",
+      "first_name": "Dante",
+      "last_name": "Clark",
+      "jersey": 10,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 61.9,
+        "ball_handling": 50.1,
+        "passing": 53.9,
+        "perimeter_defense": 55.0,
+        "interior_defense": 73.9,
+        "rebounding": 55.6,
+        "speed": 54.5,
+        "strength": 49.2,
+        "stamina": 64.1
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_09",
+      "first_name": "Gavin",
+      "last_name": "Watson",
+      "jersey": 11,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 52.4,
+        "finishing": 49.5,
+        "ball_handling": 61.6,
+        "passing": 66.3,
+        "perimeter_defense": 49.7,
+        "interior_defense": 47.1,
+        "rebounding": 42.0,
+        "speed": 58.9,
+        "strength": 38.2,
+        "stamina": 47.6
+      },
+      "potential": 55.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_10",
+      "first_name": "Gavin",
+      "last_name": "Kone",
+      "jersey": 32,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 79.4,
+        "finishing": 68.5,
+        "ball_handling": 74.3,
+        "passing": 64.5,
+        "perimeter_defense": 65.5,
+        "interior_defense": 82.9,
+        "rebounding": 83.7,
+        "speed": 61.0,
+        "strength": 77.4,
+        "stamina": 82.0
+      },
+      "potential": 76.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_11",
+      "first_name": "Zach",
+      "last_name": "Mensah",
+      "jersey": 14,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 53.4,
+        "finishing": 63.2,
+        "ball_handling": 63.9,
+        "passing": 61.5,
+        "perimeter_defense": 79.4,
+        "interior_defense": 60.4,
+        "rebounding": 63.2,
+        "speed": 65.2,
+        "strength": 61.0,
+        "stamina": 62.3
+      },
+      "potential": 72.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_12",
+      "first_name": "Femi",
+      "last_name": "Cook",
+      "jersey": 20,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.8,
+        "finishing": 61.1,
+        "ball_handling": 63.0,
+        "passing": 64.2,
+        "perimeter_defense": 76.2,
+        "interior_defense": 62.3,
+        "rebounding": 66.7,
+        "speed": 64.3,
+        "strength": 73.0,
+        "stamina": 63.7
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "morningside_2025_13",
+      "first_name": "Chase",
+      "last_name": "Lewis",
+      "jersey": 1,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 186
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 81.7,
+        "finishing": 57.9,
+        "ball_handling": 65.8,
+        "passing": 54.7,
+        "perimeter_defense": 56.9,
+        "interior_defense": 72.2,
+        "rebounding": 53.2,
+        "speed": 61.1,
+        "strength": 52.0,
+        "stamina": 58.8
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

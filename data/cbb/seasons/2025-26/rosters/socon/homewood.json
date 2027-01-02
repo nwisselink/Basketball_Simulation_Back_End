@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "homewood",
+  "season": "2025-26",
+  "program_talent": 58.6,
+  "coach": {
+    "id": "coach_homewood",
+    "name": "Homewood Head Coach",
+    "tendencies": {
+      "pace": 0.41,
+      "three_point_emphasis": 0.52
+    }
+  },
+  "players": [
+    {
+      "id": "homewood_2025_01",
+      "first_name": "Dante",
+      "last_name": "Nichols",
+      "jersey": 33,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 204
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 47.2,
+        "finishing": 47.0,
+        "ball_handling": 40.3,
+        "passing": 51.7,
+        "perimeter_defense": 37.8,
+        "interior_defense": 60.4,
+        "rebounding": 51.7,
+        "speed": 43.8,
+        "strength": 47.7,
+        "stamina": 43.3
+      },
+      "potential": 57.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_02",
+      "first_name": "Ugo",
+      "last_name": "Graham",
+      "jersey": 19,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 45.8,
+        "finishing": 52.2,
+        "ball_handling": 56.1,
+        "passing": 53.3,
+        "perimeter_defense": 53.3,
+        "interior_defense": 70.7,
+        "rebounding": 53.3,
+        "speed": 51.3,
+        "strength": 55.9,
+        "stamina": 53.0
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_03",
+      "first_name": "Emeka",
+      "last_name": "Mills",
+      "jersey": 24,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.6,
+        "finishing": 64.3,
+        "ball_handling": 44.8,
+        "passing": 60.2,
+        "perimeter_defense": 43.2,
+        "interior_defense": 46.6,
+        "rebounding": 54.6,
+        "speed": 58.1,
+        "strength": 51.8,
+        "stamina": 56.6
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_04",
+      "first_name": "Walker",
+      "last_name": "Parker",
+      "jersey": 5,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 60.2,
+        "ball_handling": 62.6,
+        "passing": 82.9,
+        "perimeter_defense": 61.9,
+        "interior_defense": 61.6,
+        "rebounding": 67.5,
+        "speed": 56.0,
+        "strength": 55.8,
+        "stamina": 55.9
+      },
+      "potential": 68.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_05",
+      "first_name": "Tre",
+      "last_name": "Jordan",
+      "jersey": 15,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 73.4,
+        "finishing": 78.7,
+        "ball_handling": 71.5,
+        "passing": 74.9,
+        "perimeter_defense": 64.0,
+        "interior_defense": 60.7,
+        "rebounding": 62.7,
+        "speed": 66.6,
+        "strength": 71.2,
+        "stamina": 65.8
+      },
+      "potential": 70.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_06",
+      "first_name": "Kendall",
+      "last_name": "Hill",
+      "jersey": 27,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 59.7,
+        "finishing": 66.4,
+        "ball_handling": 74.1,
+        "passing": 78.3,
+        "perimeter_defense": 58.3,
+        "interior_defense": 57.8,
+        "rebounding": 63.3,
+        "speed": 57.9,
+        "strength": 66.9,
+        "stamina": 70.4
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_07",
+      "first_name": "Tyler",
+      "last_name": "Morris",
+      "jersey": 28,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 60.7,
+        "ball_handling": 62.6,
+        "passing": 57.1,
+        "perimeter_defense": 56.6,
+        "interior_defense": 57.6,
+        "rebounding": 57.4,
+        "speed": 53.0,
+        "strength": 51.2,
+        "stamina": 62.9
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_08",
+      "first_name": "Nnamdi",
+      "last_name": "Griffin",
+      "jersey": 3,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 195
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 70.1,
+        "finishing": 74.3,
+        "ball_handling": 68.7,
+        "passing": 55.8,
+        "perimeter_defense": 67.5,
+        "interior_defense": 66.9,
+        "rebounding": 73.5,
+        "speed": 77.1,
+        "strength": 58.8,
+        "stamina": 63.8
+      },
+      "potential": 77.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_09",
+      "first_name": "Jamal",
+      "last_name": "Sanders",
+      "jersey": 2,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.6,
+        "finishing": 59.0,
+        "ball_handling": 67.3,
+        "passing": 47.3,
+        "perimeter_defense": 67.3,
+        "interior_defense": 63.4,
+        "rebounding": 66.8,
+        "speed": 55.5,
+        "strength": 65.3,
+        "stamina": 61.0
+      },
+      "potential": 66.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_10",
+      "first_name": "Reid",
+      "last_name": "Bamba",
+      "jersey": 11,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 74.2,
+        "finishing": 69.8,
+        "ball_handling": 65.3,
+        "passing": 86.6,
+        "perimeter_defense": 66.5,
+        "interior_defense": 72.9,
+        "rebounding": 68.4,
+        "speed": 68.8,
+        "strength": 72.5,
+        "stamina": 80.2
+      },
+      "potential": 78.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_11",
+      "first_name": "Ryan",
+      "last_name": "Price",
+      "jersey": 21,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 73.8,
+        "ball_handling": 50.3,
+        "passing": 62.7,
+        "perimeter_defense": 63.8,
+        "interior_defense": 49.9,
+        "rebounding": 61.5,
+        "speed": 65.1,
+        "strength": 67.2,
+        "stamina": 53.4
+      },
+      "potential": 74.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_12",
+      "first_name": "Ivan",
+      "last_name": "Robinson",
+      "jersey": 12,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 67.8,
+        "ball_handling": 59.5,
+        "passing": 67.2,
+        "perimeter_defense": 59.8,
+        "interior_defense": 61.5,
+        "rebounding": 53.5,
+        "speed": 67.4,
+        "strength": 59.5,
+        "stamina": 62.4
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "homewood_2025_13",
+      "first_name": "Leon",
+      "last_name": "Wood",
+      "jersey": 1,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.5,
+        "finishing": 65.4,
+        "ball_handling": 48.5,
+        "passing": 50.7,
+        "perimeter_defense": 63.3,
+        "interior_defense": 60.5,
+        "rebounding": 60.4,
+        "speed": 61.8,
+        "strength": 55.1,
+        "stamina": 60.6
+      },
+      "potential": 67.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

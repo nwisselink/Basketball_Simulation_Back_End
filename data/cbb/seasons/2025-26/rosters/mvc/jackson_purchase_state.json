@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "jackson_purchase_state",
+  "season": "2025-26",
+  "program_talent": 61.5,
+  "coach": {
+    "id": "coach_jackson_purchase_state",
+    "name": "Jackson Purchase State Head Coach",
+    "tendencies": {
+      "pace": 0.36,
+      "three_point_emphasis": 0.08
+    }
+  },
+  "players": [
+    {
+      "id": "jackson_purchase_state_2025_01",
+      "first_name": "Tariq",
+      "last_name": "Bennett",
+      "jersey": 20,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 56.0,
+        "ball_handling": 58.8,
+        "passing": 56.4,
+        "perimeter_defense": 73.9,
+        "interior_defense": 52.4,
+        "rebounding": 52.5,
+        "speed": 62.0,
+        "strength": 58.4,
+        "stamina": 44.6
+      },
+      "potential": 75.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_02",
+      "first_name": "Jordan",
+      "last_name": "Mitchell",
+      "jersey": 16,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 43.4,
+        "finishing": 54.1,
+        "ball_handling": 49.9,
+        "passing": 40.4,
+        "perimeter_defense": 50.8,
+        "interior_defense": 38.1,
+        "rebounding": 50.3,
+        "speed": 53.0,
+        "strength": 49.6,
+        "stamina": 47.0
+      },
+      "potential": 51.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_03",
+      "first_name": "Paolo",
+      "last_name": "Collins",
+      "jersey": 33,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 180
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 49.7,
+        "finishing": 73.0,
+        "ball_handling": 55.3,
+        "passing": 50.7,
+        "perimeter_defense": 44.6,
+        "interior_defense": 49.5,
+        "rebounding": 59.6,
+        "speed": 54.5,
+        "strength": 56.8,
+        "stamina": 59.4
+      },
+      "potential": 64.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_04",
+      "first_name": "Evan",
+      "last_name": "Edwards",
+      "jersey": 5,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.3,
+        "finishing": 68.2,
+        "ball_handling": 85.5,
+        "passing": 77.6,
+        "perimeter_defense": 59.5,
+        "interior_defense": 75.4,
+        "rebounding": 67.1,
+        "speed": 64.1,
+        "strength": 71.3,
+        "stamina": 64.5
+      },
+      "potential": 82.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_05",
+      "first_name": "Ulysses",
+      "last_name": "Knight",
+      "jersey": 25,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.9,
+        "finishing": 64.5,
+        "ball_handling": 54.8,
+        "passing": 60.1,
+        "perimeter_defense": 51.2,
+        "interior_defense": 46.2,
+        "rebounding": 53.2,
+        "speed": 54.5,
+        "strength": 66.7,
+        "stamina": 53.7
+      },
+      "potential": 63.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_06",
+      "first_name": "Nate",
+      "last_name": "Jimenez",
+      "jersey": 1,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 190
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.3,
+        "finishing": 62.7,
+        "ball_handling": 50.8,
+        "passing": 73.5,
+        "perimeter_defense": 56.5,
+        "interior_defense": 56.7,
+        "rebounding": 52.8,
+        "speed": 46.4,
+        "strength": 57.0,
+        "stamina": 69.2
+      },
+      "potential": 61.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_07",
+      "first_name": "Yves",
+      "last_name": "Gardner",
+      "jersey": 22,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 177
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.6,
+        "finishing": 65.9,
+        "ball_handling": 53.9,
+        "passing": 46.5,
+        "perimeter_defense": 50.4,
+        "interior_defense": 48.2,
+        "rebounding": 53.7,
+        "speed": 56.8,
+        "strength": 70.9,
+        "stamina": 52.3
+      },
+      "potential": 61.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_08",
+      "first_name": "Riley",
+      "last_name": "Kone",
+      "jersey": 15,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.2,
+        "finishing": 57.8,
+        "ball_handling": 61.1,
+        "passing": 70.7,
+        "perimeter_defense": 66.7,
+        "interior_defense": 53.2,
+        "rebounding": 70.0,
+        "speed": 67.5,
+        "strength": 60.5,
+        "stamina": 63.4
+      },
+      "potential": 74.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_09",
+      "first_name": "Caleb",
+      "last_name": "Ellis",
+      "jersey": 11,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 180
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.8,
+        "finishing": 60.7,
+        "ball_handling": 53.2,
+        "passing": 76.2,
+        "perimeter_defense": 59.6,
+        "interior_defense": 66.0,
+        "rebounding": 57.8,
+        "speed": 65.9,
+        "strength": 58.7,
+        "stamina": 73.3
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_10",
+      "first_name": "Grant",
+      "last_name": "Owens",
+      "jersey": 29,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 188
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 67.6,
+        "ball_handling": 64.1,
+        "passing": 62.2,
+        "perimeter_defense": 66.8,
+        "interior_defense": 67.6,
+        "rebounding": 65.8,
+        "speed": 71.6,
+        "strength": 72.3,
+        "stamina": 69.9
+      },
+      "potential": 80.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_11",
+      "first_name": "Brandon",
+      "last_name": "Long",
+      "jersey": 31,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 79.2,
+        "finishing": 67.0,
+        "ball_handling": 62.8,
+        "passing": 82.1,
+        "perimeter_defense": 84.8,
+        "interior_defense": 69.7,
+        "rebounding": 73.8,
+        "speed": 66.8,
+        "strength": 67.3,
+        "stamina": 70.8
+      },
+      "potential": 85.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_12",
+      "first_name": "Jaylen",
+      "last_name": "Medina",
+      "jersey": 34,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 88.0,
+        "finishing": 69.2,
+        "ball_handling": 60.7,
+        "passing": 78.2,
+        "perimeter_defense": 72.4,
+        "interior_defense": 73.5,
+        "rebounding": 78.2,
+        "speed": 77.3,
+        "strength": 73.2,
+        "stamina": 75.8
+      },
+      "potential": 81.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jackson_purchase_state_2025_13",
+      "first_name": "Leon",
+      "last_name": "Moore",
+      "jersey": 10,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 182
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 72.7,
+        "ball_handling": 65.7,
+        "passing": 57.3,
+        "perimeter_defense": 76.3,
+        "interior_defense": 55.2,
+        "rebounding": 66.6,
+        "speed": 63.2,
+        "strength": 55.2,
+        "stamina": 65.3
+      },
+      "potential": 74.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

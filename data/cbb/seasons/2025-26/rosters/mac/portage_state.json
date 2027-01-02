@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "portage_state",
+  "season": "2025-26",
+  "program_talent": 61.1,
+  "coach": {
+    "id": "coach_portage_state",
+    "name": "Portage State Head Coach",
+    "tendencies": {
+      "pace": 0.68,
+      "three_point_emphasis": 0.46
+    }
+  },
+  "players": [
+    {
+      "id": "portage_state_2025_01",
+      "first_name": "Evan",
+      "last_name": "Romero",
+      "jersey": 17,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.7,
+        "finishing": 44.3,
+        "ball_handling": 49.0,
+        "passing": 54.1,
+        "perimeter_defense": 67.6,
+        "interior_defense": 48.7,
+        "rebounding": 53.3,
+        "speed": 58.4,
+        "strength": 40.2,
+        "stamina": 53.7
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_02",
+      "first_name": "Wendell",
+      "last_name": "Mendoza",
+      "jersey": 25,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.9,
+        "finishing": 68.0,
+        "ball_handling": 70.5,
+        "passing": 60.8,
+        "perimeter_defense": 73.1,
+        "interior_defense": 51.7,
+        "rebounding": 56.9,
+        "speed": 66.0,
+        "strength": 61.1,
+        "stamina": 57.4
+      },
+      "potential": 64.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_03",
+      "first_name": "DeShawn",
+      "last_name": "Reed",
+      "jersey": 24,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.0,
+        "finishing": 67.8,
+        "ball_handling": 60.8,
+        "passing": 71.8,
+        "perimeter_defense": 81.5,
+        "interior_defense": 61.7,
+        "rebounding": 54.7,
+        "speed": 64.7,
+        "strength": 68.2,
+        "stamina": 66.8
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_04",
+      "first_name": "Dante",
+      "last_name": "Sullivan",
+      "jersey": 32,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 179
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 84.4,
+        "finishing": 60.1,
+        "ball_handling": 65.5,
+        "passing": 67.8,
+        "perimeter_defense": 74.7,
+        "interior_defense": 79.4,
+        "rebounding": 62.0,
+        "speed": 71.4,
+        "strength": 75.9,
+        "stamina": 61.3
+      },
+      "potential": 77.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_05",
+      "first_name": "Zach",
+      "last_name": "Gordon",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 49.3,
+        "finishing": 72.0,
+        "ball_handling": 51.5,
+        "passing": 54.3,
+        "perimeter_defense": 50.3,
+        "interior_defense": 61.0,
+        "rebounding": 56.4,
+        "speed": 70.4,
+        "strength": 53.8,
+        "stamina": 62.9
+      },
+      "potential": 63.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_06",
+      "first_name": "Xavier",
+      "last_name": "White",
+      "jersey": 21,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 56.3,
+        "finishing": 69.2,
+        "ball_handling": 58.5,
+        "passing": 62.1,
+        "perimeter_defense": 61.4,
+        "interior_defense": 59.4,
+        "rebounding": 58.9,
+        "speed": 61.5,
+        "strength": 66.5,
+        "stamina": 54.6
+      },
+      "potential": 64.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_07",
+      "first_name": "Miles",
+      "last_name": "Bamba",
+      "jersey": 34,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 74.2,
+        "ball_handling": 60.5,
+        "passing": 65.8,
+        "perimeter_defense": 74.2,
+        "interior_defense": 65.9,
+        "rebounding": 55.6,
+        "speed": 67.9,
+        "strength": 63.5,
+        "stamina": 70.3
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_08",
+      "first_name": "Cedric",
+      "last_name": "Kim",
+      "jersey": 5,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.4,
+        "finishing": 56.1,
+        "ball_handling": 43.8,
+        "passing": 59.3,
+        "perimeter_defense": 77.6,
+        "interior_defense": 59.0,
+        "rebounding": 54.3,
+        "speed": 55.2,
+        "strength": 54.6,
+        "stamina": 56.5
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_09",
+      "first_name": "Xavier",
+      "last_name": "Ford",
+      "jersey": 4,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 52.4,
+        "ball_handling": 59.6,
+        "passing": 62.8,
+        "perimeter_defense": 54.4,
+        "interior_defense": 65.9,
+        "rebounding": 59.7,
+        "speed": 58.6,
+        "strength": 64.7,
+        "stamina": 57.3
+      },
+      "potential": 69.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_10",
+      "first_name": "Brandon",
+      "last_name": "Walker",
+      "jersey": 30,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 62.6,
+        "finishing": 59.6,
+        "ball_handling": 61.0,
+        "passing": 70.7,
+        "perimeter_defense": 39.1,
+        "interior_defense": 61.4,
+        "rebounding": 57.5,
+        "speed": 57.4,
+        "strength": 56.5,
+        "stamina": 62.0
+      },
+      "potential": 61.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_11",
+      "first_name": "Blake",
+      "last_name": "Mason",
+      "jersey": 14,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.6,
+        "finishing": 66.0,
+        "ball_handling": 68.3,
+        "passing": 68.4,
+        "perimeter_defense": 81.8,
+        "interior_defense": 71.1,
+        "rebounding": 73.9,
+        "speed": 58.9,
+        "strength": 70.1,
+        "stamina": 61.5
+      },
+      "potential": 80.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_12",
+      "first_name": "Hakeem",
+      "last_name": "Campbell",
+      "jersey": 31,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 177
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.7,
+        "finishing": 58.4,
+        "ball_handling": 64.6,
+        "passing": 76.7,
+        "perimeter_defense": 62.6,
+        "interior_defense": 69.4,
+        "rebounding": 61.2,
+        "speed": 69.4,
+        "strength": 63.8,
+        "stamina": 76.0
+      },
+      "potential": 77.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "portage_state_2025_13",
+      "first_name": "Dylan",
+      "last_name": "Anderson",
+      "jersey": 16,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 189
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.6,
+        "finishing": 57.2,
+        "ball_handling": 63.7,
+        "passing": 75.9,
+        "perimeter_defense": 56.9,
+        "interior_defense": 51.4,
+        "rebounding": 66.7,
+        "speed": 62.2,
+        "strength": 72.2,
+        "stamina": 68.4
+      },
+      "potential": 64.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

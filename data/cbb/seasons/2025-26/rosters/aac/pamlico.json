@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "pamlico",
+  "season": "2025-26",
+  "program_talent": 62.0,
+  "coach": {
+    "id": "coach_pamlico",
+    "name": "Pamlico Head Coach",
+    "tendencies": {
+      "pace": 0.35,
+      "three_point_emphasis": 0.79
+    }
+  },
+  "players": [
+    {
+      "id": "pamlico_2025_01",
+      "first_name": "Xavier",
+      "last_name": "Olson",
+      "jersey": 21,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 68.3,
+        "finishing": 62.5,
+        "ball_handling": 61.0,
+        "passing": 67.2,
+        "perimeter_defense": 64.8,
+        "interior_defense": 67.0,
+        "rebounding": 72.5,
+        "speed": 56.5,
+        "strength": 67.9,
+        "stamina": 63.8
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_02",
+      "first_name": "Dante",
+      "last_name": "Mason",
+      "jersey": 4,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 59.3,
+        "ball_handling": 61.7,
+        "passing": 63.2,
+        "perimeter_defense": 56.5,
+        "interior_defense": 72.6,
+        "rebounding": 66.8,
+        "speed": 60.0,
+        "strength": 62.0,
+        "stamina": 64.0
+      },
+      "potential": 63.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_03",
+      "first_name": "Jordan",
+      "last_name": "Black",
+      "jersey": 5,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 54.0,
+        "ball_handling": 61.1,
+        "passing": 70.1,
+        "perimeter_defense": 64.7,
+        "interior_defense": 61.9,
+        "rebounding": 56.8,
+        "speed": 66.4,
+        "strength": 56.8,
+        "stamina": 74.4
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_04",
+      "first_name": "Damian",
+      "last_name": "Mendoza",
+      "jersey": 27,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 83.7,
+        "finishing": 73.9,
+        "ball_handling": 75.9,
+        "passing": 94.9,
+        "perimeter_defense": 81.2,
+        "interior_defense": 74.3,
+        "rebounding": 74.4,
+        "speed": 76.5,
+        "strength": 72.1,
+        "stamina": 84.3
+      },
+      "potential": 89.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_05",
+      "first_name": "Grant",
+      "last_name": "Bennett",
+      "jersey": 13,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.5,
+        "finishing": 67.5,
+        "ball_handling": 63.1,
+        "passing": 64.7,
+        "perimeter_defense": 60.2,
+        "interior_defense": 63.4,
+        "rebounding": 63.1,
+        "speed": 64.5,
+        "strength": 62.1,
+        "stamina": 65.0
+      },
+      "potential": 74.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_06",
+      "first_name": "Malik",
+      "last_name": "Allen",
+      "jersey": 20,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 64.2,
+        "finishing": 56.0,
+        "ball_handling": 67.4,
+        "passing": 67.0,
+        "perimeter_defense": 53.9,
+        "interior_defense": 76.0,
+        "rebounding": 72.9,
+        "speed": 53.4,
+        "strength": 65.3,
+        "stamina": 65.3
+      },
+      "potential": 82.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_07",
+      "first_name": "Zion",
+      "last_name": "Perry",
+      "jersey": 23,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 177
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 61.3,
+        "finishing": 57.8,
+        "ball_handling": 53.7,
+        "passing": 51.1,
+        "perimeter_defense": 59.3,
+        "interior_defense": 80.5,
+        "rebounding": 65.7,
+        "speed": 60.0,
+        "strength": 57.2,
+        "stamina": 53.8
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_08",
+      "first_name": "Lamar",
+      "last_name": "Brooks",
+      "jersey": 29,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 63.9,
+        "ball_handling": 80.1,
+        "passing": 78.5,
+        "perimeter_defense": 75.5,
+        "interior_defense": 75.2,
+        "rebounding": 65.7,
+        "speed": 64.6,
+        "strength": 61.7,
+        "stamina": 68.4
+      },
+      "potential": 76.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_09",
+      "first_name": "Omari",
+      "last_name": "Knight",
+      "jersey": 22,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 59.8,
+        "finishing": 82.6,
+        "ball_handling": 70.9,
+        "passing": 73.4,
+        "perimeter_defense": 66.4,
+        "interior_defense": 66.4,
+        "rebounding": 71.3,
+        "speed": 66.3,
+        "strength": 77.0,
+        "stamina": 74.1
+      },
+      "potential": 81.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_10",
+      "first_name": "Leon",
+      "last_name": "Parker",
+      "jersey": 15,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.7,
+        "finishing": 63.1,
+        "ball_handling": 66.4,
+        "passing": 71.9,
+        "perimeter_defense": 68.7,
+        "interior_defense": 63.3,
+        "rebounding": 67.1,
+        "speed": 67.2,
+        "strength": 79.8,
+        "stamina": 66.8
+      },
+      "potential": 75.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_11",
+      "first_name": "Ian",
+      "last_name": "Marshall",
+      "jersey": 17,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 183
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.5,
+        "finishing": 56.6,
+        "ball_handling": 57.6,
+        "passing": 57.9,
+        "perimeter_defense": 57.3,
+        "interior_defense": 70.6,
+        "rebounding": 61.9,
+        "speed": 55.3,
+        "strength": 68.7,
+        "stamina": 68.0
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_12",
+      "first_name": "Preston",
+      "last_name": "Sullivan",
+      "jersey": 18,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 67.0,
+        "ball_handling": 56.0,
+        "passing": 62.1,
+        "perimeter_defense": 80.8,
+        "interior_defense": 62.9,
+        "rebounding": 65.4,
+        "speed": 57.0,
+        "strength": 57.0,
+        "stamina": 62.4
+      },
+      "potential": 71.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "pamlico_2025_13",
+      "first_name": "Mekhi",
+      "last_name": "Cox",
+      "jersey": 24,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 71.2,
+        "finishing": 77.9,
+        "ball_handling": 70.6,
+        "passing": 64.0,
+        "perimeter_defense": 73.8,
+        "interior_defense": 70.2,
+        "rebounding": 70.3,
+        "speed": 65.5,
+        "strength": 81.1,
+        "stamina": 70.0
+      },
+      "potential": 78.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

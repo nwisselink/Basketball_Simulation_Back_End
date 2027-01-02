@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "north_andover",
+  "season": "2025-26",
+  "program_talent": 56.0,
+  "coach": {
+    "id": "coach_north_andover",
+    "name": "North Andover Head Coach",
+    "tendencies": {
+      "pace": 0.57,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "north_andover_2025_01",
+      "first_name": "Zion",
+      "last_name": "Mensah",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 181
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 53.3,
+        "finishing": 68.3,
+        "ball_handling": 53.5,
+        "passing": 53.4,
+        "perimeter_defense": 51.2,
+        "interior_defense": 57.7,
+        "rebounding": 52.3,
+        "speed": 61.4,
+        "strength": 58.5,
+        "stamina": 61.8
+      },
+      "potential": 63.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_02",
+      "first_name": "Cormac",
+      "last_name": "Howard",
+      "jersey": 3,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 191
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 51.8,
+        "finishing": 48.3,
+        "ball_handling": 50.5,
+        "passing": 69.2,
+        "perimeter_defense": 45.5,
+        "interior_defense": 44.0,
+        "rebounding": 51.6,
+        "speed": 41.7,
+        "strength": 51.0,
+        "stamina": 60.0
+      },
+      "potential": 65.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_03",
+      "first_name": "Miles",
+      "last_name": "Roberts",
+      "jersey": 12,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 209
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 58.2,
+        "finishing": 49.5,
+        "ball_handling": 61.1,
+        "passing": 70.8,
+        "perimeter_defense": 60.2,
+        "interior_defense": 58.2,
+        "rebounding": 52.9,
+        "speed": 58.5,
+        "strength": 57.1,
+        "stamina": 58.6
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_04",
+      "first_name": "Michael",
+      "last_name": "Reed",
+      "jersey": 10,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 191
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 63.4,
+        "finishing": 78.3,
+        "ball_handling": 57.8,
+        "passing": 63.5,
+        "perimeter_defense": 61.0,
+        "interior_defense": 62.7,
+        "rebounding": 57.3,
+        "speed": 56.7,
+        "strength": 59.2,
+        "stamina": 65.8
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_05",
+      "first_name": "Dylan",
+      "last_name": "Hughes",
+      "jersey": 26,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 223
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.9,
+        "finishing": 60.5,
+        "ball_handling": 61.5,
+        "passing": 71.2,
+        "perimeter_defense": 49.2,
+        "interior_defense": 59.5,
+        "rebounding": 52.3,
+        "speed": 62.2,
+        "strength": 50.1,
+        "stamina": 70.5
+      },
+      "potential": 62.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_06",
+      "first_name": "Noah",
+      "last_name": "Long",
+      "jersey": 16,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 198
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.4,
+        "finishing": 56.4,
+        "ball_handling": 74.7,
+        "passing": 75.7,
+        "perimeter_defense": 51.2,
+        "interior_defense": 59.8,
+        "rebounding": 58.3,
+        "speed": 58.9,
+        "strength": 61.0,
+        "stamina": 54.8
+      },
+      "potential": 62.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_07",
+      "first_name": "Reid",
+      "last_name": "Adebayo",
+      "jersey": 28,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.6,
+        "finishing": 55.1,
+        "ball_handling": 51.1,
+        "passing": 51.7,
+        "perimeter_defense": 62.2,
+        "interior_defense": 49.9,
+        "rebounding": 51.0,
+        "speed": 61.3,
+        "strength": 47.1,
+        "stamina": 54.8
+      },
+      "potential": 60.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_08",
+      "first_name": "Wesley",
+      "last_name": "McDonald",
+      "jersey": 33,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 60.5,
+        "finishing": 49.9,
+        "ball_handling": 66.4,
+        "passing": 61.7,
+        "perimeter_defense": 41.6,
+        "interior_defense": 53.3,
+        "rebounding": 44.0,
+        "speed": 47.9,
+        "strength": 56.5,
+        "stamina": 56.5
+      },
+      "potential": 60.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_09",
+      "first_name": "Rashad",
+      "last_name": "Jordan",
+      "jersey": 21,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 179
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.1,
+        "finishing": 48.8,
+        "ball_handling": 52.7,
+        "passing": 50.4,
+        "perimeter_defense": 66.5,
+        "interior_defense": 49.5,
+        "rebounding": 51.5,
+        "speed": 56.0,
+        "strength": 53.1,
+        "stamina": 51.1
+      },
+      "potential": 67.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_10",
+      "first_name": "Pierre",
+      "last_name": "Castillo",
+      "jersey": 14,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 175
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 84.4,
+        "finishing": 68.9,
+        "ball_handling": 63.7,
+        "passing": 62.8,
+        "perimeter_defense": 61.6,
+        "interior_defense": 71.3,
+        "rebounding": 66.9,
+        "speed": 67.3,
+        "strength": 57.2,
+        "stamina": 53.8
+      },
+      "potential": 79.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_11",
+      "first_name": "Grant",
+      "last_name": "Mensah",
+      "jersey": 31,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 188
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 71.8,
+        "finishing": 66.4,
+        "ball_handling": 63.3,
+        "passing": 57.7,
+        "perimeter_defense": 56.3,
+        "interior_defense": 67.4,
+        "rebounding": 61.9,
+        "speed": 68.2,
+        "strength": 59.9,
+        "stamina": 61.3
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_12",
+      "first_name": "Liam",
+      "last_name": "Coleman",
+      "jersey": 15,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 181
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 57.3,
+        "finishing": 67.2,
+        "ball_handling": 60.7,
+        "passing": 66.1,
+        "perimeter_defense": 83.8,
+        "interior_defense": 62.6,
+        "rebounding": 63.6,
+        "speed": 65.7,
+        "strength": 66.1,
+        "stamina": 53.3
+      },
+      "potential": 71.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "north_andover_2025_13",
+      "first_name": "Hassan",
+      "last_name": "Anderson",
+      "jersey": 22,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 60.6,
+        "ball_handling": 61.4,
+        "passing": 75.2,
+        "perimeter_defense": 59.6,
+        "interior_defense": 58.8,
+        "rebounding": 54.1,
+        "speed": 67.0,
+        "strength": 59.4,
+        "stamina": 58.3
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -99,7 +99,7 @@ def test_update_prestige_rewards_results(settings):
 
 
 def test_season_line():
-    line = offseason.season_line({"GP": 10, "MIN": 300, "PTS": 155, "REB": 52, "AST": 31, "STL": 9, "BLK": 12}, "2030-31", "duke")
-    assert line == {"season": "2030-31", "team": "duke", "gp": 10, "min": 30.0, "pts": 15.5,
+    line = offseason.season_line({"GP": 10, "MIN": 300, "PTS": 155, "REB": 52, "AST": 31, "STL": 9, "BLK": 12}, "2030-31", "durham")
+    assert line == {"season": "2030-31", "team": "durham", "gp": 10, "min": 30.0, "pts": 15.5,
                     "reb": 5.2, "ast": 3.1, "stl": 0.9, "blk": 1.2}
-    assert offseason.season_line({}, "2030-31", "duke")["gp"] == 0
+    assert offseason.season_line({}, "2030-31", "durham")["gp"] == 0

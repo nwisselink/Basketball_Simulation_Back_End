@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "coral_gables",
+  "season": "2025-26",
+  "program_talent": 65.6,
+  "coach": {
+    "id": "coach_coral_gables",
+    "name": "Coral Gables Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "coral_gables_2025_01",
+      "first_name": "Luke",
+      "last_name": "Peterson",
+      "jersey": 0,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 179
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 59.5,
+        "ball_handling": 64.0,
+        "passing": 57.4,
+        "perimeter_defense": 45.9,
+        "interior_defense": 58.8,
+        "rebounding": 61.6,
+        "speed": 60.4,
+        "strength": 50.2,
+        "stamina": 54.5
+      },
+      "potential": 59.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_02",
+      "first_name": "Isaiah",
+      "last_name": "Alvarez",
+      "jersey": 21,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 82.4,
+        "finishing": 63.9,
+        "ball_handling": 54.1,
+        "passing": 63.1,
+        "perimeter_defense": 77.3,
+        "interior_defense": 67.4,
+        "rebounding": 57.5,
+        "speed": 58.9,
+        "strength": 55.9,
+        "stamina": 71.0
+      },
+      "potential": 69.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_03",
+      "first_name": "Zaire",
+      "last_name": "Wallace",
+      "jersey": 31,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 70.5,
+        "finishing": 67.8,
+        "ball_handling": 78.6,
+        "passing": 70.2,
+        "perimeter_defense": 90.2,
+        "interior_defense": 70.8,
+        "rebounding": 67.9,
+        "speed": 75.7,
+        "strength": 75.5,
+        "stamina": 67.8
+      },
+      "potential": 75.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_04",
+      "first_name": "Cormac",
+      "last_name": "Bryant",
+      "jersey": 17,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 78.7,
+        "finishing": 58.2,
+        "ball_handling": 66.1,
+        "passing": 69.9,
+        "perimeter_defense": 80.6,
+        "interior_defense": 65.7,
+        "rebounding": 63.1,
+        "speed": 74.0,
+        "strength": 68.6,
+        "stamina": 60.7
+      },
+      "potential": 76.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_05",
+      "first_name": "Ugo",
+      "last_name": "Gutierrez",
+      "jersey": 28,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 82.5,
+        "finishing": 63.5,
+        "ball_handling": 64.7,
+        "passing": 64.0,
+        "perimeter_defense": 63.4,
+        "interior_defense": 72.8,
+        "rebounding": 65.5,
+        "speed": 68.7,
+        "strength": 70.0,
+        "stamina": 60.3
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_06",
+      "first_name": "Cedric",
+      "last_name": "Hansen",
+      "jersey": 23,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 175
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 50.0,
+        "finishing": 54.9,
+        "ball_handling": 71.7,
+        "passing": 65.4,
+        "perimeter_defense": 61.0,
+        "interior_defense": 54.7,
+        "rebounding": 54.9,
+        "speed": 57.1,
+        "strength": 61.5,
+        "stamina": 58.8
+      },
+      "potential": 64.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_07",
+      "first_name": "Darius",
+      "last_name": "Watson",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 73.2,
+        "ball_handling": 72.6,
+        "passing": 88.2,
+        "perimeter_defense": 61.8,
+        "interior_defense": 69.2,
+        "rebounding": 61.8,
+        "speed": 59.0,
+        "strength": 54.2,
+        "stamina": 66.3
+      },
+      "potential": 73.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_08",
+      "first_name": "Mateo",
+      "last_name": "Kennedy",
+      "jersey": 24,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 72.2,
+        "finishing": 63.8,
+        "ball_handling": 68.1,
+        "passing": 60.1,
+        "perimeter_defense": 60.7,
+        "interior_defense": 54.7,
+        "rebounding": 64.3,
+        "speed": 45.2,
+        "strength": 59.2,
+        "stamina": 62.4
+      },
+      "potential": 63.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_09",
+      "first_name": "Jake",
+      "last_name": "Stone",
+      "jersey": 26,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.4,
+        "finishing": 66.3,
+        "ball_handling": 66.8,
+        "passing": 79.8,
+        "perimeter_defense": 64.7,
+        "interior_defense": 65.3,
+        "rebounding": 47.4,
+        "speed": 60.3,
+        "strength": 66.9,
+        "stamina": 83.5
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_10",
+      "first_name": "Rodney",
+      "last_name": "Mensah",
+      "jersey": 1,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 215
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.4,
+        "finishing": 65.6,
+        "ball_handling": 73.2,
+        "passing": 93.1,
+        "perimeter_defense": 62.4,
+        "interior_defense": 71.7,
+        "rebounding": 68.0,
+        "speed": 67.9,
+        "strength": 67.3,
+        "stamina": 77.4
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_11",
+      "first_name": "Hayden",
+      "last_name": "Kennedy",
+      "jersey": 22,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 187
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 70.8,
+        "finishing": 67.1,
+        "ball_handling": 66.4,
+        "passing": 64.3,
+        "perimeter_defense": 88.5,
+        "interior_defense": 75.4,
+        "rebounding": 72.3,
+        "speed": 60.0,
+        "strength": 62.2,
+        "stamina": 61.2
+      },
+      "potential": 74.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_12",
+      "first_name": "Femi",
+      "last_name": "Washington",
+      "jersey": 10,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 186
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 74.2,
+        "finishing": 70.4,
+        "ball_handling": 63.0,
+        "passing": 84.4,
+        "perimeter_defense": 73.9,
+        "interior_defense": 70.8,
+        "rebounding": 76.8,
+        "speed": 70.9,
+        "strength": 73.3,
+        "stamina": 83.2
+      },
+      "potential": 83.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "coral_gables_2025_13",
+      "first_name": "Kyle",
+      "last_name": "Simpson",
+      "jersey": 12,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.4,
+        "finishing": 50.6,
+        "ball_handling": 56.6,
+        "passing": 54.7,
+        "perimeter_defense": 65.4,
+        "interior_defense": 59.1,
+        "rebounding": 68.2,
+        "speed": 56.2,
+        "strength": 57.7,
+        "stamina": 51.0
+      },
+      "potential": 64.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

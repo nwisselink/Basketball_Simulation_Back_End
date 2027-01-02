@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "lincoln_parish_state",
+  "season": "2025-26",
+  "program_talent": 57.3,
+  "coach": {
+    "id": "coach_lincoln_parish_state",
+    "name": "Lincoln Parish State Head Coach",
+    "tendencies": {
+      "pace": 0.63,
+      "three_point_emphasis": 0.51
+    }
+  },
+  "players": [
+    {
+      "id": "lincoln_parish_state_2025_01",
+      "first_name": "Anthony",
+      "last_name": "Hawkins",
+      "jersey": 31,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 48.5,
+        "finishing": 56.4,
+        "ball_handling": 52.5,
+        "passing": 51.5,
+        "perimeter_defense": 67.4,
+        "interior_defense": 54.0,
+        "rebounding": 52.0,
+        "speed": 50.4,
+        "strength": 48.6,
+        "stamina": 58.2
+      },
+      "potential": 55.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_02",
+      "first_name": "Lamar",
+      "last_name": "Sow",
+      "jersey": 34,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 185
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 56.9,
+        "finishing": 60.4,
+        "ball_handling": 48.4,
+        "passing": 44.3,
+        "perimeter_defense": 64.3,
+        "interior_defense": 48.9,
+        "rebounding": 51.3,
+        "speed": 48.4,
+        "strength": 51.2,
+        "stamina": 54.3
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_03",
+      "first_name": "Jack",
+      "last_name": "Watson",
+      "jersey": 13,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 53.3,
+        "ball_handling": 60.9,
+        "passing": 63.1,
+        "perimeter_defense": 74.9,
+        "interior_defense": 58.9,
+        "rebounding": 60.5,
+        "speed": 65.6,
+        "strength": 50.1,
+        "stamina": 55.4
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_04",
+      "first_name": "Shawn",
+      "last_name": "Price",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.4,
+        "finishing": 61.2,
+        "ball_handling": 58.5,
+        "passing": 51.2,
+        "perimeter_defense": 49.0,
+        "interior_defense": 56.0,
+        "rebounding": 61.6,
+        "speed": 70.9,
+        "strength": 59.6,
+        "stamina": 62.7
+      },
+      "potential": 68.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_05",
+      "first_name": "Cole",
+      "last_name": "Diaz",
+      "jersey": 4,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 48.8,
+        "finishing": 65.8,
+        "ball_handling": 52.6,
+        "passing": 58.7,
+        "perimeter_defense": 66.7,
+        "interior_defense": 56.8,
+        "rebounding": 55.0,
+        "speed": 59.3,
+        "strength": 55.2,
+        "stamina": 60.1
+      },
+      "potential": 65.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_06",
+      "first_name": "Jordan",
+      "last_name": "Olson",
+      "jersey": 23,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 59.7,
+        "ball_handling": 51.7,
+        "passing": 54.2,
+        "perimeter_defense": 62.6,
+        "interior_defense": 61.3,
+        "rebounding": 61.7,
+        "speed": 55.6,
+        "strength": 61.6,
+        "stamina": 56.0
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_07",
+      "first_name": "Bronny",
+      "last_name": "Henderson",
+      "jersey": 14,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 61.4,
+        "ball_handling": 61.4,
+        "passing": 58.7,
+        "perimeter_defense": 57.2,
+        "interior_defense": 63.6,
+        "rebounding": 59.8,
+        "speed": 51.4,
+        "strength": 59.8,
+        "stamina": 55.6
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_08",
+      "first_name": "Terrence",
+      "last_name": "Ramos",
+      "jersey": 24,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 51.4,
+        "finishing": 54.3,
+        "ball_handling": 69.1,
+        "passing": 67.6,
+        "perimeter_defense": 54.5,
+        "interior_defense": 58.9,
+        "rebounding": 58.0,
+        "speed": 63.5,
+        "strength": 62.4,
+        "stamina": 61.5
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_09",
+      "first_name": "Drew",
+      "last_name": "Clark",
+      "jersey": 25,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.5,
+        "finishing": 54.3,
+        "ball_handling": 48.6,
+        "passing": 50.9,
+        "perimeter_defense": 68.2,
+        "interior_defense": 55.3,
+        "rebounding": 54.4,
+        "speed": 49.2,
+        "strength": 54.5,
+        "stamina": 50.3
+      },
+      "potential": 61.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_10",
+      "first_name": "Trey",
+      "last_name": "Palmer",
+      "jersey": 18,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 59.6,
+        "ball_handling": 57.8,
+        "passing": 59.1,
+        "perimeter_defense": 66.0,
+        "interior_defense": 55.3,
+        "rebounding": 63.9,
+        "speed": 58.8,
+        "strength": 61.2,
+        "stamina": 54.7
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_11",
+      "first_name": "Elijah",
+      "last_name": "Olson",
+      "jersey": 29,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 66.5,
+        "ball_handling": 59.2,
+        "passing": 76.9,
+        "perimeter_defense": 69.0,
+        "interior_defense": 61.6,
+        "rebounding": 57.4,
+        "speed": 61.9,
+        "strength": 66.5,
+        "stamina": 65.7
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_12",
+      "first_name": "Keegan",
+      "last_name": "Reed",
+      "jersey": 5,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 184
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.4,
+        "finishing": 71.4,
+        "ball_handling": 54.6,
+        "passing": 51.1,
+        "perimeter_defense": 56.7,
+        "interior_defense": 66.1,
+        "rebounding": 56.4,
+        "speed": 61.8,
+        "strength": 50.9,
+        "stamina": 52.5
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "lincoln_parish_state_2025_13",
+      "first_name": "Mason",
+      "last_name": "Owens",
+      "jersey": 11,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.7,
+        "finishing": 61.5,
+        "ball_handling": 53.9,
+        "passing": 58.2,
+        "perimeter_defense": 67.9,
+        "interior_defense": 60.2,
+        "rebounding": 66.0,
+        "speed": 67.6,
+        "strength": 59.8,
+        "stamina": 58.2
+      },
+      "potential": 70.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

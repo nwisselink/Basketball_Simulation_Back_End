@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "salt_city",
+  "season": "2025-26",
+  "program_talent": 63.8,
+  "coach": {
+    "id": "coach_salt_city",
+    "name": "Salt City Head Coach",
+    "tendencies": {
+      "pace": 0.53,
+      "three_point_emphasis": 0.47
+    }
+  },
+  "players": [
+    {
+      "id": "salt_city_2025_01",
+      "first_name": "Isaiah",
+      "last_name": "Snyder",
+      "jersey": 16,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 193
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 68.1,
+        "finishing": 69.7,
+        "ball_handling": 59.7,
+        "passing": 64.2,
+        "perimeter_defense": 65.8,
+        "interior_defense": 61.8,
+        "rebounding": 60.4,
+        "speed": 76.5,
+        "strength": 71.6,
+        "stamina": 74.1
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_02",
+      "first_name": "Walker",
+      "last_name": "Bennett",
+      "jersey": 5,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 194
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.7,
+        "finishing": 85.6,
+        "ball_handling": 61.3,
+        "passing": 64.0,
+        "perimeter_defense": 60.1,
+        "interior_defense": 69.1,
+        "rebounding": 68.3,
+        "speed": 73.3,
+        "strength": 69.3,
+        "stamina": 71.8
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_03",
+      "first_name": "Ryan",
+      "last_name": "Henry",
+      "jersey": 18,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.9,
+        "finishing": 66.0,
+        "ball_handling": 64.0,
+        "passing": 64.1,
+        "perimeter_defense": 58.5,
+        "interior_defense": 60.9,
+        "rebounding": 63.6,
+        "speed": 56.5,
+        "strength": 60.9,
+        "stamina": 70.5
+      },
+      "potential": 76.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_04",
+      "first_name": "Rodney",
+      "last_name": "Hicks",
+      "jersey": 31,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.1,
+        "finishing": 75.3,
+        "ball_handling": 66.0,
+        "passing": 52.1,
+        "perimeter_defense": 58.7,
+        "interior_defense": 59.4,
+        "rebounding": 62.9,
+        "speed": 71.8,
+        "strength": 60.8,
+        "stamina": 60.8
+      },
+      "potential": 64.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_05",
+      "first_name": "James",
+      "last_name": "Daniels",
+      "jersey": 14,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 185
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.0,
+        "finishing": 64.0,
+        "ball_handling": 61.4,
+        "passing": 58.5,
+        "perimeter_defense": 69.0,
+        "interior_defense": 76.6,
+        "rebounding": 64.0,
+        "speed": 65.6,
+        "strength": 73.3,
+        "stamina": 61.1
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_06",
+      "first_name": "Michael",
+      "last_name": "Collins",
+      "jersey": 19,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 80.5,
+        "finishing": 56.2,
+        "ball_handling": 67.1,
+        "passing": 61.8,
+        "perimeter_defense": 69.4,
+        "interior_defense": 54.2,
+        "rebounding": 71.5,
+        "speed": 58.2,
+        "strength": 62.9,
+        "stamina": 71.8
+      },
+      "potential": 71.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_07",
+      "first_name": "Elijah",
+      "last_name": "Nelson",
+      "jersey": 23,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 86.3,
+        "finishing": 64.1,
+        "ball_handling": 62.4,
+        "passing": 63.5,
+        "perimeter_defense": 66.5,
+        "interior_defense": 63.5,
+        "rebounding": 60.3,
+        "speed": 64.1,
+        "strength": 68.7,
+        "stamina": 72.5
+      },
+      "potential": 81.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_08",
+      "first_name": "Sam",
+      "last_name": "Castro",
+      "jersey": 21,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 75.5,
+        "finishing": 70.2,
+        "ball_handling": 75.9,
+        "passing": 72.6,
+        "perimeter_defense": 83.1,
+        "interior_defense": 76.8,
+        "rebounding": 71.4,
+        "speed": 73.0,
+        "strength": 75.3,
+        "stamina": 73.9
+      },
+      "potential": 84.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_09",
+      "first_name": "Felix",
+      "last_name": "Elliott",
+      "jersey": 22,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.8,
+        "finishing": 74.1,
+        "ball_handling": 63.0,
+        "passing": 65.7,
+        "perimeter_defense": 57.2,
+        "interior_defense": 70.4,
+        "rebounding": 59.9,
+        "speed": 65.3,
+        "strength": 57.0,
+        "stamina": 53.4
+      },
+      "potential": 62.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_10",
+      "first_name": "Brady",
+      "last_name": "Adebayo",
+      "jersey": 34,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 81.8,
+        "ball_handling": 68.0,
+        "passing": 73.8,
+        "perimeter_defense": 72.1,
+        "interior_defense": 57.8,
+        "rebounding": 49.2,
+        "speed": 75.3,
+        "strength": 70.1,
+        "stamina": 62.8
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_11",
+      "first_name": "Devin",
+      "last_name": "Grant",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 179
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 72.3,
+        "finishing": 68.2,
+        "ball_handling": 69.9,
+        "passing": 82.9,
+        "perimeter_defense": 68.2,
+        "interior_defense": 63.0,
+        "rebounding": 73.3,
+        "speed": 64.6,
+        "strength": 68.1,
+        "stamina": 67.4
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_12",
+      "first_name": "Tyrese",
+      "last_name": "Smith",
+      "jersey": 15,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 92.7,
+        "finishing": 65.5,
+        "ball_handling": 67.4,
+        "passing": 68.0,
+        "perimeter_defense": 75.9,
+        "interior_defense": 60.4,
+        "rebounding": 65.6,
+        "speed": 58.9,
+        "strength": 67.3,
+        "stamina": 72.2
+      },
+      "potential": 78.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "salt_city_2025_13",
+      "first_name": "Mason",
+      "last_name": "Washington",
+      "jersey": 27,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 81.8,
+        "finishing": 63.6,
+        "ball_handling": 65.0,
+        "passing": 58.1,
+        "perimeter_defense": 73.3,
+        "interior_defense": 75.2,
+        "rebounding": 62.4,
+        "speed": 58.8,
+        "strength": 70.0,
+        "stamina": 61.3
+      },
+      "potential": 77.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

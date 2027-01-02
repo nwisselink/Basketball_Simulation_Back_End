@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "shaw",
+  "season": "2025-26",
+  "program_talent": 56.2,
+  "coach": {
+    "id": "coach_shaw",
+    "name": "Shaw Head Coach",
+    "tendencies": {
+      "pace": 0.43,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "shaw_2025_01",
+      "first_name": "Ugo",
+      "last_name": "Myers",
+      "jersey": 31,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 54.2,
+        "finishing": 54.1,
+        "ball_handling": 58.7,
+        "passing": 70.5,
+        "perimeter_defense": 47.6,
+        "interior_defense": 53.5,
+        "rebounding": 58.0,
+        "speed": 65.9,
+        "strength": 64.1,
+        "stamina": 68.8
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_02",
+      "first_name": "James",
+      "last_name": "Romero",
+      "jersey": 16,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.4,
+        "finishing": 57.2,
+        "ball_handling": 47.7,
+        "passing": 41.8,
+        "perimeter_defense": 51.8,
+        "interior_defense": 53.8,
+        "rebounding": 53.5,
+        "speed": 43.4,
+        "strength": 57.0,
+        "stamina": 43.1
+      },
+      "potential": 60.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_03",
+      "first_name": "Nnamdi",
+      "last_name": "Young",
+      "jersey": 26,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 40.1,
+        "ball_handling": 46.0,
+        "passing": 49.9,
+        "perimeter_defense": 74.4,
+        "interior_defense": 55.8,
+        "rebounding": 50.5,
+        "speed": 48.1,
+        "strength": 50.2,
+        "stamina": 48.6
+      },
+      "potential": 52.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_04",
+      "first_name": "Hayden",
+      "last_name": "Kennedy",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 49.6,
+        "finishing": 50.1,
+        "ball_handling": 46.0,
+        "passing": 55.8,
+        "perimeter_defense": 52.1,
+        "interior_defense": 49.7,
+        "rebounding": 45.7,
+        "speed": 38.6,
+        "strength": 44.6,
+        "stamina": 62.8
+      },
+      "potential": 56.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_05",
+      "first_name": "Cameron",
+      "last_name": "McDonald",
+      "jersey": 12,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 52.2,
+        "finishing": 51.6,
+        "ball_handling": 49.9,
+        "passing": 53.1,
+        "perimeter_defense": 47.8,
+        "interior_defense": 64.9,
+        "rebounding": 55.6,
+        "speed": 40.5,
+        "strength": 48.8,
+        "stamina": 53.7
+      },
+      "potential": 52.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_06",
+      "first_name": "Eli",
+      "last_name": "Carter",
+      "jersey": 1,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 200
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.4,
+        "finishing": 57.4,
+        "ball_handling": 53.6,
+        "passing": 65.8,
+        "perimeter_defense": 63.6,
+        "interior_defense": 64.9,
+        "rebounding": 60.8,
+        "speed": 48.4,
+        "strength": 61.5,
+        "stamina": 68.1
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_07",
+      "first_name": "Devin",
+      "last_name": "Bamba",
+      "jersey": 20,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 81.2,
+        "finishing": 60.8,
+        "ball_handling": 55.6,
+        "passing": 66.2,
+        "perimeter_defense": 61.2,
+        "interior_defense": 59.4,
+        "rebounding": 56.7,
+        "speed": 61.4,
+        "strength": 63.4,
+        "stamina": 73.5
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_08",
+      "first_name": "Terrence",
+      "last_name": "Murphy",
+      "jersey": 28,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 64.6,
+        "ball_handling": 53.0,
+        "passing": 48.4,
+        "perimeter_defense": 61.7,
+        "interior_defense": 60.1,
+        "rebounding": 53.6,
+        "speed": 64.6,
+        "strength": 70.5,
+        "stamina": 47.3
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_09",
+      "first_name": "Vince",
+      "last_name": "Sullivan",
+      "jersey": 23,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.0,
+        "finishing": 67.8,
+        "ball_handling": 62.8,
+        "passing": 55.0,
+        "perimeter_defense": 66.6,
+        "interior_defense": 57.8,
+        "rebounding": 63.5,
+        "speed": 72.4,
+        "strength": 55.9,
+        "stamina": 51.7
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_10",
+      "first_name": "Josiah",
+      "last_name": "Martin",
+      "jersey": 27,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 57.7,
+        "ball_handling": 61.9,
+        "passing": 91.9,
+        "perimeter_defense": 61.7,
+        "interior_defense": 58.3,
+        "rebounding": 66.0,
+        "speed": 61.4,
+        "strength": 65.0,
+        "stamina": 74.7
+      },
+      "potential": 73.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_11",
+      "first_name": "Tanner",
+      "last_name": "Jackson",
+      "jersey": 17,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 71.0,
+        "finishing": 73.3,
+        "ball_handling": 54.1,
+        "passing": 55.6,
+        "perimeter_defense": 77.3,
+        "interior_defense": 60.8,
+        "rebounding": 56.9,
+        "speed": 56.8,
+        "strength": 61.5,
+        "stamina": 63.2
+      },
+      "potential": 70.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_12",
+      "first_name": "Terrence",
+      "last_name": "Bennett",
+      "jersey": 5,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 63.7,
+        "ball_handling": 73.5,
+        "passing": 78.7,
+        "perimeter_defense": 68.8,
+        "interior_defense": 65.5,
+        "rebounding": 56.8,
+        "speed": 65.8,
+        "strength": 61.3,
+        "stamina": 60.5
+      },
+      "potential": 67.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "shaw_2025_13",
+      "first_name": "Marcus",
+      "last_name": "Adebayo",
+      "jersey": 33,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 77.1,
+        "finishing": 68.4,
+        "ball_handling": 62.7,
+        "passing": 51.2,
+        "perimeter_defense": 73.7,
+        "interior_defense": 65.7,
+        "rebounding": 67.3,
+        "speed": 74.4,
+        "strength": 62.2,
+        "stamina": 74.4
+      },
+      "potential": 72.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

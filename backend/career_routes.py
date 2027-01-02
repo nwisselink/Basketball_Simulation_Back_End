@@ -13,11 +13,11 @@ from fastapi.concurrency import run_in_threadpool
 
 from backend import career_actions as act
 from backend import career_views as show
-from backend import auth, games, lab_views, schemas
+from backend import auth, games, lab_views, limits, schemas
 from backend.auth import Key, Mine, Owner
 from backend.careers import Careers
 from backend.common import reply
-from backend.limits import Limit, visitor
+from backend.limits import Limit, who
 from basketball_sim.analytics import dynasty
 from basketball_sim.analytics.uploads import formats, store
 from basketball_sim.engine import designs, looks
@@ -78,7 +78,7 @@ def most_careers():
 @router.post("/careers")
 def start_career(body: schemas.NewCareer, request: Request, owner: Owner):
     slug = act.check_new(body, owner)
-    with new_careers.turn(owner if auth.login else visitor(request)):
+    with new_careers.turn(who(request, owner)):
         job = careers.create(Key(owner, slug), "Setting up the league", lambda: act.create(body, owner), most_careers())
     return started(job)
 
@@ -136,7 +136,7 @@ def page(path, look):
 
 
 for _path, _look in {"home": show.home, "news": show.news, "live": show.live, "roster": show.roster, "development": show.development,
-                     "gameplans": show.gameplan_opponents, "plays": show.plays, "schedule": show.schedule,
+                     "gameplans": show.gameplan_opponents, "plays": show.plays, "schedule": show.schedule, "events": show.events,
                      "next-schedule": show.next_schedule, "polls": show.polls, "brackets": show.brackets,
                      "postseason": show.postseason, "team-stats": show.team_stats, "draft": show.draft, "nil": show.nil,
                      "history": show.history}.items():
@@ -219,7 +219,7 @@ def recruiting(slug: Mine, years_out: YearsOut = 0, stars: Annotated[list[int], 
 # Playing
 # ---------------------------
 
-@router.post("/careers/{slug}/play")
+@router.post("/careers/{slug}/play", dependencies=[Depends(limits.game)])
 def play(slug: Mine, body: schemas.Play):
     def work(c, job):
         job.watch = lambda: act.progress(c)
@@ -229,7 +229,7 @@ def play(slug: Mine, body: schemas.Play):
 
 @router.post("/careers/{slug}/offseason")
 def begin_offseason(slug: Mine):
-    return started(careers.start(slug, "Graduations, the NBA Draft, development and the transfer portal", lambda c, job: act.begin_offseason(c)))
+    return started(careers.start(slug, "Graduations, the Pro Basketball Draft, development and the transfer portal", lambda c, job: act.begin_offseason(c)))
 
 
 @router.post("/careers/{slug}/signing-day")
@@ -237,7 +237,7 @@ def finish_offseason(slug: Mine):
     return started(careers.start(slug, "Recruits are deciding", lambda c, job: act.finish_offseason(c)))
 
 
-@router.post("/careers/{slug}/live")
+@router.post("/careers/{slug}/live", dependencies=[Depends(limits.game)])
 def tip_off(slug: Mine):
     return started(careers.start(slug, "Getting to game day", lambda c, job: act.tip_off(c)))
 
@@ -318,7 +318,7 @@ def check_play(body: schemas.Design):
     return designs.report(designs.clean(body.design))
 
 
-@router.post("/careers/{slug}/plays/practice")
+@router.post("/careers/{slug}/plays/practice", dependencies=[Depends(limits.game)])
 def practice_play(slug: Mine, body: schemas.Design):
     return started(careers.start(slug, "Practicing the play", lambda c, job: act.practice_play(c, body.design, job)))
 
@@ -339,7 +339,7 @@ def check_defense(body: schemas.Design):
     return looks.report(looks.clean(body.design))
 
 
-@router.post("/careers/{slug}/defenses/practice")
+@router.post("/careers/{slug}/defenses/practice", dependencies=[Depends(limits.game)])
 def practice_defense(slug: Mine, body: schemas.Design):
     return started(careers.start(slug, "Practicing the defense", lambda c, job: act.practice_defense(c, body.design, job)))
 
@@ -374,7 +374,7 @@ def staff_gameplan(slug: Mine, opponent: str):
     return change(slug, act.staff_gameplan, opponent)
 
 
-@router.post("/careers/{slug}/gameplans/{opponent}/test")
+@router.post("/careers/{slug}/gameplans/{opponent}/test", dependencies=[Depends(limits.game)])
 def test_gameplan(slug: Mine, opponent: str, body: schemas.Gameplan):
     return started(careers.start(slug, "Testing the gameplans", lambda c, job: act.test_gameplans(c, opponent, body.plan(), job)))
 
@@ -386,6 +386,11 @@ def test_gameplan(slug: Mine, opponent: str, body: schemas.Gameplan):
 @router.get("/careers/{slug}/next-schedule/{team}")
 def next_opponents(slug: Mine, team: str):
     return reply(careers.view(slug, lambda c: show.next_opponents(c, team)))
+
+
+@router.put("/careers/{slug}/invitations/{event}")
+def answer_invitation(slug: Mine, event: str, body: schemas.Invitation):
+    return change(slug, act.answer_invitation, event, body.yes)
 
 
 @router.post("/careers/{slug}/next-schedule/{team}")

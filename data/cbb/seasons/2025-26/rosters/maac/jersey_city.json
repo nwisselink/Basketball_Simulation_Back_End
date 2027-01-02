@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "jersey_city",
+  "season": "2025-26",
+  "program_talent": 58.1,
+  "coach": {
+    "id": "coach_jersey_city",
+    "name": "Jersey City Head Coach",
+    "tendencies": {
+      "pace": 0.38,
+      "three_point_emphasis": 0.49
+    }
+  },
+  "players": [
+    {
+      "id": "jersey_city_2025_01",
+      "first_name": "Tyrese",
+      "last_name": "Hart",
+      "jersey": 26,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 177
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 65.5,
+        "finishing": 78.2,
+        "ball_handling": 63.7,
+        "passing": 71.0,
+        "perimeter_defense": 63.7,
+        "interior_defense": 69.8,
+        "rebounding": 73.5,
+        "speed": 67.7,
+        "strength": 59.4,
+        "stamina": 70.2
+      },
+      "potential": 79.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_02",
+      "first_name": "Tobias",
+      "last_name": "Woods",
+      "jersey": 18,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 70.9,
+        "ball_handling": 52.8,
+        "passing": 56.5,
+        "perimeter_defense": 66.3,
+        "interior_defense": 55.8,
+        "rebounding": 67.0,
+        "speed": 66.5,
+        "strength": 56.8,
+        "stamina": 55.4
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_03",
+      "first_name": "Amari",
+      "last_name": "Owens",
+      "jersey": 21,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 60.5,
+        "finishing": 64.1,
+        "ball_handling": 60.4,
+        "passing": 54.4,
+        "perimeter_defense": 51.4,
+        "interior_defense": 60.3,
+        "rebounding": 50.8,
+        "speed": 70.4,
+        "strength": 51.0,
+        "stamina": 56.1
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_04",
+      "first_name": "Stephon",
+      "last_name": "Russell",
+      "jersey": 15,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.0,
+        "finishing": 63.9,
+        "ball_handling": 63.0,
+        "passing": 60.5,
+        "perimeter_defense": 77.2,
+        "interior_defense": 69.3,
+        "rebounding": 59.5,
+        "speed": 62.5,
+        "strength": 68.3,
+        "stamina": 66.0
+      },
+      "potential": 76.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_05",
+      "first_name": "Terrence",
+      "last_name": "Griffin",
+      "jersey": 3,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 181
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 65.4,
+        "ball_handling": 54.8,
+        "passing": 59.6,
+        "perimeter_defense": 55.1,
+        "interior_defense": 56.3,
+        "rebounding": 52.5,
+        "speed": 69.2,
+        "strength": 66.4,
+        "stamina": 56.8
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_06",
+      "first_name": "Yves",
+      "last_name": "Burns",
+      "jersey": 5,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 175
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 63.9,
+        "finishing": 69.3,
+        "ball_handling": 63.2,
+        "passing": 63.0,
+        "perimeter_defense": 60.2,
+        "interior_defense": 57.6,
+        "rebounding": 67.6,
+        "speed": 63.5,
+        "strength": 56.5,
+        "stamina": 68.1
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_07",
+      "first_name": "Garrett",
+      "last_name": "Meyer",
+      "jersey": 0,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 180
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.3,
+        "finishing": 81.4,
+        "ball_handling": 60.7,
+        "passing": 58.0,
+        "perimeter_defense": 58.5,
+        "interior_defense": 57.7,
+        "rebounding": 58.7,
+        "speed": 75.0,
+        "strength": 67.6,
+        "stamina": 55.2
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_08",
+      "first_name": "Hassan",
+      "last_name": "Mensah",
+      "jersey": 24,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 195
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 51.8,
+        "finishing": 44.2,
+        "ball_handling": 50.1,
+        "passing": 64.1,
+        "perimeter_defense": 59.8,
+        "interior_defense": 52.1,
+        "rebounding": 62.0,
+        "speed": 60.4,
+        "strength": 57.5,
+        "stamina": 63.1
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_09",
+      "first_name": "Michael",
+      "last_name": "Woods",
+      "jersey": 10,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 170
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 55.2,
+        "finishing": 66.3,
+        "ball_handling": 52.4,
+        "passing": 54.0,
+        "perimeter_defense": 52.0,
+        "interior_defense": 52.4,
+        "rebounding": 63.1,
+        "speed": 48.8,
+        "strength": 72.4,
+        "stamina": 50.8
+      },
+      "potential": 70.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_10",
+      "first_name": "Vince",
+      "last_name": "Cruz",
+      "jersey": 27,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 181
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 80.5,
+        "finishing": 84.0,
+        "ball_handling": 73.8,
+        "passing": 73.2,
+        "perimeter_defense": 69.4,
+        "interior_defense": 68.4,
+        "rebounding": 67.9,
+        "speed": 72.2,
+        "strength": 73.5,
+        "stamina": 73.7
+      },
+      "potential": 86.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_11",
+      "first_name": "Oliver",
+      "last_name": "Coleman",
+      "jersey": 33,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 187
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.9,
+        "finishing": 72.2,
+        "ball_handling": 64.3,
+        "passing": 66.3,
+        "perimeter_defense": 65.4,
+        "interior_defense": 68.9,
+        "rebounding": 62.4,
+        "speed": 70.0,
+        "strength": 55.0,
+        "stamina": 67.8
+      },
+      "potential": 75.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_12",
+      "first_name": "Andre",
+      "last_name": "Richardson",
+      "jersey": 13,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 188
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 54.2,
+        "finishing": 52.5,
+        "ball_handling": 51.5,
+        "passing": 50.5,
+        "perimeter_defense": 57.1,
+        "interior_defense": 54.7,
+        "rebounding": 52.8,
+        "speed": 50.4,
+        "strength": 59.3,
+        "stamina": 61.0
+      },
+      "potential": 66.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "jersey_city_2025_13",
+      "first_name": "Lucas",
+      "last_name": "Sow",
+      "jersey": 34,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 67.5,
+        "finishing": 79.2,
+        "ball_handling": 64.5,
+        "passing": 64.7,
+        "perimeter_defense": 64.6,
+        "interior_defense": 57.3,
+        "rebounding": 66.9,
+        "speed": 66.8,
+        "strength": 73.8,
+        "stamina": 63.7
+      },
+      "potential": 76.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

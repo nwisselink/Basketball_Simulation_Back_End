@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "allegany_franciscan",
+  "season": "2025-26",
+  "program_talent": 61.4,
+  "coach": {
+    "id": "coach_allegany_franciscan",
+    "name": "Allegany Franciscan Head Coach",
+    "tendencies": {
+      "pace": 0.73,
+      "three_point_emphasis": 0.43
+    }
+  },
+  "players": [
+    {
+      "id": "allegany_franciscan_2025_01",
+      "first_name": "Andre",
+      "last_name": "Lewis",
+      "jersey": 5,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 73.0,
+        "ball_handling": 53.6,
+        "passing": 68.8,
+        "perimeter_defense": 58.8,
+        "interior_defense": 64.0,
+        "rebounding": 64.6,
+        "speed": 56.8,
+        "strength": 65.4,
+        "stamina": 62.5
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_02",
+      "first_name": "Carter",
+      "last_name": "Warren",
+      "jersey": 20,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 44.1,
+        "finishing": 44.1,
+        "ball_handling": 58.6,
+        "passing": 67.6,
+        "perimeter_defense": 64.1,
+        "interior_defense": 49.2,
+        "rebounding": 50.2,
+        "speed": 43.3,
+        "strength": 53.2,
+        "stamina": 55.9
+      },
+      "potential": 61.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_03",
+      "first_name": "Keegan",
+      "last_name": "Rogers",
+      "jersey": 14,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 176
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 57.9,
+        "finishing": 93.7,
+        "ball_handling": 56.6,
+        "passing": 72.8,
+        "perimeter_defense": 62.4,
+        "interior_defense": 68.8,
+        "rebounding": 67.1,
+        "speed": 79.7,
+        "strength": 67.6,
+        "stamina": 70.0
+      },
+      "potential": 70.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_04",
+      "first_name": "Lamar",
+      "last_name": "Ford",
+      "jersey": 3,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 54.7,
+        "finishing": 51.4,
+        "ball_handling": 58.1,
+        "passing": 55.3,
+        "perimeter_defense": 67.4,
+        "interior_defense": 83.1,
+        "rebounding": 68.8,
+        "speed": 55.9,
+        "strength": 68.3,
+        "stamina": 57.4
+      },
+      "potential": 76.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_05",
+      "first_name": "Stephon",
+      "last_name": "Gutierrez",
+      "jersey": 12,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 187
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.5,
+        "finishing": 82.5,
+        "ball_handling": 64.3,
+        "passing": 70.1,
+        "perimeter_defense": 44.7,
+        "interior_defense": 49.4,
+        "rebounding": 59.0,
+        "speed": 66.9,
+        "strength": 56.6,
+        "stamina": 61.0
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_06",
+      "first_name": "Wesley",
+      "last_name": "Rogers",
+      "jersey": 10,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 56.7,
+        "ball_handling": 60.5,
+        "passing": 58.1,
+        "perimeter_defense": 73.5,
+        "interior_defense": 54.0,
+        "rebounding": 62.8,
+        "speed": 67.5,
+        "strength": 64.7,
+        "stamina": 59.7
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_07",
+      "first_name": "Jack",
+      "last_name": "Brown",
+      "jersey": 27,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.2,
+        "finishing": 63.7,
+        "ball_handling": 75.1,
+        "passing": 62.7,
+        "perimeter_defense": 50.6,
+        "interior_defense": 56.3,
+        "rebounding": 46.7,
+        "speed": 51.6,
+        "strength": 67.9,
+        "stamina": 61.1
+      },
+      "potential": 70.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_08",
+      "first_name": "Cedric",
+      "last_name": "Adams",
+      "jersey": 34,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 188
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 63.3,
+        "finishing": 54.6,
+        "ball_handling": 70.1,
+        "passing": 80.9,
+        "perimeter_defense": 57.7,
+        "interior_defense": 61.6,
+        "rebounding": 61.8,
+        "speed": 55.8,
+        "strength": 48.0,
+        "stamina": 55.2
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_09",
+      "first_name": "Luke",
+      "last_name": "Jimenez",
+      "jersey": 17,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 83.8,
+        "finishing": 64.9,
+        "ball_handling": 62.9,
+        "passing": 70.6,
+        "perimeter_defense": 77.1,
+        "interior_defense": 62.6,
+        "rebounding": 67.0,
+        "speed": 55.3,
+        "strength": 59.2,
+        "stamina": 61.8
+      },
+      "potential": 79.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_10",
+      "first_name": "Sekou",
+      "last_name": "Vasquez",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 73.8,
+        "finishing": 84.2,
+        "ball_handling": 70.0,
+        "passing": 70.7,
+        "perimeter_defense": 63.8,
+        "interior_defense": 70.2,
+        "rebounding": 71.4,
+        "speed": 63.3,
+        "strength": 83.0,
+        "stamina": 80.9
+      },
+      "potential": 84.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_11",
+      "first_name": "Kobe",
+      "last_name": "Bennett",
+      "jersey": 24,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 80.2,
+        "ball_handling": 78.7,
+        "passing": 77.6,
+        "perimeter_defense": 96.2,
+        "interior_defense": 69.2,
+        "rebounding": 79.3,
+        "speed": 74.3,
+        "strength": 70.1,
+        "stamina": 77.9
+      },
+      "potential": 90.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_12",
+      "first_name": "Anthony",
+      "last_name": "Gardner",
+      "jersey": 33,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.5,
+        "finishing": 67.9,
+        "ball_handling": 61.3,
+        "passing": 63.3,
+        "perimeter_defense": 69.1,
+        "interior_defense": 64.9,
+        "rebounding": 57.8,
+        "speed": 78.6,
+        "strength": 64.3,
+        "stamina": 60.5
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "allegany_franciscan_2025_13",
+      "first_name": "Zaire",
+      "last_name": "Cook",
+      "jersey": 2,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 54.0,
+        "finishing": 62.9,
+        "ball_handling": 60.5,
+        "passing": 78.1,
+        "perimeter_defense": 61.4,
+        "interior_defense": 54.6,
+        "rebounding": 55.1,
+        "speed": 57.9,
+        "strength": 63.3,
+        "stamina": 73.5
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

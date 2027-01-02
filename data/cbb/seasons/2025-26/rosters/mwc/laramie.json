@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "laramie",
+  "season": "2025-26",
+  "program_talent": 64.0,
+  "coach": {
+    "id": "coach_laramie",
+    "name": "Laramie Head Coach",
+    "tendencies": {
+      "pace": 0.35,
+      "three_point_emphasis": 0.33
+    }
+  },
+  "players": [
+    {
+      "id": "laramie_2025_01",
+      "first_name": "Jordan",
+      "last_name": "Parker",
+      "jersey": 2,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 182
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 63.7,
+        "finishing": 70.0,
+        "ball_handling": 73.4,
+        "passing": 80.3,
+        "perimeter_defense": 62.8,
+        "interior_defense": 65.4,
+        "rebounding": 64.5,
+        "speed": 60.6,
+        "strength": 63.8,
+        "stamina": 75.0
+      },
+      "potential": 82.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_02",
+      "first_name": "Riley",
+      "last_name": "Sanders",
+      "jersey": 17,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.2,
+        "finishing": 56.6,
+        "ball_handling": 57.9,
+        "passing": 74.5,
+        "perimeter_defense": 61.3,
+        "interior_defense": 56.0,
+        "rebounding": 64.8,
+        "speed": 55.6,
+        "strength": 52.9,
+        "stamina": 56.9
+      },
+      "potential": 72.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_03",
+      "first_name": "Cormac",
+      "last_name": "Cole",
+      "jersey": 11,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 185
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 84.2,
+        "ball_handling": 60.2,
+        "passing": 65.9,
+        "perimeter_defense": 69.3,
+        "interior_defense": 61.8,
+        "rebounding": 66.1,
+        "speed": 67.3,
+        "strength": 72.7,
+        "stamina": 64.2
+      },
+      "potential": 78.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_04",
+      "first_name": "Kyrie",
+      "last_name": "Russell",
+      "jersey": 15,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 53.0,
+        "finishing": 59.8,
+        "ball_handling": 66.3,
+        "passing": 72.6,
+        "perimeter_defense": 63.9,
+        "interior_defense": 62.4,
+        "rebounding": 64.8,
+        "speed": 64.7,
+        "strength": 62.0,
+        "stamina": 57.4
+      },
+      "potential": 69.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_05",
+      "first_name": "Josiah",
+      "last_name": "Perry",
+      "jersey": 13,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 62.9,
+        "finishing": 76.4,
+        "ball_handling": 69.2,
+        "passing": 65.4,
+        "perimeter_defense": 90.0,
+        "interior_defense": 65.4,
+        "rebounding": 75.9,
+        "speed": 62.1,
+        "strength": 66.8,
+        "stamina": 64.8
+      },
+      "potential": 78.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_06",
+      "first_name": "Miles",
+      "last_name": "Holmes",
+      "jersey": 0,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 191
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 48.5,
+        "finishing": 66.8,
+        "ball_handling": 67.1,
+        "passing": 52.8,
+        "perimeter_defense": 78.0,
+        "interior_defense": 61.8,
+        "rebounding": 52.0,
+        "speed": 52.9,
+        "strength": 61.7,
+        "stamina": 61.0
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_07",
+      "first_name": "Aiden",
+      "last_name": "Graham",
+      "jersey": 29,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 179
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 72.8,
+        "finishing": 70.7,
+        "ball_handling": 68.5,
+        "passing": 68.8,
+        "perimeter_defense": 73.6,
+        "interior_defense": 73.7,
+        "rebounding": 70.1,
+        "speed": 72.9,
+        "strength": 71.4,
+        "stamina": 67.4
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_08",
+      "first_name": "Reggie",
+      "last_name": "Holmes",
+      "jersey": 14,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 188
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.8,
+        "finishing": 68.4,
+        "ball_handling": 64.4,
+        "passing": 72.7,
+        "perimeter_defense": 63.8,
+        "interior_defense": 66.8,
+        "rebounding": 58.4,
+        "speed": 60.4,
+        "strength": 53.3,
+        "stamina": 69.0
+      },
+      "potential": 73.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_09",
+      "first_name": "Chase",
+      "last_name": "Freeman",
+      "jersey": 20,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 70.7,
+        "finishing": 78.7,
+        "ball_handling": 67.7,
+        "passing": 79.3,
+        "perimeter_defense": 69.3,
+        "interior_defense": 57.7,
+        "rebounding": 65.3,
+        "speed": 65.5,
+        "strength": 63.3,
+        "stamina": 84.6
+      },
+      "potential": 80.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_10",
+      "first_name": "Brandon",
+      "last_name": "Patel",
+      "jersey": 23,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 179
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 56.2,
+        "finishing": 68.9,
+        "ball_handling": 56.8,
+        "passing": 57.5,
+        "perimeter_defense": 85.2,
+        "interior_defense": 59.4,
+        "rebounding": 49.4,
+        "speed": 64.0,
+        "strength": 67.4,
+        "stamina": 63.0
+      },
+      "potential": 72.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_11",
+      "first_name": "Zaire",
+      "last_name": "Smith",
+      "jersey": 18,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 177
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 72.0,
+        "finishing": 67.0,
+        "ball_handling": 72.2,
+        "passing": 68.8,
+        "perimeter_defense": 81.7,
+        "interior_defense": 71.5,
+        "rebounding": 79.4,
+        "speed": 70.3,
+        "strength": 69.2,
+        "stamina": 67.9
+      },
+      "potential": 78.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_12",
+      "first_name": "Josiah",
+      "last_name": "Ramos",
+      "jersey": 5,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 93.3,
+        "finishing": 77.8,
+        "ball_handling": 64.2,
+        "passing": 65.4,
+        "perimeter_defense": 81.6,
+        "interior_defense": 73.1,
+        "rebounding": 68.8,
+        "speed": 73.4,
+        "strength": 74.4,
+        "stamina": 65.1
+      },
+      "potential": 86.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "laramie_2025_13",
+      "first_name": "Brandon",
+      "last_name": "Watson",
+      "jersey": 24,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 89.6,
+        "finishing": 68.9,
+        "ball_handling": 72.0,
+        "passing": 66.9,
+        "perimeter_defense": 66.7,
+        "interior_defense": 63.9,
+        "rebounding": 61.7,
+        "speed": 60.0,
+        "strength": 68.1,
+        "stamina": 70.5
+      },
+      "potential": 72.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

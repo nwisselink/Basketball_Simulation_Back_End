@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "falls_city",
+  "season": "2025-26",
+  "program_talent": 57.0,
+  "coach": {
+    "id": "coach_falls_city",
+    "name": "Falls City Head Coach",
+    "tendencies": {
+      "pace": 0.1,
+      "three_point_emphasis": 0.4
+    }
+  },
+  "players": [
+    {
+      "id": "falls_city_2025_01",
+      "first_name": "Cameron",
+      "last_name": "Perry",
+      "jersey": 5,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 43.6,
+        "finishing": 47.7,
+        "ball_handling": 45.9,
+        "passing": 46.0,
+        "perimeter_defense": 46.9,
+        "interior_defense": 67.9,
+        "rebounding": 60.7,
+        "speed": 54.9,
+        "strength": 53.0,
+        "stamina": 40.1
+      },
+      "potential": 55.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_02",
+      "first_name": "Nate",
+      "last_name": "Gomez",
+      "jersey": 22,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 67.1,
+        "finishing": 56.5,
+        "ball_handling": 54.6,
+        "passing": 68.0,
+        "perimeter_defense": 50.5,
+        "interior_defense": 62.2,
+        "rebounding": 55.4,
+        "speed": 64.2,
+        "strength": 61.6,
+        "stamina": 59.9
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_03",
+      "first_name": "Liam",
+      "last_name": "Kone",
+      "jersey": 23,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 185
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.2,
+        "finishing": 53.4,
+        "ball_handling": 62.1,
+        "passing": 62.8,
+        "perimeter_defense": 77.1,
+        "interior_defense": 70.1,
+        "rebounding": 67.9,
+        "speed": 57.8,
+        "strength": 63.8,
+        "stamina": 59.4
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_04",
+      "first_name": "Jabari",
+      "last_name": "Ellis",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 54.5,
+        "finishing": 71.1,
+        "ball_handling": 52.2,
+        "passing": 50.4,
+        "perimeter_defense": 55.7,
+        "interior_defense": 56.2,
+        "rebounding": 47.8,
+        "speed": 48.3,
+        "strength": 50.4,
+        "stamina": 46.3
+      },
+      "potential": 60.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_05",
+      "first_name": "Walker",
+      "last_name": "Kone",
+      "jersey": 31,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 180
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 65.5,
+        "finishing": 80.0,
+        "ball_handling": 58.7,
+        "passing": 63.9,
+        "perimeter_defense": 59.2,
+        "interior_defense": 56.4,
+        "rebounding": 56.6,
+        "speed": 61.7,
+        "strength": 76.1,
+        "stamina": 61.9
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_06",
+      "first_name": "Oliver",
+      "last_name": "Wright",
+      "jersey": 10,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 173
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 65.3,
+        "finishing": 36.4,
+        "ball_handling": 46.4,
+        "passing": 52.9,
+        "perimeter_defense": 55.2,
+        "interior_defense": 62.9,
+        "rebounding": 52.6,
+        "speed": 43.8,
+        "strength": 51.1,
+        "stamina": 50.8
+      },
+      "potential": 60.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_07",
+      "first_name": "Kendall",
+      "last_name": "Torres",
+      "jersey": 34,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 182
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.7,
+        "finishing": 65.4,
+        "ball_handling": 48.9,
+        "passing": 54.3,
+        "perimeter_defense": 74.6,
+        "interior_defense": 54.0,
+        "rebounding": 65.0,
+        "speed": 51.5,
+        "strength": 54.1,
+        "stamina": 54.0
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_08",
+      "first_name": "Nolan",
+      "last_name": "Patel",
+      "jersey": 3,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 61.7,
+        "ball_handling": 59.7,
+        "passing": 60.1,
+        "perimeter_defense": 63.4,
+        "interior_defense": 63.9,
+        "rebounding": 67.5,
+        "speed": 53.6,
+        "strength": 53.8,
+        "stamina": 64.0
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_09",
+      "first_name": "Kobe",
+      "last_name": "Nichols",
+      "jersey": 14,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 57.1,
+        "ball_handling": 59.7,
+        "passing": 56.1,
+        "perimeter_defense": 65.3,
+        "interior_defense": 73.7,
+        "rebounding": 73.3,
+        "speed": 62.7,
+        "strength": 50.2,
+        "stamina": 55.4
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_10",
+      "first_name": "Chase",
+      "last_name": "Arnold",
+      "jersey": 13,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 188
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 66.8,
+        "ball_handling": 60.3,
+        "passing": 62.3,
+        "perimeter_defense": 70.5,
+        "interior_defense": 71.0,
+        "rebounding": 74.6,
+        "speed": 63.8,
+        "strength": 78.5,
+        "stamina": 66.7
+      },
+      "potential": 72.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_11",
+      "first_name": "Garrett",
+      "last_name": "Torres",
+      "jersey": 15,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 191
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 51.0,
+        "finishing": 47.6,
+        "ball_handling": 70.5,
+        "passing": 71.4,
+        "perimeter_defense": 54.5,
+        "interior_defense": 56.6,
+        "rebounding": 61.3,
+        "speed": 58.0,
+        "strength": 58.7,
+        "stamina": 52.9
+      },
+      "potential": 67.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_12",
+      "first_name": "Isaiah",
+      "last_name": "Graham",
+      "jersey": 33,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 57.7,
+        "ball_handling": 51.6,
+        "passing": 76.2,
+        "perimeter_defense": 51.8,
+        "interior_defense": 58.7,
+        "rebounding": 50.4,
+        "speed": 50.9,
+        "strength": 57.9,
+        "stamina": 64.6
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "falls_city_2025_13",
+      "first_name": "Michael",
+      "last_name": "Hawkins",
+      "jersey": 20,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 62.8,
+        "finishing": 64.0,
+        "ball_handling": 80.4,
+        "passing": 79.2,
+        "perimeter_defense": 67.6,
+        "interior_defense": 55.9,
+        "rebounding": 71.2,
+        "speed": 61.3,
+        "strength": 56.7,
+        "stamina": 61.5
+      },
+      "potential": 79.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

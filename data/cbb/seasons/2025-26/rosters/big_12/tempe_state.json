@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "tempe_state",
+  "season": "2025-26",
+  "program_talent": 65.0,
+  "coach": {
+    "id": "coach_tempe_state",
+    "name": "Tempe State Head Coach",
+    "tendencies": {
+      "pace": 0.33,
+      "three_point_emphasis": 0.22
+    }
+  },
+  "players": [
+    {
+      "id": "tempe_state_2025_01",
+      "first_name": "Wendell",
+      "last_name": "Ward",
+      "jersey": 29,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 63.0,
+        "finishing": 78.4,
+        "ball_handling": 61.2,
+        "passing": 65.1,
+        "perimeter_defense": 66.1,
+        "interior_defense": 73.2,
+        "rebounding": 71.5,
+        "speed": 64.0,
+        "strength": 62.6,
+        "stamina": 63.9
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_02",
+      "first_name": "Blake",
+      "last_name": "Peterson",
+      "jersey": 27,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 173
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 66.4,
+        "finishing": 67.5,
+        "ball_handling": 64.7,
+        "passing": 65.9,
+        "perimeter_defense": 73.0,
+        "interior_defense": 81.7,
+        "rebounding": 78.2,
+        "speed": 65.4,
+        "strength": 66.4,
+        "stamina": 62.8
+      },
+      "potential": 80.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_03",
+      "first_name": "Ivan",
+      "last_name": "Sanders",
+      "jersey": 30,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 62.7,
+        "ball_handling": 63.6,
+        "passing": 67.7,
+        "perimeter_defense": 82.3,
+        "interior_defense": 60.3,
+        "rebounding": 67.2,
+        "speed": 60.0,
+        "strength": 60.1,
+        "stamina": 62.6
+      },
+      "potential": 72.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_04",
+      "first_name": "Drew",
+      "last_name": "Clark",
+      "jersey": 2,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.0,
+        "finishing": 68.3,
+        "ball_handling": 66.6,
+        "passing": 55.6,
+        "perimeter_defense": 60.2,
+        "interior_defense": 61.8,
+        "rebounding": 63.7,
+        "speed": 67.8,
+        "strength": 57.4,
+        "stamina": 58.9
+      },
+      "potential": 74.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_05",
+      "first_name": "Nnamdi",
+      "last_name": "Stevens",
+      "jersey": 22,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 75.9,
+        "finishing": 76.4,
+        "ball_handling": 76.2,
+        "passing": 76.4,
+        "perimeter_defense": 84.6,
+        "interior_defense": 75.7,
+        "rebounding": 69.8,
+        "speed": 69.9,
+        "strength": 73.0,
+        "stamina": 73.4
+      },
+      "potential": 88.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_06",
+      "first_name": "Ivan",
+      "last_name": "Adebayo",
+      "jersey": 20,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 184
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 73.1,
+        "finishing": 78.7,
+        "ball_handling": 76.3,
+        "passing": 75.5,
+        "perimeter_defense": 76.1,
+        "interior_defense": 71.9,
+        "rebounding": 76.9,
+        "speed": 60.0,
+        "strength": 89.9,
+        "stamina": 62.6
+      },
+      "potential": 82.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_07",
+      "first_name": "Wyatt",
+      "last_name": "Vasquez",
+      "jersey": 32,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 190
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 76.2,
+        "finishing": 57.1,
+        "ball_handling": 79.6,
+        "passing": 78.0,
+        "perimeter_defense": 72.3,
+        "interior_defense": 87.7,
+        "rebounding": 87.4,
+        "speed": 72.4,
+        "strength": 69.2,
+        "stamina": 73.2
+      },
+      "potential": 87.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_08",
+      "first_name": "Cole",
+      "last_name": "Foster",
+      "jersey": 11,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 182
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 55.7,
+        "finishing": 70.5,
+        "ball_handling": 68.5,
+        "passing": 48.0,
+        "perimeter_defense": 64.2,
+        "interior_defense": 66.6,
+        "rebounding": 67.1,
+        "speed": 66.0,
+        "strength": 71.2,
+        "stamina": 56.1
+      },
+      "potential": 74.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_09",
+      "first_name": "Hunter",
+      "last_name": "Chavez",
+      "jersey": 31,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 193
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 69.2,
+        "finishing": 61.6,
+        "ball_handling": 83.8,
+        "passing": 81.7,
+        "perimeter_defense": 56.6,
+        "interior_defense": 63.4,
+        "rebounding": 59.8,
+        "speed": 60.0,
+        "strength": 63.8,
+        "stamina": 63.6
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_10",
+      "first_name": "Felix",
+      "last_name": "Mensah",
+      "jersey": 16,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 190
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 64.0,
+        "ball_handling": 57.2,
+        "passing": 62.6,
+        "perimeter_defense": 64.3,
+        "interior_defense": 62.0,
+        "rebounding": 56.9,
+        "speed": 63.9,
+        "strength": 68.7,
+        "stamina": 64.1
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_11",
+      "first_name": "Emeka",
+      "last_name": "Reyes",
+      "jersey": 19,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 62.8,
+        "finishing": 68.5,
+        "ball_handling": 70.5,
+        "passing": 72.1,
+        "perimeter_defense": 80.6,
+        "interior_defense": 73.2,
+        "rebounding": 61.7,
+        "speed": 66.8,
+        "strength": 62.9,
+        "stamina": 72.4
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_12",
+      "first_name": "Shawn",
+      "last_name": "Chavez",
+      "jersey": 3,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 77.8,
+        "finishing": 81.4,
+        "ball_handling": 71.2,
+        "passing": 66.5,
+        "perimeter_defense": 72.9,
+        "interior_defense": 66.4,
+        "rebounding": 72.0,
+        "speed": 78.5,
+        "strength": 79.6,
+        "stamina": 67.8
+      },
+      "potential": 86.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "tempe_state_2025_13",
+      "first_name": "Malik",
+      "last_name": "Carter",
+      "jersey": 21,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 79.4,
+        "ball_handling": 61.7,
+        "passing": 60.4,
+        "perimeter_defense": 51.8,
+        "interior_defense": 75.4,
+        "rebounding": 57.9,
+        "speed": 72.6,
+        "strength": 65.1,
+        "stamina": 64.9
+      },
+      "potential": 69.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

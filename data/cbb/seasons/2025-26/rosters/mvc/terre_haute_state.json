@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "terre_haute_state",
+  "season": "2025-26",
+  "program_talent": 58.1,
+  "coach": {
+    "id": "coach_terre_haute_state",
+    "name": "Terre Haute State Head Coach",
+    "tendencies": {
+      "pace": 0.57,
+      "three_point_emphasis": 0.6
+    }
+  },
+  "players": [
+    {
+      "id": "terre_haute_state_2025_01",
+      "first_name": "Elijah",
+      "last_name": "Dixon",
+      "jersey": 5,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 57.5,
+        "finishing": 63.3,
+        "ball_handling": 54.5,
+        "passing": 53.8,
+        "perimeter_defense": 55.8,
+        "interior_defense": 58.8,
+        "rebounding": 48.7,
+        "speed": 59.5,
+        "strength": 47.6,
+        "stamina": 53.9
+      },
+      "potential": 62.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_02",
+      "first_name": "Dylan",
+      "last_name": "Cole",
+      "jersey": 13,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 58.5,
+        "finishing": 56.7,
+        "ball_handling": 54.3,
+        "passing": 53.2,
+        "perimeter_defense": 62.5,
+        "interior_defense": 57.5,
+        "rebounding": 58.5,
+        "speed": 57.7,
+        "strength": 54.3,
+        "stamina": 55.0
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_03",
+      "first_name": "Ian",
+      "last_name": "Morris",
+      "jersey": 0,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 187
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 62.7,
+        "ball_handling": 64.2,
+        "passing": 57.0,
+        "perimeter_defense": 72.3,
+        "interior_defense": 64.9,
+        "rebounding": 59.1,
+        "speed": 58.5,
+        "strength": 59.2,
+        "stamina": 65.1
+      },
+      "potential": 80.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_04",
+      "first_name": "Oscar",
+      "last_name": "Edwards",
+      "jersey": 10,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 51.3,
+        "finishing": 65.4,
+        "ball_handling": 65.2,
+        "passing": 63.2,
+        "perimeter_defense": 64.0,
+        "interior_defense": 52.2,
+        "rebounding": 63.7,
+        "speed": 73.1,
+        "strength": 57.9,
+        "stamina": 55.6
+      },
+      "potential": 76.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_05",
+      "first_name": "Logan",
+      "last_name": "Kone",
+      "jersey": 16,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.0,
+        "finishing": 72.7,
+        "ball_handling": 61.5,
+        "passing": 58.1,
+        "perimeter_defense": 64.8,
+        "interior_defense": 81.5,
+        "rebounding": 75.2,
+        "speed": 74.0,
+        "strength": 61.5,
+        "stamina": 66.3
+      },
+      "potential": 72.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_06",
+      "first_name": "Jalen",
+      "last_name": "Elliott",
+      "jersey": 11,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 175
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 55.9,
+        "ball_handling": 54.9,
+        "passing": 58.5,
+        "perimeter_defense": 59.6,
+        "interior_defense": 78.4,
+        "rebounding": 70.4,
+        "speed": 56.1,
+        "strength": 64.0,
+        "stamina": 66.7
+      },
+      "potential": 74.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_07",
+      "first_name": "Jabari",
+      "last_name": "King",
+      "jersey": 29,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 73.4,
+        "finishing": 58.0,
+        "ball_handling": 65.4,
+        "passing": 60.3,
+        "perimeter_defense": 76.3,
+        "interior_defense": 68.5,
+        "rebounding": 61.8,
+        "speed": 60.4,
+        "strength": 60.1,
+        "stamina": 60.1
+      },
+      "potential": 80.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_08",
+      "first_name": "Nolan",
+      "last_name": "Robertson",
+      "jersey": 32,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 51.4,
+        "finishing": 55.0,
+        "ball_handling": 51.9,
+        "passing": 51.4,
+        "perimeter_defense": 68.9,
+        "interior_defense": 59.6,
+        "rebounding": 54.8,
+        "speed": 51.9,
+        "strength": 54.8,
+        "stamina": 49.5
+      },
+      "potential": 64.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_09",
+      "first_name": "Nate",
+      "last_name": "Pierce",
+      "jersey": 25,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.3,
+        "finishing": 66.1,
+        "ball_handling": 60.3,
+        "passing": 50.8,
+        "perimeter_defense": 75.3,
+        "interior_defense": 56.2,
+        "rebounding": 59.7,
+        "speed": 55.9,
+        "strength": 57.8,
+        "stamina": 52.7
+      },
+      "potential": 62.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_10",
+      "first_name": "Gavin",
+      "last_name": "Mitchell",
+      "jersey": 30,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.9,
+        "finishing": 76.7,
+        "ball_handling": 60.8,
+        "passing": 73.6,
+        "perimeter_defense": 63.9,
+        "interior_defense": 70.3,
+        "rebounding": 65.1,
+        "speed": 70.0,
+        "strength": 56.0,
+        "stamina": 61.7
+      },
+      "potential": 79.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_11",
+      "first_name": "Nolan",
+      "last_name": "Burns",
+      "jersey": 27,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.4,
+        "finishing": 53.2,
+        "ball_handling": 64.9,
+        "passing": 64.8,
+        "perimeter_defense": 52.3,
+        "interior_defense": 48.4,
+        "rebounding": 39.2,
+        "speed": 48.7,
+        "strength": 43.2,
+        "stamina": 48.0
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_12",
+      "first_name": "Noah",
+      "last_name": "Arnold",
+      "jersey": 33,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 189
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 84.1,
+        "finishing": 57.7,
+        "ball_handling": 57.4,
+        "passing": 62.2,
+        "perimeter_defense": 66.8,
+        "interior_defense": 63.4,
+        "rebounding": 70.6,
+        "speed": 59.4,
+        "strength": 65.7,
+        "stamina": 60.0
+      },
+      "potential": 68.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "terre_haute_state_2025_13",
+      "first_name": "Luke",
+      "last_name": "Gibson",
+      "jersey": 18,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 77.5,
+        "finishing": 67.9,
+        "ball_handling": 71.6,
+        "passing": 89.2,
+        "perimeter_defense": 83.3,
+        "interior_defense": 74.0,
+        "rebounding": 77.2,
+        "speed": 63.7,
+        "strength": 78.4,
+        "stamina": 79.5
+      },
+      "potential": 81.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

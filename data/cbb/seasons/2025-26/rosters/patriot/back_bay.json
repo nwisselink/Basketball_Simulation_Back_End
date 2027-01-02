@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "back_bay",
+  "season": "2025-26",
+  "program_talent": 58.7,
+  "coach": {
+    "id": "coach_back_bay",
+    "name": "Back Bay Head Coach",
+    "tendencies": {
+      "pace": 0.72,
+      "three_point_emphasis": 0.48
+    }
+  },
+  "players": [
+    {
+      "id": "back_bay_2025_01",
+      "first_name": "Emeka",
+      "last_name": "Castillo",
+      "jersey": 12,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 192
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 61.4,
+        "finishing": 54.9,
+        "ball_handling": 50.2,
+        "passing": 48.0,
+        "perimeter_defense": 52.7,
+        "interior_defense": 62.2,
+        "rebounding": 59.2,
+        "speed": 62.0,
+        "strength": 61.0,
+        "stamina": 51.8
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_02",
+      "first_name": "Amari",
+      "last_name": "Elliott",
+      "jersey": 21,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 49.6,
+        "finishing": 56.4,
+        "ball_handling": 53.6,
+        "passing": 46.2,
+        "perimeter_defense": 45.8,
+        "interior_defense": 43.4,
+        "rebounding": 47.1,
+        "speed": 47.0,
+        "strength": 48.1,
+        "stamina": 44.8
+      },
+      "potential": 52.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_03",
+      "first_name": "Quinn",
+      "last_name": "Bell",
+      "jersey": 16,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 177
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 59.9,
+        "finishing": 64.3,
+        "ball_handling": 53.3,
+        "passing": 60.2,
+        "perimeter_defense": 53.2,
+        "interior_defense": 55.7,
+        "rebounding": 55.1,
+        "speed": 68.8,
+        "strength": 53.6,
+        "stamina": 50.5
+      },
+      "potential": 61.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_04",
+      "first_name": "Ugo",
+      "last_name": "Vasquez",
+      "jersey": 17,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 172
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 49.9,
+        "finishing": 65.8,
+        "ball_handling": 49.0,
+        "passing": 48.4,
+        "perimeter_defense": 62.8,
+        "interior_defense": 71.6,
+        "rebounding": 65.8,
+        "speed": 62.7,
+        "strength": 52.3,
+        "stamina": 57.8
+      },
+      "potential": 62.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_05",
+      "first_name": "Devin",
+      "last_name": "Kelley",
+      "jersey": 2,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 185
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 84.8,
+        "finishing": 58.3,
+        "ball_handling": 57.0,
+        "passing": 66.2,
+        "perimeter_defense": 64.0,
+        "interior_defense": 63.3,
+        "rebounding": 63.0,
+        "speed": 49.8,
+        "strength": 59.2,
+        "stamina": 57.0
+      },
+      "potential": 72.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_06",
+      "first_name": "Rashad",
+      "last_name": "Snyder",
+      "jersey": 34,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 185
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 58.1,
+        "finishing": 51.0,
+        "ball_handling": 55.3,
+        "passing": 75.2,
+        "perimeter_defense": 53.3,
+        "interior_defense": 55.9,
+        "rebounding": 57.0,
+        "speed": 50.1,
+        "strength": 53.3,
+        "stamina": 70.5
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_07",
+      "first_name": "Omari",
+      "last_name": "Castillo",
+      "jersey": 19,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 75.1,
+        "finishing": 75.3,
+        "ball_handling": 71.2,
+        "passing": 93.3,
+        "perimeter_defense": 72.3,
+        "interior_defense": 72.6,
+        "rebounding": 67.3,
+        "speed": 75.2,
+        "strength": 64.9,
+        "stamina": 84.8
+      },
+      "potential": 88.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_08",
+      "first_name": "Damian",
+      "last_name": "Herrera",
+      "jersey": 0,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 184
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.1,
+        "finishing": 55.7,
+        "ball_handling": 63.3,
+        "passing": 54.5,
+        "perimeter_defense": 57.1,
+        "interior_defense": 50.3,
+        "rebounding": 53.4,
+        "speed": 51.7,
+        "strength": 44.9,
+        "stamina": 52.1
+      },
+      "potential": 59.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_09",
+      "first_name": "Bryce",
+      "last_name": "Stewart",
+      "jersey": 29,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 62.8,
+        "finishing": 51.0,
+        "ball_handling": 56.8,
+        "passing": 64.6,
+        "perimeter_defense": 70.4,
+        "interior_defense": 55.7,
+        "rebounding": 63.2,
+        "speed": 59.1,
+        "strength": 51.5,
+        "stamina": 57.1
+      },
+      "potential": 69.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_10",
+      "first_name": "Hunter",
+      "last_name": "Ellis",
+      "jersey": 23,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 176
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 52.1,
+        "finishing": 45.7,
+        "ball_handling": 53.4,
+        "passing": 59.0,
+        "perimeter_defense": 68.9,
+        "interior_defense": 53.9,
+        "rebounding": 46.9,
+        "speed": 57.9,
+        "strength": 55.3,
+        "stamina": 54.9
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_11",
+      "first_name": "Wyatt",
+      "last_name": "Fox",
+      "jersey": 14,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 75.1,
+        "ball_handling": 66.1,
+        "passing": 65.8,
+        "perimeter_defense": 73.4,
+        "interior_defense": 72.2,
+        "rebounding": 65.9,
+        "speed": 68.9,
+        "strength": 76.8,
+        "stamina": 68.0
+      },
+      "potential": 79.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_12",
+      "first_name": "Brandon",
+      "last_name": "Murray",
+      "jersey": 31,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 183
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 72.8,
+        "ball_handling": 74.7,
+        "passing": 67.5,
+        "perimeter_defense": 78.5,
+        "interior_defense": 74.8,
+        "rebounding": 70.0,
+        "speed": 65.0,
+        "strength": 75.0,
+        "stamina": 71.0
+      },
+      "potential": 84.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "back_bay_2025_13",
+      "first_name": "Drew",
+      "last_name": "Russell",
+      "jersey": 13,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.0,
+        "finishing": 56.7,
+        "ball_handling": 60.4,
+        "passing": 79.2,
+        "perimeter_defense": 54.4,
+        "interior_defense": 60.0,
+        "rebounding": 64.5,
+        "speed": 56.7,
+        "strength": 54.5,
+        "stamina": 79.7
+      },
+      "potential": 68.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

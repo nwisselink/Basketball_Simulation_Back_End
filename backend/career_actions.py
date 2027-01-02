@@ -142,7 +142,7 @@ def finish_live(c):
 def begin_offseason(c):
     c.begin_offseason()
     gone = sum(p["team"] == c.team_id for p in c.drafts[-1]["picks"])
-    drafted = f"{gone} of your players {'was' if gone == 1 else 'were'} picked in the NBA Draft. " if gone else ""
+    drafted = f"{gone} of your players {'was' if gone == 1 else 'were'} picked in the Pro Basketball Draft. " if gone else ""
     return say(f"Offseason started. {drafted}Head to Recruiting to make offers.")
 
 
@@ -163,6 +163,12 @@ def ask_for_game(c, team, site):
         return say(f"{name} said no. They won't answer again before next season.", "warning")
     pay = c.next_games[team]["pay"]
     return say(f"{name} said yes! You play them {WHERE[site]} next season." + (f" That adds {money(pay)} to next season's NIL budget." if pay else ""))
+
+
+def answer_invitation(c, event, yes):
+    c.answer_invitation(event, yes)
+    row = next(e for e in c.next_schedule()["events"] if e["id"] == event)
+    return say(f"You're in the {row['name']} next season." if yes else f"You turned the {row['name']} down.")
 
 
 def call_off_game(c, team):

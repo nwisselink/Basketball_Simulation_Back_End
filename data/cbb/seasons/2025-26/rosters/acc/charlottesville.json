@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "charlottesville",
+  "season": "2025-26",
+  "program_talent": 62.7,
+  "coach": {
+    "id": "coach_charlottesville",
+    "name": "Charlottesville Head Coach",
+    "tendencies": {
+      "pace": 0.63,
+      "three_point_emphasis": 0.82
+    }
+  },
+  "players": [
+    {
+      "id": "charlottesville_2025_01",
+      "first_name": "Kendall",
+      "last_name": "Robinson",
+      "jersey": 1,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 189
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.0,
+        "finishing": 55.5,
+        "ball_handling": 55.8,
+        "passing": 55.3,
+        "perimeter_defense": 52.8,
+        "interior_defense": 51.9,
+        "rebounding": 51.8,
+        "speed": 44.6,
+        "strength": 56.4,
+        "stamina": 56.0
+      },
+      "potential": 55.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_02",
+      "first_name": "Jaylen",
+      "last_name": "Evans",
+      "jersey": 21,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 50.9,
+        "finishing": 63.2,
+        "ball_handling": 56.5,
+        "passing": 57.7,
+        "perimeter_defense": 65.7,
+        "interior_defense": 60.4,
+        "rebounding": 65.5,
+        "speed": 55.7,
+        "strength": 59.9,
+        "stamina": 62.3
+      },
+      "potential": 68.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_03",
+      "first_name": "Bronny",
+      "last_name": "Kelley",
+      "jersey": 31,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 46.9,
+        "finishing": 55.0,
+        "ball_handling": 62.9,
+        "passing": 53.5,
+        "perimeter_defense": 54.9,
+        "interior_defense": 71.8,
+        "rebounding": 61.8,
+        "speed": 55.2,
+        "strength": 55.8,
+        "stamina": 61.3
+      },
+      "potential": 62.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_04",
+      "first_name": "Ian",
+      "last_name": "Shaw",
+      "jersey": 30,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 177
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.9,
+        "finishing": 62.1,
+        "ball_handling": 56.1,
+        "passing": 61.2,
+        "perimeter_defense": 64.5,
+        "interior_defense": 81.2,
+        "rebounding": 52.9,
+        "speed": 54.3,
+        "strength": 55.1,
+        "stamina": 64.3
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_05",
+      "first_name": "Zion",
+      "last_name": "Okoro",
+      "jersey": 17,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 183
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.2,
+        "finishing": 86.6,
+        "ball_handling": 69.3,
+        "passing": 64.3,
+        "perimeter_defense": 64.1,
+        "interior_defense": 72.0,
+        "rebounding": 64.5,
+        "speed": 58.4,
+        "strength": 75.4,
+        "stamina": 68.3
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_06",
+      "first_name": "Bronny",
+      "last_name": "Grant",
+      "jersey": 27,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 53.3,
+        "ball_handling": 51.4,
+        "passing": 61.0,
+        "perimeter_defense": 51.4,
+        "interior_defense": 63.6,
+        "rebounding": 48.6,
+        "speed": 51.1,
+        "strength": 56.5,
+        "stamina": 54.4
+      },
+      "potential": 64.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_07",
+      "first_name": "Wyatt",
+      "last_name": "Walker",
+      "jersey": 14,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 192
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 72.6,
+        "finishing": 58.8,
+        "ball_handling": 61.3,
+        "passing": 54.8,
+        "perimeter_defense": 65.3,
+        "interior_defense": 64.2,
+        "rebounding": 59.4,
+        "speed": 59.6,
+        "strength": 46.2,
+        "stamina": 54.0
+      },
+      "potential": 63.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_08",
+      "first_name": "Marcus",
+      "last_name": "Nelson",
+      "jersey": 33,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 83.6,
+        "finishing": 89.8,
+        "ball_handling": 78.4,
+        "passing": 68.4,
+        "perimeter_defense": 71.4,
+        "interior_defense": 75.6,
+        "rebounding": 71.6,
+        "speed": 82.4,
+        "strength": 85.7,
+        "stamina": 74.7
+      },
+      "potential": 90.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_09",
+      "first_name": "Ugo",
+      "last_name": "Patterson",
+      "jersey": 11,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 59.6,
+        "finishing": 67.4,
+        "ball_handling": 70.9,
+        "passing": 73.8,
+        "perimeter_defense": 68.5,
+        "interior_defense": 60.4,
+        "rebounding": 64.7,
+        "speed": 65.2,
+        "strength": 56.0,
+        "stamina": 67.7
+      },
+      "potential": 71.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_10",
+      "first_name": "Owen",
+      "last_name": "Myers",
+      "jersey": 0,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.3,
+        "finishing": 71.2,
+        "ball_handling": 65.8,
+        "passing": 67.5,
+        "perimeter_defense": 72.9,
+        "interior_defense": 78.5,
+        "rebounding": 77.9,
+        "speed": 73.2,
+        "strength": 71.5,
+        "stamina": 67.5
+      },
+      "potential": 83.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_11",
+      "first_name": "Jamal",
+      "last_name": "Sanders",
+      "jersey": 18,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.7,
+        "finishing": 69.4,
+        "ball_handling": 65.9,
+        "passing": 68.2,
+        "perimeter_defense": 76.8,
+        "interior_defense": 68.2,
+        "rebounding": 68.5,
+        "speed": 70.8,
+        "strength": 60.5,
+        "stamina": 66.6
+      },
+      "potential": 74.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_12",
+      "first_name": "Cormac",
+      "last_name": "Jordan",
+      "jersey": 23,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 170
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 53.4,
+        "finishing": 58.8,
+        "ball_handling": 60.6,
+        "passing": 63.4,
+        "perimeter_defense": 58.1,
+        "interior_defense": 74.8,
+        "rebounding": 82.7,
+        "speed": 67.3,
+        "strength": 61.0,
+        "stamina": 55.0
+      },
+      "potential": 72.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charlottesville_2025_13",
+      "first_name": "Gavin",
+      "last_name": "Robertson",
+      "jersey": 22,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 176
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.4,
+        "finishing": 58.5,
+        "ball_handling": 59.8,
+        "passing": 57.6,
+        "perimeter_defense": 66.6,
+        "interior_defense": 77.5,
+        "rebounding": 65.1,
+        "speed": 59.5,
+        "strength": 65.1,
+        "stamina": 60.5
+      },
+      "potential": 70.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

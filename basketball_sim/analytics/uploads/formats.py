@@ -120,7 +120,7 @@ KINDS = {
                    "conference": ("Conference", "conference conf conferencename confabbrev")},
         "example": [["id", "name", "conference"], ["RIV", "Rivertown", "Valley"], ["LAK", "Lakeside", "Valley"]]},
 }
-COURTS = {"auto": "Work it out", "rim": "Feet from the rim", "tenths": "Tenths of a foot from the rim (NBA stats)", "half": "Feet from the corner, half court",
+COURTS = {"auto": "Work it out", "rim": "Feet from the rim", "tenths": "Tenths of a foot from the rim", "half": "Feet from the corner, half court",
           "full": "Feet from the corner, full court", "center": "Feet from center court"}
 NUMBERS = {*COUNTS, "opp_points", "home_score", "away_score", "points", "orebs", "seconds", "x", "y", "distance"}
 

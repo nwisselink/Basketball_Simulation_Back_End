@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "charleston_military",
+  "season": "2025-26",
+  "program_talent": 60.5,
+  "coach": {
+    "id": "coach_charleston_military",
+    "name": "Charleston Military Head Coach",
+    "tendencies": {
+      "pace": 0.37,
+      "three_point_emphasis": 0.37
+    }
+  },
+  "players": [
+    {
+      "id": "charleston_military_2025_01",
+      "first_name": "Hassan",
+      "last_name": "Ndiaye",
+      "jersey": 5,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 55.3,
+        "finishing": 54.1,
+        "ball_handling": 68.1,
+        "passing": 72.2,
+        "perimeter_defense": 54.4,
+        "interior_defense": 46.3,
+        "rebounding": 53.8,
+        "speed": 57.9,
+        "strength": 53.1,
+        "stamina": 49.6
+      },
+      "potential": 70.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_02",
+      "first_name": "Reggie",
+      "last_name": "Kim",
+      "jersey": 1,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.3,
+        "finishing": 64.2,
+        "ball_handling": 58.4,
+        "passing": 66.3,
+        "perimeter_defense": 62.8,
+        "interior_defense": 65.6,
+        "rebounding": 62.0,
+        "speed": 53.4,
+        "strength": 55.1,
+        "stamina": 75.3
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_03",
+      "first_name": "Jalen",
+      "last_name": "Reed",
+      "jersey": 4,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 175
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 50.1,
+        "finishing": 54.5,
+        "ball_handling": 53.9,
+        "passing": 54.7,
+        "perimeter_defense": 66.7,
+        "interior_defense": 56.1,
+        "rebounding": 63.2,
+        "speed": 51.6,
+        "strength": 51.1,
+        "stamina": 52.7
+      },
+      "potential": 67.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_04",
+      "first_name": "Miles",
+      "last_name": "James",
+      "jersey": 13,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 181
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 69.2,
+        "finishing": 57.2,
+        "ball_handling": 58.5,
+        "passing": 62.5,
+        "perimeter_defense": 64.5,
+        "interior_defense": 51.4,
+        "rebounding": 51.6,
+        "speed": 57.6,
+        "strength": 58.3,
+        "stamina": 56.0
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_05",
+      "first_name": "Caleb",
+      "last_name": "Brooks",
+      "jersey": 10,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 58.0,
+        "ball_handling": 66.4,
+        "passing": 73.3,
+        "perimeter_defense": 63.0,
+        "interior_defense": 60.9,
+        "rebounding": 55.3,
+        "speed": 62.6,
+        "strength": 57.3,
+        "stamina": 55.4
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_06",
+      "first_name": "Omari",
+      "last_name": "Hoffman",
+      "jersey": 22,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 73.3,
+        "ball_handling": 76.2,
+        "passing": 82.6,
+        "perimeter_defense": 71.5,
+        "interior_defense": 64.3,
+        "rebounding": 58.9,
+        "speed": 72.5,
+        "strength": 66.1,
+        "stamina": 73.6
+      },
+      "potential": 81.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_07",
+      "first_name": "James",
+      "last_name": "Cook",
+      "jersey": 0,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 44.9,
+        "finishing": 48.8,
+        "ball_handling": 57.9,
+        "passing": 48.0,
+        "perimeter_defense": 71.5,
+        "interior_defense": 51.9,
+        "rebounding": 49.9,
+        "speed": 50.1,
+        "strength": 50.4,
+        "stamina": 45.8
+      },
+      "potential": 56.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_08",
+      "first_name": "Rashad",
+      "last_name": "Evans",
+      "jersey": 12,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 195
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 54.7,
+        "finishing": 72.2,
+        "ball_handling": 59.1,
+        "passing": 54.3,
+        "perimeter_defense": 55.6,
+        "interior_defense": 53.7,
+        "rebounding": 51.1,
+        "speed": 63.3,
+        "strength": 60.8,
+        "stamina": 56.9
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_09",
+      "first_name": "Sekou",
+      "last_name": "Woods",
+      "jersey": 26,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 186
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 65.0,
+        "finishing": 49.7,
+        "ball_handling": 56.9,
+        "passing": 57.7,
+        "perimeter_defense": 69.6,
+        "interior_defense": 60.8,
+        "rebounding": 61.9,
+        "speed": 62.7,
+        "strength": 74.3,
+        "stamina": 64.0
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_10",
+      "first_name": "Kobe",
+      "last_name": "Meyer",
+      "jersey": 23,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 62.4,
+        "finishing": 61.8,
+        "ball_handling": 45.3,
+        "passing": 56.5,
+        "perimeter_defense": 58.8,
+        "interior_defense": 64.9,
+        "rebounding": 58.3,
+        "speed": 54.7,
+        "strength": 55.9,
+        "stamina": 67.1
+      },
+      "potential": 61.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_11",
+      "first_name": "Kyle",
+      "last_name": "Okoro",
+      "jersey": 32,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 195
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 83.1,
+        "finishing": 61.3,
+        "ball_handling": 71.6,
+        "passing": 57.6,
+        "perimeter_defense": 64.4,
+        "interior_defense": 72.3,
+        "rebounding": 63.5,
+        "speed": 61.8,
+        "strength": 58.9,
+        "stamina": 60.4
+      },
+      "potential": 75.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_12",
+      "first_name": "Miles",
+      "last_name": "Marshall",
+      "jersey": 15,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 86,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 61.5,
+        "finishing": 53.5,
+        "ball_handling": 54.4,
+        "passing": 74.0,
+        "perimeter_defense": 52.1,
+        "interior_defense": 59.3,
+        "rebounding": 57.5,
+        "speed": 54.2,
+        "strength": 47.4,
+        "stamina": 69.5
+      },
+      "potential": 67.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "charleston_military_2025_13",
+      "first_name": "Tyrese",
+      "last_name": "Holmes",
+      "jersey": 29,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 182
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 96.5,
+        "finishing": 76.9,
+        "ball_handling": 70.9,
+        "passing": 73.8,
+        "perimeter_defense": 74.7,
+        "interior_defense": 76.5,
+        "rebounding": 76.8,
+        "speed": 75.6,
+        "strength": 79.1,
+        "stamina": 74.9
+      },
+      "potential": 84.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

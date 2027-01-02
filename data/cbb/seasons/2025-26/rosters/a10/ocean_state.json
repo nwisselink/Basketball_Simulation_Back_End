@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "ocean_state",
+  "season": "2025-26",
+  "program_talent": 63.3,
+  "coach": {
+    "id": "coach_ocean_state",
+    "name": "Ocean State Head Coach",
+    "tendencies": {
+      "pace": 0.64,
+      "three_point_emphasis": 0.3
+    }
+  },
+  "players": [
+    {
+      "id": "ocean_state_2025_01",
+      "first_name": "Leon",
+      "last_name": "Hunter",
+      "jersey": 5,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.4,
+        "finishing": 58.2,
+        "ball_handling": 71.7,
+        "passing": 78.4,
+        "perimeter_defense": 66.6,
+        "interior_defense": 60.2,
+        "rebounding": 57.5,
+        "speed": 59.2,
+        "strength": 63.9,
+        "stamina": 50.8
+      },
+      "potential": 74.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_02",
+      "first_name": "Quinn",
+      "last_name": "Edwards",
+      "jersey": 24,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.7,
+        "finishing": 64.9,
+        "ball_handling": 57.8,
+        "passing": 65.5,
+        "perimeter_defense": 61.6,
+        "interior_defense": 63.1,
+        "rebounding": 55.7,
+        "speed": 54.6,
+        "strength": 51.3,
+        "stamina": 61.2
+      },
+      "potential": 66.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_03",
+      "first_name": "Zach",
+      "last_name": "Ryan",
+      "jersey": 34,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 180
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.6,
+        "finishing": 68.0,
+        "ball_handling": 67.5,
+        "passing": 58.9,
+        "perimeter_defense": 78.1,
+        "interior_defense": 68.3,
+        "rebounding": 68.6,
+        "speed": 63.2,
+        "strength": 73.2,
+        "stamina": 66.0
+      },
+      "potential": 73.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_04",
+      "first_name": "Blake",
+      "last_name": "Stephens",
+      "jersey": 33,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 202
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 86.8,
+        "finishing": 70.6,
+        "ball_handling": 69.0,
+        "passing": 69.3,
+        "perimeter_defense": 68.2,
+        "interior_defense": 78.8,
+        "rebounding": 72.0,
+        "speed": 75.1,
+        "strength": 71.4,
+        "stamina": 71.9
+      },
+      "potential": 88.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_05",
+      "first_name": "Jordan",
+      "last_name": "Russell",
+      "jersey": 16,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 182
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 70.2,
+        "finishing": 56.8,
+        "ball_handling": 49.9,
+        "passing": 57.8,
+        "perimeter_defense": 63.9,
+        "interior_defense": 57.2,
+        "rebounding": 62.3,
+        "speed": 60.1,
+        "strength": 60.1,
+        "stamina": 58.0
+      },
+      "potential": 61.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_06",
+      "first_name": "Tanner",
+      "last_name": "Phillips",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 196
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 57.6,
+        "finishing": 58.3,
+        "ball_handling": 49.6,
+        "passing": 48.1,
+        "perimeter_defense": 55.1,
+        "interior_defense": 65.8,
+        "rebounding": 63.9,
+        "speed": 49.0,
+        "strength": 61.5,
+        "stamina": 52.1
+      },
+      "potential": 67.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_07",
+      "first_name": "Darius",
+      "last_name": "King",
+      "jersey": 29,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.5,
+        "finishing": 66.3,
+        "ball_handling": 55.6,
+        "passing": 57.4,
+        "perimeter_defense": 57.1,
+        "interior_defense": 54.8,
+        "rebounding": 50.3,
+        "speed": 62.0,
+        "strength": 68.9,
+        "stamina": 59.7
+      },
+      "potential": 68.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_08",
+      "first_name": "Leon",
+      "last_name": "Patterson",
+      "jersey": 17,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 187
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 68.5,
+        "finishing": 62.4,
+        "ball_handling": 67.0,
+        "passing": 73.5,
+        "perimeter_defense": 81.7,
+        "interior_defense": 66.7,
+        "rebounding": 63.7,
+        "speed": 67.8,
+        "strength": 64.6,
+        "stamina": 69.9
+      },
+      "potential": 74.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_09",
+      "first_name": "Miles",
+      "last_name": "Warren",
+      "jersey": 13,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 190
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 73.7,
+        "ball_handling": 61.8,
+        "passing": 61.8,
+        "perimeter_defense": 70.7,
+        "interior_defense": 66.6,
+        "rebounding": 73.5,
+        "speed": 70.4,
+        "strength": 60.2,
+        "stamina": 65.0
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_10",
+      "first_name": "Isaiah",
+      "last_name": "Bailey",
+      "jersey": 28,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 172
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 79.3,
+        "finishing": 72.7,
+        "ball_handling": 79.1,
+        "passing": 69.7,
+        "perimeter_defense": 69.1,
+        "interior_defense": 72.0,
+        "rebounding": 63.3,
+        "speed": 66.1,
+        "strength": 75.8,
+        "stamina": 69.0
+      },
+      "potential": 79.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_11",
+      "first_name": "Wyatt",
+      "last_name": "James",
+      "jersey": 26,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 192
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 77.3,
+        "finishing": 71.4,
+        "ball_handling": 62.5,
+        "passing": 72.8,
+        "perimeter_defense": 69.1,
+        "interior_defense": 71.2,
+        "rebounding": 62.9,
+        "speed": 70.0,
+        "strength": 65.6,
+        "stamina": 67.3
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_12",
+      "first_name": "Parker",
+      "last_name": "Bamba",
+      "jersey": 18,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 171
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 75.6,
+        "finishing": 66.6,
+        "ball_handling": 66.6,
+        "passing": 62.8,
+        "perimeter_defense": 56.2,
+        "interior_defense": 52.1,
+        "rebounding": 58.8,
+        "speed": 47.2,
+        "strength": 62.5,
+        "stamina": 61.5
+      },
+      "potential": 69.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "ocean_state_2025_13",
+      "first_name": "Noah",
+      "last_name": "Wells",
+      "jersey": 0,
+      "position": "PG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 49.1,
+        "finishing": 54.9,
+        "ball_handling": 64.2,
+        "passing": 54.8,
+        "perimeter_defense": 70.5,
+        "interior_defense": 46.9,
+        "rebounding": 60.2,
+        "speed": 55.4,
+        "strength": 65.7,
+        "stamina": 53.8
+      },
+      "potential": 63.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "buies_creek",
+  "season": "2025-26",
+  "program_talent": 61.4,
+  "coach": {
+    "id": "coach_buies_creek",
+    "name": "Buies Creek Head Coach",
+    "tendencies": {
+      "pace": 0.65,
+      "three_point_emphasis": 0.31
+    }
+  },
+  "players": [
+    {
+      "id": "buies_creek_2025_01",
+      "first_name": "Kyle",
+      "last_name": "Woods",
+      "jersey": 19,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 62.7,
+        "ball_handling": 53.2,
+        "passing": 51.6,
+        "perimeter_defense": 59.5,
+        "interior_defense": 55.3,
+        "rebounding": 57.0,
+        "speed": 67.7,
+        "strength": 53.4,
+        "stamina": 60.8
+      },
+      "potential": 67.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_02",
+      "first_name": "Zaire",
+      "last_name": "Boyd",
+      "jersey": 22,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 179
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 71.3,
+        "finishing": 53.3,
+        "ball_handling": 52.8,
+        "passing": 53.3,
+        "perimeter_defense": 54.0,
+        "interior_defense": 59.5,
+        "rebounding": 65.6,
+        "speed": 58.7,
+        "strength": 56.9,
+        "stamina": 59.4
+      },
+      "potential": 61.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_03",
+      "first_name": "Brandon",
+      "last_name": "Boyd",
+      "jersey": 2,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 188
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 50.0,
+        "finishing": 62.1,
+        "ball_handling": 52.7,
+        "passing": 56.8,
+        "perimeter_defense": 50.8,
+        "interior_defense": 47.2,
+        "rebounding": 50.4,
+        "speed": 50.0,
+        "strength": 67.8,
+        "stamina": 57.1
+      },
+      "potential": 63.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_04",
+      "first_name": "Anthony",
+      "last_name": "Wright",
+      "jersey": 1,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 205
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 50.1,
+        "finishing": 48.3,
+        "ball_handling": 52.9,
+        "passing": 54.1,
+        "perimeter_defense": 58.2,
+        "interior_defense": 71.1,
+        "rebounding": 61.1,
+        "speed": 60.4,
+        "strength": 55.2,
+        "stamina": 61.0
+      },
+      "potential": 69.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_05",
+      "first_name": "Isaiah",
+      "last_name": "Davis",
+      "jersey": 20,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.9,
+        "finishing": 69.7,
+        "ball_handling": 65.3,
+        "passing": 60.5,
+        "perimeter_defense": 70.3,
+        "interior_defense": 63.2,
+        "rebounding": 63.3,
+        "speed": 56.9,
+        "strength": 52.6,
+        "stamina": 59.3
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_06",
+      "first_name": "Yves",
+      "last_name": "Alexander",
+      "jersey": 13,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 82.8,
+        "finishing": 53.5,
+        "ball_handling": 49.1,
+        "passing": 60.2,
+        "perimeter_defense": 60.3,
+        "interior_defense": 57.7,
+        "rebounding": 60.9,
+        "speed": 66.8,
+        "strength": 58.8,
+        "stamina": 62.2
+      },
+      "potential": 68.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_07",
+      "first_name": "Bryce",
+      "last_name": "Myers",
+      "jersey": 32,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.4,
+        "finishing": 56.9,
+        "ball_handling": 57.5,
+        "passing": 72.4,
+        "perimeter_defense": 52.3,
+        "interior_defense": 61.9,
+        "rebounding": 67.9,
+        "speed": 58.7,
+        "strength": 62.0,
+        "stamina": 72.2
+      },
+      "potential": 70.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_08",
+      "first_name": "Isaiah",
+      "last_name": "Scott",
+      "jersey": 23,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 181
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 76.7,
+        "finishing": 59.3,
+        "ball_handling": 69.6,
+        "passing": 48.2,
+        "perimeter_defense": 54.7,
+        "interior_defense": 59.7,
+        "rebounding": 55.2,
+        "speed": 58.7,
+        "strength": 56.8,
+        "stamina": 53.4
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_09",
+      "first_name": "Walker",
+      "last_name": "Powell",
+      "jersey": 5,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 67.6,
+        "finishing": 57.2,
+        "ball_handling": 68.6,
+        "passing": 49.0,
+        "perimeter_defense": 66.4,
+        "interior_defense": 65.3,
+        "rebounding": 61.7,
+        "speed": 57.5,
+        "strength": 54.2,
+        "stamina": 61.8
+      },
+      "potential": 67.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_10",
+      "first_name": "Wyatt",
+      "last_name": "Hart",
+      "jersey": 12,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 191
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 57.0,
+        "finishing": 63.0,
+        "ball_handling": 60.3,
+        "passing": 71.2,
+        "perimeter_defense": 56.4,
+        "interior_defense": 64.9,
+        "rebounding": 53.5,
+        "speed": 62.4,
+        "strength": 50.9,
+        "stamina": 55.7
+      },
+      "potential": 67.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_11",
+      "first_name": "Walker",
+      "last_name": "Tucker",
+      "jersey": 15,
+      "position": "SG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.0,
+        "finishing": 77.4,
+        "ball_handling": 64.2,
+        "passing": 64.8,
+        "perimeter_defense": 57.9,
+        "interior_defense": 70.2,
+        "rebounding": 69.2,
+        "speed": 66.2,
+        "strength": 79.7,
+        "stamina": 62.4
+      },
+      "potential": 79.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_12",
+      "first_name": "Jamal",
+      "last_name": "Weaver",
+      "jersey": 29,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.9,
+        "finishing": 67.9,
+        "ball_handling": 79.6,
+        "passing": 88.9,
+        "perimeter_defense": 64.7,
+        "interior_defense": 75.0,
+        "rebounding": 72.1,
+        "speed": 71.0,
+        "strength": 71.4,
+        "stamina": 75.3
+      },
+      "potential": 84.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "buies_creek_2025_13",
+      "first_name": "Ulysses",
+      "last_name": "Torres",
+      "jersey": 11,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 83.3,
+        "finishing": 70.0,
+        "ball_handling": 70.5,
+        "passing": 68.6,
+        "perimeter_defense": 69.2,
+        "interior_defense": 74.0,
+        "rebounding": 64.8,
+        "speed": 65.1,
+        "strength": 56.6,
+        "stamina": 70.8
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

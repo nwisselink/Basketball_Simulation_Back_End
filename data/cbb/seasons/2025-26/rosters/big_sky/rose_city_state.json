@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "rose_city_state",
+  "season": "2025-26",
+  "program_talent": 62.2,
+  "coach": {
+    "id": "coach_rose_city_state",
+    "name": "Rose City State Head Coach",
+    "tendencies": {
+      "pace": 0.61,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "rose_city_state_2025_01",
+      "first_name": "Damian",
+      "last_name": "Carter",
+      "jersey": 1,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 62.8,
+        "finishing": 50.2,
+        "ball_handling": 48.7,
+        "passing": 50.0,
+        "perimeter_defense": 66.1,
+        "interior_defense": 46.2,
+        "rebounding": 46.6,
+        "speed": 62.1,
+        "strength": 50.4,
+        "stamina": 50.8
+      },
+      "potential": 68.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_02",
+      "first_name": "Eli",
+      "last_name": "Price",
+      "jersey": 31,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 54.4,
+        "finishing": 48.9,
+        "ball_handling": 52.1,
+        "passing": 54.2,
+        "perimeter_defense": 62.1,
+        "interior_defense": 51.6,
+        "rebounding": 56.0,
+        "speed": 55.2,
+        "strength": 55.6,
+        "stamina": 53.7
+      },
+      "potential": 66.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_03",
+      "first_name": "Garrett",
+      "last_name": "Morris",
+      "jersey": 33,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 172
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 68.8,
+        "finishing": 62.4,
+        "ball_handling": 76.1,
+        "passing": 72.5,
+        "perimeter_defense": 68.7,
+        "interior_defense": 67.7,
+        "rebounding": 69.2,
+        "speed": 61.3,
+        "strength": 64.6,
+        "stamina": 72.4
+      },
+      "potential": 78.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_04",
+      "first_name": "Oliver",
+      "last_name": "Murphy",
+      "jersey": 19,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 59.2,
+        "finishing": 68.0,
+        "ball_handling": 57.2,
+        "passing": 59.8,
+        "perimeter_defense": 60.8,
+        "interior_defense": 56.3,
+        "rebounding": 62.7,
+        "speed": 70.2,
+        "strength": 51.5,
+        "stamina": 53.6
+      },
+      "potential": 71.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_05",
+      "first_name": "Hayden",
+      "last_name": "Baker",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 181
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 83.3,
+        "finishing": 70.4,
+        "ball_handling": 59.9,
+        "passing": 60.6,
+        "perimeter_defense": 66.8,
+        "interior_defense": 64.9,
+        "rebounding": 69.5,
+        "speed": 62.0,
+        "strength": 72.4,
+        "stamina": 64.4
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_06",
+      "first_name": "Jamal",
+      "last_name": "Mitchell",
+      "jersey": 12,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 190
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 60.5,
+        "finishing": 70.0,
+        "ball_handling": 58.1,
+        "passing": 49.7,
+        "perimeter_defense": 54.2,
+        "interior_defense": 50.7,
+        "rebounding": 49.6,
+        "speed": 61.0,
+        "strength": 64.1,
+        "stamina": 57.7
+      },
+      "potential": 68.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_07",
+      "first_name": "Omari",
+      "last_name": "Jimenez",
+      "jersey": 4,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 179
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 73.9,
+        "finishing": 67.7,
+        "ball_handling": 67.5,
+        "passing": 73.3,
+        "perimeter_defense": 79.7,
+        "interior_defense": 84.7,
+        "rebounding": 83.0,
+        "speed": 66.1,
+        "strength": 61.8,
+        "stamina": 70.2
+      },
+      "potential": 85.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_08",
+      "first_name": "Stephon",
+      "last_name": "Cox",
+      "jersey": 23,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 74.1,
+        "finishing": 53.8,
+        "ball_handling": 59.3,
+        "passing": 55.7,
+        "perimeter_defense": 65.2,
+        "interior_defense": 58.9,
+        "rebounding": 50.6,
+        "speed": 67.6,
+        "strength": 58.7,
+        "stamina": 60.6
+      },
+      "potential": 65.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_09",
+      "first_name": "Blake",
+      "last_name": "West",
+      "jersey": 13,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 75.3,
+        "finishing": 65.5,
+        "ball_handling": 68.2,
+        "passing": 58.4,
+        "perimeter_defense": 60.5,
+        "interior_defense": 66.5,
+        "rebounding": 60.5,
+        "speed": 59.2,
+        "strength": 61.2,
+        "stamina": 53.3
+      },
+      "potential": 75.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_10",
+      "first_name": "Eli",
+      "last_name": "Cook",
+      "jersey": 30,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 68.3,
+        "finishing": 74.0,
+        "ball_handling": 66.4,
+        "passing": 66.3,
+        "perimeter_defense": 75.2,
+        "interior_defense": 79.0,
+        "rebounding": 79.3,
+        "speed": 68.4,
+        "strength": 70.7,
+        "stamina": 75.5
+      },
+      "potential": 82.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_11",
+      "first_name": "Jordan",
+      "last_name": "Walker",
+      "jersey": 14,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 176
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 60.4,
+        "finishing": 76.3,
+        "ball_handling": 69.8,
+        "passing": 51.6,
+        "perimeter_defense": 59.7,
+        "interior_defense": 66.4,
+        "rebounding": 67.5,
+        "speed": 69.3,
+        "strength": 62.8,
+        "stamina": 58.7
+      },
+      "potential": 76.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_12",
+      "first_name": "Eli",
+      "last_name": "Phillips",
+      "jersey": 24,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 176
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 70.6,
+        "finishing": 69.9,
+        "ball_handling": 71.3,
+        "passing": 66.1,
+        "perimeter_defense": 74.7,
+        "interior_defense": 63.7,
+        "rebounding": 66.8,
+        "speed": 66.1,
+        "strength": 67.5,
+        "stamina": 71.8
+      },
+      "potential": 77.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_state_2025_13",
+      "first_name": "Noah",
+      "last_name": "Long",
+      "jersey": 15,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 175
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 57.8,
+        "finishing": 61.9,
+        "ball_handling": 61.5,
+        "passing": 73.3,
+        "perimeter_defense": 62.4,
+        "interior_defense": 48.6,
+        "rebounding": 57.2,
+        "speed": 59.2,
+        "strength": 52.9,
+        "stamina": 70.1
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

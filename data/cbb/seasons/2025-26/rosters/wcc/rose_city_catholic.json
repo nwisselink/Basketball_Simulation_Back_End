@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "rose_city_catholic",
+  "season": "2025-26",
+  "program_talent": 62.7,
+  "coach": {
+    "id": "coach_rose_city_catholic",
+    "name": "Rose City Catholic Head Coach",
+    "tendencies": {
+      "pace": 0.2,
+      "three_point_emphasis": 0.43
+    }
+  },
+  "players": [
+    {
+      "id": "rose_city_catholic_2025_01",
+      "first_name": "Luke",
+      "last_name": "Johnson",
+      "jersey": 28,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 60.1,
+        "finishing": 54.3,
+        "ball_handling": 54.8,
+        "passing": 81.1,
+        "perimeter_defense": 67.0,
+        "interior_defense": 64.6,
+        "rebounding": 70.4,
+        "speed": 61.9,
+        "strength": 64.4,
+        "stamina": 80.0
+      },
+      "potential": 71.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_02",
+      "first_name": "Victor",
+      "last_name": "Chavez",
+      "jersey": 15,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 170
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 52.0,
+        "finishing": 60.0,
+        "ball_handling": 46.6,
+        "passing": 69.6,
+        "perimeter_defense": 62.9,
+        "interior_defense": 52.4,
+        "rebounding": 54.8,
+        "speed": 50.0,
+        "strength": 62.6,
+        "stamina": 66.8
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_03",
+      "first_name": "Hassan",
+      "last_name": "Davis",
+      "jersey": 23,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 177
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 54.2,
+        "finishing": 66.6,
+        "ball_handling": 56.6,
+        "passing": 55.4,
+        "perimeter_defense": 60.2,
+        "interior_defense": 61.7,
+        "rebounding": 63.1,
+        "speed": 68.0,
+        "strength": 53.0,
+        "stamina": 56.6
+      },
+      "potential": 64.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_04",
+      "first_name": "Marcus",
+      "last_name": "Traore",
+      "jersey": 4,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 180
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 77.6,
+        "finishing": 67.5,
+        "ball_handling": 64.4,
+        "passing": 70.6,
+        "perimeter_defense": 63.1,
+        "interior_defense": 74.1,
+        "rebounding": 63.8,
+        "speed": 69.9,
+        "strength": 67.6,
+        "stamina": 69.7
+      },
+      "potential": 75.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_05",
+      "first_name": "Gabe",
+      "last_name": "Achiuwa",
+      "jersey": 30,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 77.3,
+        "finishing": 59.9,
+        "ball_handling": 78.5,
+        "passing": 82.4,
+        "perimeter_defense": 69.5,
+        "interior_defense": 67.7,
+        "rebounding": 63.3,
+        "speed": 79.9,
+        "strength": 66.3,
+        "stamina": 75.0
+      },
+      "potential": 74.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_06",
+      "first_name": "Garrett",
+      "last_name": "Freeman",
+      "jersey": 25,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 174
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.9,
+        "finishing": 65.6,
+        "ball_handling": 63.5,
+        "passing": 68.4,
+        "perimeter_defense": 51.7,
+        "interior_defense": 56.4,
+        "rebounding": 49.7,
+        "speed": 57.4,
+        "strength": 70.2,
+        "stamina": 65.5
+      },
+      "potential": 75.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_07",
+      "first_name": "Ugo",
+      "last_name": "Coleman",
+      "jersey": 31,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 178
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 68.1,
+        "finishing": 71.0,
+        "ball_handling": 69.5,
+        "passing": 60.6,
+        "perimeter_defense": 62.3,
+        "interior_defense": 59.5,
+        "rebounding": 61.0,
+        "speed": 58.3,
+        "strength": 61.6,
+        "stamina": 60.1
+      },
+      "potential": 66.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_08",
+      "first_name": "Cormac",
+      "last_name": "Cook",
+      "jersey": 16,
+      "position": "SF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 78.4,
+        "finishing": 76.4,
+        "ball_handling": 62.6,
+        "passing": 74.9,
+        "perimeter_defense": 76.7,
+        "interior_defense": 69.6,
+        "rebounding": 69.4,
+        "speed": 67.7,
+        "strength": 63.2,
+        "stamina": 63.2
+      },
+      "potential": 80.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_09",
+      "first_name": "Andre",
+      "last_name": "Stone",
+      "jersey": 1,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 186
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 67.1,
+        "finishing": 66.8,
+        "ball_handling": 78.3,
+        "passing": 83.9,
+        "perimeter_defense": 60.7,
+        "interior_defense": 59.6,
+        "rebounding": 58.2,
+        "speed": 74.6,
+        "strength": 69.6,
+        "stamina": 61.0
+      },
+      "potential": 76.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_10",
+      "first_name": "Blake",
+      "last_name": "Peters",
+      "jersey": 18,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 73.5,
+        "finishing": 81.6,
+        "ball_handling": 60.8,
+        "passing": 70.9,
+        "perimeter_defense": 70.1,
+        "interior_defense": 68.0,
+        "rebounding": 61.3,
+        "speed": 74.8,
+        "strength": 68.1,
+        "stamina": 73.4
+      },
+      "potential": 79.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_11",
+      "first_name": "Reggie",
+      "last_name": "Ferguson",
+      "jersey": 10,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 180
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 50.5,
+        "finishing": 46.2,
+        "ball_handling": 74.2,
+        "passing": 74.7,
+        "perimeter_defense": 60.5,
+        "interior_defense": 62.5,
+        "rebounding": 59.8,
+        "speed": 56.8,
+        "strength": 61.0,
+        "stamina": 54.4
+      },
+      "potential": 71.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_12",
+      "first_name": "Quinn",
+      "last_name": "Barnes",
+      "jersey": 27,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 73.2,
+        "finishing": 73.2,
+        "ball_handling": 65.9,
+        "passing": 76.4,
+        "perimeter_defense": 76.2,
+        "interior_defense": 78.5,
+        "rebounding": 68.6,
+        "speed": 72.6,
+        "strength": 68.4,
+        "stamina": 70.1
+      },
+      "potential": 80.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rose_city_catholic_2025_13",
+      "first_name": "Noah",
+      "last_name": "Wagner",
+      "jersey": 21,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 175
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 72.8,
+        "finishing": 68.9,
+        "ball_handling": 60.9,
+        "passing": 68.7,
+        "perimeter_defense": 60.5,
+        "interior_defense": 60.6,
+        "rebounding": 66.3,
+        "speed": 68.1,
+        "strength": 61.8,
+        "stamina": 58.7
+      },
+      "potential": 77.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

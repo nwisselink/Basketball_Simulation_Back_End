@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "rowan_county_state",
+  "season": "2025-26",
+  "program_talent": 56.4,
+  "coach": {
+    "id": "coach_rowan_county_state",
+    "name": "Rowan County State Head Coach",
+    "tendencies": {
+      "pace": 0.46,
+      "three_point_emphasis": 0.62
+    }
+  },
+  "players": [
+    {
+      "id": "rowan_county_state_2025_01",
+      "first_name": "Leon",
+      "last_name": "Davis",
+      "jersey": 21,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.0,
+        "finishing": 62.4,
+        "ball_handling": 61.5,
+        "passing": 77.7,
+        "perimeter_defense": 50.1,
+        "interior_defense": 62.6,
+        "rebounding": 55.6,
+        "speed": 61.5,
+        "strength": 59.7,
+        "stamina": 70.2
+      },
+      "potential": 71.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_02",
+      "first_name": "Nnamdi",
+      "last_name": "Alvarez",
+      "jersey": 25,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 170
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 57.2,
+        "finishing": 50.2,
+        "ball_handling": 54.7,
+        "passing": 49.0,
+        "perimeter_defense": 46.8,
+        "interior_defense": 58.7,
+        "rebounding": 40.8,
+        "speed": 56.3,
+        "strength": 50.4,
+        "stamina": 48.9
+      },
+      "potential": 66.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_03",
+      "first_name": "Reggie",
+      "last_name": "Mbaye",
+      "jersey": 28,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 171
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 52.6,
+        "finishing": 63.0,
+        "ball_handling": 52.2,
+        "passing": 40.8,
+        "perimeter_defense": 39.3,
+        "interior_defense": 45.4,
+        "rebounding": 46.2,
+        "speed": 60.2,
+        "strength": 47.7,
+        "stamina": 48.9
+      },
+      "potential": 55.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_04",
+      "first_name": "Lucas",
+      "last_name": "Ross",
+      "jersey": 27,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 173
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 68.6,
+        "finishing": 58.6,
+        "ball_handling": 61.3,
+        "passing": 57.5,
+        "perimeter_defense": 68.7,
+        "interior_defense": 55.4,
+        "rebounding": 53.5,
+        "speed": 60.9,
+        "strength": 57.1,
+        "stamina": 63.4
+      },
+      "potential": 68.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_05",
+      "first_name": "Tariq",
+      "last_name": "Carter",
+      "jersey": 30,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 181
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 62.2,
+        "finishing": 74.9,
+        "ball_handling": 53.3,
+        "passing": 60.2,
+        "perimeter_defense": 57.7,
+        "interior_defense": 64.3,
+        "rebounding": 46.9,
+        "speed": 77.6,
+        "strength": 51.2,
+        "stamina": 56.7
+      },
+      "potential": 65.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_06",
+      "first_name": "Jamal",
+      "last_name": "Boyd",
+      "jersey": 11,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 196
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 75.2,
+        "finishing": 59.8,
+        "ball_handling": 57.8,
+        "passing": 67.5,
+        "perimeter_defense": 73.3,
+        "interior_defense": 60.5,
+        "rebounding": 69.7,
+        "speed": 58.9,
+        "strength": 64.7,
+        "stamina": 59.8
+      },
+      "potential": 73.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_07",
+      "first_name": "Cormac",
+      "last_name": "Diaz",
+      "jersey": 12,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 180
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 58.9,
+        "finishing": 57.5,
+        "ball_handling": 62.2,
+        "passing": 63.7,
+        "perimeter_defense": 68.1,
+        "interior_defense": 79.5,
+        "rebounding": 79.2,
+        "speed": 51.2,
+        "strength": 63.9,
+        "stamina": 60.4
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_08",
+      "first_name": "Eli",
+      "last_name": "Evans",
+      "jersey": 19,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 73,
+        "weight_lb": 177
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 68.4,
+        "ball_handling": 50.9,
+        "passing": 55.0,
+        "perimeter_defense": 60.2,
+        "interior_defense": 51.7,
+        "rebounding": 57.5,
+        "speed": 77.6,
+        "strength": 57.3,
+        "stamina": 58.0
+      },
+      "potential": 73.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_09",
+      "first_name": "Brandon",
+      "last_name": "James",
+      "jersey": 3,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 180
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 61.9,
+        "finishing": 63.1,
+        "ball_handling": 60.2,
+        "passing": 62.9,
+        "perimeter_defense": 63.9,
+        "interior_defense": 74.2,
+        "rebounding": 69.4,
+        "speed": 56.3,
+        "strength": 56.5,
+        "stamina": 60.6
+      },
+      "potential": 71.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_10",
+      "first_name": "Felix",
+      "last_name": "Washington",
+      "jersey": 18,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 51.8,
+        "finishing": 65.5,
+        "ball_handling": 60.1,
+        "passing": 53.8,
+        "perimeter_defense": 56.0,
+        "interior_defense": 49.8,
+        "rebounding": 52.8,
+        "speed": 54.5,
+        "strength": 58.3,
+        "stamina": 54.6
+      },
+      "potential": 59.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_11",
+      "first_name": "Ivan",
+      "last_name": "Perry",
+      "jersey": 4,
+      "position": "C",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 85,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 71.3,
+        "finishing": 63.4,
+        "ball_handling": 60.4,
+        "passing": 61.3,
+        "perimeter_defense": 64.1,
+        "interior_defense": 61.0,
+        "rebounding": 59.4,
+        "speed": 56.5,
+        "strength": 66.7,
+        "stamina": 56.7
+      },
+      "potential": 73.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_12",
+      "first_name": "Jack",
+      "last_name": "Long",
+      "jersey": 29,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 176
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.1,
+        "finishing": 77.9,
+        "ball_handling": 64.4,
+        "passing": 60.9,
+        "perimeter_defense": 59.3,
+        "interior_defense": 55.2,
+        "rebounding": 60.8,
+        "speed": 60.2,
+        "strength": 79.4,
+        "stamina": 68.0
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "rowan_county_state_2025_13",
+      "first_name": "Ethan",
+      "last_name": "Hicks",
+      "jersey": 32,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 177
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 59.0,
+        "finishing": 61.9,
+        "ball_handling": 54.9,
+        "passing": 56.2,
+        "perimeter_defense": 81.2,
+        "interior_defense": 65.5,
+        "rebounding": 66.8,
+        "speed": 64.4,
+        "strength": 60.9,
+        "stamina": 58.7
+      },
+      "potential": 65.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

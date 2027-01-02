@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "athens",
+  "season": "2025-26",
+  "program_talent": 65.2,
+  "coach": {
+    "id": "coach_athens",
+    "name": "Athens Head Coach",
+    "tendencies": {
+      "pace": 0.65,
+      "three_point_emphasis": 0.34
+    }
+  },
+  "players": [
+    {
+      "id": "athens_2025_01",
+      "first_name": "Yves",
+      "last_name": "Adams",
+      "jersey": 19,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 65.6,
+        "finishing": 68.9,
+        "ball_handling": 69.0,
+        "passing": 62.8,
+        "perimeter_defense": 63.4,
+        "interior_defense": 60.7,
+        "rebounding": 62.9,
+        "speed": 51.2,
+        "strength": 68.8,
+        "stamina": 60.1
+      },
+      "potential": 70.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_02",
+      "first_name": "Kyrie",
+      "last_name": "Barnes",
+      "jersey": 22,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 171
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 62.1,
+        "finishing": 65.6,
+        "ball_handling": 63.9,
+        "passing": 62.3,
+        "perimeter_defense": 68.5,
+        "interior_defense": 82.6,
+        "rebounding": 79.4,
+        "speed": 66.6,
+        "strength": 62.4,
+        "stamina": 67.6
+      },
+      "potential": 77.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_03",
+      "first_name": "Mateo",
+      "last_name": "Russell",
+      "jersey": 28,
+      "position": "C",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 178
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 89.0,
+        "finishing": 67.2,
+        "ball_handling": 71.1,
+        "passing": 63.6,
+        "perimeter_defense": 69.2,
+        "interior_defense": 62.4,
+        "rebounding": 59.1,
+        "speed": 70.1,
+        "strength": 62.9,
+        "stamina": 65.5
+      },
+      "potential": 75.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_04",
+      "first_name": "Jordan",
+      "last_name": "Hicks",
+      "jersey": 16,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 184
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 54.4,
+        "ball_handling": 63.7,
+        "passing": 73.0,
+        "perimeter_defense": 53.9,
+        "interior_defense": 57.9,
+        "rebounding": 62.3,
+        "speed": 65.3,
+        "strength": 64.0,
+        "stamina": 73.7
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_05",
+      "first_name": "Ethan",
+      "last_name": "Barnes",
+      "jersey": 21,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 196
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 68.5,
+        "finishing": 59.0,
+        "ball_handling": 61.2,
+        "passing": 68.3,
+        "perimeter_defense": 59.4,
+        "interior_defense": 77.7,
+        "rebounding": 74.7,
+        "speed": 65.3,
+        "strength": 64.7,
+        "stamina": 60.9
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_06",
+      "first_name": "Dylan",
+      "last_name": "Castillo",
+      "jersey": 26,
+      "position": "PG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 74,
+        "weight_lb": 185
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 57.8,
+        "finishing": 74.5,
+        "ball_handling": 59.0,
+        "passing": 41.9,
+        "perimeter_defense": 60.1,
+        "interior_defense": 56.5,
+        "rebounding": 59.5,
+        "speed": 59.8,
+        "strength": 59.7,
+        "stamina": 52.5
+      },
+      "potential": 71.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_07",
+      "first_name": "Cameron",
+      "last_name": "Achiuwa",
+      "jersey": 15,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 174
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 65.8,
+        "finishing": 74.1,
+        "ball_handling": 61.3,
+        "passing": 55.1,
+        "perimeter_defense": 68.8,
+        "interior_defense": 65.7,
+        "rebounding": 60.2,
+        "speed": 78.7,
+        "strength": 57.6,
+        "stamina": 65.6
+      },
+      "potential": 75.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_08",
+      "first_name": "Yves",
+      "last_name": "Schmidt",
+      "jersey": 32,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 189
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 78.8,
+        "finishing": 95.3,
+        "ball_handling": 72.9,
+        "passing": 71.3,
+        "perimeter_defense": 61.3,
+        "interior_defense": 68.1,
+        "rebounding": 75.9,
+        "speed": 72.0,
+        "strength": 78.4,
+        "stamina": 65.8
+      },
+      "potential": 76.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_09",
+      "first_name": "Darius",
+      "last_name": "King",
+      "jersey": 14,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 84,
+        "weight_lb": 173
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 67.7,
+        "finishing": 71.2,
+        "ball_handling": 78.3,
+        "passing": 81.4,
+        "perimeter_defense": 63.3,
+        "interior_defense": 71.4,
+        "rebounding": 70.0,
+        "speed": 65.0,
+        "strength": 77.2,
+        "stamina": 83.1
+      },
+      "potential": 77.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_10",
+      "first_name": "Tariq",
+      "last_name": "Fox",
+      "jersey": 3,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 187
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 77.4,
+        "finishing": 78.6,
+        "ball_handling": 75.3,
+        "passing": 71.4,
+        "perimeter_defense": 78.2,
+        "interior_defense": 85.6,
+        "rebounding": 81.2,
+        "speed": 76.5,
+        "strength": 74.6,
+        "stamina": 78.0
+      },
+      "potential": 92.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_11",
+      "first_name": "Amari",
+      "last_name": "Hamilton",
+      "jersey": 25,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 171
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 76.8,
+        "finishing": 71.4,
+        "ball_handling": 65.7,
+        "passing": 92.0,
+        "perimeter_defense": 76.8,
+        "interior_defense": 77.1,
+        "rebounding": 76.3,
+        "speed": 78.7,
+        "strength": 74.3,
+        "stamina": 74.0
+      },
+      "potential": 83.3,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_12",
+      "first_name": "Ugo",
+      "last_name": "Patel",
+      "jersey": 27,
+      "position": "SG",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 171
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 88.3,
+        "finishing": 79.3,
+        "ball_handling": 68.4,
+        "passing": 74.9,
+        "perimeter_defense": 77.9,
+        "interior_defense": 81.4,
+        "rebounding": 78.4,
+        "speed": 77.7,
+        "strength": 74.1,
+        "stamina": 78.5
+      },
+      "potential": 90.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "athens_2025_13",
+      "first_name": "Mason",
+      "last_name": "Payne",
+      "jersey": 5,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 178
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 57.4,
+        "finishing": 60.1,
+        "ball_handling": 60.6,
+        "passing": 62.0,
+        "perimeter_defense": 74.2,
+        "interior_defense": 63.4,
+        "rebounding": 53.4,
+        "speed": 62.5,
+        "strength": 65.3,
+        "stamina": 53.5
+      },
+      "potential": 70.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

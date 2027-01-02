@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "macon",
+  "season": "2025-26",
+  "program_talent": 56.5,
+  "coach": {
+    "id": "coach_macon",
+    "name": "Macon Head Coach",
+    "tendencies": {
+      "pace": 0.45,
+      "three_point_emphasis": 0.5
+    }
+  },
+  "players": [
+    {
+      "id": "macon_2025_01",
+      "first_name": "Rashad",
+      "last_name": "White",
+      "jersey": 11,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 171
+      },
+      "archetype": "Post Scorer",
+      "ratings": {
+        "shooting": 56.8,
+        "finishing": 60.4,
+        "ball_handling": 39.4,
+        "passing": 49.2,
+        "perimeter_defense": 49.8,
+        "interior_defense": 49.4,
+        "rebounding": 47.9,
+        "speed": 46.1,
+        "strength": 66.4,
+        "stamina": 48.4
+      },
+      "potential": 58.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_02",
+      "first_name": "Reid",
+      "last_name": "McDonald",
+      "jersey": 21,
+      "position": "PF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 61.8,
+        "finishing": 60.1,
+        "ball_handling": 65.6,
+        "passing": 74.3,
+        "perimeter_defense": 61.6,
+        "interior_defense": 63.5,
+        "rebounding": 46.4,
+        "speed": 53.2,
+        "strength": 51.2,
+        "stamina": 60.0
+      },
+      "potential": 69.2,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_03",
+      "first_name": "Felix",
+      "last_name": "Stone",
+      "jersey": 34,
+      "position": "PG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 184
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 53.6,
+        "finishing": 46.6,
+        "ball_handling": 52.3,
+        "passing": 54.5,
+        "perimeter_defense": 38.9,
+        "interior_defense": 58.6,
+        "rebounding": 59.8,
+        "speed": 50.2,
+        "strength": 49.7,
+        "stamina": 47.4
+      },
+      "potential": 60.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_04",
+      "first_name": "Owen",
+      "last_name": "Meyer",
+      "jersey": 26,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 191
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 62.8,
+        "finishing": 73.3,
+        "ball_handling": 56.8,
+        "passing": 69.0,
+        "perimeter_defense": 59.8,
+        "interior_defense": 53.9,
+        "rebounding": 50.3,
+        "speed": 68.2,
+        "strength": 55.6,
+        "stamina": 55.9
+      },
+      "potential": 62.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_05",
+      "first_name": "Parker",
+      "last_name": "Meyer",
+      "jersey": 25,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 83,
+        "weight_lb": 193
+      },
+      "archetype": "Slasher",
+      "ratings": {
+        "shooting": 48.1,
+        "finishing": 74.7,
+        "ball_handling": 52.3,
+        "passing": 46.9,
+        "perimeter_defense": 55.4,
+        "interior_defense": 57.7,
+        "rebounding": 55.3,
+        "speed": 57.8,
+        "strength": 51.9,
+        "stamina": 61.6
+      },
+      "potential": 65.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_06",
+      "first_name": "Victor",
+      "last_name": "Tucker",
+      "jersey": 33,
+      "position": "C",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 87,
+        "weight_lb": 178
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 58.0,
+        "finishing": 70.0,
+        "ball_handling": 43.6,
+        "passing": 43.0,
+        "perimeter_defense": 46.4,
+        "interior_defense": 62.0,
+        "rebounding": 57.6,
+        "speed": 62.4,
+        "strength": 55.1,
+        "stamina": 59.6
+      },
+      "potential": 60.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_07",
+      "first_name": "Miles",
+      "last_name": "Meyer",
+      "jersey": 10,
+      "position": "SG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 170
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 64.9,
+        "finishing": 57.1,
+        "ball_handling": 71.8,
+        "passing": 83.5,
+        "perimeter_defense": 61.8,
+        "interior_defense": 74.1,
+        "rebounding": 66.5,
+        "speed": 68.4,
+        "strength": 73.5,
+        "stamina": 68.9
+      },
+      "potential": 81.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_08",
+      "first_name": "Anthony",
+      "last_name": "Wells",
+      "jersey": 1,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 176
+      },
+      "archetype": "Floor General",
+      "ratings": {
+        "shooting": 64.5,
+        "finishing": 55.8,
+        "ball_handling": 55.4,
+        "passing": 70.7,
+        "perimeter_defense": 56.2,
+        "interior_defense": 54.8,
+        "rebounding": 52.7,
+        "speed": 57.0,
+        "strength": 60.4,
+        "stamina": 65.3
+      },
+      "potential": 72.5,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_09",
+      "first_name": "Hunter",
+      "last_name": "McDonald",
+      "jersey": 2,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 189
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.8,
+        "finishing": 47.8,
+        "ball_handling": 56.7,
+        "passing": 55.0,
+        "perimeter_defense": 63.6,
+        "interior_defense": 57.5,
+        "rebounding": 56.1,
+        "speed": 49.0,
+        "strength": 49.8,
+        "stamina": 53.2
+      },
+      "potential": 59.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_10",
+      "first_name": "Gavin",
+      "last_name": "Wood",
+      "jersey": 28,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 183
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 60.2,
+        "finishing": 64.6,
+        "ball_handling": 60.9,
+        "passing": 65.8,
+        "perimeter_defense": 74.8,
+        "interior_defense": 60.0,
+        "rebounding": 56.4,
+        "speed": 62.8,
+        "strength": 69.2,
+        "stamina": 65.9
+      },
+      "potential": 74.9,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_11",
+      "first_name": "Jack",
+      "last_name": "Cole",
+      "jersey": 0,
+      "position": "PG",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 75,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 83.7,
+        "finishing": 68.3,
+        "ball_handling": 71.9,
+        "passing": 61.7,
+        "perimeter_defense": 83.8,
+        "interior_defense": 68.5,
+        "rebounding": 63.5,
+        "speed": 73.3,
+        "strength": 70.5,
+        "stamina": 69.2
+      },
+      "potential": 80.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_12",
+      "first_name": "Aiden",
+      "last_name": "Miller",
+      "jersey": 17,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 181
+      },
+      "archetype": "Rim Protector",
+      "ratings": {
+        "shooting": 49.3,
+        "finishing": 55.8,
+        "ball_handling": 49.7,
+        "passing": 62.0,
+        "perimeter_defense": 50.9,
+        "interior_defense": 68.2,
+        "rebounding": 62.9,
+        "speed": 49.2,
+        "strength": 51.6,
+        "stamina": 51.7
+      },
+      "potential": 66.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "macon_2025_13",
+      "first_name": "Brady",
+      "last_name": "Parker",
+      "jersey": 15,
+      "position": "C",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 185
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 46.8,
+        "finishing": 59.5,
+        "ball_handling": 64.4,
+        "passing": 69.7,
+        "perimeter_defense": 58.5,
+        "interior_defense": 70.3,
+        "rebounding": 58.7,
+        "speed": 62.2,
+        "strength": 66.7,
+        "stamina": 58.8
+      },
+      "potential": 73.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "schema": "cbb.roster/v1",
-  "team_id": "duke",
+  "team_id": "durham",
   "season": "2025-26",
   "coach": {
-    "id": "coach_duke_001",
+    "id": "coach_durham_001",
     "name": "Head Coach",
     "tendencies": {
       "pace": 0.5,
@@ -15,7 +15,7 @@
   },
   "players": [
     {
-      "id": "duke_2025_01",
+      "id": "durham_2025_01",
       "first_name": "First",
       "last_name": "Last",
       "jersey": 1,

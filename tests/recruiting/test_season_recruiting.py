@@ -88,8 +88,8 @@ def test_programs_never_take_more_than_their_openings(career):
 
 def test_recruiting_moves_with_the_calendar(career):
     assert career.recruits.week == 0
-    career.play_next_round()
-    career.play_next_round()
+    while career.week == 0:
+        career.play_next_round()
     assert career.recruits.week == career.week > 0
     career.sim_regular_season()
     assert career.recruits.commits

@@ -1,0 +1,458 @@
+{
+  "schema": "cbb.roster/v1",
+  "team_id": "boone_state",
+  "season": "2025-26",
+  "program_talent": 62.2,
+  "coach": {
+    "id": "coach_boone_state",
+    "name": "Boone State Head Coach",
+    "tendencies": {
+      "pace": 0.5,
+      "three_point_emphasis": 0.56
+    }
+  },
+  "players": [
+    {
+      "id": "boone_state_2025_01",
+      "first_name": "Parker",
+      "last_name": "White",
+      "jersey": 30,
+      "position": "SF",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 79,
+        "weight_lb": 174
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 81.4,
+        "finishing": 70.2,
+        "ball_handling": 73.5,
+        "passing": 64.0,
+        "perimeter_defense": 80.8,
+        "interior_defense": 69.9,
+        "rebounding": 64.7,
+        "speed": 70.6,
+        "strength": 72.9,
+        "stamina": 71.6
+      },
+      "potential": 78.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_02",
+      "first_name": "Bronny",
+      "last_name": "Gutierrez",
+      "jersey": 1,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 56.5,
+        "finishing": 65.1,
+        "ball_handling": 64.9,
+        "passing": 64.1,
+        "perimeter_defense": 62.9,
+        "interior_defense": 56.5,
+        "rebounding": 53.7,
+        "speed": 58.3,
+        "strength": 67.7,
+        "stamina": 58.4
+      },
+      "potential": 74.6,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_03",
+      "first_name": "Rashad",
+      "last_name": "Mason",
+      "jersey": 5,
+      "position": "SG",
+      "class": "FR",
+      "redshirt": false,
+      "eligibility_remaining": 4,
+      "measurables": {
+        "height_in": 76,
+        "weight_lb": 174
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 71.6,
+        "finishing": 59.3,
+        "ball_handling": 55.6,
+        "passing": 55.6,
+        "perimeter_defense": 55.7,
+        "interior_defense": 54.8,
+        "rebounding": 53.5,
+        "speed": 69.8,
+        "strength": 55.3,
+        "stamina": 52.6
+      },
+      "potential": 63.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_04",
+      "first_name": "Kendall",
+      "last_name": "Thompson",
+      "jersey": 19,
+      "position": "SF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 180
+      },
+      "archetype": "Lockdown Defender",
+      "ratings": {
+        "shooting": 63.2,
+        "finishing": 60.6,
+        "ball_handling": 60.2,
+        "passing": 65.5,
+        "perimeter_defense": 79.7,
+        "interior_defense": 69.4,
+        "rebounding": 66.1,
+        "speed": 62.5,
+        "strength": 65.7,
+        "stamina": 67.2
+      },
+      "potential": 66.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_05",
+      "first_name": "Kyle",
+      "last_name": "Stephens",
+      "jersey": 21,
+      "position": "SG",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 77,
+        "weight_lb": 175
+      },
+      "archetype": "Stretch Big",
+      "ratings": {
+        "shooting": 78.8,
+        "finishing": 58.2,
+        "ball_handling": 65.9,
+        "passing": 66.4,
+        "perimeter_defense": 56.8,
+        "interior_defense": 71.8,
+        "rebounding": 67.8,
+        "speed": 66.6,
+        "strength": 67.1,
+        "stamina": 58.0
+      },
+      "potential": 80.0,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_06",
+      "first_name": "Tobias",
+      "last_name": "Hunt",
+      "jersey": 13,
+      "position": "PF",
+      "class": "SO",
+      "redshirt": false,
+      "eligibility_remaining": 3,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 172
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 60.4,
+        "finishing": 68.2,
+        "ball_handling": 69.6,
+        "passing": 62.6,
+        "perimeter_defense": 76.3,
+        "interior_defense": 63.3,
+        "rebounding": 63.6,
+        "speed": 54.2,
+        "strength": 64.1,
+        "stamina": 54.7
+      },
+      "potential": 67.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_07",
+      "first_name": "Brady",
+      "last_name": "Harris",
+      "jersey": 29,
+      "position": "C",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 82,
+        "weight_lb": 172
+      },
+      "archetype": "Athletic Finisher",
+      "ratings": {
+        "shooting": 67.3,
+        "finishing": 77.8,
+        "ball_handling": 66.4,
+        "passing": 51.4,
+        "perimeter_defense": 61.4,
+        "interior_defense": 61.4,
+        "rebounding": 69.0,
+        "speed": 82.0,
+        "strength": 60.3,
+        "stamina": 67.8
+      },
+      "potential": 76.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_08",
+      "first_name": "DeShawn",
+      "last_name": "Myers",
+      "jersey": 28,
+      "position": "PF",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 186
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 75.7,
+        "finishing": 75.4,
+        "ball_handling": 88.7,
+        "passing": 90.7,
+        "perimeter_defense": 63.2,
+        "interior_defense": 62.4,
+        "rebounding": 61.7,
+        "speed": 68.5,
+        "strength": 70.2,
+        "stamina": 64.9
+      },
+      "potential": 76.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_09",
+      "first_name": "Tanner",
+      "last_name": "Myers",
+      "jersey": 2,
+      "position": "PG",
+      "class": "JR",
+      "redshirt": false,
+      "eligibility_remaining": 2,
+      "measurables": {
+        "height_in": 72,
+        "weight_lb": 178
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 72.1,
+        "finishing": 72.3,
+        "ball_handling": 75.0,
+        "passing": 84.1,
+        "perimeter_defense": 67.5,
+        "interior_defense": 72.2,
+        "rebounding": 76.5,
+        "speed": 72.7,
+        "strength": 70.8,
+        "stamina": 77.3
+      },
+      "potential": 81.7,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_10",
+      "first_name": "Felix",
+      "last_name": "Collins",
+      "jersey": 15,
+      "position": "PF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 80,
+        "weight_lb": 173
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 64.1,
+        "finishing": 57.8,
+        "ball_handling": 57.8,
+        "passing": 60.2,
+        "perimeter_defense": 60.4,
+        "interior_defense": 43.3,
+        "rebounding": 66.3,
+        "speed": 51.5,
+        "strength": 55.8,
+        "stamina": 65.0
+      },
+      "potential": 64.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_11",
+      "first_name": "Ulysses",
+      "last_name": "Morris",
+      "jersey": 3,
+      "position": "SF",
+      "class": "SR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 172
+      },
+      "archetype": "Sharpshooter",
+      "ratings": {
+        "shooting": 77.8,
+        "finishing": 68.0,
+        "ball_handling": 75.0,
+        "passing": 64.2,
+        "perimeter_defense": 67.0,
+        "interior_defense": 62.8,
+        "rebounding": 58.5,
+        "speed": 71.5,
+        "strength": 66.8,
+        "stamina": 67.3
+      },
+      "potential": 74.1,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_12",
+      "first_name": "Tanner",
+      "last_name": "Traore",
+      "jersey": 10,
+      "position": "SF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 78,
+        "weight_lb": 170
+      },
+      "archetype": "3&D Wing",
+      "ratings": {
+        "shooting": 66.1,
+        "finishing": 60.8,
+        "ball_handling": 57.6,
+        "passing": 57.6,
+        "perimeter_defense": 65.8,
+        "interior_defense": 49.5,
+        "rebounding": 57.2,
+        "speed": 52.4,
+        "strength": 54.7,
+        "stamina": 57.1
+      },
+      "potential": 60.8,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    },
+    {
+      "id": "boone_state_2025_13",
+      "first_name": "Jamal",
+      "last_name": "Bell",
+      "jersey": 20,
+      "position": "PF",
+      "class": "GR",
+      "redshirt": false,
+      "eligibility_remaining": 1,
+      "measurables": {
+        "height_in": 81,
+        "weight_lb": 181
+      },
+      "archetype": "Playmaker",
+      "ratings": {
+        "shooting": 77.6,
+        "finishing": 71.2,
+        "ball_handling": 78.3,
+        "passing": 88.5,
+        "perimeter_defense": 74.9,
+        "interior_defense": 77.3,
+        "rebounding": 74.1,
+        "speed": 59.8,
+        "strength": 65.0,
+        "stamina": 71.6
+      },
+      "potential": 79.4,
+      "recruiting": {
+        "stars": null,
+        "hometown": null,
+        "transfer_from": null
+      },
+      "status": "active"
+    }
+  ]
+}
