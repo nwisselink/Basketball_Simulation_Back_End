@@ -1,4 +1,4 @@
-"""What the schools, the conferences, their tournaments and the league are called, and team colors.
+"""What the schools, the conferences, their tournaments, the in-season events and the league are called, and team colors.
 
 Names come from one swappable file, data/cbb/league_names/<key>.json. "default" is made up,
 uploads are kept by storage.names(). "real" has the real ones: careers from before
@@ -8,7 +8,8 @@ same ids whatever they are called, and ratings, prestige, rosters and schedules 
 the ids, so changing names never changes how good anybody is.
 
 A file may name only some teams or conferences; the default file has the rest. A tournament without
-a name of its own is called after its league or conference: "ACC Tournament".
+a name of its own is called after its league or conference: "ACC Tournament". "events" has the early-season
+tournaments and challenges (events.py), each with a name and a line about it.
 """
 import json
 import re
@@ -22,6 +23,7 @@ SCHEMA = "cbb.league_names/v1"
 DEFAULT, REAL = "default", "real"
 TEAM_KEYS = ("name", "mascot", "abbreviation", "school")
 MAX_LENGTH = 80
+MAX_ABOUT = 200  # the line about an event
 MOST_UPLOADS = 20
 
 
@@ -50,6 +52,7 @@ def base():
                         for i, c in dl.load_cbb_conferences().items()},
         "teams": {t["id"]: {**{k: t[k] for k in TEAM_KEYS}, "colors": colors.get(t["id"], ["#444444", "#FFFFFF"])}
                   for t in dl.load_cbb_teams()},
+        "events": (NamesFiles(folder()).read(DEFAULT) or {}).get("events", {}),
     }
 
 
@@ -64,12 +67,12 @@ def load(key=DEFAULT, owner=storage.EVERYBODY):
     return check(data, None if key == DEFAULT else load(DEFAULT))
 
 
-def _text(value, where):
+def _text(value, where, most=MAX_LENGTH):
     if not isinstance(value, str) or not value.strip():
         raise ValueError(f"{where} has to be text.")
     value = " ".join(value.split())
-    if len(value) > MAX_LENGTH:
-        raise ValueError(f"{where} is longer than {MAX_LENGTH} characters.")
+    if len(value) > most:
+        raise ValueError(f"{where} is longer than {most} characters.")
     return value
 
 
@@ -87,23 +90,37 @@ def _named(new, old, where):
     return {**out, "tournament_name": tournament(out)[:MAX_LENGTH] if called is None else _text(called, f"{where} tournament_name")}
 
 
+def _event(new, old, where):
+    """An in-season event. One with another name and nothing about it doesn't keep what the old one said."""
+    name = _text(new.get("name", old["name"]), f"{where} name")
+    about = new.get("about", old["about"] if name == old["name"] else "")
+    return {"name": name, "about": _text(about, f"{where} about", MAX_ABOUT) if about else ""}
+
+
+def event(season, i):
+    """{"name", "about"} of an in-season event. Names saved in older careers don't have any, they get the default."""
+    return (season.event_names or {}).get(i) or base()["events"].get(i) or {"name": i.replace("_", " ").title(), "about": ""}
+
+
 def check(data, fallback=None):
     """The complete set of names in this file, or a ValueError saying what is wrong with it."""
     fallback = fallback or base()
     if not isinstance(data, dict) or data.get("schema") != SCHEMA:
         raise ValueError(f'This isn\'t a names file: it has to say "schema": "{SCHEMA}".')
-    league, conferences, teams = (_part(data, k) for k in ("league", "conferences", "teams"))
+    league, conferences, teams, events = (_part(data, k) for k in ("league", "conferences", "teams", "events"))
     teams = {old_ids.rename(i): v for i, v in teams.items()}  # files from before the ids changed
-    for kind, given, known in (("conference", conferences, fallback["conferences"]), ("team", teams, fallback["teams"])):
+    for kind, given, known in (("conference", conferences, fallback["conferences"]), ("team", teams, fallback["teams"]),
+                               ("event", events, fallback["events"])):
         unknown = sorted(set(given) - set(known))
         if unknown:
             raise ValueError(f"Unknown {kind} ids: {', '.join(unknown[:5])}. Keep the ids from the default file "
                              "and change only what comes after them.")
-    if not (league or conferences or teams):
+    if not (league or conferences or teams or events):
         raise ValueError("The file doesn't name anything.")
     out = {"schema": SCHEMA, "title": _text(data.get("title", "My teams"), "The title"),
            "league": _named(league, fallback["league"], "League"),
            "conferences": {i: _named(conferences.get(i, {}), old, i) for i, old in fallback["conferences"].items()},
+           "events": {i: _event(events.get(i, {}), old, i) for i, old in fallback["events"].items()},
            "teams": {}}
     for i, old in fallback["teams"].items():
         new = teams.get(i, {})
@@ -114,7 +131,8 @@ def check(data, fallback=None):
             raise ValueError(f'{i} colors have to be two like ["#003087", "#FFFFFF"].')
         out["teams"][i] = {**team, "colors": [x.upper() for x in colors]}
     for kind, names in (("teams", [t["name"] for t in out["teams"].values()]),
-                        ("conferences", [x["short_name"] for x in out["conferences"].values()])):
+                        ("conferences", [x["short_name"] for x in out["conferences"].values()]),
+                        ("events", [e["name"] for e in out["events"].values()])):
         seen = set()
         twice = sorted({n for n in names if n.lower() in seen or seen.add(n.lower())})
         if twice:
@@ -159,6 +177,10 @@ def apply(season, names):
         new = names["conferences"].get(i)
         if new:
             conf.update(new, tournament_name=tournament(new))
+    season.event_names = names.get("events")
+    for g in [*(getattr(season, "schedule", None) or []), *getattr(season, "games", [])]:
+        if g.get("event"):
+            g["event_name"] = event(season, g["event"])["name"]
     season.league_name = names["league"]["short_name"]
     for i, team in getattr(season, "teams", {}).items():
         team.name, team.abbreviation = season.teams_meta[i]["name"], season.teams_meta[i]["abbreviation"]

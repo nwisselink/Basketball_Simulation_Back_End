@@ -63,6 +63,7 @@ class CBBSeason:
     keep_logs = False  # log every game for the Analytics Lab (careers), into day_logs until the career saves
     day_logs = None  # [(place in games, home, away, *game_format.pack())]
     league_name = "NCAA"  # for saves from before it could be changed, see names.py
+    event_names = None  # {event id: {"name", "about"}}, see names.event()
     _srs_games = None  # how many games self.srs knows about, counted once for each team
     engine_mode = None  # one of ENGINES, or None for the settings file ("engine": {"model": ...})
 
@@ -265,13 +266,19 @@ class CBBSeason:
     # -----------------------
     # Regular season, round by round
     # -----------------------
+    def events(self):
+        """The early-season events from the settings, with what they are called here."""
+        return [{**e, **league_names.event(self, e["id"])} for e in
+                (self.settings.get("nonconference_scheduling") or {}).get("events") or []]
+
     def build_schedule(self, agreed=(), strength=None, fields=None):
         """Builds the schedule (once). agreed, strength, fields: see schedule.build_schedule."""
         if self.schedule is None:
             talent = {t: r.get("program_talent", 0) for t, r in self.rosters.items()}
+            cfg = self.settings.get("nonconference_scheduling") or {}
             self.schedule = build_schedule(self.season_cfg, self.membership, talent, self.rng,
                                            tiers=team_tiers(self.membership, self.settings),
-                                           nc_cfg=self.settings.get("nonconference_scheduling"), agreed=agreed,
+                                           nc_cfg={**cfg, "events": self.events()}, agreed=agreed,
                                            strength=strength, fields=fields, calendar=self.settings.get("calendar"))
             self.round_ids = sorted({g["round"] for g in self.schedule})
             self.next_round = 0

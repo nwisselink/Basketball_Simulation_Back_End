@@ -454,47 +454,37 @@
     "marquee_neutral_rate": 0.4,
     "events": [
       {
-        "id": "old_guard_classic", "name": "Old Guard Classic", "kind": "showcase", "week": 2, "days": [1],
-        "about": "The same four programs on one night, every November.",
+        "id": "old_guard_classic", "kind": "showcase", "week": 2, "days": [1],
         "teams": ["durham", "lawrence", "lexington", "lansing_state"]
       },
       {
-        "id": "coral_island_classic", "name": "Coral Island Classic", "kind": "bracket", "week": 4, "days": [2, 3, 4], "reach": 30,
-        "about": "Eight teams and three games in three days on an island, over Thanksgiving."
+        "id": "coral_island_classic", "kind": "bracket", "week": 4, "days": [2, 3, 4], "reach": 30
       },
       {
-        "id": "lava_coast_invitational", "name": "Lava Coast Invitational", "kind": "bracket", "week": 4, "days": [0, 1, 2], "reach": 40,
-        "about": "A tiny gym by the ocean, and one of the strongest fields of November."
+        "id": "lava_coast_invitational", "kind": "bracket", "week": 4, "days": [0, 1, 2], "reach": 40
       },
       {
-        "id": "neon_desert_invitational", "name": "Neon Desert Invitational", "kind": "bracket", "week": 4, "days": [0, 1, 2], "reach": 60,
-        "about": "Three days in the desert in Thanksgiving week."
+        "id": "neon_desert_invitational", "kind": "bracket", "week": 4, "days": [0, 1, 2], "reach": 60
       },
       {
-        "id": "palm_row_shootout", "name": "Palm Row Shootout", "kind": "bracket", "week": 3, "days": [3, 4, 6], "reach": 90,
-        "about": "The first tournament of the season."
+        "id": "palm_row_shootout", "kind": "bracket", "week": 3, "days": [3, 4, 6], "reach": 90
       },
       {
-        "id": "sunset_bay_tipoff", "name": "Sunset Bay Tip-Off", "kind": "bracket", "week": 4, "days": [3, 4, 6], "reach": 140, "any_power": true,
-        "about": "Thanksgiving weekend, with a field that is open to anybody."
+        "id": "sunset_bay_tipoff", "kind": "bracket", "week": 4, "days": [3, 4, 6], "reach": 140, "any_power": true
       },
       {
-        "id": "shore_lakes_challenge", "name": "Shore-Lakes Challenge", "kind": "challenge", "week": 5, "days": [1, 2],
-        "about": "One game for every team, one conference against the other.",
+        "id": "shore_lakes_challenge", "kind": "challenge", "week": 5, "days": [1, 2],
         "conferences": ["acc", "big_ten"]
       },
       {
-        "id": "heartland_challenge", "name": "Heartland Challenge", "kind": "challenge", "week": 5, "days": [1, 2, 3],
-        "about": "One game for every team, one conference against the other.",
+        "id": "heartland_challenge", "kind": "challenge", "week": 5, "days": [1, 2, 3],
         "conferences": ["sec", "big_12"]
       },
       {
-        "id": "bright_lights_classic", "name": "Bright Lights Classic", "kind": "showcase", "week": 7, "days": [1], "reach": 25,
-        "about": "Two games between big names in the biggest arena in the country."
+        "id": "bright_lights_classic", "kind": "showcase", "week": 7, "days": [1], "reach": 25
       },
       {
-        "id": "holiday_hardwood_classic", "name": "Holiday Hardwood Classic", "kind": "showcase", "week": 7, "days": [5], "reach": 50, "any_power": true,
-        "about": "A doubleheader on the last Saturday before Christmas."
+        "id": "holiday_hardwood_classic", "kind": "showcase", "week": 7, "days": [5], "reach": 50, "any_power": true
       }
     ],
     "early": {

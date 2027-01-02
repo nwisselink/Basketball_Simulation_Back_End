@@ -70,6 +70,32 @@ def test_tournament_names(isolated_data):
     assert c.tournament_name() == "NCHA Tournament" and c.tournament_name("mvc") == "GRC Tournament"
 
 
+def test_event_names(isolated_data):
+    default = league_names.load()
+    assert set(default["events"]) == {e["id"] for e in dl.load_cbb_settings()["nonconference_scheduling"]["events"]}
+    key = league_names.save_upload(as_file(events={"coral_island_classic": {"name": "Turnip Cup"}}))
+    names = league_names.load(key)
+    assert names["events"]["coral_island_classic"] == {"name": "Turnip Cup", "about": ""}
+    assert names["events"]["palm_row_shootout"] == default["events"]["palm_row_shootout"]
+    c = start()
+
+    def called():
+        return {g["event"]: g["event_name"] for g in c.season.schedule if g.get("event")}["coral_island_classic"]
+
+    assert called() == "Coral Island Classic"
+    while not any(g.get("event") == "coral_island_classic" for g in c.season.games):
+        c.play_next_round()
+    c.set_names(names)
+    assert called() == "Turnip Cup" and "Turnip Cup" in {e["name"] for e in c.season.events()}
+    assert {g["event_name"] for g in c.season.games if g.get("event") == "coral_island_classic"} == {"Turnip Cup"}
+    del names["events"], c.season.event_names  # kept in a career from before events had names
+    c.set_names(names)
+    assert called() == "Coral Island Classic"
+    for bad, problem in (({"nope": {"name": "X"}}, "Unknown event ids"), ({"palm_row_shootout": {"name": "coral island classic"}}, "same name")):
+        with pytest.raises(ValueError, match=problem):
+            league_names.save_upload(as_file(events=bad))
+
+
 def test_remove_an_upload(isolated_data):
     key = league_names.save_upload(as_file(teams={"durham": {"name": "Dookies"}}))
     league_names.remove_upload(key)
