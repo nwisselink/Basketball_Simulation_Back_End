@@ -6,7 +6,7 @@ import pytest
 
 from basketball_sim.entities import data_loader as dl
 from basketball_sim.simulation.league.schedule import (
-    build_schedule, conference_rounds, nonconference_rounds, round_robin_rounds,
+    build_schedule, conference_rounds, nonconference_quotas, nonconference_rounds, round_robin_rounds,
 )
 
 
@@ -111,3 +111,26 @@ def test_full_schedule_game_ids_unique_and_conference_games_in_conference(real_s
             assert team_conf[g["home"]] == team_conf[g["away"]] == g["conference"]
         else:
             assert team_conf[g["home"]] != team_conf[g["away"]]
+
+
+def test_agreed_games_are_on_the_schedule():
+    cfg = dl.load_cbb_season("2025-26")
+    membership = dl.load_cbb_season_conferences("2025-26")
+    conf = {t: c for c, m in membership.items() for t in m}
+    quota = nonconference_quotas(cfg, membership)
+    ids = sorted(conf)
+    me, away = ids[0], random.Random(1).sample(ids, 40)
+    agreed = [(t, me, False) for t in away if conf[t] != conf[me]][:quota[me]]
+    others = [(a, b, True) for a, b in zip(ids[50:90:2], ids[51:91:2]) if conf[a] != conf[b] and me not in (a, b)]
+    same = (membership["acc"][0], membership["acc"][1], False)  # not allowed: they only meet in conference games
+    games = build_schedule(cfg, membership, dict.fromkeys(conf, 60), random.Random(5), agreed=[*agreed, *others, same])
+    found = Counter((g["home"], g["away"], g["neutral_site"]) for g in games if g["type"] == "non_conference")
+    assert all(found[g] == 1 for g in agreed + others) and same not in found
+    pairs = Counter(frozenset(g[:2]) for g in found)
+    assert max(pairs.values()) == 1
+    per_day = Counter((g["date"], t) for g in games for t in (g["home"], g["away"]))
+    assert max(per_day.values()) == 1
+    per_team = Counter(t for g in games for t in (g["home"], g["away"]))
+    assert max(per_team.values()) <= cfg["schedule"]["games_per_team"]
+    first_conference_day = min(g["date"] for g in games if g["type"] == "conference")
+    assert all(g["date"] < first_conference_day for g in games if g["type"] == "non_conference")

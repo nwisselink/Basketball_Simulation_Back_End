@@ -2,7 +2,7 @@
 
 The app logs in at Supabase and sends the token it gets with every request (Authorization: Bearer ...). The token is signed, and
 Supabase publishes the keys to check that with, so there is no secret here. Without SUPABASE_URL, for one person on their own
-computer, there is no login and everything belongs to storage.EVERYBODY.
+computer, there is no login and everything belongs to storage.EVERYBODY. A server online doesn't start without it: see check().
 """
 import json
 import logging
@@ -12,14 +12,17 @@ import urllib.request
 import uuid
 from threading import Lock
 from typing import Annotated, NamedTuple
+from urllib.parse import urlsplit
 
 import jwt
 from fastapi import Depends, HTTPException, Request
 
 from basketball_sim import storage
+from basketball_sim.storage.postgres import LOCAL
 
 ALGORITHMS = ("ES256", "RS256")  # never a shared secret (HS256): then a public key could be used to sign
 KEEP_KEYS, ASK_AGAIN = 600, 30  # seconds: Supabase says to keep keys for 10 minutes at most
+HOSTS = ("RAILWAY_ENVIRONMENT_NAME", "RAILWAY_ENVIRONMENT", "RENDER")  # set by Railway and Render themselves
 log = logging.getLogger("uvicorn.error")
 
 
@@ -76,9 +79,13 @@ class Login:
 login = Login(os.environ["SUPABASE_URL"]) if os.environ.get("SUPABASE_URL", "").strip() else None
 
 
-def warn():
-    if login is None and os.environ.get("DATABASE_URL"):
-        log.warning("There is no login (SUPABASE_URL): everybody who can reach this server shares the same careers.")
+def check():
+    """Before the server starts: one that others can reach, or that has their careers, must have a login."""
+    database = os.environ.get("DATABASE_URL")
+    online = any(os.environ.get(name) for name in HOSTS) or (database and urlsplit(database).hostname not in LOCAL)
+    if login is None and online:
+        raise RuntimeError("SUPABASE_URL is not set, so there would be no login and everybody would share the same careers. Set it to the "
+                           "Supabase project's address, such as https://abcd.supabase.co. See backend/README.md.")
 
 
 def owner(request: Request):

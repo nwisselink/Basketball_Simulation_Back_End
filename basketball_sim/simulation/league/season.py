@@ -265,13 +265,13 @@ class CBBSeason:
     # -----------------------
     # Regular season, round by round
     # -----------------------
-    def build_schedule(self):
-        """Builds the schedule (once)."""
+    def build_schedule(self, agreed=()):
+        """Builds the schedule (once). agreed: games that are set already, see schedule.build_schedule."""
         if self.schedule is None:
             talent = {t: r.get("program_talent", 0) for t, r in self.rosters.items()}
             self.schedule = build_schedule(self.season_cfg, self.membership, talent, self.rng,
                                            tiers=team_tiers(self.membership, self.settings),
-                                           nc_cfg=self.settings.get("nonconference_scheduling"))
+                                           nc_cfg=self.settings.get("nonconference_scheduling"), agreed=agreed)
             self.round_ids = sorted({g["round"] for g in self.schedule})
             self.next_round = 0
             self.log(f"Regular season: {len(self.schedule)} games")
@@ -452,7 +452,7 @@ class CBBSeason:
         autos = [v["champion"] for v in self.conf_tourney.values()]
         pool = sorted((t for t in self.teams if t not in autos), key=lambda t: -self.srs[t])
         at_large = pool[:cfg["field_size"] - len(autos)]
-        bracket, first_four = seed_ncaa_field(autos, at_large, self.srs, regions)
+        bracket, first_four = seed_ncaa_field(autos, at_large, self.srs, regions, self.team_conf, cfg["first_round_matchups"])
 
         self.ncaa["field"] = {"auto_bids": autos, "at_large": at_large}
         seeds = self.ncaa["seeds"] = {}

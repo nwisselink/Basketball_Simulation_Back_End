@@ -308,7 +308,13 @@
     "keep_share": 0.5,
     "staff_retention_share": 0.55,
     "leave_without_deal": 1.4,
-    "leave_with_full_deal": 0.35
+    "leave_with_full_deal": 0.35,
+    "guarantee": {
+      "_doc": "What a bigger program pays a smaller one for a game on its floor: base + per_tier for every tier between them. All of them together add at most most_of_budget to a season's budget.",
+      "base": 10,
+      "per_tier": 5,
+      "most_of_budget": 0.2
+    }
   },
   "prestige": {
     "initial_from_talent": {
@@ -437,6 +443,23 @@
       "power": 3,
       "high_major": 2
     },
-    "marquee_neutral_rate": 0.4
+    "marquee_neutral_rate": 0.4,
+    "early": {
+      "_doc": "Coach mode: games for next season. done: share of a program's non-conference games that is set a year ahead. accept[what they are next to you][site for you]: how likely they say yes, before their own schedule counts. open: below this share of open dates they get picky. most_easy / most_tough / most_even: share of their games against smaller / bigger / even or bigger programs after which they have enough. danger: a smaller program within this many points is a risk.",
+      "done": [0.3, 0.95],
+      "accept": {
+        "bigger": {"H": 0.06, "A": 0.8, "N": 0.25},
+        "peer": {"H": 0.45, "A": 0.7, "N": 0.6},
+        "smaller": {"H": 0.85, "A": 0.85, "N": 0.7}
+      },
+      "open": 0.4,
+      "most_easy": 0.5,
+      "most_tough": 0.35,
+      "most_even": 0.35,
+      "enough": 0.55,
+      "danger": 4,
+      "most": 0.95,
+      "least": 0.02
+    }
   }
 }

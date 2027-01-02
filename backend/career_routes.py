@@ -136,7 +136,8 @@ def page(path, look):
 
 
 for _path, _look in {"home": show.home, "news": show.news, "live": show.live, "roster": show.roster, "development": show.development,
-                     "gameplans": show.gameplan_opponents, "plays": show.plays, "schedule": show.schedule, "polls": show.polls, "brackets": show.brackets,
+                     "gameplans": show.gameplan_opponents, "plays": show.plays, "schedule": show.schedule,
+                     "next-schedule": show.next_schedule, "polls": show.polls, "brackets": show.brackets,
                      "postseason": show.postseason, "team-stats": show.team_stats, "draft": show.draft, "nil": show.nil,
                      "history": show.history}.items():
     page(_path, _look)
@@ -376,6 +377,25 @@ def staff_gameplan(slug: Mine, opponent: str):
 @router.post("/careers/{slug}/gameplans/{opponent}/test")
 def test_gameplan(slug: Mine, opponent: str, body: schemas.Gameplan):
     return started(careers.start(slug, "Testing the gameplans", lambda c, job: act.test_gameplans(c, opponent, body.plan(), job)))
+
+
+# ---------------------------
+# Next season's schedule
+# ---------------------------
+
+@router.get("/careers/{slug}/next-schedule/{team}")
+def next_opponents(slug: Mine, team: str):
+    return reply(careers.view(slug, lambda c: show.next_opponents(c, team)))
+
+
+@router.post("/careers/{slug}/next-schedule/{team}")
+def ask_for_game(slug: Mine, team: str, body: schemas.GameRequest):
+    return change(slug, act.ask_for_game, team, body.site)
+
+
+@router.delete("/careers/{slug}/next-schedule/{team}")
+def call_off_game(slug: Mine, team: str):
+    return change(slug, act.call_off_game, team)
 
 
 # ---------------------------

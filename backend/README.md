@@ -14,7 +14,7 @@ python -m uvicorn backend.main:app        # from the project folder: http://127.
 | `FRONTEND_ORIGINS` | Addresses of apps hosted somewhere else that may use the API, separated by commas |
 | `BIGGEST_UPLOAD_MB` | The biggest file somebody can upload. Without it: 200 |
 | `CAREERS_PER_HOUR` | How many careers one user, or without a login one visitor, can start in an hour. Without it: no limit |
-| `SUPABASE_URL` | The Supabase project whose users can log in, such as `https://abcd.supabase.co`. Without it there is no login, and everybody shares the same careers |
+| `SUPABASE_URL` | The Supabase project whose users can log in, such as `https://abcd.supabase.co`. Without it there is no login and everybody shares the same careers, so a server on Railway or Render, or with a database that isn't on the same computer, doesn't start |
 | `CAREERS_PER_USER` | With a login: how many careers somebody can have. Without it: 1. 0: no limit |
 | `UPLOADS_PER_USER_MB` | With a login: how much lab data somebody can keep. Without it: no limit |
 | `MOST_OPEN_CAREERS` | How many careers stay in memory. Without it: 2. Another one is read from the database again |
@@ -105,8 +105,8 @@ docker run --rm -p 8000:8000 basketball-api      # careers are gone when it stop
 
 What to know:
 
-- **The login is off without `SUPABASE_URL`.** Then everybody who finds the API's address shares the same careers and can overwrite them, and the server says so in its log.
-  `FRONTEND_ORIGINS` only stops other websites.
+- **No login, no server.** Without `SUPABASE_URL` the server doesn't start on Railway or Render, or with a database somewhere else, and its log says why. On another
+  host without a database it does start, and then everybody who finds its address shares the same careers. `FRONTEND_ORIGINS` only stops other websites.
 - **Careers made without a login** belong to nobody, so they don't show once it is on.
 - **Deleting a user** in Supabase doesn't delete the careers, yet.
 - **Limits.** With a login, a user has one career (`CAREERS_PER_USER`) and has to delete it to start another. One user can start 3 careers an hour (`CAREERS_PER_HOUR`), and the server works on 2 careers at the same time (`MOST_RUNNING` in `careers.py`). Others are asked

@@ -142,3 +142,27 @@ def test_owners_do_not_see_each_other():
     assert storage.names(me).titles() == {"mine": "Mine"}
     storage.names(me).remove("mine")
     assert storage.names(me).titles() == {}
+
+
+def test_row_level_security_is_on_for_every_table(career, database):
+    off = ("select relname from pg_class where relnamespace = 'sim'::regnamespace and relkind in ('r', 'p') and not relrowsecurity")
+    assert count(database, "careers") == 1 and database.execute(off).fetchall() == []
+    database.execute("drop role if exists sim_test_outsider")
+    database.execute("create role sim_test_outsider")
+    try:
+        database.execute("alter table sim.careers disable row level security")
+        database.execute("create table sim.forgotten (id int)")
+        storage.postgres.migrate()  # as when the server starts
+        assert database.execute(off).fetchall() == []
+        # Even somebody who is let into the schema sees nothing and can't add anything
+        database.execute("grant usage on schema sim to sim_test_outsider")
+        database.execute("grant all on all tables in schema sim to sim_test_outsider")
+        database.execute("set role sim_test_outsider")
+        assert count(database, "careers") == count(database, "career_saves") == 0
+        with pytest.raises(psycopg.errors.InsufficientPrivilege):
+            database.execute("insert into sim.careers (owner_id, slug) values (gen_random_uuid(), 'x')")
+    finally:
+        database.execute("reset role")
+        database.execute("drop table if exists sim.forgotten")
+        database.execute("drop owned by sim_test_outsider")
+        database.execute("drop role sim_test_outsider")
