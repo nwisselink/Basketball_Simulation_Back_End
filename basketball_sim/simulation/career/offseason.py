@@ -79,7 +79,7 @@ class OffseasonMixin:
                              for t, s in schools.items()
                              if t not in (self.team_id, origin) and t in considered
                              and recruiting.has_room(s["needs"], prospect["position"])), reverse=True)
-            self._interest_cache[pid] = (mine, others[:12])
+            self._interest_cache[pid] = (mine, others[:20])
         return self._interest_cache[pid]
 
     def considers_user(self, pid):

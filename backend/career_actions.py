@@ -70,19 +70,8 @@ def check_new(body, owner=EVERYBODY):
 # Playing
 # ---------------------------
 
-def _news(c, seen):
-    """What recruits decided in the days just played."""
-    lines = []
-    for x in c.recruits.news[seen:] if c.recruits and seen is not None else ():
-        who = f"{x['name']} ({x['stars']}-star {x['position']})"
-        if x["kind"] == "signed":
-            lines.append(f"{who} committed to you!")
-        elif x["kind"] == "lost":
-            lines.append(f"{who} chose {c.team_name(x['team'])}.")
-    return lines
-
-
-def _played(c, games, seen, nothing=None):
+def _played(c, games, nothing=None):
+    """What to say afterwards. What recruits announced comes with the career itself (Career.announcements)."""
     if c.phase == "season_complete":
         champion = c.season.ncaa["champion"]
         return say(f"National champion: {c.team_name(champion)}", "title" if champion == c.team_id else "success")
@@ -96,12 +85,7 @@ def _played(c, games, seen, nothing=None):
             "success" if us > them else "warning"
     elif nothing:
         lines, kind = [nothing], "info"
-    lines += _news(c, seen)
     return say("\n".join(lines), kind) if lines else None
-
-
-def _seen(c):
-    return len(c.recruits.news) if c.recruits else None
 
 
 PLAY = {  # what: (label, method, what to say when the user didn't play)
@@ -117,9 +101,8 @@ PLAY = {  # what: (label, method, what to say when the user didn't play)
 
 def play(c, what):
     _, method, nothing = PLAY[what]
-    seen = _seen(c)
     games = getattr(c, method)()
-    return _played(c, games, seen, nothing and nothing.format(league=c.league_name))
+    return _played(c, games, nothing and nothing.format(league=c.league_name))
 
 
 def progress(c):
@@ -128,15 +111,13 @@ def progress(c):
 
 
 def tip_off(c):
-    seen = _seen(c)
     game = c.start_live_game()
-    out = _played(c, [], seen, None if game else "No game to coach before this part of the season ended.")
+    out = _played(c, [], None if game else "No game to coach before this part of the season ended.")
     return {**(out or {"kind": None, "text": None}), "live": bool(game)}
 
 
 def finish_live(c):
-    seen = _seen(c)
-    return _played(c, c.finish_live_game(), seen)
+    return _played(c, c.finish_live_game())
 
 
 def begin_offseason(c):

@@ -215,6 +215,21 @@ def recruiting(slug: Mine, years_out: YearsOut = 0, stars: Annotated[list[int], 
     return reply(careers.view(slug, lambda c: show.recruiting(c, years_out, stars, position, interest, limit, mine, kind)))
 
 
+@router.get("/careers/{slug}/recruiting/recruits/{recruit}")
+def recruit(slug: Mine, recruit: str, years_out: YearsOut = 0):
+    return reply(careers.view(slug, lambda c: show.recruit(c, recruit, years_out)))
+
+
+@router.get("/careers/{slug}/classes")
+def classes(slug: Mine, year: int | None = None):
+    return reply(careers.view(slug, lambda c: show.classes(c, year)))
+
+
+@router.get("/careers/{slug}/classes/{year}/{team}")
+def team_class(slug: Mine, year: int, team: str):
+    return reply(careers.view(slug, lambda c: show.team_class(c, year, team)))
+
+
 # ---------------------------
 # Playing
 # ---------------------------

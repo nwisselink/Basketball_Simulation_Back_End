@@ -35,6 +35,7 @@ import random
 from basketball_sim import storage
 from basketball_sim.analytics import game_format
 from basketball_sim.entities import data_loader as dl
+from basketball_sim.simulation.career.classes import ClassesMixin
 from basketball_sim.simulation.career.draft import DraftMixin
 from basketball_sim.simulation.career.money import NilMixin
 from basketball_sim.simulation.career.offseason import OffseasonMixin
@@ -81,7 +82,7 @@ def _with_new_ids(old, raw, store):
     return new
 
 
-class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin, NilMixin, OffseasonMixin, DraftMixin,
+class Career(OptionsMixin, PlayMixin, TeamMixin, TrainingMixin, RecruitingMixin, ClassesMixin, NilMixin, OffseasonMixin, DraftMixin,
              SchedulingMixin, ViewsMixin):
     store = None  # where it is kept. Not part of the save
     # Defaults for saves from before these existed

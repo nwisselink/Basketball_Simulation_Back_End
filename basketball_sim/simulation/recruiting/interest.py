@@ -99,6 +99,30 @@ def scorer(prospect, cfg, transfer_pt_multiplier=1.0):
     return score
 
 
+FACTORS = {**PRIORITIES, "coach": "Coach as a recruiter", "program": "Size of the program", "feeling": "Personal feeling"}
+
+
+def parts(prospect, school, cfg, transfer_pt_multiplier=1.0):
+    """What scorer() adds up, by FACTORS, to explain it."""
+    w, likes, need = cfg["interest"], priorities(prospect, cfg), school["needs"]
+    position, ovr = prospect["position"], mean_rating(prospect["ratings"])
+    group = {"PG": "G", "SG": "G", "C": "C"}.get(position, "F")
+    wanted = w["position_need"] * likes["position_need"] * (need["short"][group] + (position in (need.get("missing") or ())))
+    center = cfg.get("starting_center") if position == "C" else None
+    if center and need.get("center_level") is not None:
+        wanted += center["weight"] * max(0.0, min(1.0, 1 + (ovr - need["center_level"]) / center["close"]))
+    minutes = w["playing_time"] * likes["playing_time"] * (transfer_pt_multiplier if prospect.get("portal") else 1.0)
+    return {
+        "history": w["history"] * likes["history"] * school["prestige"] / 100,
+        "location": w["location"] * likes["location"] * closeness(prospect["recruiting"]["hometown"], school["state"]),
+        "playing_time": minutes * max(-1.0, min(1.0, (ovr - need["ninth_man"]) / 10)),
+        "position_need": wanted,
+        "coach": w["coach_recruiting"] * (school["coach_recruiting"] - 0.5),
+        "program": w["program_size"] * school.get("tier_bonus", 0.0),
+        "feeling": w["taste"] * _noise(prospect["id"], school["id"]) if "id" in school else 0.0,
+    }
+
+
 def shortlist(prospect, scores, cfg, keep=()):
     """The 10 to 20 schools he considers, out of scores {team id: score}. Mostly the ones he likes
     best, with some surprises. keep: teams that are on it anyway."""

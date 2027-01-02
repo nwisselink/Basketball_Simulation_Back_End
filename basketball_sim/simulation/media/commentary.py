@@ -281,6 +281,12 @@ class _Day:
         if not self.c.recruits:
             return
         for x in self.c.recruits.news[self.before["news"]:]:
+            if x["kind"] == "list":  # only of the best, and the ones the user is after
+                if x["rank"] <= 10 or x.get("target"):
+                    teams = x["teams"]
+                    self.add(33 - x["rank"] if x["rank"] <= 10 else 20, "recruiting", f"{x['name']} is down to {len(teams)}",
+                             f"The No. {x['rank']} recruit, a {x['stars']}-star {x['position']}, is still looking at {_list(self.name(t, False) for t in teams)}.", *teams[:3])
+                continue
             team, stars = self.name(x["team"], False), x["stars"]
             who = f"{x['name']}, the No. {x['rank']} recruit in the country"
             if x["kind"] == "decommit":
