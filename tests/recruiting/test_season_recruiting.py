@@ -2,6 +2,7 @@
 import pytest
 
 from basketball_sim.simulation.career import Career
+from basketball_sim.simulation.recruiting import interest
 from tests.conftest import MINI_SEASON
 
 
@@ -133,3 +134,132 @@ def test_old_saves_are_upgraded(career):
     loaded = Career.load(career.store)
     assert loaded.recruits and loaded.media.polls and loaded.auto_recruiting is False
     loaded.play_next_round()
+
+
+def test_the_parts_add_up_to_the_score(career):
+    rec = career.recruits
+    for r in rec.pool[:60]:
+        score = interest.scorer(r, rec.cfg)
+        for school in rec.schools.values():
+            assert sum(interest.parts(r, school, rec.cfg).values()) == pytest.approx(score(school))
+    pid = next(r["id"] for r in rec.pool if rec.considers_user(r["id"]))
+    rec.set_plan({pid: 10})
+    rec.advance_to(1)
+    if pid in rec.commits or not rec.considers_user(pid):
+        return
+    rival, diff = rec.reasons(pid)
+    assert sum(diff.values()) == pytest.approx(rec.user_score(pid) - rec.rival_scores(pid)[rival])
+
+
+def test_top_lists_get_shorter_and_bind(career):
+    rec = career.recruits
+    rec.auto = True
+    left_out = set()
+    for week in range(1, rec.total_weeks + 1):
+        rec.advance_to(week)
+        for pid in rec.out:
+            left_out.add(pid)
+            assert pid in rec.commits or not rec.considers_user(pid)
+    assert rec.announced and left_out
+    for pid, lists in rec.announced.items():
+        sizes = [len(x["teams"]) for x in lists]
+        assert 1 <= len(sizes) <= 3 and all(2 <= n <= 15 for n in sizes)
+        assert sizes == sorted(set(sizes), reverse=True)
+        assert all(set(b["teams"]) <= set(a["teams"]) for a, b in zip(lists, lists[1:]))
+    assert not left_out & {r["id"] for r in rec.user_commits()}
+    assert not left_out & set(rec.plan)
+
+
+def test_the_next_step_is_what_happens(career):
+    rec = career.recruits
+    pid = next(r["id"] for r in rec.pool if rec.considers_user(r["id"]) and rec.next_step(r["id"])["what"] == "list")
+    step = rec.next_step(pid)
+    rec.advance_to(step["week"] - 1)
+    assert pid not in rec.announced
+    rec.advance_to(step["week"])
+    assert len(rec.announced[pid][0]["teams"]) <= step["size"]
+
+
+def test_recruits_nobody_talks_to_lose_interest(career):
+    rec = career.recruits
+    start = {r["id"]: rec.place(r["id"]) for r in rec.pool if rec.considers_user(r["id"])}
+    score = {pid: rec.user_score(pid) for pid in start}
+    for week in range(1, rec.total_weeks + 1):
+        rec.advance_to(week)
+        for pid in start:
+            if pid not in rec.commits and rec.considers_user(pid):
+                if week > 2:
+                    assert sum(rec.chances(pid).values()) < 1.001
+                    assert rec.cold(pid) and rec.user_score(pid) < score[pid]
+                assert rec.interest(pid)[0] != "Favorite" or start[pid] == 1
+    assert not [r for r in rec.pool if r["id"] not in start and r["id"] not in rec.commits and rec.considers_user(r["id"])]
+
+
+def test_hours_win_a_cold_recruit_back(career):
+    rec = career.recruits
+    rec.decision_week.update(dict.fromkeys(rec.decision_week))
+    rec._lists_due = lambda pid: {}
+    pid = next(r["id"] for r in rec.pool if rec.considers_user(r["id"]))
+    rec.advance_to(6)
+    cold, chance = rec.silence[pid], rec.outlook(pid, 20, 3)
+    assert rec.quiet[pid] == 6 and chance > rec.outlook(pid, 0, 3)
+    rec.set_plan({pid: 20})
+    rec.advance_to(9)
+    assert rec.silence.get(pid, 0) < cold and not rec.cold(pid) and pid not in rec.quiet
+    assert rec.win_probability(pid) == pytest.approx(chance, abs=0.02)
+
+
+def test_every_word_from_a_target_is_announced(career):
+    career.recruits.auto = True
+    rec, told, targets = career.recruits, 0, set()
+    for week in range(1, rec.total_weeks + 1):
+        rec.advance_to(week)
+        targets |= set(rec.plan)
+        rows = career.announcements(1000)
+        told = len(rows)
+    assert told and {x["kind"] for x in rows} >= {"list", "signed"}
+    assert {x["recruit"] for x in rows if x["kind"] == "signed"} == {r["id"] for r in rec.user_commits()}
+    assert len({x["id"] for x in rows}) == told
+    for x in rows:
+        if x["kind"] == "list":
+            assert x["listed"] == any(s["you"] for s in x["schools"]) and len(x["schools"]) < x["was"]
+        assert all(-3 <= e["edge"] <= 3 for e in x["why"])
+    assert all(isinstance(x["team"], str) or x["kind"] == "list" and x["teams"] for x in career.recruiting_news())
+
+
+def test_detail_and_classes(isolated_data):
+    _, membership = isolated_data
+    team, other = membership["acc"][:2]
+    career = Career("Classes", team, start_season=MINI_SEASON, seed=5, auto_recruiting=True)
+    rec = career.recruits
+    career.sim_regular_season()
+    pid = next(r["id"] for r in rec.pool if r["id"] not in rec.commits and rec.considers_user(r["id"]))
+    d = career.recruit_detail(pid)
+    pid = next((r["id"] for r in rec.pool if r["id"] not in rec.commits and len(rec.rival_scores(r["id"])) > 1), pid)
+    d = career.recruit_detail(pid)
+    assert sum(s["chance"] for s in d["standings"]) == pytest.approx(1, abs=0.02) or all(s["full"] for s in d["standings"] if not s["you"])
+    assert not d["considered"] or [r["hours"] for r in d["outlook"]["rows"]] == [0, 5, 10, 20]
+    gone = next(iter(rec.commits))
+    assert career.recruit_detail(gone)["committed_to"]["team"] == career.team_name(rec.commits[gone])
+    with pytest.raises(ValueError):
+        career.recruit_detail("nobody")
+
+    now = career.recruiting_class_table()
+    assert [y["open"] for y in now["years"]] == [True] and now["year"] == rec.class_year
+    assert sum(t["commits"] for t in now["teams"]) == len(rec.commits)
+    row = now["teams"][0]
+    assert len(career.recruiting_class_of(row["team_id"], now["year"])["commits"]) == row["commits"]
+    assert all(other in rec.lists[x["id"]] for x in career.recruiting_class_of(other, now["year"])["finalist"])
+
+    career.sim_rest_of_season()
+    career.begin_offseason()
+    for row in career.recruiting_board(limit=15):
+        spring = career.recruit_detail(row["id"])
+        assert spring["place"] == row["interest_rank"] and spring["spring"]
+    signed = {s["id"] for s in career.finish_offseason()["signed"] if not s["transfer_from"]}
+    years = career.class_years()
+    assert [(y["year"], y["open"]) for y in years] == [(rec.class_year + 1, True), (rec.class_year, False)]
+    old = career.recruiting_class_of(team, rec.class_year)
+    assert {p["id"] for p in old["commits"]} == signed and all(p["now"] == "FR" and not p["left"] for p in old["commits"])
+    with pytest.raises(ValueError):
+        career.recruiting_class_table(1999)

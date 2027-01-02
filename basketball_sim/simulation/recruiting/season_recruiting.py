@@ -9,6 +9,10 @@ Lists     each recruit considers 10 to 20 schools (interest.py), out of the ones
           enough to take (see _reach). Only they can sign him.
 Rivals    the AI programs on his list recruit him every week too. About rivals_per_recruit of
           them, the ones he likes best, go hard after him.
+Silence   a recruit the user doesn't work cools off a bit more every week, and never ranks the user's
+          program higher than he did before. Weekly hours win him back.
+Top lists before he decides he names his top schools one to three times, each list shorter than the
+          last. The schools that aren't on it are out. Everybody knows when the next one is due.
 Choosing  how much he likes the school + the work put in (diminishing returns) + how the team's
           season is going + luck.
 Scouting  a recruit's ratings are hidden until the user's scouts look into him (scouts.py).
@@ -30,6 +34,7 @@ next year's. They work the same way with these differences:
 Tuning: sim_settings.json -> recruiting.in_season (and in_season.future).
 """
 import math
+import random
 
 from basketball_sim.entities.player import PlayerGenerator
 from basketball_sim.simulation.coaching.difficulty import recruiting_effort, recruiting_points
@@ -48,7 +53,19 @@ def full_name(p):
     return f"{p['first_name']} {p['last_name']}"
 
 
+ANNOUNCE = {"times": [1, 2, 3], "sizes": {"1": [[3, 8]], "2": [[6, 12], [2, 5]], "3": [[10, 15], [5, 9], [2, 4]]}}
+SILENCE = {"grace_weeks": 1, "weekly": 0.12, "most": 2.0, "won_back_per_hour": 0.05, "later_classes": 0.35, "carried": 0.5}
+EVEN = 0.1  # points: two schools this close are about the same to a recruit
+
+
 class SeasonRecruiting:
+    # Defaults for saves from before these existed
+    announced = None  # {recruit id: [{"week", "teams"}]}: his top lists so far
+    silence = None  # {recruit id: points of interest lost without hours}
+    quiet = None  # {recruit id: weeks in a row without hours}
+    lowest = None  # {recruit id: the worst place the user has had with him since he cooled off}
+    out = frozenset()  # recruits who left the user's program off a list
+    before = None  # {recruit id: the chance the user had a week ago}, for the trend
     boost = None  # {team id: how hard the difficulty settings make it recruit}, see difficulty.py
 
     def __init__(self, season, prestige, settings, user_team, next_year, total_weeks, rng,
@@ -79,6 +96,7 @@ class SeasonRecruiting:
         self.commits = {}       # recruit id -> team id
         self.commit_week = {}
         self.news = [] if news is None else news  # oldest first
+        self._start_lists()
 
         self.scouts = scouts or Scouts(team_tiers(season.membership, settings).get(user_team), self.ic["scouting"])
 
@@ -99,6 +117,12 @@ class SeasonRecruiting:
         self.__dict__.update({"fc": {}, "years_out": 0, "class_year": None, "siblings": [], "nil": None,
                               "nil_auto": True, "nil_budget": 0.0, "nil_offers": {}, "nil_deals": {}, "nil_fixed": {}, "scouts": None})
         self.__dict__.update(state)
+
+    def _start_lists(self):
+        for name in ("announced", "silence", "quiet", "lowest", "before"):
+            if getattr(self, name) is None:
+                setattr(self, name, {})
+        self.out = set(self.out)
 
     # -----------------------
     # Setup
@@ -133,6 +157,7 @@ class SeasonRecruiting:
     def upgrade_interest(self, scouts):
         """Saves from before recruits had lists and ratings were hidden. Work already done counts."""
         self.scouts = scouts
+        self._start_lists()
         if "lists" in self.__dict__:
             return
         for t, school in self.schools.items():
@@ -211,6 +236,8 @@ class SeasonRecruiting:
                 continue
             if carry.invested.get(pid):
                 self.invested[pid] = round(keep * carry.invested[pid], 1)
+            if (carry.silence or {}).get(pid):
+                self.silence[pid] = self._silence_cfg["carried"] * carry.silence[pid]
             for t, v in self.rivals[pid].items():
                 if t in carry.rivals[pid]:
                     v["invested"] += keep * carry.rivals[pid][t]["invested"]
@@ -222,7 +249,7 @@ class SeasonRecruiting:
             backs_out = self.rng.random() < self.fc["decommit_rate"]
             if team not in self.schools or not self._takes(team, r["position"]) or backs_out:
                 if team == self.user_team or r["recruiting"]["rank"] <= 25:
-                    self._report(r, team, "decommit")
+                    self._report(r, team, "decommit", team == self.user_team)
                 continue
             self._commit(r, team)
 
@@ -271,12 +298,15 @@ class SeasonRecruiting:
 
     def _open_list(self, r, keep=(), full_too=False):
         """Decide which schools he considers, and which of them work how hard on him.
-        keep: schools that are on the list anyway. full_too: also schools without a scholarship left."""
+        keep: schools that are on the list anyway. full_too: also schools without a scholarship left.
+        When he looks around again during the season, the user's program isn't one of the new ones."""
         pid, rank, old = r["id"], r["recruiting"]["rank"], self.rivals.get(r["id"], {})
+        off = pid in self.out or pid in self.lists
         score = interest.scorer(r, self.cfg)
         self.user_base.setdefault(pid, score(self.schools[self.user_team]))
         scores = {t: self.user_base[pid] if t == self.user_team else score(s) for t, s in self.schools.items()
-                  if t in keep or (rank <= self.reach[t] and (full_too or t == self.user_team or self._takes(t, r["position"])))}
+                  if t in keep or (rank <= self.reach[t] and not off if t == self.user_team
+                                   else rank <= self.reach[t] and (full_too or self._takes(t, r["position"])))}
         wanted = {t: s + self._boost_points(t) for t, s in scores.items()}
         self.lists[pid] = interest.shortlist(r, wanted, self.cfg, keep)
         rivals = sorted((t for t in self.lists[pid] if t != self.user_team), key=lambda t: -wanted[t])
@@ -301,32 +331,106 @@ class SeasonRecruiting:
         return self.ic["effort_max_bonus"] * (1 - math.exp(-hours / self.ic["effort_scale_hours"]))
 
     def user_score(self, pid, extra_hours=0.0):
-        score = self.user_base[pid] + self.effort_bonus(self.invested.get(pid, 0.0) + extra_hours)
+        score = self.user_base[pid] + self.effort_bonus(self.invested.get(pid, 0.0) + extra_hours) - self._silence_points(pid, extra_hours)
         if self.nil and self.nil_offers.get(pid):
             score += self.nil.points(self.nil_offers[pid], self.nil.market(self.by_id[pid]))
         return score
 
-    def rival_scores(self, pid):
-        """{team id: score} for rivals that still have a scholarship."""
+    @property
+    def _silence_cfg(self):
+        return {**SILENCE, **(self.ic.get("silence") or {})}
+
+    def _silence_points(self, pid, extra_hours=0.0):
+        return max(0.0, self.silence.get(pid, 0.0) - self._silence_cfg["won_back_per_hour"] * extra_hours)
+
+    def cold(self, pid):
+        """Is he losing interest because nobody from the user's program talks to him?"""
+        return pid not in self.plan and self.silence.get(pid, 0.0) > 0
+
+    def rival_scores(self, pid, full_too=False):
+        """{team id: score} for rivals that still have a scholarship. full_too: for the others as well."""
         r = self.by_id[pid]
         return {t: v["base"] + self._boost_points(t) + self.effort_bonus(v["invested"]) + (self.nil.rival_points(t, r) if self.nil else 0.0)
-                for t, v in self.rivals[pid].items() if self._takes(t, r["position"])}
+                for t, v in self.rivals[pid].items() if full_too or self._takes(t, r["position"])}
+
+    def place(self, pid):
+        """The user's place on his list. For a program he doesn't hear from, the ones that filled up still count,
+        so it never climbs just because the others are done."""
+        mine, cold = self.user_score(pid), self.cold(pid)
+        rank = 1 + sum(1 for s in self.rival_scores(pid, full_too=cold).values() if s > mine)
+        return max(rank, self.lowest.get(pid, 1)) if cold else rank
 
     def interest(self, pid):
         """(label, rank) of the user's program among the schools after this recruit."""
         if not self.considers_user(pid):
             return "Not interested", None
-        mine = self.user_score(pid)
-        rank = 1 + sum(1 for s in self.rival_scores(pid).values() if s > mine)
+        rank = self.place(pid)
         return recruiting.interest_label(rank, self.cfg), rank
 
     def win_probability(self, pid, extra_hours=0.0):
-        """Chance he picks the user's program, given everyone's work so far."""
+        """Chance he picks the user's program, given everyone's work so far. Like place(), it doesn't rise for a
+        program he doesn't hear from just because others are full."""
         if not self.considers_user(pid):
             return 0.0
         temp = self.cfg["decision_randomness"]
         mine = self.user_score(pid, extra_hours)
-        return 1 / (1 + sum(math.exp((s - mine) / temp) for s in self.rival_scores(pid).values()))
+        return 1 / (1 + sum(math.exp((s - mine) / temp) for s in self.rival_scores(pid, full_too=not extra_hours and self.cold(pid)).values()))
+
+    def chances(self, pid):
+        """{team id: chance he picks it if he decided now}, best first. 0 for a school without a scholarship left. The
+        user's program is in it as if it had made an offer."""
+        scores = self.rival_scores(pid)
+        if self.considers_user(pid) and self._takes(self.user_team, self.by_id[pid]["position"]):
+            scores[self.user_team] = self.user_score(pid)
+        out = dict.fromkeys(self.lists[pid], 0.0)
+        if scores:
+            top, temp = max(scores.values()), self.cfg["decision_randomness"]
+            weights = {t: math.exp((s - top) / temp) for t, s in scores.items()}
+            total = sum(weights.values())
+            out.update({t: w / total for t, w in weights.items()})
+            if self.cold(pid) and self.user_team in scores:
+                mine = self.win_probability(pid)
+                rest = sum(x for t, x in out.items() if t != self.user_team) or 1.0
+                out = {t: mine if t == self.user_team else x * (1 - mine) / rest for t, x in out.items()}
+        return dict(sorted(out.items(), key=lambda x: -x[1]))
+
+    def reasons(self, pid, rival=None):
+        """Why the user's program is where it is: (the rival compared with, {factor: user's points minus the rival's}).
+        Without a rival given it is the best other school, and (None, {}) if there is none. Besides interest.FACTORS:
+        work (a rival's includes the difficulty settings) and nil."""
+        r, rivals = self.by_id[pid], self.rival_scores(pid)
+        rival = rival or (max(rivals, key=rivals.get) if rivals else None)
+        if not rival or rival not in self.rivals[pid]:
+            return None, {}
+
+        def parts(team, base):
+            out = interest.parts(r, self.schools[team], self.cfg)
+            out["position_need"] += base - sum(out.values())  # the team was this thin when he made up his mind
+            return out
+
+        other = self.rivals[pid][rival]
+        mine, theirs = parts(self.user_team, self.user_base[pid]), parts(rival, other["base"])
+        mine["work"] = self.effort_bonus(self.invested.get(pid, 0.0)) - self._silence_points(pid)
+        theirs["work"] = self.effort_bonus(other["invested"]) + self._boost_points(rival)
+        if self.nil:
+            offer = self.nil_offers.get(pid)
+            mine["nil"] = self.nil.points(offer, self.nil.market(r)) if offer else 0.0
+            theirs["nil"] = self.nil.rival_points(rival, r)
+        return rival, {k: v - theirs[k] for k, v in mine.items()}
+
+    def outlook(self, pid, hours, weeks):
+        """The user's chance after so many weeks of so many hours each, while the rivals go on as they do now."""
+        if not self.considers_user(pid):
+            return 0.0
+        cfg, temp = self._silence_cfg, self.cfg["decision_randomness"]
+        quiet = self.silence.get(pid, 0.0) + cfg["weekly"] * (cfg["later_classes"] if self.years_out else 1) * weeks
+        mine = self.user_score(pid, hours * weeks) - (0.0 if hours else min(cfg["most"], quiet) - self._silence_points(pid))
+        total = 1.0
+        for t, s in self.rival_scores(pid, full_too=not hours).items():
+            v = self.rivals[pid][t]
+            more = v["hours"] * weeks * recruiting_effort((self.boost or {}).get(t, 0))
+            total += math.exp((s + self.effort_bonus(v["invested"] + more) - self.effort_bonus(v["invested"]) - mine) / temp)
+        return 1 / total
 
     def bonuses(self):
         """{recruit id: {team id: points}} carried into the offseason for uncommitted recruits."""
@@ -336,8 +440,8 @@ class SeasonRecruiting:
             if pid in self.commits:
                 continue
             out[pid] = {t: self.effort_bonus(v["invested"]) for t, v in self.rivals[pid].items()}
-            if self.invested.get(pid):
-                out[pid][self.user_team] = self.effort_bonus(self.invested[pid])
+            if self.invested.get(pid) or self.silence.get(pid):
+                out[pid][self.user_team] = self.effort_bonus(self.invested.get(pid, 0.0)) - self._silence_cfg["carried"] * self.silence.get(pid, 0.0)
         return out
 
     # -----------------------
@@ -453,7 +557,7 @@ class SeasonRecruiting:
             if not self.years_out and not recruiting.has_room(self._my_needs, r["position"]):
                 continue
             gain = max(0.0, self.estimated_value(pid) - floor)
-            if not self.years_out and self.stage(pid) == "Wide open":  # the ones about to decide come first
+            if not self.years_out and self._far(pid) and not self._list_soon(pid):  # the ones about to decide come first
                 gain *= 0.4
             if pid in self.plan:  # finish what they started
                 gain *= 1.3
@@ -496,6 +600,7 @@ class SeasonRecruiting:
             self.auto_scout()
             self.plan = self.auto_plan()
         self.staff_nil()
+        self.before = {r["id"]: self.win_probability(r["id"]) for r in self.pool if r["id"] not in self.commits and self.considers_user(r["id"])}
         self.week += 1
         for pid, rivals in self.rivals.items():
             if pid not in self.commits:
@@ -503,9 +608,97 @@ class SeasonRecruiting:
                     v["invested"] += v["hours"] * recruiting_effort((self.boost or {}).get(t, 0))
         for pid, hours in self.plan.items():
             self.invested[pid] = self.invested.get(pid, 0.0) + hours
+        self._cool_off()
         for r in self.pool:  # best first
-            if self.decision_week[r["id"]] == self.week or self._ready_early(r["id"]):
+            pid = r["id"]
+            if self.decision_week[pid] == self.week or self._ready_early(pid):
                 self._decide(r, win_pct)
+            elif pid not in self.commits:
+                size = self._lists_due(pid).get(self.week)
+                if size:
+                    self._announce(r, size)
+
+    def _cool_off(self):
+        """Recruits the user doesn't work lose interest, the others are won back."""
+        cfg = self._silence_cfg
+        weekly = cfg["weekly"] * (cfg["later_classes"] if self.years_out else 1)
+        for r in self.pool:
+            pid = r["id"]
+            if pid in self.commits or not self.considers_user(pid):
+                continue
+            if self.plan.get(pid):
+                self.quiet.pop(pid, None)
+                self.lowest.pop(pid, None)
+                left = self.silence.get(pid, 0.0) - cfg["won_back_per_hour"] * self.plan[pid]
+                if left > 0:
+                    self.silence[pid] = left
+                else:
+                    self.silence.pop(pid, None)
+                continue
+            self.lowest[pid] = self.place(pid)
+            self.quiet[pid] = self.quiet.get(pid, 0) + 1
+            if self.quiet[pid] > cfg["grace_weeks"]:
+                self.silence[pid] = min(cfg["most"], self.silence.get(pid, 0.0) + weekly)
+
+    # -----------------------
+    # Top lists
+    # -----------------------
+    def _lists_due(self, pid):
+        """{week: how many schools he names}. It follows from his id and the week he decides, so it is never saved."""
+        last = self.decision_week[pid]
+        if last is None and self.years_out:
+            return {}
+        cfg, rng = {**ANNOUNCE, **(self.ic.get("top_lists") or {})}, random.Random(f"{pid}|{self.class_year}|{self.years_out}|lists")
+        weeks = range(1, last) if last else range(max(1, self.total_weeks // 3), self.total_weeks)
+        n = min(rng.choice(cfg["times"]), (len(weeks) + 1) // 2)  # early deciders name fewer, not one every week
+        if not n:
+            return {}
+        return dict(zip(sorted(rng.sample(weeks, n)), (rng.randint(*size) for size in cfg["sizes"][str(n)])))
+
+    def _list_soon(self, pid, weeks=4):
+        """Does he cut his list within so many weeks?"""
+        return any(0 < w - self.week <= weeks for w in self._lists_due(pid))
+
+    def next_step(self, pid):
+        """What he does next: {"what": list, decision or spring, "week", "size"}."""
+        due = [(w, n) for w, n in sorted(self._lists_due(pid).items()) if w > self.week]
+        if due and len(self.lists[pid]) > 2:
+            return {"what": "list", "week": due[0][0], "size": min(due[0][1], len(self.lists[pid]) - 1)}
+        last = self.decision_week[pid]
+        return {"what": "decision", "week": last, "size": None} if last and last > self.week else {"what": "spring", "week": None, "size": None}
+
+    def _still_recruited(self, r):
+        """Most of his suitors may be full by now. Others step in then. Returns whether he had to look around again."""
+        pid = r["id"]
+        mine = self.user_team in self.lists[pid] and self._takes(self.user_team, r["position"])
+        finalists = bool(self.announced.get(pid))
+        if len(self.rival_scores(pid)) + (finalists and mine and pid in self.plan) >= (1 if finalists else 3):
+            return False
+        self._open_list(r, [t for t in self.lists[pid] if t == self.user_team or self._takes(t, r["position"])])
+        return finalists
+
+    def _announce(self, r, size):
+        """He names his top schools. The rest is out."""
+        pid = r["id"]
+        targeted, place = pid in self.plan, self.place(pid) if self.considers_user(pid) else None
+        could = [t for t in self.chances(pid) if t != self.user_team and self._takes(t, r["position"])]
+        if place and self._takes(self.user_team, r["position"]):
+            could.insert(min(place - 1, len(could)), self.user_team)
+        teams = could[:min(size, len(self.lists[pid]) - 1)]
+        if len(teams) < 2:
+            return
+        if place and self.user_team not in teams:
+            self.out.add(pid)
+        was = len(self.lists[pid])
+        self.lists[pid] = teams
+        self.rivals[pid] = {t: v for t, v in self.rivals[pid].items() if t in teams}
+        self.announced.setdefault(pid, []).append({"week": self.week, "teams": teams})
+        if targeted or r["recruiting"]["rank"] <= (10 if self.years_out else 25):
+            self._report(r, None, "list", targeted, teams=teams, was=was, place=place,
+                         chances=self.chances(pid), next=self.next_step(pid), why=self._why(pid))
+        if self.user_team not in teams:
+            for of in (self.plan, self.nil_offers, self.nil_fixed):
+                of.pop(pid, None)
 
     def _ready_early(self, pid):
         """Later classes: a recruit you have worked hard may give a verbal before he planned to."""
@@ -515,8 +708,7 @@ class SeasonRecruiting:
 
     def _decide(self, r, win_pct):
         pid = r["id"]
-        if len(self.rival_scores(pid)) < 3:  # most of his suitors are full: others step in
-            self._open_list(r, [t for t in self.lists[pid] if t == self.user_team or self._takes(t, r["position"])])
+        surprise = self._still_recruited(r)
         scores = self.rival_scores(pid)
         targeted = pid in self.plan
         if targeted and self._takes(self.user_team, r["position"]):
@@ -527,11 +719,13 @@ class SeasonRecruiting:
         temp, momentum = self.cfg["decision_randomness"], self.ic["momentum_weight"]
         team = max(scores, key=lambda t: scores[t] + momentum * (2 * win_pct.get(t, 0.5) - 1)
                    + temp * gumbel(self.rng))
+        place, chances = self.place(pid) if self.considers_user(pid) else None, self.chances(pid)
+        why = self._why(pid, None if team == self.user_team else team) if targeted else None
 
         self._commit(r, team)
         kind = "signed" if team == self.user_team else "lost" if targeted else "other"
         if kind != "other" or r["recruiting"]["rank"] <= (10 if self.years_out else 25):
-            self._report(r, team, kind)
+            self._report(r, team, kind, targeted, place=place, chances=chances, surprise=surprise, why=why)
 
     def _commit(self, r, team):
         pid = r["id"]
@@ -544,22 +738,40 @@ class SeasonRecruiting:
             self.nil_deals[pid] = offer
         recruiting.sign(self.schools[team]["needs"], r, self.cfg)
 
-    def _report(self, r, team, kind):
-        """kind: signed (with the user), lost (a target went elsewhere), other or decommit."""
+    def _why(self, pid, rival=None):
+        """(rival, [(factor, user's lead in points)]): what made the biggest difference between the two, for the news."""
+        rival, diff = self.reasons(pid, rival)
+        return rival, [(k, round(v, 2)) for k, v in sorted(diff.items(), key=lambda x: -abs(x[1])) if abs(v) >= EVEN][:4]
+
+    def _report(self, r, team, kind, target=False, chances=None, **more):
+        """kind: signed (with the user), lost (a target went elsewhere), other, decommit or list (his top schools,
+        team is None). target: the user was after him, so he hears about it. chances: just before, see chances()."""
+        if target:
+            more.update(chances=[(t, round(x, 3)) for t, x in list((chances or {}).items())[:15]], hours=self.invested.get(r["id"], 0.0))
         self.news.append({"week": self.week, "kind": kind, "id": r["id"], "name": full_name(r), "team": team,
                           "position": r["position"], "stars": r["recruiting"]["stars"],
-                          "rank": r["recruiting"]["rank"], "class": self.class_year})
+                          "rank": r["recruiting"]["rank"], "class": self.class_year, "target": target, **more})
 
     # -----------------------
     # Views
     # -----------------------
+    def _far(self, pid):
+        """Is his decision more than two months away?"""
+        week = self.decision_week[pid]
+        return week is None or not 0 <= week - self.week <= 8
+
     def stage(self, pid):
         if pid in self.commits:
             return "Committed"
         week = self.decision_week[pid]
-        if week is None or not 0 <= week - self.week <= 8:
-            return "Wide open"
-        return "Deciding soon" if week - self.week <= 2 else "Narrowing"
+        if week is not None and 0 <= week - self.week <= 2:
+            return "Deciding soon"
+        return f"Named his top {len(self.lists[pid])}" if self.announced.get(pid) else "Open"
+
+    def trend(self, pid):
+        """Change of the user's chance since last week, None without one to compare with."""
+        before = self.before.get(pid)
+        return None if before is None else self.win_probability(pid) - before
 
     def class_rankings(self):
         return recruiting.class_rankings(self.pool, self.commits, {}, self.cfg)

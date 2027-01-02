@@ -197,7 +197,7 @@ def test_nobody_gets_at_somebody_elses_things(api):
             continue
         at = path.replace("{slug}", data if "/datasets/" in path else "mine").replace("{game_id}", live)
         for part, value in {"{team}": "durham", "{opponent}": "lawrence", "{index}": "0", "{stat}": "PTS", "{name}": "games", "{tab}": "overview",
-                            "{who}": "lawrence", "{recruit}": "r1", "{file_id}": "x"}.items():
+                            "{who}": "lawrence", "{recruit}": "r1", "{year}": "2031", "{file_id}": "x"}.items():
             at = at.replace(part, value)
         r = ben.request(method, at, json=None if method in ("GET", "DELETE") else {})
         assert r.status_code == 404 or r.status_code == 422 and method not in ("GET", "DELETE"), f"{method} {at}: {r.status_code}"

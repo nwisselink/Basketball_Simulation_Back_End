@@ -75,7 +75,7 @@ def shell(c):
                                for i in season.membership), key=lambda x: x["short_name"]),
         "teams": sorted(({**label(c, t), "conference": season.team_conf[t]} for t in season.teams), key=lambda t: t["name"]),
         "file": str(c.store) if auth.login is None else None,  # where it is on the server is nobody's business
-        "steps": steps(c), "moment": moment(c),
+        "steps": steps(c), "moment": moment(c), "announcements": c.announcements(),
     }
 
 
@@ -570,10 +570,20 @@ def _season(c, years_out, stars, positions, interest, limit, mine):
             "max_targets": rec.max_targets, "week": rec.week, "total_weeks": rec.total_weeks,
             "rows": c.season_recruit_rows(limit=limit, stars=stars or None, positions=positions or None, interest=interest or None,
                                           targets_only=mine, years_out=years_out),
-            "mine": [committed(p) for p in rec.user_commits()], "news": c.recruiting_news(60),
-            "rankings": [{"rank": x["rank"], "team": c.team_name(x["team"]), "team_id": x["team"], "commits": len(x["commits"]),
-                          "points": x["points"], "best": min(y["rank"] for y in x["commits"]), "you": x["team"] == c.team_id}
-                         for x in rec.class_rankings() if x["rank"] <= 25 or x["team"] == c.team_id]}
+            "mine": [committed(p) for p in rec.user_commits()], "news": c.recruiting_news(100),
+            "forgotten": None if c.auto_recruiting else sum(rec.cold(r["id"]) for r in rec.tracked if r["id"] not in rec.commits and rec.considers_user(r["id"]))}
+
+
+def recruit(c, recruit_id, years_out=0):
+    return c.recruit_detail(recruit_id, years_out)
+
+
+def classes(c, year=None):
+    return c.recruiting_class_table(year)
+
+
+def team_class(c, year, team_id):
+    return {"team": label(c, check_team(c, team_id)), **c.recruiting_class_of(team_id, year)}
 
 
 def _offseason(c, stars, positions, limit, kinds):

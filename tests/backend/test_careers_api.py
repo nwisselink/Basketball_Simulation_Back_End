@@ -17,7 +17,8 @@ ME = "durham"
 PAGES = ["", "/home", "/news", "/live", "/roster", "/development", "/gameplans", "/gameplans/lawrence", "/schedule", "/teams/durham",
          "/teams/lawrence", "/standings", "/standings?conference=sec", "/polls", "/brackets", "/conference-polls", "/picks", "/computer", "/events", "/next-schedule", "/next-schedule/lawrence",
          "/computer?conference=acc", "/postseason", "/team-stats", "/draft", "/history", "/awards", "/players", "/players?team=duke",
-         "/leaders/BLK", "/tables/player_seasons", "/tables/games?mine=false", "/tables/team_all_time", "/recruiting", "/settings"]
+         "/leaders/BLK", "/tables/player_seasons", "/tables/games?mine=false", "/tables/team_all_time", "/recruiting", "/settings",
+         "/classes", "/classes/2031/durham"]
 LAB = ["overview", "possessions", "floor", "gravity", "advanced", "playbook", "lineups", "matchups", "opponent"]
 
 
@@ -150,6 +151,11 @@ def test_a_whole_year(fresh, monkeypatch):
     api("PATCH", "/recruiting/plan", {"hours": {first: 5, second: 4}, "nil": {first: 50}})
     api("PATCH", "/recruiting/plan", {"hours": {second: 0}})  # only what changes is sent
     rows = {r["id"]: r for r in api.get("/recruiting?mine=true")["rows"]}
+    file = api.get(f"/recruiting/recruits/{first}")
+    assert file["hours"] == 5 and file["place"] == rows[first]["place"] and file["standings"] and file["outlook"]
+    api("GET", "/recruiting/recruits/nobody", status=422)
+    api("GET", "/classes?year=1990", status=422)
+    api("GET", "/classes/2031/nobody", status=404)
     assert set(rows) == {first} and rows[first]["hours"] == 5 and rows[first]["nil_offer"] == 50
     assert "budget" in api("PUT", f"/nil/offers/{first}", {"amount": 10**7}, 422)["detail"]
     api("PATCH", "/recruiting/plan", {"hours": {first: 10**6}}, 422)
